@@ -1,5 +1,6 @@
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
+import { AuthLink } from "@/components/AuthLink";
 import localFont from "next/font/local";
 import Link from "next/link";
 
@@ -22,12 +23,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <a className="skip" href="#noi-dung">Đến nội dung chính</a>
         <header className="site-head wrap">
           <Link href="/" className="brand">{name}</Link>
-          <nav aria-label="Chính"><Link href="/lo-trinh">Lộ trình</Link></nav>
+          <nav aria-label="Chính"><Link href="/lo-trinh">Lộ trình</Link><AuthLink /></nav>
         </header>
         <main id="noi-dung" tabIndex={-1}>{children}</main>
         <footer className="site-foot wrap">
           <p>{name}</p>
-          <p>Miễn phí. Tiến độ được lưu trên trình duyệt này.</p>
+          <p>Miễn phí cho mọi người học.</p>
         </footer>
       </body>
     </html>

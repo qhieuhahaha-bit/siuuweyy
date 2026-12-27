@@ -15,7 +15,9 @@ Mở http://localhost:3000.
 
 ## Deploy lên Vercel
 
-Vào Vercel, chọn **Add New > Project**, nhập repo này rồi bấm **Deploy**. Bản hiện tại chưa cần biến môi trường.
+Vào Vercel, chọn **Add New > Project**, nhập repo này rồi bấm **Deploy**. Website chạy được ngay cả khi chưa có biến môi trường, lúc đó phần đăng nhập tự ẩn.
+
+Để bật đăng nhập, làm theo `docs/BAT-DANG-NHAP.md`.
 
 ## Sửa nội dung
 
@@ -25,7 +27,6 @@ Vào Vercel, chọn **Add New > Project**, nhập repo này rồi bấm **Deploy
 
 ## Chưa làm
 
-- Đăng nhập bằng email và Google, đồng bộ tiến độ (Supabase)
 - Trang quản trị bài học
 - Trò chuyện với AI (Google Gemini)
 - Logo

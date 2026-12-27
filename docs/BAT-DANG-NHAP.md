@@ -1,0 +1,41 @@
+# Bật đăng nhập bằng Supabase
+
+Khi chưa làm các bước này, website vẫn chạy bình thường và tự ẩn phần đăng nhập.
+Tên menu trên Supabase, Google và Vercel có thể thay đổi đôi chút.
+
+## 1. Tạo dự án và bảng dữ liệu
+1. Vào https://supabase.com, tạo tài khoản rồi tạo một dự án mới. Chọn khu vực gần Việt Nam, ví dụ Singapore.
+2. Mở **SQL Editor**, dán toàn bộ nội dung file `supabase/migrations/0001_lesson_progress.sql`, bấm **Run**. Chỉ chạy một lần.
+
+## 2. Đưa website lên Vercel
+1. Vào Vercel, chọn **Add New > Project**, chọn repo này. Đặt tên dự án `ronalhieuvagiaotiep`.
+2. Trong **Environment Variables**, thêm hai giá trị lấy từ Supabase (**Project Settings > API Keys** và **Data API**):
+   - `NEXT_PUBLIC_SUPABASE_URL`
+   - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (khóa bắt đầu bằng `sb_publishable_`)
+3. Bấm **Deploy**. Nếu thêm hoặc sửa biến sau khi đã deploy, phải **Redeploy**.
+
+Không dùng khóa `sb_secret_` hay `service_role`: khóa đó bỏ qua mọi giới hạn quyền.
+
+## 3. Khai báo địa chỉ website
+Trong Supabase, mở **Authentication > URL Configuration**. Thay địa chỉ bên dưới bằng địa chỉ Vercel thật của bạn:
+- **Site URL**: `https://ronalhieuvagiaotiep.vercel.app`
+- **Redirect URLs**: thêm `https://ronalhieuvagiaotiep.vercel.app/auth/callback**` và `http://localhost:3000/auth/callback**`
+
+## 4. Đăng nhập bằng Google
+1. Trong Supabase, mở **Authentication**, phần nhà cung cấp đăng nhập, chọn **Google** và chép **Callback URL** (kết thúc bằng `/auth/v1/callback`).
+2. Trong Google Cloud Console, tạo dự án, mở **Google Auth Platform**, điền thông tin ứng dụng, rồi tạo **Client** loại **Web application**:
+   - **Authorized JavaScript origins**: địa chỉ website của bạn
+   - **Authorized redirect URIs**: Callback URL vừa chép, đúng từng ký tự
+3. Chép **Client ID** và **Client Secret** vào trang Google trong Supabase, bật lên và lưu.
+4. Trong Google Auth Platform, chuyển ứng dụng sang trạng thái công khai (**Publish app**) để ai cũng đăng nhập được.
+
+## 5. Gửi email cho học viên
+Dịch vụ email có sẵn của Supabase **chỉ gửi tới thành viên trong dự án** và tối đa 2 thư mỗi giờ. Chọn một cách:
+
+- **Dùng thật:** mở **Authentication > Emails > SMTP Settings** và nhập SMTP của một dịch vụ gửi thư. Khi đó xác nhận email và quên mật khẩu hoạt động cho mọi người.
+- **Tạm thời:** tắt yêu cầu xác nhận email trong phần nhà cung cấp **Email**. Học viên đăng ký là dùng được ngay, nhưng quên mật khẩu chưa hoạt động, và có thể có người đăng ký bằng email không phải của họ.
+
+Đăng nhập bằng Google không cần bước này.
+
+## Chạy trên máy
+Chép `.env.example` thành `.env.local`, điền hai giá trị ở bước 2, rồi chạy `npm run dev`.
