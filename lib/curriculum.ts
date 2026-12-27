@@ -109,7 +109,7 @@ export const stages: Stage[] = [
 
 export const units = stages.flatMap((s) => s.units);
 
-export function findLesson(slug: string) {
+export function findLesson(stages: Stage[], slug: string) {
   for (const stage of stages)
     for (const u of stage.units) {
       const index = u.lessons.findIndex((l) => l.slug === slug);

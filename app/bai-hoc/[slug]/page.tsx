@@ -4,20 +4,22 @@ import { notFound } from "next/navigation";
 import { Lesson } from "@/components/Lesson";
 import { Water } from "@/components/Water";
 import { findLesson } from "@/lib/curriculum";
-import { lessons } from "@/lib/lessons";
+import { getContent } from "@/lib/content";
 
 type Props = { params: Promise<{ slug: string }> };
-export const dynamicParams = false;
-export const generateStaticParams = () => Object.keys(lessons).map((slug) => ({ slug }));
+export const revalidate = 300;
+export const generateStaticParams = async () => (await getContent()).ready.map((slug) => ({ slug }));
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  return { title: findLesson(slug)?.lesson.title, description: lessons[slug]?.goal };
+  const { stages, lessons } = await getContent();
+  return { title: findLesson(stages, slug)?.lesson.title, description: lessons[slug]?.goal };
 }
 
 export default async function Page({ params }: Props) {
   const { slug } = await params;
-  const found = findLesson(slug);
+  const { stages, lessons } = await getContent();
+  const found = findLesson(stages, slug);
   const content = lessons[slug];
   if (!found || !content) notFound();
   const next = found.next && lessons[found.next.slug] ? found.next : undefined;

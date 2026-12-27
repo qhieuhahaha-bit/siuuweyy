@@ -9,7 +9,7 @@ import { Dialogue } from "./Dialogue";
 
 const steps = ["Hội thoại", "Từ vựng", "Luyện nói", "Kiểm tra"];
 
-export function Lesson({ slug, content, next }: { slug: string; content: LessonContent; next?: { slug: string; title: string } }) {
+export function Lesson({ slug, content, next, preview }: { slug: string; content: LessonContent; next?: { slug: string; title: string }; preview?: boolean }) {
   const [step, setStep] = useState(0);
   const heading = useRef<HTMLHeadingElement>(null);
   const go = (i: number) => {
@@ -36,7 +36,7 @@ export function Lesson({ slug, content, next }: { slug: string; content: LessonC
         )}
         {step === 1 && <Cards words={content.words} />}
         {step === 2 && <Speaking lines={content.speak} />}
-        {step === 3 && <Quiz slug={slug} questions={content.quiz} next={next} />}
+        {step === 3 && <Quiz onDone={() => preview || markDone(slug)} questions={content.quiz} next={next} />}
         {step < 3 && <button className="btn step-next" onClick={() => go(step + 1)}>Sang phần {steps[step + 1].toLowerCase()}</button>}
       </section>
     </>
@@ -56,7 +56,7 @@ function Cards({ words }: { words: Word[] }) {
       <button className="card" data-open={open} onClick={() => setOpen(!open)}>
         <span className="face front" aria-hidden={open}>
           <span className="card-word" lang="en">{w.en}</span>
-          <span className="ipa" lang="en">{w.ipa}</span>
+          {w.ipa && <span className="ipa" lang="en">{w.ipa}</span>}
           <span className="hint"><ArrowsClockwiseIcon aria-hidden /> Chạm để xem nghĩa</span>
         </span>
         <span className="face back" aria-hidden={!open}>
@@ -173,7 +173,7 @@ function Speaking({ lines }: { lines: LessonContent["speak"] }) {
   );
 }
 
-function Quiz({ slug, questions, next }: { slug: string; questions: Question[]; next?: { slug: string; title: string } }) {
+function Quiz({ onDone, questions, next }: { onDone: () => void; questions: Question[]; next?: { slug: string; title: string } }) {
   const [i, setI] = useState(0);
   const [pick, setPick] = useState<number | null>(null);
   const [score, setScore] = useState(0);
@@ -193,7 +193,7 @@ function Quiz({ slug, questions, next }: { slug: string; questions: Question[]; 
     );
 
   const forward = () => {
-    if (i + 1 === questions.length) markDone(slug);
+    if (i + 1 === questions.length) onDone();
     setI(i + 1);
     setPick(null);
     requestAnimationFrame(() => title.current?.focus());

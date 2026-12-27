@@ -21,12 +21,13 @@ Vào Vercel, chọn **Add New > Project**, nhập repo này rồi bấm **Deploy
 
 ## Sửa nội dung
 
+Cách chính là dùng trang quản trị, xem `docs/TRANG-QUAN-TRI.md`. Khi chưa cài Supabase thì sửa trong code:
+
 - `lib/curriculum.ts`: các chặng, chủ đề và tên bài.
 - `lib/lessons.ts`: nội dung từng bài. Bài nào có nội dung ở đây sẽ tự mở trên website.
 - `app/globals.css`: màu và kiểu chữ, khai báo ở đầu file.
 
 ## Chưa làm
 
-- Trang quản trị bài học
 - Trò chuyện với AI (Google Gemini)
 - Logo

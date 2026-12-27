@@ -1,7 +1,7 @@
 "use client";
 import { CaretDownIcon, CheckIcon } from "@phosphor-icons/react";
 import Link from "next/link";
-import { stages } from "@/lib/curriculum";
+import type { Stage } from "@/lib/curriculum";
 import { useDone } from "@/lib/progress";
 
 // Mỗi chặng có một mép nước riêng
@@ -11,7 +11,7 @@ const waves = {
   deep: "M0 121V86C130 60 250 20 430 30S740 104 930 92 1220 26 1440 48V121Z",
 };
 
-export function Roadmap({ ready, level }: { ready: string[]; level: 2 | 3 }) {
+export function Roadmap({ stages, ready, level }: { stages: Stage[]; ready: string[]; level: 2 | 3 }) {
   const done = useDone();
   const H = `h${level}` as "h2" | "h3";
   return (
