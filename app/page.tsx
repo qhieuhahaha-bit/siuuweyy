@@ -1,0 +1,45 @@
+import Link from "next/link";
+import { Collage } from "@/components/Collage";
+import { Dialogue } from "@/components/Dialogue";
+import { Roadmap } from "@/components/Roadmap";
+import { Water } from "@/components/Water";
+import { lessons } from "@/lib/lessons";
+
+const first = "chao-nguoi-moi-gap";
+
+export default function Home() {
+  return (
+    <>
+      <section className="hero wrap">
+        <div className="hero-text">
+          <h1>Mỗi ngày một cuộc trò chuyện bằng tiếng Anh</h1>
+          <p className="lead">Bài học miễn phí cho sinh viên và người mất gốc, đi từ câu chào đầu tiên đến buổi phỏng vấn thực tập.</p>
+          <div className="controls">
+            <Link className="btn" href={`/bai-hoc/${first}`}>Học bài đầu tiên</Link>
+            <Link className="link" href="/lo-trinh">Xem lộ trình</Link>
+          </div>
+        </div>
+        <Collage />
+      </section>
+
+      <section className="sample wrap">
+        <div className="sample-text">
+          <h2>Nghe một đoạn trong bài đầu tiên</h2>
+          <p className="lead">{lessons[first].scene}</p>
+          <p>Sau khi nghe, bạn học từ mới bằng thẻ lật, nói lại vào micro để máy kiểm tra, rồi trả lời bốn câu hỏi ngắn.</p>
+        </div>
+        <Dialogue lines={lessons[first].dialogue.slice(0, 4)} id="sample" />
+      </section>
+
+      <section className="roadmap wrap">
+        <h2>Từ bờ cát ra nước sâu</h2>
+        <Roadmap ready={Object.keys(lessons)} level={3} />
+      </section>
+
+      <section className="closing">
+        <Water mode="shore" />
+        <Link className="disc" href={`/bai-hoc/${first}`}><span>Bắt đầu với một câu chào</span></Link>
+      </section>
+    </>
+  );
+}
