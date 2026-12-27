@@ -23,7 +23,6 @@ export function Collage() {
     <div className="collage">
       <div className="tile tile-shore"><Water mode="shore" /></div>
       <div className="tile tile-leaves"><Leaves /></div>
-      <div className="tile tile-pool"><Water mode="pool" /></div>
       <div className="tile tile-sand" aria-live="polite">
         <p className="phrase" lang="en">{phrase.en}</p>
         <p>{phrase.vi}</p>
@@ -47,7 +46,6 @@ export function Collage() {
         ))}
       </div>
       <p className="upright" lang="en" aria-hidden="true">Say it out loud</p>
-      <p className="script" lang="en" aria-hidden="true">hello</p>
       {failed && <p className="notice collage-notice" role="status">Trình duyệt này không phát được giọng đọc tiếng Anh. Hãy thử Chrome, Edge hoặc Safari.</p>}
     </div>
   );

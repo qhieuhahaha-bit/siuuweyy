@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Lesson } from "@/components/Lesson";
+import { Water } from "@/components/Water";
 import { findLesson } from "@/lib/curriculum";
 import { lessons } from "@/lib/lessons";
 
@@ -21,11 +22,18 @@ export default async function Page({ params }: Props) {
   if (!found || !content) notFound();
   const next = found.next && lessons[found.next.slug] ? found.next : undefined;
   return (
-    <div className="wrap page lesson">
+    <>
+      <header className="lesson-head">
+        <div className="lesson-water"><Water mode="pool" /></div>
+        <div className="lesson-title">
       <Link className="link" href="/lo-trinh">{found.unit.title}</Link>
       <h1>{found.lesson.title}</h1>
       <p className="lead">{content.goal}</p>
+        </div>
+      </header>
+      <div className="lesson">
       <Lesson key={slug} slug={slug} content={content} next={next} />
-    </div>
+      </div>
+    </>
   );
 }

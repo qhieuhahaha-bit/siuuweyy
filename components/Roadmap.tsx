@@ -4,6 +4,13 @@ import Link from "next/link";
 import { stages } from "@/lib/curriculum";
 import { useDone } from "@/lib/progress";
 
+// Mỗi chặng có một mép nước riêng
+const waves = {
+  sand: "M0 121V78C190 36 330 30 520 56S880 112 1090 74 1330 18 1440 34V121Z",
+  shallow: "M0 121V40C150 74 260 98 450 80S760 14 960 26 1270 96 1440 66V121Z",
+  deep: "M0 121V86C130 60 250 20 430 30S740 104 930 92 1220 26 1440 48V121Z",
+};
+
 export function Roadmap({ ready, level }: { ready: string[]; level: 2 | 3 }) {
   const done = useDone();
   const H = `h${level}` as "h2" | "h3";
@@ -11,6 +18,9 @@ export function Roadmap({ ready, level }: { ready: string[]; level: 2 | 3 }) {
     <ol className="stages">
       {stages.map((stage) => (
         <li key={stage.id} className={`stage stage-${stage.id}`}>
+          <svg className="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+            <path d={waves[stage.id]} />
+          </svg>
           <div className="stage-head">
             <H>{stage.name}</H>
             <p>{stage.summary}</p>

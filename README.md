@@ -1,4 +1,4 @@
-# Học tiếng anh cùng RonalHieu
+# Học tiếng Anh cùng RonalHieu
 
 Website học tiếng Anh giao tiếp hằng ngày miễn phí, xây bằng Next.js (Node.js) và TypeScript.
 
