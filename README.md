@@ -23,6 +23,7 @@ Vào Vercel, chọn **Add New > Project**, nhập repo này rồi bấm **Deploy
 
 Cách chính là dùng trang quản trị, xem `docs/TRANG-QUAN-TRI.md`. Khi chưa cài Supabase thì sửa trong code:
 
+- `content/bai-nhap`: 44 bài nháp. Sửa xong chạy `npm run bai-nhap` để tạo lại file SQL và bản đọc duyệt.
 - `lib/curriculum.ts`: các chặng, chủ đề và tên bài.
 - `lib/lessons.ts`: nội dung từng bài. Bài nào có nội dung ở đây sẽ tự mở trên website.
 - `app/globals.css`: màu và kiểu chữ, khai báo ở đầu file.

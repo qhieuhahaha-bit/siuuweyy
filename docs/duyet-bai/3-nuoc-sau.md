@@ -1,0 +1,965 @@
+# Duyệt bài: Nước sâu
+
+Đáp án đúng được in đậm. Ghi lại tên bài và chỗ cần sửa.
+
+## Nói về sở thích
+
+Chủ đề: Sở thích và rủ đi chơi
+
+**Mục tiêu:** Nói về sở thích, hỏi thêm để cuộc trò chuyện kéo dài.
+
+**Bối cảnh:** Đạt và Olivia ngồi cạnh nhau trên xe đi dã ngoại của trường.
+
+### Hội thoại
+
+- **Olivia:** What do you do in your free time?<br>Lúc rảnh bạn hay làm gì?
+- **Đạt:** I'm really into photography. I take photos every weekend.<br>Mình rất mê chụp ảnh. Cuối tuần nào mình cũng đi chụp.
+- **Olivia:** Cool! What kind of photos do you take?<br>Hay quá! Bạn chụp thể loại gì?
+- **Đạt:** Mostly street photos. What about you?<br>Chủ yếu là ảnh đường phố. Còn bạn?
+- **Olivia:** I enjoy baking. It helps me relax after a long week.<br>Mình thích làm bánh. Nó giúp mình thư giãn sau một tuần dài.
+- **Đạt:** How did you get into it?<br>Sao bạn lại thích làm bánh vậy?
+- **Olivia:** My grandmother taught me when I was a kid.<br>Hồi nhỏ bà mình dạy mình.
+
+**Ghi chú:** Muốn nói chuyện lâu hơn, hãy hỏi thêm “What kind of…?” hoặc “How did you get into it?” thay vì chỉ nói “Me too”.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| be into | /bi ˈɪntuː/ | mê, rất thích | I'm into music.<br>Mình mê âm nhạc. |
+| enjoy | /ɪnˈdʒɔɪ/ | thích, tận hưởng | I enjoy cooking.<br>Mình thích nấu ăn. |
+| free time | /ˌfriː ˈtaɪm/ | thời gian rảnh | I read in my free time.<br>Lúc rảnh mình đọc sách. |
+| mostly | /ˈmoʊstli/ | chủ yếu | I mostly listen to pop.<br>Mình chủ yếu nghe nhạc pop. |
+| relax | /rɪˈlæks/ | thư giãn | Music helps me relax.<br>Âm nhạc giúp mình thư giãn. |
+| kind | /kaɪnd/ | loại | What kind of music do you like?<br>Bạn thích thể loại nhạc nào? |
+
+### Luyện nói
+
+- What do you do in your free time?<br>Lúc rảnh bạn hay làm gì?
+- I'm really into photography.<br>Mình rất mê chụp ảnh.
+- How did you get into it?<br>Sao bạn lại thích việc đó?
+
+### Kiểm tra
+
+1. Điền vào chỗ trống: “I enjoy \_\_\_ books.”
+   - read
+   - to read
+   - **reading**
+   - Giải thích: Sau “enjoy” là động từ thêm -ing.
+2. “I'm into hiking” nghĩa là gì?
+   - Mình đang đi vào núi
+   - **Mình mê đi bộ đường dài**
+   - Mình bị lạc khi leo núi
+   - Giải thích: “Be into something” là rất thích điều đó.
+3. Bạn mình nói “I love music.” Câu nào giúp trò chuyện tiếp?
+   - **What kind of music do you like?**
+   - OK.
+   - I know.
+   - Giải thích: Hỏi thêm chi tiết giúp người kia có điều để kể.
+4. “How did you get into it?” hỏi điều gì?
+   - Bạn vào đó bằng cửa nào
+   - Bạn làm việc đó khi nào
+   - **Bạn bắt đầu thích nó như thế nào**
+   - Giải thích: “Get into” ở đây là bắt đầu quan tâm, yêu thích.
+
+## Rủ và nhận lời
+
+Chủ đề: Sở thích và rủ đi chơi
+
+**Mục tiêu:** Rủ bạn đi chơi, nhận lời và chốt giờ giấc.
+
+**Bối cảnh:** Chiều thứ Sáu, Kiên nhắn rủ Zoe đi chơi cuối tuần.
+
+### Hội thoại
+
+- **Kiên:** Are you doing anything on Saturday?<br>Thứ Bảy bạn có làm gì không?
+- **Zoe:** Not really. Why?<br>Cũng không. Sao vậy?
+- **Kiên:** Do you want to check out the night market?<br>Bạn muốn đi thử chợ đêm không?
+- **Zoe:** I'd love to! What time should we meet?<br>Thích quá! Mấy giờ mình gặp nhau?
+- **Kiên:** How about six thirty, in front of the cinema?<br>Sáu rưỡi, trước rạp chiếu phim nhé?
+- **Zoe:** Works for me. Should I bring anything?<br>Được đấy. Mình có cần mang gì không?
+- **Kiên:** Just bring your appetite!<br>Chỉ cần mang cái bụng đói thôi!
+
+**Ghi chú:** Hỏi “Are you doing anything on Saturday?” trước rồi mới rủ. Cách này tự nhiên và giúp người kia dễ trả lời.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| check out | /ˌtʃek ˈaʊt/ | đi xem thử, tìm hiểu | Let's check out that cafe.<br>Mình ghé thử quán đó đi. |
+| night market | /ˈnaɪt ˌmɑːrkɪt/ | chợ đêm | The night market opens at six.<br>Chợ đêm mở lúc sáu giờ. |
+| in front of | /ɪn ˈfrʌnt əv/ | phía trước | Wait in front of the school.<br>Đợi trước cổng trường nhé. |
+| bring | /brɪŋ/ | mang theo | Bring your friends!<br>Rủ bạn bè đi cùng nhé! |
+| work for | /ˈwɝːk fɚ/ | tiện, phù hợp với | Does Sunday work for you?<br>Chủ nhật có tiện cho bạn không? |
+| appetite | /ˈæpɪtaɪt/ | sự thèm ăn | I have a big appetite today.<br>Hôm nay mình thèm ăn lắm. |
+
+### Luyện nói
+
+- Are you doing anything on Saturday?<br>Thứ Bảy bạn có làm gì không?
+- I'd love to!<br>Mình rất muốn đi!
+- What time should we meet?<br>Mấy giờ mình gặp nhau?
+
+### Kiểm tra
+
+1. Bạn được rủ và rất muốn đi.
+   - I love.
+   - **I'd love to!**
+   - I like to it.
+   - Giải thích: “I'd love to” là cách nhận lời nhiệt tình.
+2. “Works for me” nghĩa là gì?
+   - Người đó làm việc cho mình
+   - Mình phải đi làm
+   - **Mình thấy tiện, đồng ý**
+   - Giải thích: Dùng để đồng ý với giờ giấc hay kế hoạch.
+3. Câu nào hỏi xem bạn mình cuối tuần có rảnh không?
+   - **Are you doing anything this weekend?**
+   - What did you do last weekend?
+   - Do you like weekends?
+   - Giải thích: Hiện tại tiếp diễn dùng để nói về kế hoạch sắp tới.
+4. “In front of the cinema” là ở đâu?
+   - Bên trong rạp
+   - **Phía trước rạp**
+   - Đối diện, bên kia đường
+   - Giải thích: “In front of” là phía trước. Bên kia đường là “across from”.
+
+## Từ chối lịch sự
+
+Chủ đề: Sở thích và rủ đi chơi
+
+**Mục tiêu:** Từ chối lời rủ mà vẫn giữ thiện cảm và hẹn dịp khác.
+
+**Bối cảnh:** Ryan rủ My đi xem ca nhạc nhưng My đã có hẹn.
+
+### Hội thoại
+
+- **Ryan:** We're going to a concert tonight. Do you want to come?<br>Tối nay bọn mình đi xem ca nhạc. Bạn đi cùng không?
+- **My:** I'd love to, but I can't. I already have plans.<br>Mình muốn đi lắm nhưng không được. Mình có hẹn mất rồi.
+- **Ryan:** Oh, that's too bad.<br>Ôi, tiếc quá.
+- **My:** I'm having dinner with my parents.<br>Mình ăn tối với bố mẹ.
+- **Ryan:** No problem. Family first!<br>Không sao. Gia đình là trên hết!
+- **My:** Thanks for inviting me, though. Can I take a rain check?<br>Dù sao cũng cảm ơn bạn đã rủ. Cho mình hẹn dịp khác nhé?
+- **Ryan:** Of course. Maybe next weekend.<br>Tất nhiên rồi. Có thể cuối tuần sau.
+
+**Ghi chú:** Công thức dễ nhớ: “I'd love to, but” cộng lý do ngắn, rồi cảm ơn. Không cần giải thích dài.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| already | /ɔːlˈredi/ | đã, rồi | I already ate.<br>Mình ăn rồi. |
+| plan | /plæn/ | kế hoạch, cuộc hẹn | Do you have plans tonight?<br>Tối nay bạn có hẹn gì không? |
+| invite | /ɪnˈvaɪt/ | mời | Thanks for inviting me.<br>Cảm ơn bạn đã mời mình. |
+| rain check | /ˈreɪn tʃek/ | lời hẹn dịp khác (Mỹ) | Can I take a rain check?<br>Cho mình hẹn dịp khác nhé? |
+| maybe | /ˈmeɪbi/ | có lẽ | Maybe next time.<br>Có lẽ để lần sau. |
+| too bad | /ˌtuː ˈbæd/ | tiếc quá | You can't come? That's too bad.<br>Bạn không đến được à? Tiếc quá. |
+
+### Luyện nói
+
+- I'd love to, but I can't.<br>Mình muốn lắm nhưng không được.
+- I already have plans.<br>Mình có hẹn mất rồi.
+- Thanks for inviting me.<br>Cảm ơn bạn đã rủ mình.
+
+### Kiểm tra
+
+1. Câu từ chối nào lịch sự nhất?
+   - No, I don't want.
+   - **I'd love to, but I can't.**
+   - I refuse you.
+   - Giải thích: “I'd love to, but…” cho thấy bạn vẫn quý lời mời.
+2. “Can I take a rain check?” nghĩa là gì?
+   - **Cho mình hẹn dịp khác nhé?**
+   - Trời có mưa không?
+   - Mình trả bằng séc được không?
+   - Giải thích: Đây là cách nói kiểu Mỹ để xin dời lời mời sang dịp khác.
+3. Điền vào chỗ trống: “Thanks for \_\_\_ me.”
+   - invite
+   - to invite
+   - **inviting**
+   - Giải thích: Sau giới từ “for” là động từ thêm -ing.
+4. Bạn mình không đi được. Bạn tỏ ý tiếc thế nào?
+   - You're too bad.
+   - **That's too bad.**
+   - It's very bad you.
+   - Giải thích: “That's too bad” là tiếc quá. “You're too bad” lại thành chê người đó.
+
+## Bàn về một bộ phim
+
+Chủ đề: Sở thích và rủ đi chơi
+
+**Mục tiêu:** Nêu ý kiến về một bộ phim, đồng ý và không đồng ý lịch sự.
+
+**Bối cảnh:** Vừa ra khỏi rạp, Phương và Jake nói về bộ phim.
+
+### Hội thoại
+
+- **Jake:** So, what did you think of the movie?<br>Bạn thấy phim thế nào?
+- **Phương:** I really liked it. The ending surprised me.<br>Mình rất thích. Cái kết làm mình bất ngờ.
+- **Jake:** Really? I thought it was a bit slow.<br>Thật à? Mình thấy phim hơi chậm.
+- **Phương:** I see your point, but the acting was amazing.<br>Mình hiểu ý bạn, nhưng diễn xuất tuyệt vời mà.
+- **Jake:** I agree with that. The main actor was great.<br>Cái đó thì mình đồng ý. Nam chính diễn hay thật.
+- **Phương:** Would you watch it again?<br>Bạn có xem lại không?
+- **Jake:** Probably not, but I'd recommend it to a friend.<br>Chắc là không, nhưng mình sẽ giới thiệu cho bạn bè.
+
+**Ghi chú:** Khi không đồng ý, hãy mở đầu bằng “I see your point, but…”. Câu này cho thấy bạn đã lắng nghe.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| ending | /ˈendɪŋ/ | cái kết | I love the ending.<br>Mình thích cái kết. |
+| surprise | /sɚˈpraɪz/ | làm bất ngờ | The news surprised me.<br>Tin đó làm mình bất ngờ. |
+| acting | /ˈæktɪŋ/ | diễn xuất | The acting was good.<br>Diễn xuất tốt. |
+| agree | /əˈɡriː/ | đồng ý | I agree with you.<br>Mình đồng ý với bạn. |
+| amazing | /əˈmeɪzɪŋ/ | tuyệt vời | The view is amazing.<br>Cảnh đẹp tuyệt vời. |
+| probably | /ˈprɑːbəbli/ | có lẽ, chắc là | I'll probably stay home.<br>Chắc là mình ở nhà. |
+
+### Luyện nói
+
+- What did you think of the movie?<br>Bạn thấy phim thế nào?
+- I thought it was a bit slow.<br>Mình thấy phim hơi chậm.
+- I see your point, but I liked it.<br>Mình hiểu ý bạn, nhưng mình thích phim đó.
+
+### Kiểm tra
+
+1. Bạn muốn hỏi ý kiến về bộ phim vừa xem.
+   - How do you think the movie?
+   - **What did you think of the movie?**
+   - What do you thinking movie?
+   - Giải thích: Hỏi ý kiến dùng “What … think of”, không dùng “How”.
+2. Câu nào đúng?
+   - I'm agree with you.
+   - I agreeing you.
+   - **I agree with you.**
+   - Giải thích: “Agree” là động từ, không cần “am”.
+3. Bạn không đồng ý nhưng muốn nói lịch sự.
+   - **I see your point, but I don't agree.**
+   - You're wrong.
+   - That's a stupid idea.
+   - Giải thích: Công nhận ý người kia trước rồi mới nêu ý mình.
+4. “Probably not” nghĩa là gì?
+   - Chắc chắn không
+   - **Chắc là không**
+   - Tất nhiên có
+   - Giải thích: “Probably” là có lẽ, chưa chắc hoàn toàn.
+
+## Nói mình bị ốm
+
+Chủ đề: Sức khỏe và gặp bác sĩ
+
+**Mục tiêu:** Nói mình không khỏe, xin nghỉ và đáp lại lời hỏi thăm.
+
+**Bối cảnh:** Sáng nay Trung thấy mệt và gọi cho Grace, bạn cùng nhóm.
+
+### Hội thoại
+
+- **Trung:** Hi Grace. I don't think I can come today.<br>Chào Grace. Chắc hôm nay mình không tới được.
+- **Grace:** Why? What's the matter?<br>Sao vậy? Bạn bị sao?
+- **Trung:** I don't feel well. I think I have a cold.<br>Mình thấy không khỏe. Chắc mình bị cảm.
+- **Grace:** Oh no. Do you have a fever?<br>Ôi. Bạn có sốt không?
+- **Trung:** I'm not sure. I just feel really weak.<br>Mình không chắc. Mình chỉ thấy rất yếu.
+- **Grace:** Get some rest. I'll tell the others.<br>Bạn nghỉ ngơi đi. Mình sẽ báo mọi người.
+- **Trung:** Thanks. I hope I'll feel better tomorrow.<br>Cảm ơn bạn. Hy vọng mai mình đỡ hơn.
+
+**Ghi chú:** Chúc người ốm mau khỏe bằng “Get well soon!” hoặc “I hope you feel better soon”.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| feel | /fiːl/ | cảm thấy | I feel tired.<br>Mình thấy mệt. |
+| cold | /koʊld/ | cảm lạnh | I have a cold.<br>Mình bị cảm. |
+| fever | /ˈfiːvɚ/ | sốt | She has a fever.<br>Bạn ấy bị sốt. |
+| weak | /wiːk/ | yếu | I feel weak today.<br>Hôm nay mình thấy yếu người. |
+| better | /ˈbetɚ/ | tốt hơn, đỡ hơn | I feel better now.<br>Giờ mình đỡ hơn rồi. |
+| hope | /hoʊp/ | hy vọng | I hope you're OK.<br>Mong là bạn ổn. |
+
+### Luyện nói
+
+- I don't feel well.<br>Mình thấy không khỏe.
+- I think I have a cold.<br>Chắc mình bị cảm.
+- I hope you feel better soon.<br>Mong bạn sớm đỡ hơn.
+
+### Kiểm tra
+
+1. “What's the matter?” hỏi điều gì?
+   - Việc này quan trọng không
+   - **Có chuyện gì, bị sao vậy**
+   - Bạn làm bằng gì
+   - Giải thích: Đây là câu hỏi thăm khi thấy ai đó không ổn.
+2. Nói “Mình bị cảm.”
+   - I am cold.
+   - I have cold weather.
+   - **I have a cold.**
+   - Giải thích: “I am cold” nghĩa là mình thấy lạnh.
+3. Bạn mình đang ốm. Bạn nói gì?
+   - **Get well soon!**
+   - Good job!
+   - Congratulations!
+   - Giải thích: “Get well soon” là chúc mau khỏe.
+4. Điền vào chỗ trống: “I hope I'll feel \_\_\_ tomorrow.”
+   - good more
+   - **better**
+   - best than
+   - Giải thích: “Better” là dạng so sánh hơn, nghĩa là đỡ hơn.
+
+## Đặt lịch khám
+
+Chủ đề: Sức khỏe và gặp bác sĩ
+
+**Mục tiêu:** Gọi điện đặt lịch khám và đổi giờ khi cần.
+
+**Bối cảnh:** Thu gọi tới phòng khám để hẹn bác sĩ.
+
+### Hội thoại
+
+- **Receptionist:** City Clinic. How can I help you?<br>Phòng khám City xin nghe. Tôi giúp gì được ạ?
+- **Thu:** I'd like to make an appointment with a doctor.<br>Tôi muốn đặt lịch khám với bác sĩ.
+- **Receptionist:** Is it urgent?<br>Có gấp không ạ?
+- **Thu:** No, but I'd like to come this week if possible.<br>Không, nhưng nếu được tôi muốn khám trong tuần này.
+- **Receptionist:** We have Thursday at nine or Friday at two.<br>Còn chín giờ thứ Năm hoặc hai giờ chiều thứ Sáu ạ.
+- **Thu:** Friday at two, please.<br>Cho tôi hai giờ chiều thứ Sáu.
+- **Receptionist:** All right. Can I have your full name?<br>Vâng. Cho tôi xin họ tên đầy đủ ạ.
+
+**Ghi chú:** Lịch hẹn với bác sĩ là “appointment”. “Date” cũng là hẹn, nhưng thường là hẹn hò.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| appointment | /əˈpɔɪntmənt/ | lịch hẹn | I have an appointment at ten.<br>Tôi có lịch hẹn lúc mười giờ. |
+| clinic | /ˈklɪnɪk/ | phòng khám | The clinic opens at eight.<br>Phòng khám mở cửa lúc tám giờ. |
+| urgent | /ˈɝːdʒənt/ | gấp, khẩn | It's not urgent.<br>Việc này không gấp. |
+| if possible | /ɪf ˈpɑːsəbl/ | nếu có thể | Come early, if possible.<br>Nếu được thì đến sớm nhé. |
+| full name | /ˌfʊl ˈneɪm/ | họ tên đầy đủ | Please write your full name.<br>Vui lòng viết họ tên đầy đủ. |
+| cancel | /ˈkænsl/ | hủy | I need to cancel my appointment.<br>Tôi cần hủy lịch hẹn. |
+
+### Luyện nói
+
+- I'd like to make an appointment.<br>Tôi muốn đặt lịch hẹn.
+- It's not urgent.<br>Việc này không gấp.
+- Can I change my appointment?<br>Tôi đổi lịch hẹn được không?
+
+### Kiểm tra
+
+1. Bạn muốn đặt lịch khám.
+   - I'd like to make a date with a doctor.
+   - **I'd like to make an appointment.**
+   - I want a doctor's meeting room.
+   - Giải thích: Lịch khám là “appointment”. “Date” dễ hiểu thành hẹn hò.
+2. “Is it urgent?” hỏi điều gì?
+   - Có đắt không
+   - Có xa không
+   - **Có gấp không**
+   - Giải thích: “Urgent” là khẩn cấp, cần làm ngay.
+3. Bạn không tới được nữa và muốn hủy.
+   - **I need to cancel my appointment.**
+   - I need to close my appointment.
+   - I need to finish my appointment.
+   - Giải thích: Hủy lịch hẹn dùng “cancel”.
+4. Điền vào chỗ trống: “I'd like to come today, if \_\_\_.”
+   - possibly
+   - **possible**
+   - can
+   - Giải thích: Cụm cố định là “if possible”, nghĩa là nếu có thể.
+
+## Tả triệu chứng
+
+Chủ đề: Sức khỏe và gặp bác sĩ
+
+**Mục tiêu:** Tả triệu chứng, thời gian bị và trả lời câu hỏi của bác sĩ.
+
+**Bối cảnh:** Toàn đi khám vì đau họng mấy ngày nay.
+
+### Hội thoại
+
+- **Doctor:** What brings you in today?<br>Hôm nay bạn tới khám vì vấn đề gì?
+- **Toàn:** I have a sore throat and a headache.<br>Tôi bị đau họng và đau đầu.
+- **Doctor:** How long have you had them?<br>Bạn bị bao lâu rồi?
+- **Toàn:** For three days. It hurts when I swallow.<br>Ba ngày rồi. Nuốt thì đau ạ.
+- **Doctor:** Do you have a cough?<br>Bạn có ho không?
+- **Toàn:** A little, mostly at night.<br>Hơi ho, chủ yếu vào ban đêm.
+- **Doctor:** OK. Let me take a look at your throat.<br>Được rồi. Để tôi xem họng của bạn.
+
+**Ghi chú:** “For” đi với khoảng thời gian (for three days). “Since” đi với mốc bắt đầu (since Monday).
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| sore throat | /ˌsɔːr ˈθroʊt/ | đau họng | I have a sore throat.<br>Tôi bị đau họng. |
+| headache | /ˈhedeɪk/ | đau đầu | I have a bad headache.<br>Tôi đau đầu nhiều. |
+| cough | /kɔːf/ | ho | I have a cough.<br>Tôi bị ho. |
+| hurt | /hɝːt/ | đau | My back hurts.<br>Lưng tôi đau. |
+| swallow | /ˈswɑːloʊ/ | nuốt | It's hard to swallow.<br>Khó nuốt quá. |
+| stomachache | /ˈstʌməkeɪk/ | đau bụng | She has a stomachache.<br>Cô ấy bị đau bụng. |
+
+### Luyện nói
+
+- I have a sore throat.<br>Tôi bị đau họng.
+- It hurts when I swallow.<br>Nuốt thì đau.
+- I have a cough, mostly at night.<br>Tôi bị ho, chủ yếu vào ban đêm.
+
+### Kiểm tra
+
+1. Bác sĩ hỏi “What brings you in today?”. Bác sĩ muốn biết gì?
+   - Bạn tới bằng xe gì
+   - Bạn mang theo gì
+   - **Bạn tới khám vì vấn đề gì**
+   - Giải thích: Đây là cách bác sĩ hỏi lý do bạn đi khám.
+2. Điền vào chỗ trống: “I've had a cough \_\_\_ Monday.”
+   - **since**
+   - for
+   - in
+   - Giải thích: “Monday” là mốc bắt đầu nên dùng “since”.
+3. Nói “Lưng tôi đau.”
+   - My back pain.
+   - **My back hurts.**
+   - I hurt back.
+   - Giải thích: “Hurt” là động từ, bộ phận bị đau làm chủ ngữ.
+4. “Cough” đọc vần giống từ nào?
+   - though
+   - through
+   - **off**
+   - Giải thích: “Cough” đọc là /kɔːf/, chữ gh đọc như f.
+
+## Ở nhà thuốc
+
+Chủ đề: Sức khỏe và gặp bác sĩ
+
+**Mục tiêu:** Hỏi mua thuốc, hỏi cách dùng và báo mình bị dị ứng.
+
+**Bối cảnh:** Hạnh vào nhà thuốc hỏi mua thuốc cảm.
+
+### Hội thoại
+
+- **Hạnh:** Hi. Do you have anything for a cold?<br>Chào chị. Có thuốc gì trị cảm không ạ?
+- **Pharmacist:** Yes. Are you allergic to any medicine?<br>Có ạ. Bạn có dị ứng thuốc nào không?
+- **Hạnh:** No, I'm not. Will this make me sleepy?<br>Không ạ. Thuốc này có gây buồn ngủ không?
+- **Pharmacist:** Yes, it might. Don't drive after you take it.<br>Có thể có. Uống xong bạn đừng lái xe nhé.
+- **Hạnh:** How often should I take it?<br>Bao lâu tôi uống một lần?
+- **Pharmacist:** Follow the instructions on the box. Are you taking anything else?<br>Bạn làm theo hướng dẫn trên hộp nhé. Bạn có đang uống thuốc nào khác không?
+- **Hạnh:** No, nothing else. Thank you.<br>Không, không uống gì khác. Cảm ơn chị.
+
+**Ghi chú:** Uống thuốc là “take medicine”, không phải “drink medicine”. Bài này chỉ dạy tiếng Anh; khi dùng thuốc, hãy hỏi bác sĩ hoặc dược sĩ.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| pharmacy | /ˈfɑːrməsi/ | nhà thuốc | Is there a pharmacy near here?<br>Gần đây có nhà thuốc không? |
+| medicine | /ˈmedɪsn/ | thuốc | Take your medicine.<br>Uống thuốc đi nhé. |
+| sleepy | /ˈsliːpi/ | buồn ngủ | I feel sleepy.<br>Mình thấy buồn ngủ. |
+| instructions | /ɪnˈstrʌkʃənz/ | hướng dẫn | Read the instructions first.<br>Đọc hướng dẫn trước đã. |
+| how often | /haʊ ˈɔːfən/ | bao lâu một lần | How often do you exercise?<br>Bao lâu bạn tập thể dục một lần? |
+| prescription | /prɪˈskrɪpʃən/ | đơn thuốc | Do I need a prescription?<br>Tôi có cần đơn thuốc không? |
+
+### Luyện nói
+
+- Do you have anything for a cold?<br>Có thuốc gì trị cảm không?
+- How often should I take it?<br>Bao lâu tôi uống một lần?
+- Will this make me sleepy?<br>Thuốc này có gây buồn ngủ không?
+
+### Kiểm tra
+
+1. “Uống thuốc” nói thế nào?
+   - drink medicine
+   - **take medicine**
+   - eat medicine
+   - Giải thích: Tiếng Anh dùng “take” với thuốc.
+2. Bạn muốn biết uống bao lâu một lần.
+   - **How often should I take it?**
+   - How long is it?
+   - How many is it often?
+   - Giải thích: “How often” hỏi tần suất.
+3. “Do I need a prescription?” hỏi điều gì?
+   - Có cần đọc hướng dẫn không
+   - Có cần trả thêm tiền không
+   - **Có cần đơn thuốc không**
+   - Giải thích: “Prescription” là đơn do bác sĩ kê.
+4. “It might make you sleepy” nghĩa là gì?
+   - Thuốc chắc chắn giúp ngủ ngon
+   - **Thuốc có thể gây buồn ngủ**
+   - Bạn nên ngủ trước khi uống
+   - Giải thích: “Might” chỉ khả năng có thể xảy ra.
+
+## Bắt máy và chuyển máy
+
+Chủ đề: Điện thoại và tin nhắn
+
+**Mục tiêu:** Bắt máy, hỏi ai gọi và chuyển máy cho người khác.
+
+**Bối cảnh:** Lâm thực tập ở một công ty và nghe điện thoại.
+
+### Hội thoại
+
+- **Lâm:** Good morning, Blue Wave Travel. Lâm speaking.<br>Chào buổi sáng, công ty du lịch Blue Wave. Lâm xin nghe.
+- **Caller:** Hello. May I speak to Ms. Taylor, please?<br>Xin chào. Cho tôi gặp cô Taylor được không ạ?
+- **Lâm:** May I ask who's calling?<br>Xin hỏi ai gọi đấy ạ?
+- **Caller:** This is Peter Hall from Sun Hotel.<br>Tôi là Peter Hall ở khách sạn Sun.
+- **Lâm:** Thank you, Mr. Hall. Please hold on a moment.<br>Cảm ơn ông Hall. Ông vui lòng giữ máy một chút.
+- **Caller:** Sure.<br>Vâng.
+- **Lâm:** I'll put you through now.<br>Tôi nối máy cho ông ngay đây ạ.
+
+**Ghi chú:** Trên điện thoại, tự giới thiệu bằng “This is…”, không nói “I am…”. Hỏi người kia bằng “Who's calling?”, không hỏi “Who are you?”.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| speak to | /ˈspiːk tə/ | nói chuyện với | May I speak to Anna?<br>Cho tôi gặp Anna được không? |
+| hold on | /ˌhoʊld ˈɑːn/ | giữ máy, chờ chút | Hold on, please.<br>Vui lòng giữ máy. |
+| put through | /ˌpʊt ˈθruː/ | nối máy | I'll put you through.<br>Tôi sẽ nối máy cho bạn. |
+| moment | /ˈmoʊmənt/ | một lát | One moment, please.<br>Xin chờ một lát. |
+| call | /kɔːl/ | gọi điện | Who's calling, please?<br>Xin hỏi ai gọi đấy ạ? |
+| hang up | /ˌhæŋ ˈʌp/ | cúp máy | Don't hang up.<br>Đừng cúp máy. |
+
+### Luyện nói
+
+- May I ask who's calling?<br>Xin hỏi ai gọi đấy ạ?
+- Please hold on a moment.<br>Vui lòng giữ máy một chút.
+- I'll put you through now.<br>Tôi nối máy cho bạn ngay đây.
+
+### Kiểm tra
+
+1. Bạn gọi điện và giới thiệu mình.
+   - I am here Lan.
+   - **Hello, this is Lan.**
+   - Me is Lan.
+   - Giải thích: Trên điện thoại, dùng “This is” cộng tên.
+2. Muốn hỏi ai đang gọi một cách lịch sự.
+   - Who are you?
+   - What's you?
+   - **May I ask who's calling?**
+   - Giải thích: “Who are you?” qua điện thoại nghe khá cộc.
+3. “Hold on a moment” nghĩa là gì?
+   - **Giữ máy một chút**
+   - Cúp máy đi
+   - Gọi lại sau
+   - Giải thích: “Hold on” là chờ, giữ máy.
+4. “I'll put you through” nghĩa là gì?
+   - Tôi sẽ gọi lại
+   - **Tôi sẽ nối máy cho bạn**
+   - Tôi sẽ cúp máy
+   - Giải thích: “Put someone through” là chuyển cuộc gọi tới người cần gặp.
+
+## Để lại lời nhắn
+
+Chủ đề: Điện thoại và tin nhắn
+
+**Mục tiêu:** Để lại và nhận lời nhắn khi người cần gặp đi vắng.
+
+**Bối cảnh:** Giang gọi cho chị Morgan nhưng chị đang họp.
+
+### Hội thoại
+
+- **Giang:** Hello, could I speak to Ms. Morgan, please?<br>Xin chào, cho tôi gặp chị Morgan được không ạ?
+- **Assistant:** I'm sorry, she's in a meeting. Can I take a message?<br>Rất tiếc, chị ấy đang họp. Bạn có muốn nhắn gì không?
+- **Giang:** Yes, please. Could you ask her to call me back?<br>Có ạ. Nhờ bạn nói chị ấy gọi lại cho tôi nhé?
+- **Assistant:** Of course. What's your number?<br>Được ạ. Số của bạn là gì?
+- **Giang:** It's five five five, zero one eight three. My name is Giang.<br>Số tôi là 555 0183. Tôi tên Giang.
+- **Assistant:** Could you spell that, please?<br>Bạn đánh vần giúp tôi được không?
+- **Giang:** Sure. G, I, A, N, G.<br>Vâng. G, I, A, N, G.
+- **Assistant:** Got it. I'll give her the message.<br>Tôi ghi rồi. Tôi sẽ chuyển lời cho chị ấy.
+
+**Ghi chú:** “Take a message” là ghi lại lời nhắn. “Leave a message” là để lại lời nhắn. Người nghe máy “take”, người gọi “leave”.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| message | /ˈmesɪdʒ/ | lời nhắn, tin nhắn | Can I leave a message?<br>Tôi để lại lời nhắn được không? |
+| leave | /liːv/ | để lại, rời đi | Please leave your number.<br>Vui lòng để lại số của bạn. |
+| call back | /ˌkɔːl ˈbæk/ | gọi lại | I'll call you back.<br>Mình sẽ gọi lại cho bạn. |
+| meeting | /ˈmiːtɪŋ/ | cuộc họp | He's in a meeting.<br>Anh ấy đang họp. |
+| spell | /spel/ | đánh vần | How do you spell your name?<br>Tên bạn đánh vần thế nào? |
+| available | /əˈveɪləbl/ | có mặt, rảnh để gặp | She isn't available now.<br>Giờ cô ấy chưa gặp được. |
+
+### Luyện nói
+
+- Can I leave a message?<br>Tôi để lại lời nhắn được không?
+- Could you ask her to call me back?<br>Nhờ bạn nói chị ấy gọi lại cho tôi nhé?
+- How do you spell your name?<br>Tên bạn đánh vần thế nào?
+
+### Kiểm tra
+
+1. Bạn là người gọi và muốn để lại lời nhắn.
+   - Can I take a message?
+   - **Can I leave a message?**
+   - Can I make a message you?
+   - Giải thích: Người gọi “leave”, người nghe máy “take”.
+2. Điền vào chỗ trống: “Could you ask him \_\_\_ me back?”
+   - call
+   - calling
+   - **to call**
+   - Giải thích: Mẫu câu là “ask someone to do something”.
+3. “Could you spell that?” Người kia muốn gì?
+   - **Bạn đọc từng chữ cái**
+   - Bạn nói to hơn
+   - Bạn dịch từ đó
+   - Giải thích: “Spell” là đánh vần từng chữ.
+4. “She's in a meeting” nghĩa là gì?
+   - Cô ấy đang trên đường tới
+   - **Cô ấy đang họp**
+   - Cô ấy nghỉ hôm nay
+   - Giải thích: “In a meeting” là đang trong cuộc họp.
+
+## Khi nghe không rõ
+
+Chủ đề: Điện thoại và tin nhắn
+
+**Mục tiêu:** Xử lý khi đường truyền kém hoặc nghe không kịp.
+
+**Bối cảnh:** Việt gọi video cho Megan nhưng mạng yếu.
+
+### Hội thoại
+
+- **Megan:** So the event starts at… and we need…<br>Vậy sự kiện bắt đầu lúc… và mình cần…
+- **Việt:** Sorry, you're breaking up. I missed that.<br>Xin lỗi, tiếng bạn bị ngắt quãng. Mình nghe không kịp.
+- **Megan:** Can you hear me now?<br>Giờ bạn nghe được chưa?
+- **Việt:** Yes, but could you speak up a little?<br>Được rồi, nhưng bạn nói to hơn một chút được không?
+- **Megan:** Sure. The event starts at six fifteen.<br>Được. Sự kiện bắt đầu lúc sáu giờ mười lăm.
+- **Việt:** Did you say fifteen or fifty?<br>Bạn nói mười lăm hay năm mươi?
+- **Megan:** Fifteen. One five.<br>Mười lăm. Một, năm.
+- **Việt:** Got it, thanks. I'll text you to confirm.<br>Hiểu rồi, cảm ơn. Mình sẽ nhắn tin để xác nhận.
+
+**Ghi chú:** “Fifteen” nhấn ở âm cuối, “fifty” nhấn ở âm đầu. Khi chưa chắc, hãy hỏi lại từng chữ số như Megan nói “One five”.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| break up | /ˌbreɪk ˈʌp/ | bị ngắt quãng (âm thanh) | You're breaking up.<br>Tiếng bạn bị ngắt quãng. |
+| speak up | /ˌspiːk ˈʌp/ | nói to hơn | Could you speak up?<br>Bạn nói to hơn được không? |
+| hear | /hɪr/ | nghe thấy | I can't hear you.<br>Mình không nghe thấy bạn. |
+| miss | /mɪs/ | bỏ lỡ, nghe sót | I missed the last part.<br>Mình nghe sót đoạn cuối. |
+| confirm | /kənˈfɝːm/ | xác nhận | Please confirm the time.<br>Vui lòng xác nhận giờ. |
+| connection | /kəˈnekʃən/ | kết nối, đường truyền | The connection is bad.<br>Đường truyền kém quá. |
+
+### Luyện nói
+
+- Could you speak up a little?<br>Bạn nói to hơn một chút được không?
+- Sorry, you're breaking up.<br>Xin lỗi, tiếng bạn bị ngắt quãng.
+- I missed the last part.<br>Mình nghe sót đoạn cuối.
+
+### Kiểm tra
+
+1. “You're breaking up” trong cuộc gọi nghĩa là gì?
+   - Bạn làm hỏng máy rồi
+   - **Tiếng bạn bị ngắt quãng**
+   - Bạn nói to quá
+   - Giải thích: Trong chuyện tình cảm, “break up” là chia tay. Trong cuộc gọi, đó là tiếng chập chờn.
+2. Người kia nói quá nhỏ. Bạn nói gì?
+   - Could you shut up?
+   - Could you hang up?
+   - **Could you speak up?**
+   - Giải thích: “Speak up” là nói to hơn. “Shut up” rất thô lỗ.
+3. Từ nào nhấn âm ở phần đầu?
+   - **thirty**
+   - thirteen
+   - fifteen
+   - Giải thích: Các số -ty nhấn âm đầu, các số -teen thường nhấn âm cuối.
+4. Bạn muốn chắc chắn là 14 chứ không phải 40.
+   - Are you sure?
+   - **Did you say fourteen or forty?**
+   - What number is best?
+   - Giải thích: “Did you say A or B?” giúp kiểm tra đúng chỗ dễ nhầm.
+
+## Nhắn tin tự nhiên
+
+Chủ đề: Điện thoại và tin nhắn
+
+**Mục tiêu:** Nhắn tin thân mật, hiểu vài cách viết tắt quen thuộc.
+
+**Bối cảnh:** Bảo và Ella nhắn tin trước buổi hẹn ăn trưa.
+
+### Hội thoại
+
+- **Ella:** Hey! Are we still on for lunch?<br>Này! Trưa nay vẫn đi ăn chứ?
+- **Bảo:** Yep! I'm on my way.<br>Có chứ! Mình đang tới đây.
+- **Ella:** Great. I'm running a bit late, sorry!<br>Tuyệt. Mình tới trễ một chút, xin lỗi nha!
+- **Bảo:** No rush. I'll grab a table.<br>Cứ từ từ. Mình sẽ giữ bàn trước.
+- **Ella:** Thanks! Be there in ten.<br>Cảm ơn! Mười phút nữa mình tới.
+- **Bảo:** Cool, see you soon.<br>Ok, lát gặp nhé.
+
+**Ghi chú:** Một số chữ viết tắt hay gặp: “omw” (on my way), “brb” (be right back), “np” (no problem). Đừng dùng chúng trong email công việc.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| on my way | /ɑːn maɪ ˈweɪ/ | đang trên đường tới | I'm on my way.<br>Mình đang trên đường tới. |
+| run late | /ˌrʌn ˈleɪt/ | bị trễ | I'm running late.<br>Mình bị trễ rồi. |
+| no rush | /ˌnoʊ ˈrʌʃ/ | không cần vội | No rush, take your time.<br>Không vội, cứ từ từ. |
+| grab | /ɡræb/ | lấy nhanh, mua nhanh | Let's grab some food.<br>Mình đi ăn gì đi. |
+| soon | /suːn/ | sớm, lát nữa | See you soon.<br>Lát gặp nhé. |
+| still | /stɪl/ | vẫn | Are you still there?<br>Bạn vẫn ở đó chứ? |
+
+### Luyện nói
+
+- I'm on my way.<br>Mình đang trên đường tới.
+- Sorry, I'm running a bit late.<br>Xin lỗi, mình tới trễ một chút.
+- No rush. Take your time.<br>Không vội. Cứ từ từ.
+
+### Kiểm tra
+
+1. Bạn mình nhắn “omw”. Bạn ấy đang làm gì?
+   - Đang đợi ở nhà
+   - Đang ăn trưa
+   - **Đang trên đường tới**
+   - Giải thích: “Omw” viết tắt của “on my way”.
+2. “Are we still on for lunch?” hỏi điều gì?
+   - **Hẹn ăn trưa vẫn như cũ chứ**
+   - Mình ăn trưa xong chưa
+   - Đồ ăn trưa còn không
+   - Giải thích: “Be on” ở đây nghĩa là kế hoạch vẫn diễn ra.
+3. Bạn sắp tới trễ, bạn nhắn gì?
+   - I'm running late work.
+   - **I'm running a bit late, sorry!**
+   - I run slowly.
+   - Giải thích: “Running late” là bị trễ, không liên quan tới chạy.
+4. “No rush” nghĩa là gì?
+   - Nhanh lên
+   - Đừng tới nữa
+   - **Không cần vội**
+   - Giải thích: “Rush” là vội vàng.
+
+## Giới thiệu bản thân
+
+Chủ đề: Phỏng vấn thực tập
+
+**Mục tiêu:** Trả lời câu “Tell me about yourself” ngắn gọn, đúng trọng tâm.
+
+**Bối cảnh:** Quỳnh phỏng vấn thực tập vị trí marketing với chị Adams.
+
+### Hội thoại
+
+- **Ms. Adams:** Thanks for coming in. Tell me about yourself.<br>Cảm ơn em đã tới. Em giới thiệu về mình nhé.
+- **Quỳnh:** Sure. I'm a third-year student, and my major is marketing.<br>Dạ. Em là sinh viên năm ba, ngành marketing.
+- **Quỳnh:** Last year, I managed the social media page for my club.<br>Năm ngoái em quản lý trang mạng xã hội của câu lạc bộ.
+- **Ms. Adams:** What did you enjoy about that?<br>Em thích điều gì ở công việc đó?
+- **Quỳnh:** I enjoyed writing posts and learning what people like.<br>Em thích viết bài và tìm hiểu xem mọi người thích gì.
+- **Ms. Adams:** And why did you apply here?<br>Vậy vì sao em ứng tuyển vào đây?
+- **Quỳnh:** I'd like to learn from a real team and improve my skills.<br>Em muốn học hỏi từ một đội ngũ thực tế và nâng cao kỹ năng.
+
+**Ghi chú:** Gói câu trả lời trong ba ý: hiện tại bạn là ai, bạn đã làm gì liên quan, và vì sao bạn muốn vị trí này. Khoảng một phút là đủ.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| manage | /ˈmænɪdʒ/ | quản lý | I managed a small team.<br>Em từng quản lý một nhóm nhỏ. |
+| apply | /əˈplaɪ/ | ứng tuyển | I applied for this job.<br>Em đã ứng tuyển công việc này. |
+| improve | /ɪmˈpruːv/ | cải thiện | I want to improve my English.<br>Mình muốn cải thiện tiếng Anh. |
+| skill | /skɪl/ | kỹ năng | Listening is an important skill.<br>Lắng nghe là một kỹ năng quan trọng. |
+| internship | /ˈɪntɝːnʃɪp/ | kỳ thực tập | I'm looking for an internship.<br>Em đang tìm chỗ thực tập. |
+| experience | /ɪkˈspɪriəns/ | kinh nghiệm | I have some experience in sales.<br>Em có một chút kinh nghiệm bán hàng. |
+
+### Luyện nói
+
+- My major is marketing.<br>Ngành của em là marketing.
+- I'd like to improve my skills.<br>Em muốn nâng cao kỹ năng.
+- I'm looking for an internship.<br>Em đang tìm chỗ thực tập.
+
+### Kiểm tra
+
+1. “Tell me about yourself” nên trả lời thế nào?
+   - Kể về cả gia đình và sở thích
+   - **Nói việc học, trải nghiệm liên quan và lý do ứng tuyển**
+   - Chỉ nói tên và tuổi
+   - Giải thích: Nhà tuyển dụng muốn nghe những điều liên quan tới vị trí.
+2. Điền vào chỗ trống: “I applied \_\_\_ this position.”
+   - to
+   - at
+   - **for**
+   - Giải thích: Ứng tuyển một vị trí là “apply for”. Nộp vào một công ty là “apply to”.
+3. Câu nào kể một việc đã làm năm ngoái?
+   - **I managed our club's page.**
+   - I manage our club's page.
+   - I will manage our club's page.
+   - Giải thích: Việc đã xong trong quá khứ dùng thì quá khứ đơn.
+4. “Improve my skills” nghĩa là gì?
+   - Chứng minh kỹ năng
+   - **Nâng cao kỹ năng**
+   - Liệt kê kỹ năng
+   - Giải thích: “Improve” là làm cho tốt hơn. “Prove” mới là chứng minh.
+
+## Điểm mạnh và điểm yếu
+
+Chủ đề: Phỏng vấn thực tập
+
+**Mục tiêu:** Nói về điểm mạnh kèm ví dụ, và điểm yếu kèm cách khắc phục.
+
+**Bối cảnh:** Buổi phỏng vấn của Hải với anh Scott tiếp tục.
+
+### Hội thoại
+
+- **Mr. Scott:** What are your strengths?<br>Điểm mạnh của em là gì?
+- **Hải:** I'm organized. I plan my week and I always meet deadlines.<br>Em làm việc có tổ chức. Em lên kế hoạch cho tuần và luôn đúng hạn.
+- **Mr. Scott:** Can you give me an example?<br>Em cho anh một ví dụ được không?
+- **Hải:** Yes. I made a schedule for our group project, and we finished early.<br>Vâng. Em lập lịch cho bài tập nhóm và nhóm em xong sớm.
+- **Mr. Scott:** And what about a weakness?<br>Còn điểm yếu thì sao?
+- **Hải:** I used to be nervous when I spoke in public.<br>Trước đây em hay hồi hộp khi nói trước đám đông.
+- **Hải:** So I joined a speaking club, and I'm getting better.<br>Vì vậy em tham gia câu lạc bộ thuyết trình, và em đang tiến bộ.
+
+**Ghi chú:** Nêu điểm yếu có thật nhưng luôn kèm việc bạn đang làm để cải thiện. Tránh câu “I have no weaknesses”.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| strength | /streŋθ/ | điểm mạnh | Patience is my strength.<br>Kiên nhẫn là điểm mạnh của em. |
+| weakness | /ˈwiːknəs/ | điểm yếu | Everyone has a weakness.<br>Ai cũng có điểm yếu. |
+| organized | /ˈɔːrɡənaɪzd/ | có tổ chức, ngăn nắp | She's very organized.<br>Cô ấy làm việc rất ngăn nắp. |
+| deadline | /ˈdedlaɪn/ | hạn chót | The deadline is Friday.<br>Hạn chót là thứ Sáu. |
+| nervous | /ˈnɝːvəs/ | hồi hộp, lo lắng | I'm nervous about the interview.<br>Mình hồi hộp về buổi phỏng vấn. |
+| used to | /ˈjuːstə/ | đã từng, trước đây | I used to live in Hue.<br>Trước đây mình sống ở Huế. |
+
+### Luyện nói
+
+- I always meet deadlines.<br>Em luôn đúng hạn.
+- Can you give me an example?<br>Bạn cho mình một ví dụ được không?
+- I used to be nervous, but I'm getting better.<br>Trước đây em hay hồi hộp, nhưng giờ em đang tiến bộ.
+
+### Kiểm tra
+
+1. Câu nào trả lời về điểm yếu tốt nhất?
+   - I have no weaknesses.
+   - I'm lazy.
+   - **I was shy, so I joined a speaking club.**
+   - Giải thích: Câu này nêu điểm yếu thật và cách bạn đang cải thiện.
+2. “Meet a deadline” nghĩa là gì?
+   - Trễ hạn
+   - **Làm xong đúng hạn**
+   - Gặp người giao việc
+   - Giải thích: “Meet” ở đây là đáp ứng được.
+3. “I used to be shy” nghĩa là gì?
+   - **Trước đây mình nhút nhát**
+   - Mình quen với việc nhút nhát
+   - Mình đang nhút nhát
+   - Giải thích: “Used to” cộng động từ nói về điều đúng trong quá khứ, nay đã khác.
+4. Sau khi nêu điểm mạnh, bạn nên làm gì?
+   - Nói lại lần nữa
+   - Chuyển sang hỏi lương
+   - **Đưa một ví dụ**
+   - Giải thích: Ví dụ cụ thể làm câu trả lời đáng tin hơn.
+
+## Kể một trải nghiệm
+
+Chủ đề: Phỏng vấn thực tập
+
+**Mục tiêu:** Kể một trải nghiệm theo trình tự: tình huống, việc bạn làm, kết quả.
+
+**Bối cảnh:** Chị Baker hỏi Tiến về một lần gặp khó khăn.
+
+### Hội thoại
+
+- **Ms. Baker:** Tell me about a time you solved a problem.<br>Em kể về một lần em giải quyết một vấn đề nhé.
+- **Tiến:** Last summer, I worked part-time at a bookstore.<br>Hè năm ngoái em làm thêm ở một hiệu sách.
+- **Tiến:** One day, a customer got angry because her order was wrong.<br>Một hôm, một khách hàng bực vì đơn hàng bị sai.
+- **Ms. Baker:** What did you do?<br>Em đã làm gì?
+- **Tiến:** First, I listened and apologized. Then I found the right book for her.<br>Đầu tiên em lắng nghe và xin lỗi. Sau đó em tìm đúng cuốn sách cho cô ấy.
+- **Ms. Baker:** How did it turn out?<br>Kết quả ra sao?
+- **Tiến:** In the end, she thanked me and came back the next week.<br>Cuối cùng cô ấy cảm ơn em và tuần sau quay lại.
+
+**Ghi chú:** Dùng các từ nối “First”, “Then”, “In the end” để người nghe theo dõi dễ dàng. Kể việc bạn làm bằng “I”, không chỉ “we”.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| solve | /sɑːlv/ | giải quyết | We solved the problem.<br>Bọn mình đã giải quyết vấn đề. |
+| customer | /ˈkʌstəmɚ/ | khách hàng | The customer was happy.<br>Khách hàng hài lòng. |
+| apologize | /əˈpɑːlədʒaɪz/ | xin lỗi | I apologized to her.<br>Em đã xin lỗi cô ấy. |
+| part-time | /ˌpɑːrt ˈtaɪm/ | bán thời gian | I work part-time.<br>Mình làm bán thời gian. |
+| turn out | /ˌtɝːn ˈaʊt/ | có kết quả, hóa ra | Everything turned out fine.<br>Mọi chuyện cuối cùng đều ổn. |
+| in the end | /ˌɪn ði ˈend/ | cuối cùng | In the end, we won.<br>Cuối cùng bọn mình đã thắng. |
+
+### Luyện nói
+
+- First, I listened and apologized.<br>Đầu tiên em lắng nghe và xin lỗi.
+- How did it turn out?<br>Kết quả ra sao?
+- In the end, everything was fine.<br>Cuối cùng mọi chuyện đều ổn.
+
+### Kiểm tra
+
+1. Trình tự nào giúp kể trải nghiệm rõ ràng nhất?
+   - Kết quả, sở thích, lời chào
+   - **Tình huống, việc bạn làm, kết quả**
+   - Việc bạn làm, lương, tình huống
+   - Giải thích: Người nghe cần biết chuyện gì xảy ra trước khi nghe bạn xử lý.
+2. Điền vào chỗ trống: “I apologized \_\_\_ the customer.”
+   - for to
+   - with
+   - **to**
+   - Giải thích: Xin lỗi ai là “apologize to someone”. Xin lỗi vì điều gì là “apologize for something”.
+3. “How did it turn out?” hỏi điều gì?
+   - **Kết quả thế nào**
+   - Rẽ ở đâu
+   - Ai đã ra ngoài
+   - Giải thích: “Turn out” là diễn ra và kết thúc như thế nào.
+4. Từ nào thích hợp để nói kết quả cuối câu chuyện?
+   - First
+   - **In the end**
+   - Then again
+   - Giải thích: “In the end” nghĩa là cuối cùng.
+
+## Đặt câu hỏi cho nhà tuyển dụng
+
+Chủ đề: Phỏng vấn thực tập
+
+**Mục tiêu:** Đặt câu hỏi hay cuối buổi phỏng vấn và chào kết thúc.
+
+**Bối cảnh:** Buổi phỏng vấn của Trinh với anh Reed sắp kết thúc.
+
+### Hội thoại
+
+- **Mr. Reed:** Do you have any questions for us?<br>Em có câu hỏi nào cho bên anh không?
+- **Trinh:** Yes, I do. What would a typical day look like?<br>Dạ có. Một ngày làm việc bình thường sẽ như thế nào ạ?
+- **Mr. Reed:** You'd join a short team meeting, then work on small projects.<br>Em sẽ họp ngắn với nhóm, rồi làm các dự án nhỏ.
+- **Trinh:** That sounds great. Who would I be working with?<br>Nghe hay quá. Em sẽ làm việc cùng ai ạ?
+- **Mr. Reed:** Mainly with our design team.<br>Chủ yếu với nhóm thiết kế.
+- **Trinh:** Thank you. What are the next steps?<br>Em cảm ơn. Các bước tiếp theo là gì ạ?
+- **Mr. Reed:** We'll email you by next Wednesday.<br>Bên anh sẽ gửi email cho em chậm nhất thứ Tư tuần sau.
+- **Trinh:** Thank you for your time. I look forward to hearing from you.<br>Cảm ơn anh đã dành thời gian. Em mong sớm nhận được tin.
+
+**Ghi chú:** Chuẩn bị sẵn hai hoặc ba câu hỏi. Nói “No, I don't have any questions” dễ khiến bạn có vẻ chưa quan tâm lắm.
+
+### Từ vựng
+
+| Từ | Phiên âm | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| typical | /ˈtɪpɪkl/ | điển hình, thường ngày | It was a typical Monday.<br>Đó là một ngày thứ Hai bình thường. |
+| project | /ˈprɑːdʒekt/ | dự án | I'm working on a project.<br>Mình đang làm một dự án. |
+| mainly | /ˈmeɪnli/ | chủ yếu | I mainly work from home.<br>Mình chủ yếu làm ở nhà. |
+| next step | /ˌnekst ˈstep/ | bước tiếp theo | What's the next step?<br>Bước tiếp theo là gì? |
+| look forward to | /lʊk ˈfɔːrwɚd tə/ | mong chờ | I look forward to meeting you.<br>Tôi mong được gặp bạn. |
+| hear from | /ˈhɪr frəm/ | nhận được tin từ | I haven't heard from him.<br>Mình chưa nhận được tin của anh ấy. |
+
+### Luyện nói
+
+- What would a typical day look like?<br>Một ngày làm việc bình thường sẽ như thế nào?
+- What are the next steps?<br>Các bước tiếp theo là gì?
+- I look forward to hearing from you.<br>Tôi mong sớm nhận được tin của bạn.
+
+### Kiểm tra
+
+1. “Do you have any questions for us?” Câu đáp nào tốt nhất?
+   - No, nothing.
+   - **Yes. What would a typical day look like?**
+   - Yes. Can I go home now?
+   - Giải thích: Một câu hỏi về công việc cho thấy bạn quan tâm thật sự.
+2. Điền vào chỗ trống: “I look forward to \_\_\_ you.”
+   - meet
+   - met
+   - **meeting**
+   - Giải thích: “To” ở đây là giới từ nên đi với động từ thêm -ing.
+3. Bạn muốn biết khi nào có kết quả và cần làm gì tiếp.
+   - **What are the next steps?**
+   - Did I pass?
+   - How much time is it?
+   - Giải thích: “Next steps” hỏi lịch sự về các bước sau phỏng vấn.
+4. “We'll email you by Wednesday” nghĩa là gì?
+   - Sẽ gửi email sau thứ Tư
+   - **Sẽ gửi email chậm nhất thứ Tư**
+   - Sẽ gửi email mỗi thứ Tư
+   - Giải thích: “By” đặt ra hạn cuối, giống trong bài Làm việc nhóm.

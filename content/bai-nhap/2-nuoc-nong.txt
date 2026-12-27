@@ -1,0 +1,393 @@
+# goi-ca-phe
+Gọi đồ uống, chọn cỡ và nói uống tại quán hay mang đi.
+Ngọc vào một quán cà phê trên đường tới trường.
+D Barista|Hi there! What can I get you?|Chào bạn! Bạn dùng gì ạ?
+D Ngọc|Can I get an iced coffee, please?|Cho mình một cà phê đá nhé.
+D Barista|Sure. What size would you like?|Vâng. Bạn muốn cỡ nào?
+D Ngọc|Medium, please. With less sugar.|Cỡ vừa ạ. Ít đường nhé.
+D Barista|For here or to go?|Uống tại quán hay mang đi ạ?
+D Ngọc|To go, please. Thank you!|Mang đi ạ. Cảm ơn bạn!
+T “Can I get…?” là cách gọi món tự nhiên. Tránh “Give me…”, vì câu này nghe như ra lệnh.
+W iced|/aɪst/|có đá|I'd like an iced tea.|Cho mình một trà đá.
+W size|/saɪz/|cỡ|What size would you like?|Bạn muốn cỡ nào?
+W medium|/ˈmiːdiəm/|vừa|A medium coffee, please.|Cho mình một cà phê cỡ vừa.
+W sugar|/ˈʃʊɡɚ/|đường|No sugar, please.|Không đường nhé.
+W less|/les/|ít hơn|Less ice, please.|Ít đá nhé.
+W to go|/tə ˈɡoʊ/|mang đi|Two coffees to go, please.|Cho mình hai cà phê mang đi.
+S Can I get an iced coffee, please?|Cho mình một cà phê đá nhé.
+S Medium, please. With less sugar.|Cỡ vừa ạ. Ít đường nhé.
+S To go, please.|Mang đi ạ.
+Q Câu nào gọi đồ uống tự nhiên và lịch sự?|Give me coffee.|I am a coffee.|*Can I get a coffee, please?|“Can I get…, please?” là mẫu câu gọi món thông dụng.
+Q Nhân viên hỏi “For here or to go?”. Họ muốn biết gì?|*Bạn uống ở đây hay mang đi|Bạn đi đâu bây giờ|Bạn tới đây bằng gì|“To go” nghĩa là mang đi, “for here” là dùng tại quán.
+Q Bạn muốn ít đường.|Little sugar me.|*With less sugar, please.|Sugar is small, please.|“Less” đứng trước danh từ để nói ít hơn bình thường.
+Q “What size would you like?” Câu nào đáp phù hợp?|Yes, please.|I like it.|*Large, please.|Câu hỏi về cỡ nên trả lời bằng small, medium hoặc large.
+
+# goi-mon-o-quan
+Xin bàn, hỏi món ngon và gọi món.
+Bình và Amy ăn tối ở một nhà hàng nhỏ.
+D Server|Good evening. A table for two?|Chào buổi tối. Bàn cho hai người ạ?
+D Bình|Yes, please.|Vâng.
+D Server|Are you ready to order?|Anh chị gọi món được chưa ạ?
+D Amy|What do you recommend?|Quán có món nào ngon vậy ạ?
+D Server|The grilled chicken is very popular.|Món gà nướng được nhiều người gọi lắm ạ.
+D Bình|I'll have that, and a glass of water, please.|Cho tôi món đó và một ly nước.
+D Amy|The same for me, please.|Cho tôi giống vậy nhé.
+T “I'll have…” là câu gọi món rất phổ biến. Muốn gọi giống người đi cùng, nói “The same for me, please”.
+W order|/ˈɔːrdɚ/|gọi món|Are you ready to order?|Bạn gọi món được chưa?
+W ready|/ˈredi/|sẵn sàng|I'm ready.|Mình sẵn sàng rồi.
+W recommend|/ˌrekəˈmend/|gợi ý, giới thiệu|What do you recommend?|Bạn gợi ý món nào?
+W popular|/ˈpɑːpjələr/|được ưa chuộng|This dish is popular.|Món này được nhiều người thích.
+W grilled|/ɡrɪld/|nướng|I like grilled fish.|Mình thích cá nướng.
+W menu|/ˈmenjuː/|thực đơn|Can I see the menu, please?|Cho mình xem thực đơn được không?
+S What do you recommend?|Bạn gợi ý món nào?
+S I'll have the grilled chicken, please.|Cho tôi món gà nướng.
+S The same for me, please.|Cho tôi giống vậy nhé.
+Q Bạn chưa biết ăn gì và muốn nhân viên gợi ý.|What do you eat?|*What do you recommend?|What are you order?|“Recommend” là gợi ý một món mà họ thấy ngon.
+Q Bạn mình gọi món gà. Bạn muốn gọi giống vậy.|I'm the same.|Same you please me.|*The same for me, please.|“I'm the same” nghĩa là tôi cũng thế, không dùng để gọi món.
+Q Điền vào chỗ trống: “I'll ___ the soup, please.”|*have|am|make|Khi gọi món, “I'll have” nghĩa là cho tôi.
+Q “Are you ready to order?” Bạn cần thêm thời gian, bạn nói gì?|Yes, I order.|*Can we have a few more minutes, please?|No, thank you, goodbye.|“A few more minutes” là thêm vài phút nữa.
+
+# di-ung-va-khau-vi
+Nói mình dị ứng với gì, không ăn được gì và hỏi về thành phần món ăn.
+Hà bị dị ứng đậu phộng và đi ăn trưa với đồng nghiệp.
+D Hà|Excuse me, does this have peanuts in it?|Xin hỏi, món này có đậu phộng không ạ?
+D Server|Let me check. Do you have any allergies?|Để tôi kiểm tra. Chị có dị ứng gì không ạ?
+D Hà|Yes, I'm allergic to peanuts.|Có, tôi dị ứng đậu phộng.
+D Server|Then please don't have the noodles. The soup has no peanuts.|Vậy chị đừng dùng món mì. Món súp không có đậu phộng ạ.
+D Hà|Is the soup spicy?|Súp có cay không?
+D Server|A little. We can make it mild for you.|Hơi cay. Quán có thể làm không cay cho chị.
+D Hà|That would be great. Thank you.|Vậy thì tốt quá. Cảm ơn.
+T Nếu bạn dị ứng, hãy nói rõ “I'm allergic to…”. “I don't like…” chỉ nghĩa là không thích, người nghe có thể không chú ý.
+W allergic|/əˈlɝːdʒɪk/|bị dị ứng|I'm allergic to shrimp.|Tôi dị ứng tôm.
+W allergy|/ˈælɚdʒi/|chứng dị ứng|Do you have any allergies?|Bạn có dị ứng gì không?
+W peanut|/ˈpiːnʌt/|đậu phộng|There are peanuts in this sauce.|Trong nước sốt này có đậu phộng.
+W spicy|/ˈspaɪsi/|cay|I can't eat spicy food.|Mình không ăn được đồ cay.
+W mild|/maɪld/|nhẹ, không cay|I like mild curry.|Mình thích cà ri không cay.
+W check|/tʃek/|kiểm tra|Let me check.|Để tôi kiểm tra.
+S I'm allergic to peanuts.|Tôi dị ứng đậu phộng.
+S Does this have peanuts in it?|Món này có đậu phộng không?
+S Is the soup spicy?|Súp có cay không?
+Q Bạn bị dị ứng tôm. Bạn cần nói gì với nhân viên?|I don't like shrimp.|*I'm allergic to shrimp.|I'm allergy shrimp.|“Allergic to” nói rõ đây là vấn đề sức khỏe, không chỉ là sở thích.
+Q Bạn muốn hỏi món này có sữa không.|*Does this have milk in it?|Is this milk have?|Do you have milk?|“Do you have milk?” là hỏi quán có bán sữa không.
+Q Từ nào trái nghĩa với “spicy” trong bài?|sweet|hot|*mild|“Mild” là vị nhẹ, không cay. “Hot” cũng có thể nghĩa là cay.
+Q Điền vào chỗ trống: “I'm allergic ___ eggs.”|with|*to|of|“Allergic” luôn đi với “to”.
+
+# thanh-toan
+Xin hóa đơn, hỏi cách trả tiền và chia tiền.
+Ăn xong, Dũng và Chris gọi nhân viên để tính tiền.
+D Dũng|Excuse me, can we have the check, please?|Cho chúng tôi xin hóa đơn với.
+D Server|Of course. Together or separate?|Vâng ạ. Tính chung hay tính riêng ạ?
+D Chris|Separate, please.|Tính riêng ạ.
+D Dũng|Can I pay by card?|Tôi trả bằng thẻ được không?
+D Server|Yes, card or cash is fine.|Được ạ, thẻ hay tiền mặt đều được.
+D Dũng|Great. Could I have a receipt, too?|Tốt quá. Cho tôi xin biên lai luôn nhé?
+T Ở Mỹ, hóa đơn trong quán ăn gọi là “check”. Ở Anh, người ta nói “bill”.
+W check|/tʃek/|hóa đơn (ở quán ăn, Mỹ)|Can we have the check?|Cho chúng tôi xin hóa đơn.
+W receipt|/rɪˈsiːt/|biên lai|Do you need a receipt?|Bạn có cần biên lai không?
+W cash|/kæʃ/|tiền mặt|I don't have cash.|Mình không có tiền mặt.
+W card|/kɑːrd/|thẻ|Can I pay by card?|Mình trả bằng thẻ được không?
+W separate|/ˈseprət/|riêng|We'd like separate checks.|Chúng tôi muốn tính riêng.
+W pay|/peɪ/|trả tiền|I'll pay for lunch.|Mình sẽ trả tiền bữa trưa.
+S Can we have the check, please?|Cho chúng tôi xin hóa đơn.
+S Can I pay by card?|Tôi trả bằng thẻ được không?
+S Could I have a receipt?|Cho tôi xin biên lai được không?
+Q Bạn ăn xong và muốn tính tiền.|How many money?|Can I have the menu, please?|*Can we have the check, please?|“The check” là hóa đơn ở quán ăn theo cách nói Mỹ.
+Q “Together or separate?” nghĩa là gì?|*Tính chung hay tính riêng?|Ngồi chung hay ngồi riêng?|Ăn ở đây hay mang đi?|Khi tính tiền, câu này hỏi cả nhóm trả chung hay mỗi người tự trả.
+Q Chữ nào bị câm trong từ “receipt”?|c|*p|t|“Receipt” đọc là /rɪˈsiːt/, không đọc chữ p.
+Q Điền vào chỗ trống: “Can I pay ___ card?”|on|at|*by|Nói cách trả tiền: by card. Với tiền mặt có thể nói “in cash”.
+
+# hoi-gia
+Hỏi giá, nói đắt quá và hỏi có giảm giá không.
+Hằng thấy một chiếc túi đẹp trong cửa hàng.
+D Hằng|Excuse me, how much is this bag?|Cho mình hỏi chiếc túi này bao nhiêu tiền?
+D Clerk|It's thirty dollars.|Ba mươi đô ạ.
+D Hằng|Hmm, that's a little expensive for me.|Ừm, hơi đắt với mình.
+D Clerk|The small one is on sale. It's eighteen dollars.|Chiếc nhỏ đang giảm giá. Mười tám đô ạ.
+D Hằng|Oh, that's better. How much are these keychains?|Ồ, vậy ổn hơn. Mấy móc khóa này bao nhiêu?
+D Clerk|They're two dollars each.|Hai đô một chiếc ạ.
+D Hằng|OK, I'll take the small bag, please.|Được, mình lấy chiếc túi nhỏ nhé.
+T Một món thì hỏi “How much is this?”. Nhiều món thì hỏi “How much are these?”.
+W how much|/haʊ ˈmʌtʃ/|bao nhiêu (tiền)|How much is it?|Cái này bao nhiêu tiền?
+W expensive|/ɪkˈspensɪv/|đắt|This phone is expensive.|Điện thoại này đắt.
+W cheap|/tʃiːp/|rẻ|The food here is cheap.|Đồ ăn ở đây rẻ.
+W on sale|/ɑːn ˈseɪl/|đang giảm giá|These shoes are on sale.|Đôi giày này đang giảm giá.
+W each|/iːtʃ/|mỗi cái|They're one dollar each.|Mỗi cái một đô.
+W take|/teɪk/|lấy, mua|I'll take it.|Mình lấy cái này.
+S How much is this bag?|Chiếc túi này bao nhiêu tiền?
+S That's a little expensive for me.|Hơi đắt với mình.
+S I'll take it.|Mình lấy cái này.
+Q Bạn hỏi giá một đôi giày.|How much is these shoes?|*How much are these shoes?|How many are these shoes?|“Shoes” là số nhiều nên dùng “are these”.
+Q Bạn quyết định mua.|I'll make it.|I'm buy.|*I'll take it.|“I'll take it” là câu quen thuộc khi quyết định mua.
+Q “It's on sale” nghĩa là gì?|*Món này đang giảm giá|Món này đã bán hết|Món này không bán|Đừng nhầm với “for sale”, nghĩa là được rao bán.
+Q “They're three dollars each.” Mua hai cái hết bao nhiêu?|3 đô|*6 đô|9 đô|“Each” nghĩa là mỗi cái, nên hai cái là sáu đô.
+
+# thu-do
+Hỏi cỡ, xin thử đồ và nói đồ có vừa không.
+Tú muốn mua một chiếc áo khoác.
+D Tú|Do you have this jacket in medium?|Áo khoác này có cỡ vừa không ạ?
+D Clerk|Yes, here you are.|Có, của anh đây ạ.
+D Tú|Can I try it on?|Tôi mặc thử được không?
+D Clerk|Sure. The fitting room is over there.|Được ạ. Phòng thử đồ ở đằng kia.
+D Tú|It's too tight. Do you have a bigger size?|Chật quá. Có cỡ lớn hơn không ạ?
+D Clerk|Here's a large. How does it fit?|Đây là cỡ lớn. Anh mặc có vừa không?
+D Tú|It fits well. I like it.|Vừa lắm. Tôi thích chiếc này.
+T “Fit” nói về kích cỡ có vừa không. “Suit” nói về việc có hợp với bạn không: “Blue suits you”.
+W try on|/traɪ ˈɑːn/|mặc thử|Can I try this on?|Mình thử cái này được không?
+W fit|/fɪt/|vừa vặn|These jeans fit well.|Chiếc quần jeans này vừa lắm.
+W tight|/taɪt/|chật|The shoes are too tight.|Đôi giày chật quá.
+W loose|/luːs/|rộng|This shirt is too loose.|Áo này rộng quá.
+W fitting room|/ˈfɪtɪŋ ruːm/|phòng thử đồ|Where's the fitting room?|Phòng thử đồ ở đâu?
+W bigger|/ˈbɪɡɚ/|lớn hơn|I need a bigger size.|Mình cần cỡ lớn hơn.
+S Can I try it on?|Tôi mặc thử được không?
+S Do you have a bigger size?|Có cỡ lớn hơn không?
+S It fits well.|Mặc vừa lắm.
+Q Bạn muốn mặc thử một chiếc áo.|*Can I try it on?|Can I wear out it?|Can I try to it?|“Try on” là mặc thử. “It” đứng giữa hai từ: try it on.
+Q Quần chật quá, bạn cần nói gì?|It's too loose.|It fits well.|*It's too tight.|“Tight” là chật, “loose” là rộng.
+Q Điền vào chỗ trống: “Do you have this ___ large?”|on|*in|at|Nói về cỡ và màu dùng “in”: in large, in black.
+Q “How does it fit?” hỏi điều gì?|*Mặc có vừa không|Giá bao nhiêu|Bạn thích màu gì|“Fit” chỉ độ vừa vặn của quần áo, giày dép.
+
+# doi-tra
+Đổi hoặc trả lại món hàng và nói lý do.
+Oanh mua một chiếc tai nghe hôm qua nhưng nó không hoạt động.
+D Oanh|Hi, I'd like to return these headphones.|Chào bạn, mình muốn trả lại chiếc tai nghe này.
+D Clerk|I'm sorry to hear that. What's the problem?|Rất tiếc ạ. Tai nghe bị sao vậy bạn?
+D Oanh|The left side doesn't work.|Bên trái không nghe được.
+D Clerk|Do you have the receipt?|Bạn có biên lai không?
+D Oanh|Yes, here it is. I bought them yesterday.|Có, đây ạ. Mình mua hôm qua.
+D Clerk|Would you like a refund or an exchange?|Bạn muốn hoàn tiền hay đổi cái khác?
+D Oanh|An exchange, please.|Cho mình đổi cái khác.
+T “Return” là trả lại, “refund” là tiền được hoàn, “exchange” là đổi lấy món khác.
+W return|/rɪˈtɝːn/|trả lại|I'd like to return this.|Mình muốn trả lại món này.
+W refund|/ˈriːfʌnd/|tiền hoàn lại|Can I get a refund?|Mình được hoàn tiền không?
+W exchange|/ɪksˈtʃeɪndʒ/|đổi, việc đổi hàng|I'd like to exchange this shirt.|Mình muốn đổi chiếc áo này.
+W work|/wɝːk/|hoạt động (máy móc)|My phone doesn't work.|Điện thoại của mình không hoạt động.
+W problem|/ˈprɑːbləm/|vấn đề|There's a problem with it.|Nó có vấn đề.
+W buy|/baɪ/|mua (quá khứ: bought)|I bought it yesterday.|Mình mua nó hôm qua.
+S I'd like to return this.|Mình muốn trả lại món này.
+S It doesn't work.|Nó không hoạt động.
+S Can I get a refund?|Mình được hoàn tiền không?
+Q Bạn muốn lấy lại tiền. Bạn cần từ nào?|receipt|*refund|exchange|“Refund” là tiền hoàn lại, “receipt” là biên lai.
+Q Máy bị hỏng, bạn nói gì?|It isn't working hard.|It doesn't job.|*It doesn't work.|Với máy móc, “work” nghĩa là hoạt động.
+Q Câu nào lịch sự hơn “I want to return this”?|*I'd like to return this.|I return this now.|You take this back.|“I'd like to” là “I would like to”, lịch sự hơn “I want to”.
+Q Quá khứ của “buy” là gì?|buyed|brought|*bought|“Bought” là quá khứ của “buy”, còn “brought” là của “bring”.
+
+# o-sieu-thi
+Hỏi tìm đồ trong siêu thị và nói chuyện ở quầy tính tiền.
+Khánh đi siêu thị mua đồ nấu bữa tối.
+D Khánh|Excuse me, where can I find the eggs?|Cho mình hỏi trứng ở đâu ạ?
+D Clerk|They're in aisle four, next to the milk.|Ở lối số bốn, cạnh sữa ạ.
+D Khánh|Thanks. Do you have any fresh basil?|Cảm ơn. Có húng quế tươi không ạ?
+D Clerk|Sorry, we're out of basil today.|Xin lỗi, hôm nay hết húng quế rồi ạ.
+D Cashier|Do you need a bag?|Anh có cần túi không ạ?
+D Khánh|No, thanks. I have my own.|Không, cảm ơn. Mình có túi rồi.
+T “We're out of basil” nghĩa là đã hết húng quế. Bạn cũng dùng được ở nhà: “We're out of milk”.
+W aisle|/aɪl/|lối đi giữa các kệ|The rice is in aisle two.|Gạo ở lối số hai.
+W next to|/ˈnekst tə/|bên cạnh|It's next to the bread.|Nó ở cạnh bánh mì.
+W fresh|/freʃ/|tươi|I want fresh vegetables.|Mình muốn mua rau tươi.
+W out of|/ˈaʊt əv/|hết|We're out of eggs.|Nhà mình hết trứng rồi.
+W egg|/eɡ/|trứng|I need six eggs.|Mình cần sáu quả trứng.
+W own|/oʊn/|của riêng mình|I have my own bag.|Mình có túi riêng.
+S Where can I find the eggs?|Trứng ở đâu ạ?
+S Do you have any fresh vegetables?|Có rau tươi không ạ?
+S No, thanks. I have my own.|Không, cảm ơn. Mình có rồi.
+Q Bạn không tìm thấy gạo.|Where can I look rice?|*Where can I find the rice?|Who has the rice?|“Where can I find…?” là câu hỏi vị trí món đồ rất tự nhiên.
+Q “We're out of milk” nghĩa là gì?|*Hết sữa rồi|Sữa ở bên ngoài|Đừng mua sữa|“Out of” cộng danh từ nghĩa là đã hết thứ đó.
+Q “Aisle” đọc giống từ nào?|also|ice|*I'll|“Aisle” đọc là /aɪl/, chữ s bị câm.
+Q Điền vào chỗ trống: “The milk is next ___ the eggs.”|of|*to|at|Cụm đúng là “next to”, nghĩa là bên cạnh.
+
+# hoi-duong
+Hỏi đường và hiểu những chỉ dẫn cơ bản.
+Yến đang tìm bảo tàng và hỏi một người trên phố.
+D Yến|Excuse me, how do I get to the museum?|Xin lỗi, tới bảo tàng đi đường nào ạ?
+D Man|Go straight, then turn left at the traffic light.|Đi thẳng, rồi rẽ trái ở đèn giao thông.
+D Yến|Turn left at the traffic light. OK.|Rẽ trái ở đèn giao thông. Vâng.
+D Man|It's on your right, across from the bank.|Nó ở bên phải, đối diện ngân hàng.
+D Yến|Is it far from here?|Có xa đây không ạ?
+D Man|No, it's about a ten-minute walk.|Không, đi bộ khoảng mười phút.
+T Nhắc lại chỉ dẫn, như Yến làm, để vừa nhớ vừa kiểm tra mình nghe đúng.
+W straight|/streɪt/|thẳng|Go straight.|Đi thẳng.
+W turn|/tɝːn/|rẽ|Turn right here.|Rẽ phải ở đây.
+W traffic light|/ˈtræfɪk laɪt/|đèn giao thông|Stop at the traffic light.|Dừng ở đèn giao thông.
+W across from|/əˈkrɔːs frəm/|đối diện|The bank is across from the school.|Ngân hàng đối diện trường học.
+W far|/fɑːr/|xa|Is it far?|Có xa không?
+W walk|/wɔːk/|đi bộ, quãng đi bộ|It's a short walk.|Đi bộ một quãng ngắn thôi.
+S How do I get to the museum?|Tới bảo tàng đi đường nào?
+S Is it far from here?|Có xa đây không?
+S Turn left at the traffic light.|Rẽ trái ở đèn giao thông.
+Q Bạn muốn hỏi đường tới nhà ga.|*How do I get to the station?|How do I go station?|Where do I get station?|“How do I get to…?” là mẫu câu hỏi đường phổ biến nhất.
+Q “Go straight” nghĩa là gì?|Rẽ phải|Quay lại|*Đi thẳng|“Straight” là thẳng. “Right” là bên phải.
+Q “It's across from the bank.” Nơi đó ở đâu?|Phía sau ngân hàng|*Đối diện ngân hàng|Bên trong ngân hàng|“Across from” là ở phía bên kia, đối diện.
+Q Điền vào chỗ trống: “It's ___ your left.”|in|at|*on|Nói bên trái, bên phải dùng “on”: on your left, on the right.
+
+# bat-xe
+Nói điểm đến, hỏi thời gian đi và nhờ tài xế dừng xe.
+Long đặt xe tới ga tàu và đang vội.
+D Driver|Hi, are you Long?|Chào bạn, bạn là Long phải không?
+D Long|Yes. To the train station, please.|Vâng. Cho mình tới ga tàu.
+D Driver|No problem.|Được rồi bạn.
+D Long|How long will it take?|Đi mất bao lâu ạ?
+D Driver|About twenty minutes. The traffic is heavy now.|Khoảng hai mươi phút. Giờ này đường đông.
+D Long|OK. You can drop me off at the main entrance.|Vâng. Anh cho mình xuống ở cổng chính nhé.
+D Driver|Here we are. Have a good trip!|Tới nơi rồi. Chúc bạn đi vui vẻ!
+T Lên xe, chỉ cần nói “To” cộng nơi đến và “please”. Khi muốn xuống, nói “You can drop me off here”.
+W traffic|/ˈtræfɪk/|giao thông, xe cộ|There's a lot of traffic.|Đường đông xe quá.
+W heavy|/ˈhevi/|nặng, dày đặc|Traffic is heavy today.|Hôm nay đường rất đông.
+W drop off|/ˌdrɑːp ˈɔːf/|cho xuống xe|Drop me off here, please.|Cho mình xuống ở đây nhé.
+W take|/teɪk/|mất (thời gian)|It takes ten minutes.|Mất mười phút.
+W entrance|/ˈentrəns/|lối vào|Where's the entrance?|Lối vào ở đâu?
+W trip|/trɪp/|chuyến đi|Have a good trip!|Chúc chuyến đi vui vẻ!
+S To the train station, please.|Cho mình tới ga tàu.
+S How long will it take?|Đi mất bao lâu?
+S You can drop me off here.|Cho mình xuống ở đây nhé.
+Q Bạn muốn biết đi mất bao lâu.|How far time?|*How long will it take?|When long is it?|“How long” hỏi khoảng thời gian, “take” nghĩa là mất.
+Q “The traffic is heavy” nghĩa là gì?|Xe chở nặng|Đường vắng|*Đường đông xe|“Heavy traffic” là đường đông, dễ kẹt.
+Q Bạn muốn xuống xe ngay chỗ này.|*You can drop me off here.|You can drop me here off it.|You fall me here.|Cụm đúng là “drop me off”.
+Q Điền vào chỗ trống: “It ___ about an hour.”|makes|*takes|does|Nói tốn bao nhiêu thời gian dùng “take”.
+
+# xe-buyt-tau
+Hỏi tuyến, mua vé và hỏi trạm cần xuống.
+Diệp muốn đi xe buýt vào trung tâm thành phố.
+D Diệp|Excuse me, does this bus go downtown?|Xin hỏi, xe này có vào trung tâm không ạ?
+D Woman|No, you need the number eight.|Không, bạn phải đi xe số tám.
+D Diệp|Where can I catch it?|Mình bắt xe đó ở đâu ạ?
+D Woman|Right here. It comes every fifteen minutes.|Ngay đây. Cứ mười lăm phút có một chuyến.
+D Diệp|Do I need to change buses?|Mình có phải đổi xe không?
+D Woman|No. Get off at Central Market.|Không. Bạn xuống ở Chợ Trung Tâm nhé.
+T Xe buýt, tàu, máy bay dùng “get on” và “get off”. Ô tô con và taxi dùng “get in” và “get out of”.
+W downtown|/ˌdaʊnˈtaʊn/|khu trung tâm|I'm going downtown.|Mình đang vào trung tâm.
+W catch|/kætʃ/|bắt (xe)|I need to catch the bus.|Mình phải bắt xe buýt.
+W get off|/ˌɡet ˈɔːf/|xuống (xe buýt, tàu)|Get off at the next stop.|Xuống ở trạm tiếp theo.
+W change|/tʃeɪndʒ/|đổi (tuyến)|You need to change trains.|Bạn cần đổi tàu.
+W stop|/stɑːp/|trạm dừng|Which stop is this?|Đây là trạm nào?
+W ticket|/ˈtɪkɪt/|vé|One ticket, please.|Cho mình một vé.
+S Does this bus go downtown?|Xe này có vào trung tâm không?
+S Where can I buy a ticket?|Mình mua vé ở đâu?
+S Which stop should I get off at?|Mình nên xuống ở trạm nào?
+Q Bạn muốn hỏi xe này có đi sân bay không.|Is this bus go to the airport?|*Does this bus go to the airport?|This bus airport?|“Go” là động từ thường nên câu hỏi dùng “does”.
+Q “Xuống xe buýt” nói thế nào?|*get off the bus|get out the bus|go down the bus|Với xe buýt và tàu, dùng “get off”.
+Q “It comes every ten minutes” nghĩa là gì?|Còn mười phút nữa xe tới|Xe chạy mất mười phút|*Cứ mười phút có một chuyến|“Every” cộng khoảng thời gian chỉ sự lặp lại.
+Q “Do I need to change?” trên tàu hỏi điều gì?|Có phải thay đồ không|*Có phải đổi tàu không|Có tiền lẻ không|Khi đi tàu xe, “change” là chuyển sang tuyến khác.
+
+# o-san-bay
+Làm thủ tục, gửi hành lý và hỏi cổng ra máy bay.
+Thư làm thủ tục tại quầy trước chuyến bay đi Singapore.
+D Agent|Good morning. May I see your passport, please?|Chào chị. Cho tôi xem hộ chiếu ạ.
+D Thư|Here you are.|Đây ạ.
+D Agent|Are you checking any bags?|Chị có ký gửi hành lý không?
+D Thư|Yes, just this one.|Có, chỉ chiếc này thôi.
+D Agent|Would you like a window or an aisle seat?|Chị muốn ghế cạnh cửa sổ hay cạnh lối đi?
+D Thư|A window seat, please. What gate is it?|Cho tôi ghế cửa sổ. Cổng số mấy ạ?
+D Agent|Gate twelve. Boarding starts at nine thirty.|Cổng mười hai. Chín rưỡi bắt đầu lên máy bay ạ.
+T Hành lý ký gửi là “checked bag”, hành lý xách tay là “carry-on”. “Boarding” là lúc bắt đầu lên máy bay.
+W passport|/ˈpæspɔːrt/|hộ chiếu|Here is my passport.|Đây là hộ chiếu của tôi.
+W window seat|/ˈwɪndoʊ siːt/|ghế cạnh cửa sổ|I'd like a window seat.|Tôi muốn ghế cạnh cửa sổ.
+W gate|/ɡeɪt/|cổng ra máy bay|Where is gate five?|Cổng số năm ở đâu?
+W boarding|/ˈbɔːrdɪŋ/|việc lên máy bay|Boarding starts soon.|Sắp bắt đầu lên máy bay.
+W carry-on|/ˈkæri ɑːn/|hành lý xách tay|This is my carry-on.|Đây là hành lý xách tay của tôi.
+W flight|/flaɪt/|chuyến bay|My flight is at ten.|Chuyến bay của tôi lúc mười giờ.
+S I'd like a window seat, please.|Cho tôi ghế cạnh cửa sổ.
+S What gate is it?|Cổng số mấy ạ?
+S What time does boarding start?|Mấy giờ bắt đầu lên máy bay?
+Q Nhân viên hỏi “Are you checking any bags?”. Họ muốn biết gì?|*Bạn có ký gửi hành lý không|Bạn có kiểm tra túi chưa|Bạn có mua túi không|Ở sân bay, “check a bag” nghĩa là gửi hành lý.
+Q Bạn muốn ngồi cạnh lối đi.|A window seat, please.|*An aisle seat, please.|A middle seat, please.|“Aisle” là lối đi, đọc là /aɪl/.
+Q “Boarding starts at nine” nghĩa là gì?|Máy bay cất cánh lúc chín giờ|Quầy mở lúc chín giờ|*Chín giờ bắt đầu lên máy bay|“Boarding” là lên máy bay, diễn ra trước giờ cất cánh.
+Q Hành lý bạn mang theo lên khoang gọi là gì?|checked bag|*carry-on|gate|“Carry on” là mang theo người.
+
+# hoi-thue-phong
+Hỏi thông tin phòng trọ và hẹn xem phòng.
+Tâm gọi cho cô Green về phòng đang cho thuê.
+D Tâm|Hello, I'm calling about the room. Is it still available?|Chào cô, cháu gọi hỏi về căn phòng. Phòng còn trống không ạ?
+D Mrs. Green|Yes, it is. It's on the second floor.|Còn cháu. Phòng ở tầng hai.
+D Tâm|How much is the rent?|Tiền thuê bao nhiêu ạ?
+D Mrs. Green|Two hundred dollars a month.|Hai trăm đô một tháng.
+D Tâm|Are water and electricity included?|Đã gồm điện nước chưa ạ?
+D Mrs. Green|Water is, but electricity isn't.|Gồm nước rồi, nhưng chưa gồm điện.
+D Tâm|Can I come and see it tomorrow?|Mai cháu tới xem phòng được không ạ?
+T Luôn hỏi “Is … included?” để biết tiền thuê đã gồm những gì. Hỏi trước dễ hơn là bất ngờ về sau.
+W available|/əˈveɪləbl/|còn trống, có sẵn|Is the room available?|Phòng còn trống không?
+W rent|/rent/|tiền thuê, thuê|The rent is due today.|Hôm nay đến hạn trả tiền thuê.
+W include|/ɪnˈkluːd/|bao gồm|Is breakfast included?|Có gồm bữa sáng không?
+W electricity|/ɪˌlekˈtrɪsəti/|điện|Electricity is not included.|Chưa gồm tiền điện.
+W floor|/flɔːr/|tầng, sàn|I live on the third floor.|Mình sống ở tầng ba.
+W month|/mʌnθ/|tháng|I pay every month.|Mình trả tiền mỗi tháng.
+S Is the room still available?|Phòng còn trống không?
+S How much is the rent?|Tiền thuê bao nhiêu?
+S Can I come and see it tomorrow?|Mai mình tới xem được không?
+Q Bạn muốn biết phòng còn cho thuê không.|Is the room free of money?|*Is the room still available?|Does the room have still?|“Still available” nghĩa là vẫn còn trống.
+Q Bạn muốn hỏi tiền thuê đã gồm nước chưa.|*Is water included?|Is water including?|Does water include?|“Is … included?” nghĩa là có được tính gồm trong đó không.
+Q “Two hundred dollars a month” nghĩa là gì?|200 đô cho một năm|200 đô, thuê được một tháng thôi|*200 đô mỗi tháng|“A month” ở đây nghĩa là mỗi tháng.
+Q Điền vào chỗ trống: “The room is ___ the second floor.”|in|*on|at|Nói tầng dùng “on”: on the second floor.
+
+# ta-can-phong
+Tả phòng của mình: có gì, ở đâu, thích điều gì.
+Uyên gọi video cho Emily để khoe phòng trọ mới.
+D Emily|So, what's your new room like?|Phòng mới của bạn thế nào?
+D Uyên|It's small but bright. There's a big window.|Nhỏ nhưng sáng. Có một cửa sổ lớn.
+D Emily|Is there a desk?|Có bàn học không?
+D Uyên|Yes, there's a desk under the window.|Có, có một chiếc bàn dưới cửa sổ.
+D Emily|Do you have your own bathroom?|Bạn có phòng tắm riêng không?
+D Uyên|Yes, but there isn't a kitchen. I share one downstairs.|Có, nhưng không có bếp. Mình dùng chung bếp ở tầng dưới.
+D Emily|It looks cozy!|Trông ấm cúng đấy!
+T “There is” cho một vật, “there are” cho nhiều vật. Đừng dịch từng chữ thành “My room have…”.
+W bright|/braɪt/|sáng sủa|The room is bright.|Căn phòng sáng sủa.
+W desk|/desk/|bàn học, bàn làm việc|My desk is small.|Bàn học của mình nhỏ.
+W kitchen|/ˈkɪtʃɪn/|nhà bếp|We cook in the kitchen.|Bọn mình nấu ăn trong bếp.
+W bathroom|/ˈbæθruːm/|phòng tắm|Where's the bathroom?|Phòng tắm ở đâu?
+W downstairs|/ˌdaʊnˈsterz/|ở tầng dưới|The kitchen is downstairs.|Bếp ở tầng dưới.
+W cozy|/ˈkoʊzi/|ấm cúng|Your room is cozy.|Phòng của bạn ấm cúng ghê.
+S There's a big window.|Có một cửa sổ lớn.
+S It's small but bright.|Nó nhỏ nhưng sáng.
+S Is there a kitchen?|Có bếp không?
+Q Nói “Có hai cái ghế trong phòng mình.”|There is two chairs in my room.|My room have two chairs.|*There are two chairs in my room.|Hai cái là số nhiều nên dùng “there are”.
+Q “The desk is under the window.” Cái bàn ở đâu?|Trên cửa sổ|*Dưới cửa sổ|Cạnh cửa sổ|“Under” là ở dưới.
+Q Điền vào chỗ trống: “___ there a bathroom?”|*Is|Are|Do|“A bathroom” là một vật nên hỏi “Is there”.
+Q Nhỏ và ấm cúng, dễ chịu. Từ nào hợp nhất?|empty|dark|*cozy|“Cozy” nói về nơi nhỏ, ấm áp và dễ chịu.
+
+# bao-hong-hoc
+Báo đồ trong phòng bị hỏng và nhờ người tới sửa.
+Vòi nước phòng Sơn bị rò. Sơn gọi cho chủ nhà.
+D Sơn|Hi, Mr. Clark. There's a problem with my sink.|Chào chú Clark. Bồn rửa phòng cháu bị hỏng ạ.
+D Mr. Clark|What's wrong with it?|Nó bị sao vậy cháu?
+D Sơn|It's leaking. There's water on the floor.|Nó bị rò nước. Nước chảy ra sàn ạ.
+D Mr. Clark|When did it start?|Bị từ lúc nào?
+D Sơn|This morning. Could you send someone to fix it?|Từ sáng nay ạ. Chú cho người tới sửa giúp cháu được không?
+D Mr. Clark|Yes, someone will be there this afternoon.|Được, chiều nay sẽ có người tới.
+T Báo hỏng theo ba bước: có vấn đề gì (“There's a problem with…”), bị sao (“It's leaking”), và nhờ sửa (“Could you…?”).
+W sink|/sɪŋk/|bồn rửa|The sink is full.|Bồn rửa đầy rồi.
+W leak|/liːk/|rò rỉ|The pipe is leaking.|Ống nước đang bị rò.
+W fix|/fɪks/|sửa|Can you fix it?|Bạn sửa được không?
+W broken|/ˈbroʊkən/|bị hỏng, bị vỡ|The fan is broken.|Cái quạt bị hỏng.
+W wrong|/rɔːŋ/|sai, có vấn đề|What's wrong?|Có chuyện gì vậy?
+W send|/send/|gửi, cử|Please send someone today.|Hôm nay cho người tới giúp nhé.
+S There's a problem with my sink.|Bồn rửa của mình có vấn đề.
+S Could you send someone to fix it?|Bạn cho người tới sửa được không?
+S The fan is broken.|Cái quạt bị hỏng.
+Q Bạn muốn báo máy lạnh có vấn đề.|*There's a problem with the air conditioner.|The air conditioner has a question.|There's a problem of me the air conditioner.|Mẫu câu là “There's a problem with” cộng đồ vật.
+Q “It's leaking” nghĩa là gì?|Nó đang kêu|Nó bị mất điện|*Nó đang rò nước|“Leak” là rò rỉ.
+Q Câu nào nhờ lịch sự nhất?|Fix it now.|*Could you fix it, please?|You must fix it.|“Could you…?” lịch sự hơn câu mệnh lệnh.
+Q Cái đèn không sáng nữa. Câu nào sai?|The light is broken.|The light doesn't work.|*The light is wrong with.|Có thể nói “Something is wrong with the light”, không nói “The light is wrong with”.
+
+# o-cung-ban
+Nói chuyện nhẹ nhàng với bạn cùng phòng về việc nhà và tiếng ồn.
+Nga và Kelly ở chung phòng. Nga có bài thi ngày mai.
+D Nga|Hey Kelly, can I ask you a favor?|Kelly ơi, mình nhờ bạn một việc được không?
+D Kelly|Sure, what is it?|Được, việc gì vậy?
+D Nga|Would you mind turning the music down? I have an exam tomorrow.|Bạn vặn nhỏ nhạc giúp mình được không? Mai mình thi.
+D Kelly|Oh, sorry! I didn't know.|Ôi, xin lỗi! Mình không biết.
+D Nga|No worries. And it's my turn to clean today, right?|Không sao đâu. Mà hôm nay tới lượt mình dọn phải không?
+D Kelly|Yes, but I can do it. You should study.|Ừ, nhưng để mình làm cho. Bạn học đi.
+D Nga|Thank you so much! I'll do it next time.|Cảm ơn bạn nhiều! Lần sau mình làm.
+T “Would you mind” đi với động từ đuôi -ing. Đồng ý thì đáp “Not at all” hoặc “Sure”, vì câu hỏi có nghĩa là “bạn có phiền không”.
+W favor|/ˈfeɪvɚ/|việc nhờ giúp|Can you do me a favor?|Bạn giúp mình một việc được không?
+W mind|/maɪnd/|phiền, ngại|Do you mind?|Bạn có phiền không?
+W turn down|/ˌtɝːn ˈdaʊn/|vặn nhỏ|Please turn down the TV.|Vặn nhỏ TV giúp mình nhé.
+W turn|/tɝːn/|lượt|It's your turn.|Tới lượt bạn.
+W clean|/kliːn/|dọn dẹp, sạch|I clean my room on Sunday.|Mình dọn phòng vào Chủ nhật.
+W exam|/ɪɡˈzæm/|bài thi|Good luck on your exam!|Chúc bạn thi tốt!
+S Can I ask you a favor?|Mình nhờ bạn một việc được không?
+S Would you mind turning the music down?|Bạn vặn nhỏ nhạc giúp mình được không?
+S It's my turn to clean.|Tới lượt mình dọn.
+Q Điền vào chỗ trống: “Would you mind ___ the door?”|close|to close|*closing|Sau “would you mind” là động từ thêm -ing.
+Q “Would you mind helping me?” Bạn đồng ý giúp, bạn đáp gì?|*Not at all.|Yes, I mind.|No, I can't.|Câu hỏi là “bạn có phiền không”, nên “Not at all” nghĩa là không phiền, mình giúp.
+Q “It's your turn” nghĩa là gì?|Bạn rẽ ở đây|*Tới lượt bạn|Bạn quay lại đi|“Turn” ở đây là lượt.
+Q Bạn mình xin lỗi vì chuyện nhỏ. Bạn đáp gì?|You're wrong.|Yes, you are.|*No worries.|“No worries” nghĩa là không sao đâu.

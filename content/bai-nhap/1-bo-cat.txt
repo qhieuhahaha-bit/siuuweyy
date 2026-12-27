@@ -1,0 +1,287 @@
+# so-dem-va-so-dien-thoai
+Đọc số và trao đổi số điện thoại với một người bạn mới.
+Sau giờ học, Nam muốn xin số điện thoại của Emma để nhắn về bài tập.
+D Nam|Can I have your phone number?|Cho mình xin số điện thoại của bạn được không?
+D Emma|Sure. It's five five five, zero one four two.|Được chứ. Số mình là 555 0142.
+D Nam|Five five five, zero one four two. Is that right?|555 0142. Đúng không bạn?
+D Emma|Yes, that's right. What's yours?|Đúng rồi. Còn số của bạn?
+D Nam|It's five five five, zero one six nine.|Số mình là 555 0169.
+D Emma|Got it. I'll text you tonight.|Mình lưu rồi. Tối nay mình nhắn bạn nhé.
+T Người Anh, Mỹ đọc số điện thoại theo từng chữ số. Số 0 đọc là “zero” hoặc “oh”.
+W number|/ˈnʌmbɚ/|số|What's your phone number?|Số điện thoại của bạn là gì?
+W phone|/foʊn/|điện thoại|My phone is new.|Điện thoại của mình mới.
+W right|/raɪt/|đúng|Is that right?|Như vậy đúng không?
+W yours|/jʊrz/|cái của bạn|This is my number. What's yours?|Đây là số của mình. Còn số của bạn?
+W zero|/ˈzɪroʊ/|số không|My number starts with zero.|Số của mình bắt đầu bằng số không.
+W text|/tekst/|nhắn tin|Text me tonight.|Tối nay nhắn cho mình nhé.
+S Can I have your phone number?|Cho mình xin số điện thoại của bạn được không?
+S Is that right?|Như vậy đúng không?
+S What's yours?|Còn của bạn thì sao?
+Q Bạn muốn xin số điện thoại một cách lịch sự. Bạn nói gì?|Give phone number.|*Can I have your phone number?|How many is your phone?|“Can I have…?” là cách xin một thứ gì đó lịch sự và dễ nhớ.
+Q Bạn đọc lại số và muốn kiểm tra xem đã đúng chưa.|*Is that right?|Are you right?|What's right?|“That” chỉ dãy số bạn vừa đọc lại.
+Q Số 0 trong số điện thoại đọc thế nào?|none|empty|*zero hoặc oh|Cả “zero” và “oh” đều dùng được khi đọc từng chữ số.
+Q Emma đã cho số của mình, rồi hỏi “What's yours?”. Emma muốn biết gì?|Tên của bạn|*Số điện thoại của bạn|Điện thoại của bạn màu gì|“Yours” thay cho “your phone number”, nên không cần nhắc lại cả cụm.
+
+# hoi-gio
+Hỏi giờ và nói giờ theo cách đơn giản nhất.
+Lan và Ben đang ngồi ở thư viện. Lan có lớp vào buổi chiều.
+D Lan|Excuse me, Ben. What time is it?|Ben ơi, mấy giờ rồi?
+D Ben|It's two fifteen.|Hai giờ mười lăm.
+D Lan|My class starts at two thirty!|Lớp của mình bắt đầu lúc hai rưỡi!
+D Ben|Don't worry. You have fifteen minutes.|Đừng lo. Bạn còn mười lăm phút.
+D Lan|What time do you finish today?|Hôm nay mấy giờ bạn xong?
+D Ben|At five o'clock. See you then!|Năm giờ. Hẹn gặp bạn lúc đó nhé!
+T Cách dễ nhất là đọc giờ trước, phút sau: 2:15 là “two fifteen”. Chỉ dùng “o'clock” cho giờ chẵn.
+W time|/taɪm/|giờ, thời gian|What time is it?|Mấy giờ rồi?
+W o'clock|/əˈklɑːk/|giờ (giờ chẵn)|It's five o'clock.|Bây giờ là năm giờ.
+W start|/stɑːrt/|bắt đầu|The class starts at two.|Lớp bắt đầu lúc hai giờ.
+W finish|/ˈfɪnɪʃ/|kết thúc, xong|I finish at five.|Mình xong lúc năm giờ.
+W minute|/ˈmɪnɪt/|phút|Wait a minute, please.|Vui lòng đợi một phút.
+W worry|/ˈwɝːi/|lo lắng|Don't worry.|Đừng lo.
+S What time is it?|Mấy giờ rồi?
+S What time do you finish today?|Hôm nay mấy giờ bạn xong?
+S Don't worry. You have time.|Đừng lo. Bạn còn thời gian mà.
+Q Bạn muốn hỏi “Mấy giờ rồi?”|What hour is?|How time is it?|*What time is it?|Hỏi giờ luôn bắt đầu bằng “What time”.
+Q 7:30 đọc thế nào?|*seven thirty|thirty seven|seven thirty o'clock|Đọc giờ trước, phút sau. Có phút thì không thêm “o'clock”.
+Q Điền vào chỗ trống: “My class starts ___ nine.”|in|*at|on|Trước giờ cụ thể dùng “at”.
+Q “Don't worry” nghĩa là gì?|Đừng đi|Đừng muộn|*Đừng lo|“Worry” là lo lắng, thêm “don't” phía trước để khuyên đừng làm.
+
+# ngay-trong-tuan
+Nói thứ trong tuần và lịch học đơn giản.
+Huy và Mia so lịch học đầu kỳ.
+D Huy|What day is it today?|Hôm nay thứ mấy nhỉ?
+D Mia|It's Wednesday.|Thứ Tư.
+D Huy|Do you have class on Friday?|Thứ Sáu bạn có lớp không?
+D Mia|No, I don't. I have class on Monday and Thursday.|Không. Mình có lớp thứ Hai và thứ Năm.
+D Huy|Lucky you! I have class every day.|Sướng thế! Ngày nào mình cũng có lớp.
+D Mia|At least we can rest on Sunday.|Ít ra Chủ nhật mình được nghỉ.
+T Trước thứ trong tuần dùng “on”: on Monday, on Friday. Tên thứ luôn viết hoa chữ đầu.
+W day|/deɪ/|ngày|What day is it today?|Hôm nay thứ mấy?
+W Monday|/ˈmʌndeɪ/|thứ Hai|I have class on Monday.|Mình có lớp thứ Hai.
+W Wednesday|/ˈwenzdeɪ/|thứ Tư|Today is Wednesday.|Hôm nay là thứ Tư.
+W every day|/ˈevri deɪ/|mỗi ngày|I study English every day.|Mình học tiếng Anh mỗi ngày.
+W rest|/rest/|nghỉ ngơi|I rest on Sunday.|Mình nghỉ vào Chủ nhật.
+W lucky|/ˈlʌki/|may mắn|You are lucky.|Bạn may mắn thật.
+S What day is it today?|Hôm nay thứ mấy?
+S Do you have class on Friday?|Thứ Sáu bạn có lớp không?
+S I have class every day.|Ngày nào mình cũng có lớp.
+Q Câu nào hỏi hôm nay là thứ mấy?|*What day is it today?|What time is today?|How is today?|“Day” hỏi về thứ, còn “time” hỏi về giờ.
+Q Điền vào chỗ trống: “I have class ___ Monday.”|at|in|*on|Trước thứ trong tuần dùng “on”.
+Q Chữ nào không được phát âm trong “Wednesday”?|chữ s|*chữ d đầu tiên|chữ y|“Wednesday” đọc là /ˈwenzdeɪ/, chữ d đầu tiên bị câm.
+Q “Every day” nghĩa là gì?|*Mỗi ngày|Một ngày nào đó|Cả ngày hôm nay|“Every” là mỗi, mọi. “Cả ngày” là “all day”.
+
+# hen-lich
+Hẹn một buổi gặp: chọn ngày, giờ và địa điểm.
+Trang muốn rủ David học nhóm trước kỳ thi.
+D Trang|Do you want to study together this week?|Tuần này bạn muốn học cùng không?
+D David|Good idea. Are you free on Tuesday?|Ý hay đấy. Thứ Ba bạn rảnh không?
+D Trang|Sorry, I'm busy on Tuesday. How about Thursday?|Tiếc quá, thứ Ba mình bận. Thứ Năm thì sao?
+D David|Thursday is fine. What time?|Thứ Năm được. Mấy giờ?
+D Trang|Three o'clock, at the library?|Ba giờ, ở thư viện nhé?
+D David|Perfect. See you on Thursday!|Tuyệt. Hẹn thứ Năm gặp!
+T “How about…?” dùng để đề nghị một lựa chọn khác: How about Thursday? How about three o'clock?
+W together|/təˈɡeðɚ/|cùng nhau|Let's study together.|Mình học cùng nhau đi.
+W busy|/ˈbɪzi/|bận|I'm busy today.|Hôm nay mình bận.
+W idea|/aɪˈdiːə/|ý kiến, ý tưởng|That's a good idea.|Ý đó hay đấy.
+W library|/ˈlaɪbreri/|thư viện|I'm at the library.|Mình đang ở thư viện.
+W week|/wiːk/|tuần|I'm free this week.|Tuần này mình rảnh.
+W perfect|/ˈpɝːfɪkt/|tuyệt, hoàn hảo|Three o'clock is perfect.|Ba giờ là tuyệt nhất.
+S Are you free on Tuesday?|Thứ Ba bạn rảnh không?
+S Sorry, I'm busy.|Xin lỗi, mình bận.
+S How about Thursday?|Thứ Năm thì sao?
+Q Bạn muốn hỏi bạn mình có rảnh không.|Are you empty?|*Are you free?|Do you free?|“Free” là tính từ nên đi với “are”. “Empty” chỉ đồ vật trống rỗng.
+Q Bạn mình bận thứ Ba. Bạn đề nghị thứ Năm thế nào?|*How about Thursday?|Who about Thursday?|What Thursday?|“How about…?” dùng để đưa ra một đề nghị.
+Q Từ nào trái nghĩa với “free” trong bài này?|late|tired|*busy|“Free” là rảnh, “busy” là bận.
+Q Điền vào chỗ trống: “See you at three ___ the library.”|on|*at|to|Dùng “at” cho một địa điểm cụ thể làm nơi gặp.
+
+# gioi-thieu-gia-dinh
+Giới thiệu người thân và nói nhà mình có mấy người.
+Mai cho Jack xem một tấm ảnh gia đình.
+D Jack|Is this your family?|Đây là gia đình bạn à?
+D Mai|Yes. This is my mother, and this is my father.|Ừ. Đây là mẹ mình, còn đây là bố mình.
+D Jack|Who is the boy next to you?|Cậu bé cạnh bạn là ai vậy?
+D Mai|He's my younger brother. He's ten.|Em trai mình đó. Em ấy mười tuổi.
+D Jack|He's cute! Do you have any sisters?|Dễ thương quá! Bạn có chị em gái không?
+D Mai|No, I don't. There are four people in my family.|Không. Nhà mình có bốn người.
+T Tiếng Anh không bắt buộc phân biệt anh hay em. Cần nói rõ thì thêm “older” (lớn hơn) hoặc “younger” (nhỏ hơn).
+W family|/ˈfæməli/|gia đình|I love my family.|Mình yêu gia đình mình.
+W mother|/ˈmʌðɚ/|mẹ|My mother is a teacher.|Mẹ mình là giáo viên.
+W father|/ˈfɑːðɚ/|bố|This is my father.|Đây là bố mình.
+W brother|/ˈbrʌðɚ/|anh trai, em trai|I have one brother.|Mình có một anh trai.
+W sister|/ˈsɪstɚ/|chị gái, em gái|My sister is a student.|Chị mình là sinh viên.
+W younger|/ˈjʌŋɡɚ/|nhỏ tuổi hơn|He's my younger brother.|Em ấy là em trai mình.
+S This is my mother.|Đây là mẹ mình.
+S Do you have any sisters?|Bạn có chị em gái không?
+S He's my younger brother.|Em ấy là em trai mình.
+Q “Em trai” nói thế nào?|small brother|older brother|*younger brother|“Younger” là nhỏ tuổi hơn, “older” là lớn tuổi hơn.
+Q Bạn giới thiệu bố mình với một người bạn.|*This is my father.|He my father.|Here my father is.|Mẫu câu giới thiệu người khác là “This is…”.
+Q Nói “Nhà mình có bốn người.”|My family has four person.|*There are four people in my family.|There is four people in my family.|“People” là số nhiều nên đi với “there are”.
+Q Điền vào chỗ trống: “Do you have ___ sisters?”|a|one|*any|Trong câu hỏi với danh từ số nhiều, dùng “any”.
+
+# ta-ngoai-hinh
+Tả một người để người khác nhận ra.
+Phúc đón Sara, bạn của Kate, ở quán cà phê. Phúc chưa gặp Sara bao giờ.
+D Phúc|What does Sara look like?|Sara trông thế nào vậy?
+D Kate|She's tall, and she has short black hair.|Bạn ấy cao, tóc đen ngắn.
+D Phúc|Does she wear glasses?|Bạn ấy có đeo kính không?
+D Kate|Yes, she does. And she's wearing a blue shirt today.|Có. Và hôm nay bạn ấy mặc áo xanh dương.
+D Phúc|I think I see her. She's near the door.|Hình như mình thấy bạn ấy rồi. Bạn ấy ở gần cửa.
+D Kate|Great! Go and say hello.|Tuyệt! Ra chào bạn ấy đi.
+T “What does she look like?” hỏi về ngoại hình. Đáp bằng “She is” với tính từ (tall) và “She has” với đặc điểm (short hair).
+W tall|/tɔːl/|cao|My brother is tall.|Anh mình cao.
+W short|/ʃɔːrt/|ngắn, thấp|She has short hair.|Bạn ấy tóc ngắn.
+W hair|/her/|tóc|His hair is black.|Tóc anh ấy màu đen.
+W glasses|/ˈɡlæsɪz/|kính mắt|I wear glasses.|Mình đeo kính.
+W shirt|/ʃɝːt/|áo sơ mi, áo|I like your shirt.|Mình thích áo của bạn.
+W near|/nɪr/|gần|I live near here.|Mình sống gần đây.
+S What does she look like?|Bạn ấy trông thế nào?
+S She has short black hair.|Bạn ấy có mái tóc đen ngắn.
+S Does she wear glasses?|Bạn ấy có đeo kính không?
+Q Câu nào hỏi về ngoại hình?|What does she like?|*What does she look like?|How is she?|“Look like” là trông như thế nào. “What does she like?” hỏi cô ấy thích gì.
+Q Điền vào chỗ trống: “She ___ long hair.”|is|does|*has|Nói về đặc điểm như tóc, mắt thì dùng “has”.
+Q Điền vào chỗ trống: “He ___ very tall.”|*is|has|does|“Tall” là tính từ nên đi với “is”.
+Q “Glasses” trong “She wears glasses” là gì?|Những cái ly|*Kính mắt|Găng tay|“Glasses” là kính mắt khi đi với “wear”. Trong ngữ cảnh khác, từ này cũng là những cái ly.
+
+# noi-ve-tinh-cach
+Nói một người có tính cách ra sao.
+Quân hỏi Lucy về bạn cùng phòng mới của Lucy.
+D Quân|What's your new roommate like?|Bạn cùng phòng mới của bạn là người thế nào?
+D Lucy|She's really nice. She's a little shy, though.|Bạn ấy tốt lắm. Nhưng hơi nhút nhát.
+D Quân|Is she friendly?|Bạn ấy có thân thiện không?
+D Lucy|Yes, and she's very funny when you know her.|Có, và quen rồi thì bạn ấy vui tính lắm.
+D Quân|That sounds good. My roommate is quiet.|Nghe hay đấy. Bạn cùng phòng mình thì ít nói.
+D Lucy|Quiet is good for studying!|Ít nói thì học bài dễ mà!
+T “What's she like?” hỏi về tính cách. Đừng nhầm với “What does she like?”, câu này hỏi cô ấy thích gì.
+W nice|/naɪs/|tốt bụng, dễ mến|Your friend is nice.|Bạn của bạn dễ mến thật.
+W shy|/ʃaɪ/|nhút nhát|I'm a little shy.|Mình hơi nhút nhát.
+W friendly|/ˈfrendli/|thân thiện|Our teacher is friendly.|Giáo viên của bọn mình thân thiện.
+W funny|/ˈfʌni/|vui tính, buồn cười|Tom is very funny.|Tom rất vui tính.
+W quiet|/ˈkwaɪət/|ít nói, yên tĩnh|She's quiet in class.|Trong lớp bạn ấy ít nói.
+W roommate|/ˈruːmmeɪt/|bạn cùng phòng|My roommate is from Hue.|Bạn cùng phòng mình quê ở Huế.
+S What's she like?|Bạn ấy là người thế nào?
+S She's really nice.|Bạn ấy tốt lắm.
+S I'm a little shy.|Mình hơi nhút nhát.
+Q Bạn muốn hỏi về tính cách của một người.|What does he like?|What does he do?|*What's he like?|“What's he like?” hỏi tính cách. “What does he like?” hỏi sở thích.
+Q Người hay làm mọi người cười là người thế nào?|quiet|*funny|shy|“Funny” là vui tính, buồn cười.
+Q Câu nào đúng?|*She is very friendly.|She has very friendly.|She very friendly.|Tính từ chỉ tính cách đi với động từ “be”: is, am, are.
+Q “He's quiet” nghĩa là gì?|Anh ấy đang bỏ đi|Anh ấy khá cao|*Anh ấy ít nói|Đừng nhầm “quiet” (ít nói) với “quite” (khá) và “quit” (bỏ).
+
+# ke-ve-ban-than
+Kể về bạn thân: quen từ đâu, hay làm gì cùng nhau.
+Alex hỏi Thảo về người bạn trong ảnh nền điện thoại.
+D Alex|Who's that in the photo?|Ai trong ảnh vậy?
+D Thảo|That's Hoa, my best friend.|Hoa đó, bạn thân nhất của mình.
+D Alex|How do you know her?|Sao hai bạn quen nhau?
+D Thảo|We went to the same high school.|Bọn mình học cùng trường cấp ba.
+D Alex|Do you see her often?|Hai bạn có hay gặp nhau không?
+D Thảo|Not really, but we talk every weekend.|Không hẳn, nhưng cuối tuần nào cũng nói chuyện.
+T “Not really” là cách nói “không” nhẹ nhàng. Nghe mềm hơn chỉ nói “No”.
+W best friend|/best frend/|bạn thân nhất|Hoa is my best friend.|Hoa là bạn thân nhất của mình.
+W know|/noʊ/|biết, quen|How do you know him?|Sao bạn quen anh ấy?
+W same|/seɪm/|giống, cùng|We are in the same class.|Bọn mình học cùng lớp.
+W high school|/ˈhaɪ skuːl/|trường cấp ba|We met in high school.|Bọn mình gặp nhau hồi cấp ba.
+W often|/ˈɔːfən/|thường xuyên|I often call my mom.|Mình thường gọi cho mẹ.
+W weekend|/ˈwiːkend/|cuối tuần|I sleep late on the weekend.|Cuối tuần mình ngủ dậy muộn.
+S How do you know her?|Sao bạn quen bạn ấy?
+S She's my best friend.|Bạn ấy là bạn thân nhất của mình.
+S We talk every weekend.|Cuối tuần nào bọn mình cũng nói chuyện.
+Q “How do you know her?” hỏi điều gì?|Bạn có biết tên cô ấy không|*Hai người quen nhau thế nào|Cô ấy dạo này ra sao|Với người, “know” nghĩa là quen.
+Q Điền vào chỗ trống: “We went to the ___ school.”|*same|some|see|“The same” là cùng một, còn “some” là một vài.
+Q Bạn muốn nói “không hẳn” cho nhẹ nhàng.|Not good.|Never.|*Not really.|“Not really” làm nhẹ câu trả lời phủ định.
+Q Quá khứ của “go” là gì?|goed|*went|gone to|“Go” là động từ bất quy tắc: go, went.
+
+# trong-lop-hoc
+Nhờ người khác nhắc lại, nói chậm hoặc giải thích khi chưa hiểu.
+Giờ tiếng Anh, An chưa nghe kịp lời cô Brown.
+D Ms. Brown|Please open your books to page twenty.|Các em mở sách trang hai mươi.
+D An|Sorry, can you repeat that, please?|Xin lỗi, cô nhắc lại được không ạ?
+D Ms. Brown|Of course. Page twenty.|Được chứ. Trang hai mươi.
+D An|Thank you. What does this word mean?|Em cảm ơn. Từ này nghĩa là gì ạ?
+D Ms. Brown|“Quick” means “fast”. Do you understand?|“Quick” nghĩa là “nhanh”. Em hiểu chưa?
+D An|Yes, I understand now. Thank you.|Dạ, giờ em hiểu rồi. Em cảm ơn cô.
+T Khi chưa hiểu, đừng chỉ gật đầu. “Can you repeat that, please?” là câu lịch sự và dùng được ở mọi nơi.
+W repeat|/rɪˈpiːt/|nhắc lại|Can you repeat that?|Bạn nhắc lại được không?
+W mean|/miːn/|có nghĩa là|What does this mean?|Cái này nghĩa là gì?
+W understand|/ˌʌndɚˈstænd/|hiểu|I don't understand.|Mình không hiểu.
+W word|/wɝːd/|từ|This word is new.|Từ này mới.
+W page|/peɪdʒ/|trang|Open your book to page ten.|Mở sách trang mười.
+W slowly|/ˈsloʊli/|chậm|Please speak slowly.|Xin nói chậm thôi.
+S Can you repeat that, please?|Bạn nhắc lại được không?
+S What does this word mean?|Từ này nghĩa là gì?
+S Sorry, I don't understand.|Xin lỗi, mình không hiểu.
+Q Bạn chưa nghe kịp. Câu nào lịch sự nhất?|What?|*Can you repeat that, please?|Say again now.|“Can you…, please?” là cách nhờ lịch sự.
+Q Câu nào đúng để hỏi nghĩa của một từ?|What means this word?|What is this word mean?|*What does this word mean?|“Mean” là động từ thường nên câu hỏi cần “does”.
+Q Bạn muốn người khác nói chậm lại.|*Please speak slowly.|Please speak slow down it.|Please speak late.|“Slowly” là trạng từ, đi sau động từ “speak”.
+Q “I understand now” nghĩa là gì?|Bây giờ mình phải đi|*Giờ mình hiểu rồi|Mình chưa hiểu|“Understand” là hiểu, “now” là bây giờ.
+
+# nganh-hoc
+Hỏi và nói về ngành học, năm học.
+Ở câu lạc bộ tiếng Anh, Khoa làm quen với Nina.
+D Nina|What's your major?|Bạn học ngành gì?
+D Khoa|I'm studying economics. How about you?|Mình học kinh tế. Còn bạn?
+D Nina|I'm studying design. I'm in my second year.|Mình học thiết kế. Mình năm hai.
+D Khoa|Do you like it?|Bạn có thích không?
+D Nina|Yes, I love it! But we have a lot of homework.|Có, mình mê lắm! Nhưng nhiều bài tập lắm.
+D Khoa|Me too. Economics is hard but interesting.|Mình cũng vậy. Kinh tế khó nhưng thú vị.
+T Nói năm học bằng “I'm in my first / second / third / fourth year”, nghĩa là năm nhất, hai, ba, tư.
+W major|/ˈmeɪdʒɚ/|ngành học chính|My major is English.|Ngành của mình là tiếng Anh.
+W economics|/ˌiːkəˈnɑːmɪks/|kinh tế học|She studies economics.|Bạn ấy học kinh tế.
+W design|/dɪˈzaɪn/|thiết kế|I love design.|Mình mê thiết kế.
+W homework|/ˈhoʊmwɝːk/|bài tập về nhà|I have homework tonight.|Tối nay mình có bài tập.
+W hard|/hɑːrd/|khó|This exercise is hard.|Bài này khó.
+W interesting|/ˈɪntrəstɪŋ/|thú vị|The book is interesting.|Cuốn sách thú vị.
+S What's your major?|Bạn học ngành gì?
+S I'm in my second year.|Mình là sinh viên năm hai.
+S It's hard but interesting.|Nó khó nhưng thú vị.
+Q Bạn muốn hỏi ngành học của một người.|What's your job?|What's your lesson?|*What's your major?|“Major” là ngành học chính ở đại học.
+Q Nói “Mình là sinh viên năm nhất.”|*I'm in my first year.|I'm one year.|I have first year.|Dùng “in my” với số thứ tự: first, second, third, fourth.
+Q Câu nào đúng?|I have a lot of homeworks.|*I have a lot of homework.|I have many homework.|“Homework” không đếm được, nên không thêm s và không dùng “many”.
+Q Nina nói “I love design.” Bạn cũng vậy, bạn đáp gì?|Me not.|I'm too.|*Me too.|“Me too” nghĩa là mình cũng vậy.
+
+# lam-viec-nhom
+Chia việc và đề nghị giúp đỡ khi làm bài nhóm.
+Nhóm của Vy, Leo và Sam chuẩn bị một bài thuyết trình.
+D Vy|Let's share the work. Who wants to make the slides?|Mình chia việc đi. Ai muốn làm slide?
+D Leo|I can do that.|Mình làm được.
+D Vy|Great. Sam, can you find some photos?|Tuyệt. Sam, bạn tìm vài tấm ảnh được không?
+D Sam|Sure. When do we need them?|Được. Khi nào cần?
+D Vy|By Friday, please. I'll write the text.|Trước hết thứ Sáu nhé. Mình sẽ viết nội dung.
+D Leo|Sounds good. Let me know if you need help.|Được đấy. Cần giúp thì bảo mình nhé.
+T “By Friday” nghĩa là chậm nhất là thứ Sáu. “On Friday” nghĩa là đúng vào thứ Sáu.
+W share|/ʃer/|chia sẻ, chia nhau|Let's share the work.|Mình chia việc đi.
+W find|/faɪnd/|tìm thấy, tìm|I can't find my pen.|Mình không tìm thấy bút.
+W need|/niːd/|cần|I need your help.|Mình cần bạn giúp.
+W help|/help/|sự giúp đỡ, giúp|Thanks for your help.|Cảm ơn bạn đã giúp.
+W slide|/slaɪd/|trang trình chiếu|The slides look great.|Các slide trông rất đẹp.
+W by|/baɪ/|chậm nhất là|Finish it by Monday.|Làm xong chậm nhất thứ Hai nhé.
+S I can do that.|Mình làm được việc đó.
+S When do we need them?|Khi nào mình cần chúng?
+S Let me know if you need help.|Cần giúp thì bảo mình nhé.
+Q Bạn muốn nhận một việc.|*I can do that.|I do can that.|That can me.|“I can do that” là cách nhận việc ngắn gọn.
+Q “Please finish by Friday” nghĩa là gì?|Bắt đầu từ thứ Sáu|*Xong chậm nhất là thứ Sáu|Làm xong sau thứ Sáu|“By” đặt ra hạn cuối.
+Q Điền vào chỗ trống: “___ share the work.”|Let|We's|*Let's|“Let's” cộng động từ nguyên mẫu để rủ cùng làm.
+Q “Let me know if you need help” dùng khi nào?|*Khi sẵn sàng giúp người khác|Khi muốn được giúp|Khi từ chối giúp|Câu này nghĩa là: nếu cần giúp thì báo mình.
+
+# gap-giang-vien
+Nói chuyện lịch sự với giảng viên và xin gặp để hỏi bài.
+Hết giờ học, Nhi tới gặp thầy Wilson.
+D Nhi|Excuse me, Professor Wilson. Do you have a minute?|Em chào thầy Wilson. Thầy có rảnh một chút không ạ?
+D Prof. Wilson|Sure, Nhi. How can I help you?|Có chứ, Nhi. Thầy giúp gì được em?
+D Nhi|I have a question about the homework.|Em có một câu hỏi về bài tập ạ.
+D Prof. Wilson|I have a class now. Can you come to my office tomorrow?|Giờ thầy có lớp rồi. Mai em tới văn phòng thầy được không?
+D Nhi|Yes. What time is good for you?|Dạ được. Mấy giờ thì tiện cho thầy ạ?
+D Prof. Wilson|Ten o'clock. See you tomorrow.|Mười giờ nhé. Hẹn mai gặp em.
+T Gọi giảng viên bằng chức danh và họ, ví dụ “Professor Wilson”. Không gọi “Teacher Wilson” như cách nói tiếng Việt.
+W professor|/prəˈfesɚ/|giảng viên, giáo sư|Good morning, Professor Lee.|Em chào thầy Lee.
+W question|/ˈkwestʃən/|câu hỏi|I have a question.|Mình có một câu hỏi.
+W office|/ˈɔːfɪs/|văn phòng|His office is on the second floor.|Văn phòng thầy ở tầng hai.
+W tomorrow|/təˈmɑːroʊ/|ngày mai|See you tomorrow.|Mai gặp nhé.
+W about|/əˈbaʊt/|về|It's a book about music.|Đó là sách về âm nhạc.
+W excuse me|/ɪkˈskjuːz mi/|xin lỗi (để bắt chuyện)|Excuse me, are you Mr. Wilson?|Xin lỗi, thầy là thầy Wilson phải không ạ?
+S Do you have a minute?|Bạn có rảnh một chút không?
+S I have a question about the homework.|Em có một câu hỏi về bài tập.
+S What time is good for you?|Mấy giờ thì tiện cho bạn?
+Q Bạn muốn bắt chuyện lịch sự với giảng viên.|Hey you!|*Excuse me, Professor Wilson.|Teacher, listen!|“Excuse me” cộng chức danh và họ là cách mở lời lịch sự.
+Q “Do you have a minute?” nghĩa là gì?|Bạn có đồng hồ không?|Còn một phút nữa à?|*Bạn có rảnh một chút không?|Người hỏi muốn xin một ít thời gian, không hỏi giờ.
+Q Điền vào chỗ trống: “I have a question ___ the test.”|*about|for to|at|“A question about…” là câu hỏi về điều gì đó.
+Q Bạn muốn hỏi giờ nào tiện cho thầy cô.|What time are you good?|*What time is good for you?|Are you time?|“Good for you” ở đây nghĩa là tiện cho bạn.
