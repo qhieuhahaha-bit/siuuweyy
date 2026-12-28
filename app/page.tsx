@@ -2,6 +2,7 @@ import { BooksIcon, ChatsCircleIcon, MicrophoneIcon, StairsIcon } from "@phospho
 import Link from "next/link";
 import { Dialogue } from "@/components/Dialogue";
 import { Featured, HeroIntro } from "@/components/HeroTools";
+import { Reveal } from "@/components/Reveal";
 import { Roadmap } from "@/components/Roadmap";
 import { Water } from "@/components/Water";
 import { Topics } from "@/components/Topics";
@@ -21,6 +22,7 @@ export default async function Home() {
   const start = first ? `/bai-hoc/${first}` : "/lo-trinh";
   return (
     <>
+      <Reveal />
       <div className="stagebox">
         <section className="hero">
           <img className="hero-view" src="/tranh/bien.svg" alt="" width={1600} height={900} fetchPriority="high" />

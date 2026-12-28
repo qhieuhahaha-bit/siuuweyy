@@ -485,6 +485,22 @@ dialog::backdrop { background: rgb(11 54 64 / 0.6); }
 .unit summary:hover img { scale: 1.05; }
 .unit summary:active img { scale: 0.97; }
 .caret { transition-duration: 0.45s; }
+/* Trang chủ: hiện dần khi lướt xuống (components/Reveal.tsx) */
+@media not print {
+  [data-show="wait"] { opacity: 0; }
+  .wave[data-show="wait"] { opacity: 1; transform: scaleY(0.12); }
+}
+.wave { transform-origin: bottom; }
+[data-show="in"] { animation: float 0.8s calc(var(--n, 0) * 0.09s) var(--ease) backwards; }
+.wave[data-show="in"] { animation: swell 1.2s var(--ease) backwards; }
+:is(.sample-water, .scene)[data-show="in"] { animation: fill 1.1s var(--ease) backwards; }
+.line[data-show="in"] { transform-origin: 0 100%; animation: bubble 0.55s calc(var(--n, 0) * 0.16s) var(--ease) backwards; }
+.line-b[data-show="in"] { transform-origin: 100% 100%; }
+.disc[data-show="in"] { animation: sunrise 1.1s var(--ease) backwards; }
+@keyframes swell { from { transform: scaleY(0.12); } }
+@keyframes fill { from { clip-path: inset(100% 0 0 0 round 1.75rem); } to { clip-path: inset(0 0 0 0 round 1.75rem); } }
+@keyframes bubble { from { opacity: 0; transform: translateY(1rem) scale(0.9); } }
+@keyframes sunrise { from { opacity: 0; transform: translateY(7rem) scale(0.75); } }
 @keyframes hop { 40% { transform: translateY(-5px) scale(1.12); } }
 @keyframes rise { from { transform: translateY(9rem); } }
 @keyframes float { from { opacity: 0; transform: translateY(1.75rem); } }
