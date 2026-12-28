@@ -1,0 +1,498 @@
+# de-chu-y|Cuộc tranh giành sự chú ý của bạn
+f|Economists usually study things that are scarce, and in the digital age the scarcest resource may be human attention.|Các nhà kinh tế thường nghiên cứu những thứ khan hiếm, và trong thời đại số, nguồn lực khan hiếm nhất có lẽ là sự chú ý của con người.
+f|Information, by contrast, has become practically unlimited, and most of it costs nothing to obtain.|Ngược lại, thông tin gần như đã trở nên vô hạn, và phần lớn chẳng tốn gì để có được.
+f|Because nobody can absorb everything, companies compete aggressively for the few hours we have available each day.|Vì không ai tiếp nhận được hết, các công ty cạnh tranh quyết liệt để giành vài giờ ta có mỗi ngày.
+f|Many applications are free precisely because our attention is the product being sold to advertisers.|Nhiều ứng dụng miễn phí chính vì sự chú ý của ta là món hàng được bán cho nhà quảng cáo.
+f|Consider how a typical social network is designed, from the endless feed to the bright red notification.|Hãy xem một mạng xã hội điển hình được thiết kế ra sao, từ dòng tin bất tận đến thông báo màu đỏ chói.
+f|Neither feature is accidental, since both encourage us to remain slightly longer than we originally intended.|Không tính năng nào là ngẫu nhiên, vì cả hai đều khuyến khích ta ở lại lâu hơn dự định một chút.
+f|The consequences are subtle, which is why they are so easily ignored.|Hậu quả rất khó nhận thấy, vì vậy chúng dễ bị bỏ qua.
+f|Each interruption seems trivial, yet returning to a demanding task requires considerable mental effort.|Mỗi lần gián đoạn tưởng như không đáng kể, nhưng quay lại một việc khó đòi hỏi nỗ lực trí óc đáng kể.
+f|If we are constantly distracted, we gradually lose the capacity to concentrate on anything complicated.|Nếu liên tục bị phân tâm, ta dần mất khả năng tập trung vào bất cứ điều gì phức tạp.
+f|Some people respond by abandoning technology altogether, but that solution is unrealistic for most professionals.|Một số người phản ứng bằng cách bỏ hẳn công nghệ, nhưng giải pháp đó không thực tế với phần lớn người đi làm.
+f|A more sensible approach is to decide deliberately when and why we use each device.|Cách hợp lý hơn là chủ động quyết định khi nào và vì sao ta dùng mỗi thiết bị.
+f|You might, for instance, disable unnecessary notifications and check your messages at specific times.|Chẳng hạn, bạn có thể tắt những thông báo không cần thiết và chỉ xem tin nhắn vào những giờ nhất định.
+f|You could also leave your phone in another room whenever you need to think seriously.|Bạn cũng có thể để điện thoại ở phòng khác mỗi khi cần suy nghĩ nghiêm túc.
+f|These strategies sound almost ridiculously simple, but they shift control back to the individual.|Những cách này nghe đơn giản đến buồn cười, nhưng chúng trả quyền kiểm soát về cho mỗi người.
+f|Ultimately, whatever we pay attention to becomes the substance of our lives.|Rốt cuộc, điều ta chú ý đến sẽ trở thành chính cuộc đời ta.
+f|It is equally helpful to schedule periods of genuine boredom, during which the mind is free to wander.|Cũng nên dành ra những lúc thật sự buồn chán, khi tâm trí được tự do lang thang.
+f|Many people discover, to their surprise, that their most original ideas emerge precisely in those empty moments.|Nhiều người ngạc nhiên nhận ra rằng những ý tưởng độc đáo nhất của họ xuất hiện đúng vào những lúc trống rỗng ấy.
+f|That is a powerful argument for treating attention as something valuable, rather than giving it away automatically.|Đó là lý do thuyết phục để coi sự chú ý là thứ quý giá, thay vì cho đi một cách máy móc.
+# de-ghi-nho|Vì sao ta quên nhanh đến vậy
+m|In the late nineteenth century, a German psychologist named Hermann Ebbinghaus conducted a series of unusual experiments on himself.|Cuối thế kỷ mười chín, nhà tâm lý học người Đức Hermann Ebbinghaus thực hiện một loạt thí nghiệm khác thường trên chính mình.
+m|He memorized long lists of meaningless syllables and then measured how quickly they disappeared from his memory.|Ông học thuộc những danh sách dài các âm tiết vô nghĩa rồi đo xem chúng biến mất khỏi trí nhớ nhanh đến mức nào.
+m|His results were rather discouraging, because most of the material vanished surprisingly soon after he had learned it.|Kết quả khá nản lòng, vì phần lớn những gì đã học biến mất nhanh đến bất ngờ.
+m|However, he also noticed that the rate of forgetting slowed down considerably over time.|Tuy nhiên, ông cũng nhận thấy tốc độ quên chậm lại đáng kể theo thời gian.
+m|More importantly, every subsequent review made the remaining memories more durable.|Quan trọng hơn, mỗi lần ôn lại sau đó làm phần trí nhớ còn lại bền hơn.
+m|This observation is the foundation of a technique that is now called spaced repetition.|Nhận xét này là nền tảng của một phương pháp ngày nay gọi là lặp lại ngắt quãng.
+m|Instead of studying intensively the night before an examination, you distribute your practice across several weeks.|Thay vì học dồn vào đêm trước kỳ thi, bạn chia việc luyện tập ra nhiều tuần.
+m|Each session is brief, and the intervals between them gradually increase as the knowledge becomes secure.|Mỗi buổi đều ngắn, và khoảng cách giữa các buổi tăng dần khi kiến thức đã vững.
+m|A second principle is equally significant, although students frequently overlook it.|Nguyên tắc thứ hai cũng quan trọng không kém, dù học sinh thường bỏ qua.
+m|Reading your notes repeatedly creates a comfortable sense of familiarity, but familiarity is not genuine understanding.|Đọc đi đọc lại ghi chép tạo cảm giác quen thuộc dễ chịu, nhưng quen thuộc không phải là hiểu thật sự.
+m|You strengthen a memory primarily by attempting to retrieve it without any assistance.|Bạn củng cố trí nhớ chủ yếu bằng cách cố nhớ lại mà không cần trợ giúp.
+m|That is why closing the book and testing yourself is far more effective, even though it feels unpleasant.|Vì vậy gấp sách lại và tự kiểm tra hiệu quả hơn nhiều, dù cảm giác không dễ chịu.
+m|The difficulty is not evidence of failure, but an essential component of the learning process.|Sự khó khăn không phải bằng chứng của thất bại mà là phần thiết yếu của việc học.
+m|If you are learning a language, these findings have an immediate practical application.|Nếu bạn đang học ngoại ngữ, những phát hiện này áp dụng được ngay.
+m|Encounter a new expression, use it in a sentence, forget it slightly, and then deliberately recall it.|Gặp một cách nói mới, dùng nó trong một câu, quên đi một chút, rồi chủ động nhớ lại.
+m|Then wait a little longer before the next attempt, so that remembering always demands a moderate effort.|Rồi chờ lâu hơn một chút trước lần thử tiếp theo, để việc nhớ lại luôn đòi hỏi một chút cố gắng.
+m|Ten minutes of this deliberate practice every day will generally accomplish more than an exhausting session at the weekend.|Mười phút luyện có chủ đích như vậy mỗi ngày thường hiệu quả hơn một buổi học kiệt sức vào cuối tuần.
+m|It is also advisable to vary the context, because a word learned in a single situation is easily trapped there.|Cũng nên thay đổi ngữ cảnh, vì một từ chỉ học trong một tình huống dễ bị mắc kẹt ở đó.
+m|Forgetting, in other words, is not the enemy of memory but an opportunity to reinforce it.|Nói cách khác, quên không phải kẻ thù của trí nhớ mà là cơ hội để củng cố nó.
+# de-chi-phi-chim|Bẫy của số tiền đã mất
+m|Imagine that you have purchased an expensive concert ticket, and on the evening of the performance you feel seriously ill.|Hãy tưởng tượng bạn đã mua một vé hòa nhạc đắt tiền, và tối hôm diễn bạn thấy rất mệt.
+m|Outside, there is a violent storm, and the journey to the theater will be thoroughly miserable.|Bên ngoài bão lớn, và đường đến nhà hát sẽ vô cùng khổ sở.
+m|Nevertheless, you decide to go, because staying at home would mean wasting the money.|Dù vậy, bạn vẫn quyết định đi, vì ở nhà nghĩa là phí tiền.
+m|Economists would argue that this reasoning, however natural, is fundamentally mistaken.|Các nhà kinh tế sẽ nói rằng cách nghĩ này, dù rất tự nhiên, về căn bản là sai.
+m|The money has already been spent, and it cannot be recovered regardless of what you choose.|Tiền đã tiêu rồi, và dù bạn chọn gì cũng không lấy lại được.
+m|Such expenses are called sunk costs, and logically they should have no influence on future decisions.|Những khoản như vậy gọi là chi phí chìm, và về lý thì chúng không nên ảnh hưởng đến quyết định sau này.
+m|The only relevant question is whether the evening itself will be enjoyable from this moment forward.|Câu hỏi duy nhất đáng quan tâm là từ lúc này trở đi buổi tối có dễ chịu hay không.
+m|In reality, however, human beings find it extraordinarily difficult to abandon something they have invested in.|Nhưng trên thực tế, con người thấy cực kỳ khó từ bỏ thứ mình đã đầu tư vào.
+m|We finish disappointing novels, continue unsuitable careers, and maintain projects that are obviously failing.|Ta đọc cho hết những cuốn tiểu thuyết dở, theo tiếp những nghề không hợp, và duy trì những dự án rõ ràng đang thất bại.
+m|Organizations behave in exactly the same manner, occasionally with catastrophic financial consequences.|Các tổ chức cũng hành xử y như vậy, đôi khi với hậu quả tài chính thảm khốc.
+m|Managers approve additional funding because cancelling the project would require them to acknowledge an error publicly.|Quản lý duyệt thêm tiền vì hủy dự án sẽ buộc họ công khai thừa nhận sai lầm.
+m|One useful technique is to imagine that you are encountering the situation for the very first time.|Một cách hữu ích là tưởng tượng bạn gặp tình huống này lần đầu tiên.
+m|If you had invested nothing so far, would you still choose to begin today?|Nếu đến giờ bạn chưa bỏ ra gì cả, hôm nay bạn có còn chọn bắt đầu không?
+m|When the honest answer is negative, continuing is probably an emotional decision rather than a rational one.|Nếu câu trả lời thật lòng là không, tiếp tục có lẽ là quyết định theo cảm xúc chứ không phải lý trí.
+m|Another possibility is to ask someone with no personal involvement, since an outsider rarely shares our emotional attachment.|Một cách khác là hỏi người không liên quan, vì người ngoài hiếm khi có sự gắn bó cảm xúc như ta.
+m|Establishing in advance the conditions under which you would stop is even more reliable.|Đặt ra trước những điều kiện mà bạn sẽ dừng lại còn đáng tin hơn nữa.
+m|Persistence is certainly admirable, but it becomes a weakness when it prevents us from adjusting our direction.|Kiên trì chắc chắn đáng khâm phục, nhưng nó thành điểm yếu khi ngăn ta đổi hướng.
+# de-kiet-suc|Kiệt sức không phải là lười
+f|Burnout is frequently confused with ordinary tiredness, but the two conditions are fundamentally different.|Kiệt sức hay bị nhầm với mệt mỏi thông thường, nhưng hai tình trạng này khác nhau về căn bản.
+f|Tiredness normally disappears after adequate rest, whereas burnout persists even after a long vacation.|Mệt mỏi thường hết sau khi nghỉ ngơi đủ, còn kiệt sức vẫn kéo dài cả sau kỳ nghỉ dài.
+f|The World Health Organization describes it as an occupational phenomenon resulting from chronic workplace stress.|Tổ chức Y tế Thế giới mô tả đó là hiện tượng nghề nghiệp do căng thẳng kéo dài ở nơi làm việc.
+f|It typically involves three elements: emotional exhaustion, a cynical attitude, and declining professional effectiveness.|Nó thường gồm ba yếu tố: cạn kiệt cảm xúc, thái độ hoài nghi chán chường, và hiệu quả công việc giảm sút.
+f|Ironically, the people most vulnerable to burnout are often the most enthusiastic and conscientious employees.|Trớ trêu là người dễ kiệt sức nhất thường lại là những nhân viên nhiệt tình và tận tâm nhất.
+f|They accept additional responsibilities, answer messages late at night, and rarely complain about unreasonable expectations.|Họ nhận thêm trách nhiệm, trả lời tin nhắn lúc khuya, và hiếm khi than phiền về những đòi hỏi vô lý.
+f|Initially, this dedication is rewarded with praise and greater responsibility.|Ban đầu, sự tận tụy này được đền đáp bằng lời khen và trách nhiệm lớn hơn.
+f|Over time, however, the pressure accumulates until even straightforward tasks seem overwhelming.|Nhưng theo thời gian, áp lực dồn lại cho đến khi cả việc đơn giản cũng thành quá sức.
+f|Conventional advice concentrates on individual solutions such as meditation, exercise, and better organization.|Lời khuyên thường gặp tập trung vào giải pháp cá nhân như thiền, tập thể dục và sắp xếp tốt hơn.
+f|These activities are certainly beneficial, but they cannot compensate for a permanently excessive workload.|Những việc này chắc chắn có ích, nhưng không thể bù cho khối lượng công việc lúc nào cũng quá tải.
+f|Genuine prevention requires employers to examine how responsibilities are distributed and whether employees have sufficient autonomy.|Muốn phòng ngừa thật sự, nơi làm việc phải xem lại cách phân chia trách nhiệm và liệu nhân viên có đủ quyền tự chủ không.
+f|Individuals, for their part, need to establish clear boundaries before they reach a crisis.|Về phần mình, mỗi người cần đặt ra ranh giới rõ ràng trước khi rơi vào khủng hoảng.
+f|Declining a request politely is not selfish, because an exhausted person is ultimately unable to help anyone.|Từ chối lịch sự không phải là ích kỷ, vì người kiệt sức rốt cuộc chẳng giúp được ai.
+f|If the symptoms continue, consulting a doctor or counselor is a responsible decision rather than an admission of weakness.|Nếu triệu chứng kéo dài, gặp bác sĩ hoặc chuyên viên tư vấn là quyết định có trách nhiệm chứ không phải thú nhận yếu đuối.
+f|Colleagues can contribute as well, simply by noticing when somebody becomes unusually silent or irritable.|Đồng nghiệp cũng có thể góp phần, chỉ bằng cách để ý khi ai đó im lặng hoặc cáu gắt khác thường.
+f|Recovery is usually gradual, and it often begins with an honest conversation about what is no longer sustainable.|Hồi phục thường diễn ra từ từ, và hay bắt đầu bằng một cuộc trò chuyện thẳng thắn về điều không thể tiếp tục nữa.
+# de-phan-hoi|Góp ý mà không làm người khác tổn thương
+f|Few professional skills are as valuable, or as frequently mishandled, as giving constructive feedback.|Ít kỹ năng nghề nghiệp nào quý, và cũng hay bị làm hỏng, như việc góp ý mang tính xây dựng.
+f|Many managers avoid the conversation entirely, hoping that the problem will somehow resolve itself.|Nhiều quản lý né tránh hẳn cuộc nói chuyện, hy vọng vấn đề bằng cách nào đó sẽ tự hết.
+f|Others express their frustration so bluntly that the employee becomes defensive and stops listening.|Người khác lại trút bực bội thẳng thừng đến mức nhân viên chuyển sang phòng thủ và không nghe nữa.
+f|Effective feedback begins with a specific observation instead of a general judgment about someone's personality.|Góp ý hiệu quả bắt đầu bằng một quan sát cụ thể thay vì phán xét chung về tính cách ai đó.
+f|Saying that a colleague is careless invites an argument, because the accusation is vague and personal.|Nói một đồng nghiệp cẩu thả sẽ dẫn đến tranh cãi, vì lời buộc tội vừa mơ hồ vừa mang tính cá nhân.
+f|Pointing out that the last three reports contained incorrect figures is considerably harder to dispute.|Chỉ ra rằng ba báo cáo gần nhất có số liệu sai thì khó cãi hơn nhiều.
+f|The next step is to explain the consequences, so that the other person understands why the issue matters.|Bước tiếp theo là giải thích hậu quả, để người kia hiểu vì sao vấn đề quan trọng.
+f|Perhaps the client lost confidence, or another department had to spend an entire weekend making corrections.|Có thể khách hàng mất niềm tin, hoặc một phòng khác phải mất cả cuối tuần để sửa.
+f|After that, the most important thing you can do is to remain silent and genuinely listen.|Sau đó, điều quan trọng nhất bạn có thể làm là im lặng và thật sự lắng nghe.
+f|There may be circumstances you were unaware of, such as contradictory instructions or an unrealistic deadline.|Có thể có những hoàn cảnh bạn không biết, như chỉ dẫn mâu thuẫn hoặc hạn chót phi thực tế.
+f|Finally, agree on a practical solution together, and arrange a convenient time to evaluate the progress.|Cuối cùng, hãy cùng thống nhất một giải pháp thiết thực, và hẹn thời điểm thuận tiện để đánh giá tiến độ.
+f|Timing is equally crucial, since criticism delivered publicly almost inevitably causes humiliation.|Thời điểm cũng quan trọng không kém, vì phê bình trước đám đông gần như chắc chắn gây bẽ mặt.
+f|Choose a private setting, preferably soon after the event, while the details are still clear.|Hãy chọn nơi riêng tư, tốt nhất là ngay sau sự việc, khi chi tiết còn rõ.
+f|It is also essential to acknowledge good performance, and not merely as a polite introduction to criticism.|Cũng cần ghi nhận khi người ta làm tốt, và không chỉ như lời mở đầu lịch sự trước khi phê bình.
+f|People are remarkably willing to accept difficult comments from someone who has consistently recognized their strengths.|Người ta sẵn lòng nghe lời góp ý khó nghe đến bất ngờ từ người luôn ghi nhận điểm mạnh của họ.
+f|If you happen to be the person receiving criticism, resist the temptation to defend yourself immediately.|Nếu bạn là người đang nhận góp ý, hãy cưỡng lại ý muốn tự bào chữa ngay lập tức.
+f|Thank the speaker, request a concrete example, and allow yourself sufficient time to reflect.|Hãy cảm ơn người nói, xin một ví dụ cụ thể và cho mình đủ thời gian để suy ngẫm.
+f|When feedback is honest, specific, and respectful, it becomes an investment rather than a punishment.|Khi góp ý chân thật, cụ thể và tôn trọng, nó trở thành sự đầu tư chứ không phải hình phạt.
+# de-tin-gia|Cách nhận ra tin giả
+f|False information is not a modern invention, but digital networks allow it to circulate at unprecedented speed.|Thông tin sai không phải phát minh của thời nay, nhưng mạng số cho phép nó lan truyền với tốc độ chưa từng có.
+f|A misleading headline can reach an enormous audience before anyone has an opportunity to verify it.|Một tiêu đề gây hiểu lầm có thể đến với lượng độc giả khổng lồ trước khi ai kịp kiểm chứng.
+f|Part of the explanation lies in our emotions rather than our intelligence.|Một phần lời giải thích nằm ở cảm xúc chứ không phải trí thông minh của ta.
+f|Stories that provoke anger, fear, or astonishment are far more likely to be shared immediately.|Những câu chuyện gây tức giận, sợ hãi hay kinh ngạc dễ được chia sẻ ngay hơn nhiều.
+f|Consequently, a strong emotional reaction should be interpreted as a signal to slow down.|Vì vậy, phản ứng cảm xúc mạnh nên được coi là tín hiệu để chậm lại.
+f|Professional fact checkers rarely begin by analyzing the article itself in great detail.|Người kiểm chứng thông tin chuyên nghiệp hiếm khi bắt đầu bằng việc phân tích thật kỹ chính bài viết.
+f|Instead, they leave the page and investigate what independent sources say about the publisher.|Thay vào đó, họ rời trang và tìm hiểu xem các nguồn độc lập nói gì về nơi đăng bài.
+f|This technique is sometimes called lateral reading, and it is surprisingly efficient.|Cách này đôi khi gọi là đọc ngang, và hiệu quả đến bất ngờ.
+f|You should also examine the date, because authentic photographs are often recycled in a completely different context.|Bạn cũng nên xem ngày tháng, vì ảnh thật thường bị dùng lại trong bối cảnh hoàn toàn khác.
+f|Ask whether the author is identified, and whether any evidence is provided for the central claim.|Hãy xem tác giả có được nêu tên không, và có bằng chứng nào cho khẳng định chính không.
+f|If an extraordinary event had really occurred, several reputable organizations would presumably be reporting it.|Nếu một sự kiện phi thường thật sự xảy ra, hẳn vài tổ chức uy tín sẽ đưa tin.
+f|Artificial intelligence complicates matters further, since it can generate convincing images, voices, and videos.|Trí tuệ nhân tạo làm mọi chuyện phức tạp hơn, vì nó tạo được hình ảnh, giọng nói và video rất thuyết phục.
+f|We can no longer assume that something happened simply because we have apparently seen it.|Ta không còn có thể cho rằng điều gì đã xảy ra chỉ vì dường như mình đã nhìn thấy nó.
+f|None of this means that we should become cynical and distrust absolutely everything.|Điều này không có nghĩa là ta nên hoài nghi và không tin bất cứ thứ gì.
+f|Indiscriminate doubt is as unhelpful as indiscriminate belief, because both replace judgment with a reflex.|Nghi ngờ tất cả cũng vô ích như tin tất cả, vì cả hai đều thay suy xét bằng phản xạ.
+f|Pay particular attention to your own reaction, since outrage is often exactly what the author intended to provoke.|Hãy đặc biệt để ý phản ứng của chính mình, vì sự phẫn nộ thường đúng là điều người viết muốn khơi lên.
+f|Whenever a headline makes you furious within seconds, treat that emotion as a reason to slow down.|Mỗi khi một tiêu đề làm bạn nổi giận trong vài giây, hãy xem cảm xúc đó là lý do để chậm lại.
+f|And if you discover that you have shared something inaccurate, correct it openly, because honesty strengthens your credibility.|Và nếu phát hiện mình đã chia sẻ điều không chính xác, hãy công khai sửa lại, vì sự trung thực làm bạn đáng tin hơn.
+f|The objective is a healthy skepticism, combined with the patience to check before we share.|Mục tiêu là sự hoài nghi lành mạnh, cùng với đủ kiên nhẫn để kiểm tra trước khi chia sẻ.
+# de-rieng-tu|Quyền riêng tư có còn quan trọng không
+m|People who defend mass data collection often repeat the same argument: if you have nothing to hide, you have nothing to fear.|Người bênh vực việc thu thập dữ liệu hàng loạt thường lặp lại cùng một lập luận: không có gì phải giấu thì không có gì phải sợ.
+m|The statement sounds persuasive, but it misunderstands what privacy actually protects.|Câu đó nghe thuyết phục, nhưng nó hiểu sai điều mà quyền riêng tư thật sự bảo vệ.
+m|We close the bathroom door not because we are committing a crime, but because certain things are personal.|Ta đóng cửa phòng tắm không phải vì đang phạm tội, mà vì có những điều là riêng tư.
+m|Privacy gives individuals the freedom to experiment with ideas, make mistakes, and develop their own identity.|Quyền riêng tư cho mỗi người tự do thử nghiệm ý tưởng, mắc sai lầm và hình thành bản sắc riêng.
+m|If every search and conversation were permanently recorded, we would presumably behave far more cautiously.|Nếu mọi lần tìm kiếm và trò chuyện đều bị ghi lại mãi mãi, hẳn ta sẽ cư xử dè dặt hơn nhiều.
+m|Another difficulty is that seemingly harmless details become revealing when they are combined.|Một khó khăn khác là những chi tiết tưởng vô hại lại tiết lộ rất nhiều khi được ghép lại.
+m|Your location, purchases, and sleeping patterns can expose your health, your relationships, and your financial situation.|Vị trí, việc mua sắm và nhịp ngủ của bạn có thể để lộ sức khỏe, các mối quan hệ và tình hình tài chính.
+m|Moreover, information collected for one purpose is occasionally used for something entirely different.|Hơn nữa, thông tin thu thập cho mục đích này đôi khi bị dùng cho việc hoàn toàn khác.
+m|Databases can be stolen, sold, or misinterpreted, and the affected individuals may never be informed.|Cơ sở dữ liệu có thể bị đánh cắp, bán đi hoặc hiểu sai, và người bị ảnh hưởng có thể không bao giờ được báo.
+m|On the other hand, it would be naive to pretend that sharing data has no advantages.|Mặt khác, sẽ là ngây thơ nếu giả vờ rằng chia sẻ dữ liệu không có lợi gì.
+m|Navigation applications, medical research, and fraud detection all depend on enormous quantities of information.|Ứng dụng chỉ đường, nghiên cứu y khoa và phát hiện gian lận đều dựa vào lượng thông tin khổng lồ.
+m|The debate, therefore, is not about choosing between total secrecy and total transparency.|Vì vậy, cuộc tranh luận không phải là chọn giữa bí mật hoàn toàn và công khai hoàn toàn.
+m|It is about consent, accountability, and the ability to understand what we are agreeing to.|Đó là chuyện về sự đồng ý, trách nhiệm giải trình và khả năng hiểu mình đang đồng ý điều gì.
+m|In the meantime, there are sensible precautions that anyone can take without technical expertise.|Trong lúc đó, có những biện pháp hợp lý ai cũng làm được mà không cần chuyên môn kỹ thuật.
+m|It is also reasonable to ask a company directly why it requires a particular piece of information.|Hỏi thẳng một công ty vì sao họ cần một thông tin nào đó cũng là điều hợp lý.
+m|Parents, meanwhile, might consider whether their children would eventually appreciate having every childhood photograph published.|Còn các bậc cha mẹ có thể nghĩ xem sau này con mình có vui khi mọi bức ảnh thơ ấu đều bị đăng lên không.
+m|Privacy, ultimately, is less about having something to hide than about retaining control over your own story.|Suy cho cùng, riêng tư không hẳn là có gì để giấu, mà là giữ quyền kiểm soát câu chuyện của chính mình.
+m|Review the permissions on your phone, use unique passwords, and hesitate before providing unnecessary details.|Xem lại các quyền trên điện thoại, dùng mật khẩu riêng cho từng nơi, và cân nhắc trước khi cung cấp chi tiết không cần thiết.
+# de-thoi-trang|Cái giá thật của chiếc áo rẻ
+f|A cotton shirt that costs less than a cup of coffee appears to be an excellent bargain.|Một chiếc áo cotton rẻ hơn tách cà phê trông như món hời tuyệt vời.
+f|Somebody, however, is inevitably paying the difference, even if that person is not the customer.|Tuy nhiên, chắc chắn có ai đó đang trả phần chênh lệch, dù người đó không phải khách hàng.
+f|The expression fast fashion describes clothing that is produced rapidly and cheaply to imitate current trends.|Cụm từ thời trang nhanh chỉ quần áo được sản xuất nhanh và rẻ để bắt chước xu hướng hiện tại.
+f|Traditional brands once introduced a few collections annually, while some retailers now release new items every week.|Các thương hiệu truyền thống từng ra vài bộ sưu tập mỗi năm, còn nay một số nhà bán lẻ ra hàng mới mỗi tuần.
+f|This constant novelty encourages consumers to regard clothes as temporary and practically disposable.|Sự mới mẻ liên tục này khuyến khích người mua coi quần áo là thứ tạm thời, gần như dùng một lần.
+f|The environmental consequences are considerable, beginning with the enormous quantity of water required to grow cotton.|Hậu quả với môi trường rất đáng kể, bắt đầu từ lượng nước khổng lồ cần để trồng bông.
+f|Dyeing fabric can contaminate rivers when factories discharge chemicals without adequate treatment.|Nhuộm vải có thể làm ô nhiễm sông ngòi khi nhà máy xả hóa chất mà không xử lý đầy đủ.
+f|Synthetic materials such as polyester are derived from petroleum and release microscopic fibers during washing.|Vải tổng hợp như polyester làm từ dầu mỏ và thải ra những sợi siêu nhỏ khi giặt.
+f|There is also a human dimension, because low prices frequently depend on exhausting work and inadequate wages.|Còn có khía cạnh con người, vì giá rẻ thường dựa vào công việc kiệt sức và đồng lương không đủ sống.
+f|Responsible brands certainly exist, but ethical claims are often vague and difficult to verify.|Thương hiệu có trách nhiệm chắc chắn có, nhưng những lời quảng bá về đạo đức thường mơ hồ và khó kiểm chứng.
+f|Fortunately, consumers do not need to become experts in order to make a meaningful difference.|May là người tiêu dùng không cần trở thành chuyên gia mới tạo được khác biệt có ý nghĩa.
+f|The most sustainable garment is usually the one that is already hanging in your wardrobe.|Bộ đồ bền vững nhất thường là bộ đã treo sẵn trong tủ của bạn.
+f|Repairing, exchanging, and buying secondhand clothes all extend the life of existing products.|Sửa, trao đổi và mua đồ cũ đều kéo dài tuổi thọ của những món đã có.
+f|When you do purchase something new, consider how many times you will realistically wear it.|Khi mua đồ mới, hãy nghĩ xem thực tế bạn sẽ mặc nó bao nhiêu lần.
+f|An expensive coat worn for ten winters is ultimately more economical than a cheap one replaced annually.|Chiếc áo khoác đắt tiền mặc mười mùa đông rốt cuộc tiết kiệm hơn áo rẻ năm nào cũng thay.
+f|Learning to sew on a button or to wash a delicate fabric properly is a surprisingly satisfying skill.|Học khâu một chiếc cúc hay giặt đúng cách loại vải mỏng là kỹ năng mang lại niềm vui bất ngờ.
+f|You might also postpone each purchase for a few days, and observe whether the desire simply disappears.|Bạn cũng có thể hoãn mỗi lần mua vài ngày và xem liệu ham muốn có tự biến mất không.
+f|Perhaps true elegance has less to do with novelty, and more to do with choosing carefully.|Có lẽ sự thanh lịch thật sự ít liên quan đến cái mới, mà liên quan nhiều hơn đến việc chọn lựa cẩn thận.
+# de-du-lich-qua-tai|Khi du lịch làm hại nơi ta yêu
+m|Tourism has long been regarded as a relatively harmless way to stimulate economic development.|Du lịch từ lâu được coi là cách khá vô hại để thúc đẩy kinh tế phát triển.
+m|Visitors spend money, restaurants create employment, and historic buildings receive funding for restoration.|Du khách tiêu tiền, nhà hàng tạo việc làm, và các công trình lịch sử có kinh phí trùng tu.
+m|In certain destinations, however, the number of visitors has exceeded what residents can comfortably tolerate.|Nhưng ở một số điểm đến, lượng khách đã vượt mức người dân có thể thoải mái chấp nhận.
+m|Venice is perhaps the most famous illustration of this phenomenon, which is commonly called overtourism.|Venice có lẽ là ví dụ nổi tiếng nhất của hiện tượng thường gọi là quá tải du lịch này.
+m|Narrow streets become impassable, and apartments are converted into short-term accommodation for tourists.|Đường hẹp trở nên không đi nổi, và căn hộ bị biến thành chỗ thuê ngắn ngày cho khách.
+m|As rents increase, ordinary families gradually relocate, taking schools and traditional businesses with them.|Khi tiền thuê tăng, các gia đình bình thường dần chuyển đi, kéo theo trường học và cửa hàng truyền thống.
+m|The irony is that tourists arrive in search of an authentic atmosphere that their presence helps to destroy.|Điều trớ trêu là du khách đến tìm không khí chân thật mà chính sự có mặt của họ góp phần phá hủy.
+m|Governments have responded with entrance fees, restrictions on cruise ships, and limits on holiday rentals.|Chính quyền đã đáp lại bằng phí vào cửa, hạn chế tàu du lịch và giới hạn nhà cho thuê kỳ nghỉ.
+m|Critics argue that such measures transform travel into a privilege reserved for the wealthy.|Người phản đối cho rằng những biện pháp đó biến du lịch thành đặc quyền của người giàu.
+m|Supporters reply that without regulation there will eventually be nothing worth visiting.|Người ủng hộ đáp rằng nếu không quản lý thì cuối cùng sẽ chẳng còn gì đáng xem.
+m|Individual travelers also have a responsibility, and fortunately the alternatives can be more rewarding.|Mỗi du khách cũng có trách nhiệm, và may là những lựa chọn khác có thể thú vị hơn.
+m|Visiting outside the peak season reduces pressure and usually results in a calmer, cheaper experience.|Đi ngoài mùa cao điểm giảm áp lực và thường cho trải nghiệm yên tĩnh, rẻ hơn.
+m|Staying longer in one region allows you to discover places that never appear on a popular list.|Ở lâu hơn tại một vùng giúp bạn khám phá những nơi không bao giờ có trong danh sách nổi tiếng.
+m|Purchasing directly from local businesses ensures that your money actually benefits the community.|Mua trực tiếp từ cửa hàng địa phương bảo đảm tiền của bạn thật sự có lợi cho cộng đồng.
+m|Travel remains one of the most effective ways to challenge our assumptions about other cultures.|Du lịch vẫn là một trong những cách hiệu quả nhất để xem lại định kiến của ta về các nền văn hóa khác.
+m|The challenge is to behave less like consumers of a destination and more like considerate guests.|Thử thách là cư xử bớt giống người tiêu thụ một điểm đến và giống những vị khách biết điều hơn.
+# de-thanh-pho|Một thành phố đáng sống là thế nào
+f|What distinguishes a pleasant city from one that people are desperate to leave every weekend?|Điều gì phân biệt một thành phố dễ chịu với nơi mà cuối tuần nào người ta cũng chỉ muốn thoát ra?
+f|For much of the twentieth century, planners concentrated primarily on the efficient movement of cars.|Trong phần lớn thế kỷ hai mươi, các nhà quy hoạch chủ yếu tập trung vào việc xe cộ lưu thông hiệu quả.
+f|Wide roads were constructed through established neighborhoods, dividing communities that had existed for generations.|Những con đường rộng được xây xuyên qua các khu dân cư lâu đời, chia cắt những cộng đồng tồn tại qua nhiều thế hệ.
+f|The writer Jane Jacobs was among the most influential critics of this philosophy.|Nhà văn Jane Jacobs là một trong những người phê phán có ảnh hưởng nhất đối với tư tưởng này.
+f|She maintained that lively sidewalks, small shops, and a mixture of residents make streets both interesting and safe.|Bà cho rằng vỉa hè nhộn nhịp, cửa hàng nhỏ và cư dân đa dạng làm đường phố vừa thú vị vừa an toàn.
+f|When many people are present throughout the day, they informally watch over one another.|Khi suốt ngày có nhiều người qua lại, họ tự nhiên trông chừng lẫn nhau.
+f|Her observations have become increasingly relevant as cities attempt to reduce pollution and loneliness.|Những nhận xét của bà ngày càng có ý nghĩa khi các thành phố tìm cách giảm ô nhiễm và sự cô đơn.
+f|One popular concept suggests that essential services should be accessible within a short walk from home.|Một ý tưởng được ưa chuộng cho rằng các dịch vụ thiết yếu nên ở trong khoảng đi bộ ngắn từ nhà.
+f|Residents could reach a school, a clinic, or a grocery store without depending on a vehicle.|Người dân có thể đến trường, phòng khám hay cửa hàng thực phẩm mà không phụ thuộc vào xe.
+f|Public spaces are equally significant, because they are among the few places where nobody is expected to purchase anything.|Không gian công cộng cũng quan trọng không kém, vì đó là một trong số ít nơi không ai buộc phải mua gì.
+f|A comfortable bench beneath a tree may contribute more to daily happiness than an impressive monument.|Một chiếc ghế dài dễ chịu dưới bóng cây có thể đem lại niềm vui hằng ngày nhiều hơn một tượng đài hoành tráng.
+f|Improvement, however, can have unintended consequences for those with modest incomes.|Tuy nhiên, việc cải thiện có thể gây hậu quả ngoài ý muốn với người thu nhập khiêm tốn.
+f|When a district becomes attractive, property prices rise, and long-term residents may be forced to move.|Khi một khu trở nên hấp dẫn, giá nhà tăng, và người ở lâu năm có thể buộc phải chuyển đi.
+f|Affordable housing must therefore be incorporated from the beginning, rather than considered afterwards.|Vì vậy, nhà ở vừa túi tiền phải được tính đến ngay từ đầu, chứ không phải về sau mới nghĩ tới.
+f|Successful cities are not designed exclusively by experts sitting in a distant office.|Những thành phố thành công không chỉ do chuyên gia ngồi trong văn phòng xa xôi thiết kế.
+f|Children, elderly residents, and people with disabilities should be consulted first, since they notice obstacles that others overlook.|Nên hỏi ý kiến trẻ em, người cao tuổi và người khuyết tật trước, vì họ nhận ra những trở ngại mà người khác bỏ qua.
+f|A street that is comfortable for a grandmother carrying groceries is usually comfortable for everybody else.|Một con phố dễ chịu với người bà xách đồ đi chợ về thường cũng dễ chịu với mọi người khác.
+f|They emerge when the people who actually use the streets are invited to participate in shaping them.|Chúng hình thành khi những người thật sự dùng đường phố được mời tham gia định hình chúng.
+# de-khang-sinh|Khi thuốc kháng sinh mất tác dụng
+m|In 1928, the Scottish scientist Alexander Fleming noticed something peculiar in his laboratory in London.|Năm 1928, nhà khoa học người Scotland Alexander Fleming nhận thấy điều lạ trong phòng thí nghiệm ở London.
+m|A mold had accidentally contaminated one of his dishes, and the bacteria surrounding it had disappeared.|Một loại nấm mốc vô tình nhiễm vào một chiếc đĩa của ông, và vi khuẩn quanh nó đã biến mất.
+m|That observation eventually led to penicillin, which transformed the treatment of infectious diseases.|Quan sát đó cuối cùng dẫn đến penicillin, làm thay đổi hẳn việc chữa bệnh truyền nhiễm.
+m|Infections that had previously been fatal could suddenly be cured within a matter of days.|Những ca nhiễm trùng từng gây chết người bỗng có thể chữa khỏi trong vài ngày.
+m|Fleming himself, however, warned that bacteria could become resistant if the drug were used incorrectly.|Tuy nhiên, chính Fleming đã cảnh báo rằng vi khuẩn có thể kháng thuốc nếu dùng sai cách.
+m|His prediction has proved to be disturbingly accurate, and doctors now encounter infections that are extremely difficult to treat.|Dự đoán của ông đã đúng một cách đáng lo, và bác sĩ nay gặp những ca nhiễm trùng cực kỳ khó chữa.
+m|The mechanism is a straightforward example of evolution operating at remarkable speed.|Cơ chế này là ví dụ dễ hiểu về tiến hóa diễn ra với tốc độ đáng kinh ngạc.
+m|When an antibiotic eliminates the vulnerable bacteria, the few resistant ones survive and multiply without competition.|Khi kháng sinh diệt những vi khuẩn yếu, số ít con kháng thuốc sống sót và sinh sôi mà không bị cạnh tranh.
+m|Unnecessary prescriptions accelerate the process, particularly when antibiotics are taken for a common cold.|Việc kê đơn không cần thiết làm quá trình này nhanh hơn, nhất là khi dùng kháng sinh chữa cảm lạnh thông thường.
+m|Colds are caused by viruses, and antibiotics have absolutely no effect on them.|Cảm lạnh do vi-rút gây ra, và kháng sinh hoàn toàn không có tác dụng với chúng.
+m|Agriculture contributes as well, since in many countries healthy animals have routinely received these medicines.|Nông nghiệp cũng góp phần, vì ở nhiều nước vật nuôi khỏe mạnh vẫn thường xuyên được cho dùng những thuốc này.
+m|Developing new antibiotics is expensive, and companies have limited financial motivation to pursue them.|Phát triển kháng sinh mới rất tốn kém, và các công ty có ít động lực tài chính để theo đuổi.
+m|A successful drug would be kept in reserve and used only for a brief period, which reduces potential profits.|Một loại thuốc thành công sẽ được để dành và chỉ dùng trong thời gian ngắn, làm giảm lợi nhuận tiềm năng.
+m|Fortunately, ordinary people can contribute by following a few uncomplicated recommendations.|May là người bình thường có thể góp phần bằng cách làm theo vài khuyến nghị đơn giản.
+m|Never demand antibiotics, never share them, and always follow the instructions of a qualified doctor.|Đừng đòi thuốc kháng sinh, đừng chia thuốc cho nhau, và luôn làm theo chỉ dẫn của bác sĩ có chuyên môn.
+m|Washing your hands thoroughly and keeping vaccinations up to date also reduce the number of infections that require treatment.|Rửa tay kỹ và tiêm chủng đầy đủ cũng giảm số ca nhiễm trùng cần điều trị.
+m|These medicines are a shared resource, and preserving them is a collective responsibility.|Những thuốc này là nguồn lực chung, và gìn giữ chúng là trách nhiệm của tất cả.
+# de-rung-ngap-man|Khu rừng đứng giữa biển và đất
+f|Mangrove forests are easily underestimated, because at first glance they appear muddy, tangled, and inhospitable.|Rừng ngập mặn dễ bị đánh giá thấp, vì thoạt nhìn chúng lầy lội, rậm rạp và khắc nghiệt.
+f|Nevertheless, these unusual ecosystems are among the most productive and valuable environments on Earth.|Dù vậy, những hệ sinh thái khác thường này thuộc hàng trù phú và quý giá nhất Trái Đất.
+f|Mangroves grow along tropical coastlines, precisely where fresh water encounters the salty ocean.|Cây ngập mặn mọc dọc bờ biển nhiệt đới, đúng nơi nước ngọt gặp nước mặn đại dương.
+f|Most trees would perish in such conditions, but mangroves have developed extraordinary adaptations.|Phần lớn cây sẽ chết trong điều kiện đó, nhưng cây ngập mặn đã phát triển những khả năng thích nghi phi thường.
+f|Some species filter salt through their roots, while others remove it through their leaves.|Một số loài lọc muối qua rễ, còn loài khác thải muối qua lá.
+f|Their complex roots, partially exposed above the water, allow them to breathe in soil that contains almost no oxygen.|Bộ rễ phức tạp, nhô một phần khỏi mặt nước, giúp chúng thở được trong đất gần như không có oxy.
+f|The same roots provide shelter for young fish, crabs, and countless other creatures.|Chính bộ rễ đó là nơi trú ẩn cho cá con, cua và vô số sinh vật khác.
+f|Coastal communities depend on this hidden nursery, even when their fishermen work far from the shore.|Các cộng đồng ven biển phụ thuộc vào vườn ươm ẩn này, kể cả khi ngư dân đánh bắt xa bờ.
+f|Mangroves also function as a natural barrier, reducing the energy of waves during severe storms.|Rừng ngập mặn còn là lá chắn tự nhiên, làm giảm sức sóng khi có bão lớn.
+f|In addition, their waterlogged soil stores exceptional quantities of carbon, often for centuries.|Ngoài ra, đất ngập nước của chúng trữ lượng carbon rất lớn, thường trong nhiều thế kỷ.
+f|Despite these benefits, extensive areas have been cleared for shrimp farms, tourism, and urban development.|Bất chấp những lợi ích đó, nhiều diện tích lớn đã bị phá để nuôi tôm, làm du lịch và phát triển đô thị.
+f|Replanting is possible, and Vietnam has undertaken notable projects, including the restoration of Can Gio after the war.|Trồng lại là điều có thể, và Việt Nam đã có những dự án đáng chú ý, trong đó có việc phục hồi Cần Giờ sau chiến tranh.
+f|Experience demonstrates, however, that simply inserting thousands of seedlings into the mud rarely succeeds.|Tuy nhiên, kinh nghiệm cho thấy chỉ cắm hàng nghìn cây con xuống bùn thì hiếm khi thành công.
+f|The appropriate species must be selected, and the natural movement of the water must be restored first.|Phải chọn đúng loài, và phải khôi phục dòng chảy tự nhiên của nước trước.
+f|Protecting an existing forest is considerably cheaper, and more reliable, than attempting to recreate one.|Bảo vệ một khu rừng sẵn có rẻ hơn và chắc chắn hơn nhiều so với cố tạo lại nó.
+f|Local communities are indispensable partners, because they understand the coastline and depend on it for their livelihood.|Cộng đồng địa phương là đối tác không thể thiếu, vì họ hiểu bờ biển và sống dựa vào nó.
+f|When those families benefit directly from a healthy forest, they become its most committed guardians.|Khi những gia đình đó được lợi trực tiếp từ khu rừng khỏe mạnh, họ trở thành người gìn giữ tận tâm nhất.
+f|It is an important reminder that the most effective technology is sometimes already growing in front of us.|Đó là lời nhắc quan trọng rằng công nghệ hiệu quả nhất đôi khi đã mọc sẵn trước mắt ta.
+# de-nang-luong|Điện gió, điện mặt trời và bài toán lưu trữ
+m|Solar panels and wind turbines were once dismissed as expensive experiments with little commercial potential.|Pin mặt trời và tua-bin gió từng bị coi là thử nghiệm đắt đỏ, ít tiềm năng thương mại.
+m|Their cost has since fallen dramatically, and in many regions they now compete successfully with coal and gas.|Từ đó giá của chúng giảm mạnh, và ở nhiều vùng nay cạnh tranh được với than và khí đốt.
+m|The remaining obstacle is not so much generating electricity as delivering it at the right moment.|Trở ngại còn lại không hẳn là tạo ra điện mà là cung cấp điện đúng lúc.
+m|Conventional power stations can adjust their output according to demand, whereas the weather is indifferent to our schedules.|Nhà máy điện thông thường có thể điều chỉnh sản lượng theo nhu cầu, còn thời tiết thì chẳng quan tâm đến lịch của ta.
+m|Solar production reaches its maximum around noon, but households consume considerable amounts of electricity in the evening.|Điện mặt trời đạt đỉnh vào khoảng giữa trưa, nhưng các gia đình dùng rất nhiều điện vào buổi tối.
+m|Engineers must therefore maintain a delicate balance between supply and consumption at every moment.|Vì vậy các kỹ sư phải giữ sự cân bằng mong manh giữa cung và cầu trong từng khoảnh khắc.
+m|One solution is storage, and enormous battery installations are becoming increasingly common.|Một giải pháp là lưu trữ, và những hệ thống pin khổng lồ ngày càng phổ biến.
+m|An older alternative involves pumping water uphill when electricity is abundant and releasing it when demand rises.|Một cách lâu đời hơn là bơm nước lên cao khi thừa điện rồi xả xuống khi nhu cầu tăng.
+m|Another approach is to connect distant regions, because it is rarely calm and cloudy everywhere simultaneously.|Cách khác là nối các vùng xa nhau, vì hiếm khi mọi nơi cùng lúc đều lặng gió và nhiều mây.
+m|Consumers can participate as well, for example by charging vehicles when renewable energy is plentiful.|Người dùng cũng có thể tham gia, ví dụ sạc xe khi năng lượng tái tạo dồi dào.
+m|Critics correctly observe that renewable technology has environmental costs of its own.|Người phê phán đúng khi nói công nghệ tái tạo cũng có cái giá riêng với môi trường.
+m|Batteries require minerals such as lithium, and extraction can damage landscapes and communities.|Pin cần những khoáng chất như lithium, và việc khai thác có thể làm hại cảnh quan và cộng đồng.
+m|These concerns deserve serious attention, although they must be compared with the consequences of burning fossil fuels.|Những lo ngại này đáng được xem xét nghiêm túc, dù phải so với hậu quả của việc đốt nhiên liệu hóa thạch.
+m|No source of energy is entirely innocent, so the realistic objective is to minimize the overall damage.|Không nguồn năng lượng nào hoàn toàn vô hại, nên mục tiêu thực tế là giảm tối đa tổng thiệt hại.
+m|Using less electricity in the first place remains, of course, the simplest contribution that a household can make.|Dĩ nhiên, dùng ít điện hơn ngay từ đầu vẫn là đóng góp đơn giản nhất mà một gia đình có thể làm.
+m|The transition will demand patience, substantial investment, and an unusual degree of international cooperation.|Quá trình chuyển đổi sẽ đòi hỏi kiên nhẫn, đầu tư lớn và mức hợp tác quốc tế hiếm có.
+# de-tri-tue|Trí tuệ nhân tạo và nghề của bạn
+f|Every major technology has produced both exaggerated optimism and exaggerated panic, and artificial intelligence is no exception.|Công nghệ lớn nào cũng gây ra cả lạc quan thái quá lẫn hoảng sợ thái quá, và trí tuệ nhân tạo không phải ngoại lệ.
+m|You sound remarkably relaxed. Aren't you worried that a machine will eventually replace you?|Cô nghe bình thản thật đấy. Cô không lo một ngày máy móc sẽ thay thế mình sao?
+f|Certain parts of my job will undoubtedly be automated. The routine translations have practically disappeared already.|Một số phần việc của tôi chắc chắn sẽ được tự động hóa. Những bản dịch đơn giản gần như đã hết rồi.
+m|Then I honestly don't understand why you are not more concerned.|Vậy thật lòng tôi không hiểu sao cô không lo lắng hơn.
+f|Because the demanding part was never replacing words. It was understanding what the author actually intended.|Vì phần khó chưa bao giờ là thay từ này bằng từ kia. Khó là hiểu tác giả thật sự muốn nói gì.
+m|But the latest systems are astonishingly fluent. Sometimes I cannot distinguish them from a professional.|Nhưng các hệ thống mới nhất trôi chảy đến kinh ngạc. Đôi khi tôi không phân biệt được với người chuyên nghiệp.
+f|Fluency is precisely the danger. A confident sentence can still be completely inaccurate.|Trôi chảy chính là chỗ nguy hiểm. Một câu nghe tự tin vẫn có thể sai hoàn toàn.
+m|So somebody with genuine expertise has to verify everything, even when it sounds convincing.|Vậy là phải có người thật sự am hiểu kiểm tra mọi thứ, kể cả khi nghe thuyết phục.
+f|Exactly. Responsibility cannot be delegated to software, particularly in medicine, law, or engineering.|Chính xác. Trách nhiệm không thể giao cho phần mềm, nhất là trong y khoa, luật hay kỹ thuật.
+m|What would you recommend to students who are choosing a career at this moment?|Cô khuyên gì cho sinh viên đang chọn nghề lúc này?
+f|I would encourage them to develop judgment, communication, and curiosity, because those abilities remain relevant everywhere.|Tôi khuyên các em rèn khả năng suy xét, giao tiếp và tính tò mò, vì những năng lực đó ở đâu cũng cần.
+m|And should they learn to use these tools, or deliberately avoid them?|Thế các em nên học dùng những công cụ này hay chủ động tránh?
+f|They should definitely use them, but only after mastering the fundamentals on their own.|Nhất định nên dùng, nhưng chỉ sau khi đã tự nắm vững nền tảng.
+m|Why is the order so important? The result might be identical either way.|Sao thứ tự lại quan trọng thế? Kết quả có thể vẫn như nhau mà.
+f|If you have never written a decent paragraph yourself, you cannot recognize a mediocre one.|Nếu chưa bao giờ tự viết được một đoạn văn tử tế, bạn không nhận ra được đoạn văn tầm thường.
+m|That is an excellent argument, and one that I had never considered before. The tool amplifies whatever ability is already there.|Lập luận hay đấy, trước giờ tôi chưa từng nghĩ tới. Công cụ khuếch đại năng lực vốn đã có.
+f|Precisely, and it amplifies carelessness just as efficiently as it amplifies talent.|Đúng vậy, và nó khuếch đại sự cẩu thả cũng hiệu quả như khuếch đại tài năng.
+m|I suppose the wisest strategy is to remain adaptable, instead of trying to predict the future. Thank you for such an encouraging conversation.|Có lẽ chiến lược khôn ngoan nhất là luôn sẵn sàng thích nghi, thay vì cố đoán tương lai. Cảm ơn chị vì cuộc trò chuyện đầy khích lệ.
+# de-dich-thuat|Những từ không thể dịch
+f|Translators are frequently asked to name a word that is absolutely impossible to translate.|Người dịch thường được hỏi về một từ hoàn toàn không thể dịch được.
+f|The Portuguese term saudade is a popular candidate, since it combines longing, affection, and a certain melancholy.|Từ saudade trong tiếng Bồ Đào Nha là ứng viên quen thuộc, vì nó gộp nỗi nhớ, tình thương và chút u sầu.
+f|Strictly speaking, however, almost anything can be explained if you have enough space and patience.|Nhưng nói cho đúng, hầu như điều gì cũng giải thích được nếu có đủ chỗ và kiên nhẫn.
+f|The genuine difficulty is preserving the effect, because an explanation rarely produces the same emotion.|Khó khăn thật sự là giữ được hiệu ứng, vì lời giải thích hiếm khi tạo ra cùng cảm xúc.
+f|Humor illustrates the problem beautifully, as a joke that requires a footnote is no longer amusing.|Sự hài hước minh họa vấn đề này rất hay, vì chuyện đùa cần chú thích thì không còn buồn cười.
+f|Vietnamese presents a particularly fascinating challenge through its system of personal pronouns.|Tiếng Việt đặt ra một thử thách đặc biệt hấp dẫn với hệ thống đại từ xưng hô.
+f|A single English word, you, may correspond to a dozen alternatives depending on age, respect, and intimacy.|Chỉ một từ tiếng Anh là you có thể ứng với cả chục cách gọi tùy tuổi tác, sự kính trọng và độ thân thiết.
+f|When two characters in a novel become closer, a Vietnamese reader can literally hear the relationship changing.|Khi hai nhân vật trong tiểu thuyết trở nên thân hơn, độc giả Việt có thể thật sự nghe thấy mối quan hệ thay đổi.
+f|An English translator must communicate that transformation through tone, gesture, or an entirely different choice of words.|Người dịch sang tiếng Anh phải truyền đạt sự thay đổi đó qua giọng điệu, cử chỉ hoặc cách chọn từ khác hẳn.
+f|Every translation is consequently an interpretation, shaped by countless invisible decisions.|Vì vậy mỗi bản dịch đều là một cách diễn giải, được định hình bởi vô số quyết định vô hình.
+f|Should the text sound natural to its new audience, or should it retain some of its original strangeness?|Văn bản nên nghe tự nhiên với độc giả mới, hay nên giữ lại đôi chút xa lạ ban đầu?
+f|Scholars have debated this question for centuries without reaching a definitive conclusion.|Các học giả đã tranh luận câu hỏi này nhiều thế kỷ mà không có kết luận dứt khoát.
+f|Language learners can benefit from the same insight, because fluency means abandoning the search for exact equivalents.|Người học ngôn ngữ cũng có thể rút ra điều tương tự, vì muốn trôi chảy thì phải thôi tìm từ tương đương chính xác.
+f|Instead of memorizing isolated pairs of words, observe the situations in which an expression naturally appears.|Thay vì học thuộc từng cặp từ rời rạc, hãy quan sát những tình huống một cách nói xuất hiện tự nhiên.
+f|Reading the same short story in both languages is an especially rewarding way to develop this sensitivity.|Đọc cùng một truyện ngắn bằng cả hai thứ tiếng là cách đặc biệt bổ ích để rèn sự nhạy cảm này.
+f|You will notice what the translator preserved, what was sacrificed, and occasionally what was quietly invented.|Bạn sẽ nhận ra người dịch đã giữ lại gì, hy sinh gì, và đôi khi lặng lẽ thêm vào điều gì.
+f|Such comparisons are far more instructive than any list of vocabulary arranged alphabetically.|Những so sánh như vậy dạy ta nhiều hơn bất cứ danh sách từ vựng nào xếp theo bảng chữ cái.
+f|Gradually, you stop converting sentences in your head and begin to inhabit another way of seeing.|Dần dần, bạn thôi chuyển câu trong đầu và bắt đầu sống trong một cách nhìn khác.
+# de-bao-tang|Bảo tàng nên giữ hay nên trả
+m|Many celebrated museums contain objects that were acquired under circumstances we would now consider unacceptable.|Nhiều bảo tàng danh tiếng có những hiện vật được lấy về trong hoàn cảnh mà ngày nay ta coi là không chấp nhận được.
+m|Some were taken during military campaigns, while others were purchased from people who had little real choice.|Một số bị lấy trong các chiến dịch quân sự, số khác được mua từ những người hầu như không có lựa chọn.
+m|The Parthenon sculptures in London and the bronzes of Benin are probably the most familiar examples.|Các tác phẩm điêu khắc đền Parthenon ở London và những tượng đồng Benin có lẽ là ví dụ quen thuộc nhất.
+m|Those who oppose returning them argue that major museums make world culture accessible to an international audience.|Người phản đối trả lại cho rằng các bảo tàng lớn giúp công chúng quốc tế tiếp cận văn hóa thế giới.
+m|They also emphasize conservation, claiming that fragile objects require specialized equipment and expertise.|Họ cũng nhấn mạnh việc bảo quản, cho rằng hiện vật mong manh cần thiết bị và chuyên môn đặc biệt.
+m|Supporters of return find these arguments condescending and historically inconvenient for the institutions making them.|Người ủng hộ việc trả lại thấy những lập luận này trịch thượng, và chính lịch sử cũng gây khó cho các bảo tàng nêu ra chúng.
+m|In their view, communities have been deprived of their own heritage and the opportunity to interpret it.|Theo họ, các cộng đồng đã bị tước mất di sản của mình và cơ hội tự diễn giải nó.
+m|A ceremonial object displayed behind glass may be admired, but its original meaning is effectively silenced.|Một vật dùng trong nghi lễ trưng bày sau tấm kính có thể được ngưỡng mộ, nhưng ý nghĩa gốc của nó coi như bị im lặng.
+m|In recent years, several European institutions have begun returning items or negotiating long-term loans.|Những năm gần đây, vài tổ chức ở châu Âu đã bắt đầu trả hiện vật hoặc thương lượng cho mượn dài hạn.
+m|Digital technology offers an additional possibility, since precise replicas can now be produced relatively easily.|Công nghệ số đem lại thêm một khả năng, vì nay có thể làm bản sao chính xác khá dễ dàng.
+m|Some critics propose, somewhat provocatively, that the museums should keep the copies and return the originals.|Một số người đề xuất, hơi có ý khiêu khích, rằng bảo tàng nên giữ bản sao và trả bản gốc.
+m|There is probably no universal solution, because every object has its own complicated history.|Có lẽ không có giải pháp chung, vì mỗi hiện vật có lịch sử phức tạp riêng.
+m|What seems indispensable is transparency about how each piece was obtained and by whom.|Điều dường như không thể thiếu là sự minh bạch về việc mỗi món được lấy thế nào và bởi ai.
+m|The next time you visit an exhibition, read the small label beside the object carefully.|Lần tới khi xem triển lãm, hãy đọc kỹ tấm nhãn nhỏ cạnh hiện vật.
+m|Visitors also have some influence, since institutions pay attention to the questions that the public persistently asks.|Khách tham quan cũng có ảnh hưởng, vì các bảo tàng để ý đến những câu hỏi mà công chúng kiên trì đặt ra.
+m|Notice not only what the description reveals, but also what it diplomatically leaves unsaid.|Hãy để ý không chỉ điều phần mô tả cho biết, mà cả điều nó khéo léo bỏ lửng.
+# de-am-nhac|Vì sao âm nhạc làm ta nổi da gà
+f|From an evolutionary perspective, music is something of a mystery, because it appears to have no obvious practical purpose.|Nhìn từ góc độ tiến hóa, âm nhạc khá bí ẩn, vì nó dường như không có mục đích thực tế rõ ràng.
+f|It cannot be eaten, it offers no protection, and yet every known human society has created it.|Nó không ăn được, không che chở được, vậy mà mọi xã hội loài người ta từng biết đều sáng tạo ra nó.
+f|One influential explanation concerns expectation, which our brains generate continuously and unconsciously.|Một lời giải thích có ảnh hưởng liên quan đến sự chờ đợi, điều bộ não ta liên tục tạo ra một cách vô thức.
+f|As a melody unfolds, we predict the following note on the basis of everything we have previously heard.|Khi giai điệu diễn ra, ta đoán nốt tiếp theo dựa trên mọi thứ đã từng nghe.
+f|Skilled composers manipulate those predictions, sometimes satisfying them immediately and sometimes deliberately delaying the resolution.|Nhà soạn nhạc tài giỏi điều khiển những dự đoán đó, khi thì đáp ứng ngay, khi thì cố ý trì hoãn.
+f|The resulting tension can produce a physical sensation, including the pleasant shiver that some listeners experience.|Sự căng thẳng đó có thể tạo ra cảm giác trên cơ thể, gồm cả cơn rùng mình dễ chịu mà một số người nghe trải qua.
+f|Memory intensifies the effect, particularly for the songs we discovered during adolescence.|Ký ức làm hiệu ứng mạnh hơn, nhất là với những bài hát ta khám phá thời niên thiếu.
+f|A few seconds of an old recording may reconstruct an entire summer, complete with its smells and conversations.|Vài giây của một bản thu cũ có thể dựng lại cả một mùa hè, với đầy đủ mùi hương và những cuộc trò chuyện.
+f|Music also functions as a kind of social glue, synchronizing the movements and emotions of a crowd.|Âm nhạc còn như chất keo gắn kết xã hội, làm chuyển động và cảm xúc của đám đông hòa cùng nhịp.
+f|Whether at a wedding, a stadium, or a religious ceremony, singing together creates a powerful feeling of unity.|Dù ở đám cưới, sân vận động hay lễ tôn giáo, hát cùng nhau tạo ra cảm giác đoàn kết mạnh mẽ.
+f|Interestingly, we occasionally seek out sorrowful music when we are already unhappy.|Thú vị là đôi khi ta tìm nghe nhạc buồn khi vốn đã buồn.
+f|Rather than deepening our distress, it often provides comfort, as though a stranger had understood us perfectly.|Thay vì làm ta khổ hơn, nó thường an ủi ta, như thể một người lạ đã hiểu ta trọn vẹn.
+f|Language learners can take advantage of this emotional connection as well.|Người học ngôn ngữ cũng có thể tận dụng mối gắn kết cảm xúc này.
+f|Lyrics expose you to natural rhythm, reduced sounds, and memorable expressions that textbooks tend to neglect.|Lời bài hát cho bạn tiếp xúc với nhịp điệu tự nhiên, những âm đọc lướt và cách nói dễ nhớ mà sách giáo khoa hay bỏ qua.
+f|Choose a song that you genuinely enjoy, and study a single verse instead of the entire text.|Hãy chọn một bài hát bạn thật sự thích và học một đoạn thay vì cả bài.
+f|Imitate the singer's timing as accurately as possible, even if the neighbors have reservations about your voice.|Bắt chước cách nhả nhịp của ca sĩ càng chính xác càng tốt, dù hàng xóm có e ngại giọng của bạn.
+f|After several repetitions, expressions that once seemed impossibly fast will begin to feel entirely natural.|Sau vài lần lặp lại, những câu từng có vẻ nhanh không theo nổi sẽ bắt đầu thấy hoàn toàn tự nhiên.
+f|So the next time someone accuses you of wasting time, explain that you are conducting serious research.|Vậy lần tới có ai trách bạn phí thời gian, hãy giải thích rằng bạn đang nghiên cứu nghiêm túc.
+# de-quang-cao|Quảng cáo thuyết phục bạn thế nào
+m|Advertising rarely attempts to convince us through a careful comparison of facts and figures.|Quảng cáo hiếm khi cố thuyết phục ta bằng việc so sánh cẩn thận các sự kiện và con số.
+m|Instead, it associates a product with something we already desire, such as freedom, status, or affection.|Thay vào đó, nó gắn sản phẩm với điều ta vốn khao khát, như tự do, địa vị hay tình cảm.
+m|Notice how seldom a perfume commercial actually describes the fragrance it is supposedly promoting.|Hãy để ý quảng cáo nước hoa hiếm khi thật sự mô tả mùi hương mà nó đang quảng bá.
+m|What it presents is an attractive stranger, a mysterious city, and the suggestion of a more exciting life.|Thứ nó đưa ra là một người lạ quyến rũ, một thành phố bí ẩn và gợi ý về một cuộc sống thú vị hơn.
+m|Another fundamental principle is repetition, because familiarity tends to generate trust.|Một nguyên tắc cơ bản khác là lặp lại, vì quen thuộc thường tạo ra niềm tin.
+m|Standing in front of a crowded supermarket shelf, we instinctively reach for the name we recognize.|Đứng trước kệ siêu thị đầy ắp, theo bản năng ta với tay lấy cái tên mình nhận ra.
+m|Scarcity is equally effective, which explains the endless announcements that an offer expires at midnight.|Sự khan hiếm cũng hiệu quả không kém, điều này giải thích vô số thông báo rằng ưu đãi hết hạn lúc nửa đêm.
+m|The artificial deadline creates urgency, and urgency discourages us from comparing alternatives.|Hạn chót giả tạo tạo ra sự gấp gáp, và sự gấp gáp khiến ta không so sánh các lựa chọn khác.
+m|Prices are carefully constructed as well, often by placing an expensive option beside a moderate one.|Giá cả cũng được tính toán cẩn thận, thường bằng cách đặt lựa chọn đắt cạnh lựa chọn vừa phải.
+m|The moderate option suddenly appears reasonable, although we might previously have considered it excessive.|Lựa chọn vừa phải bỗng có vẻ hợp lý, dù trước đó có thể ta đã coi nó là quá đắt.
+m|Today, the boundary between advertising and entertainment has become increasingly difficult to identify.|Ngày nay, ranh giới giữa quảng cáo và giải trí ngày càng khó nhận ra.
+m|An enthusiastic recommendation from a popular personality may in fact be a commercial arrangement.|Lời giới thiệu nhiệt tình từ một người nổi tiếng có thể thật ra là thỏa thuận thương mại.
+m|None of this makes advertising inherently dishonest, since it also informs us about genuinely useful products.|Điều này không có nghĩa quảng cáo vốn dối trá, vì nó cũng cho ta biết về những sản phẩm thật sự hữu ích.
+m|The most reliable defense is surprisingly simple: introduce a delay between desire and purchase.|Cách phòng vệ đáng tin nhất đơn giản đến bất ngờ: tạo khoảng chờ giữa lúc muốn và lúc mua.
+m|Write the item down, wait for several days, and observe whether your enthusiasm survives.|Viết món đồ ra, chờ vài ngày, và xem sự hào hứng của bạn có còn không.
+m|In the majority of cases, you will discover that you wanted the feeling rather than the object.|Trong phần lớn trường hợp, bạn sẽ nhận ra mình muốn cảm giác đó chứ không phải món đồ.
+# de-song-ngu|Bộ não biết hai thứ tiếng
+f|It was once widely believed that raising a child with two languages would inevitably cause confusion.|Trước đây nhiều người tin rằng nuôi trẻ bằng hai ngôn ngữ chắc chắn sẽ gây rối loạn.
+f|Parents were occasionally advised to abandon their native language for the sake of academic success.|Cha mẹ đôi khi được khuyên bỏ tiếng mẹ đẻ để con học tốt.
+f|Subsequent research has largely rejected that recommendation, although misconceptions remain surprisingly common.|Nghiên cứu sau này phần lớn đã bác bỏ lời khuyên đó, dù hiểu lầm vẫn phổ biến đến ngạc nhiên.
+f|Bilingual children do sometimes mix vocabulary, but this behavior is systematic rather than a sign of difficulty.|Trẻ song ngữ đúng là đôi khi trộn từ, nhưng việc đó có quy luật chứ không phải dấu hiệu gặp khó.
+f|They are simply using every resource available in order to communicate efficiently.|Các em chỉ đang dùng mọi nguồn lực có sẵn để giao tiếp hiệu quả.
+f|In fluent bilinguals, both languages remain active, even when only one of them is required.|Ở người song ngữ trôi chảy, cả hai ngôn ngữ vẫn hoạt động, kể cả khi chỉ cần một.
+f|The brain must therefore constantly select the appropriate word while suppressing its competitor.|Vì vậy bộ não phải liên tục chọn từ phù hợp trong khi nén từ cạnh tranh lại.
+f|Some researchers have proposed that this mental exercise improves concentration in general.|Một số nhà nghiên cứu cho rằng bài tập trí óc này giúp tăng khả năng tập trung nói chung.
+f|Others have failed to reproduce those findings, so the question remains controversial.|Những người khác không lặp lại được kết quả đó, nên câu hỏi vẫn gây tranh cãi.
+f|What is beyond dispute is the social and cultural value of understanding more than one community.|Điều không thể chối cãi là giá trị xã hội và văn hóa của việc hiểu nhiều hơn một cộng đồng.
+f|Many bilingual people report feeling slightly different depending on the language they are using.|Nhiều người song ngữ kể rằng họ thấy mình hơi khác đi tùy theo ngôn ngữ đang dùng.
+f|They may be more direct in one and more formal, or more humorous, in the other.|Có thể họ thẳng thắn hơn trong tiếng này và trang trọng hơn, hoặc hài hước hơn, trong tiếng kia.
+f|Adults often assume that they have missed their opportunity, but this conclusion is unnecessarily pessimistic.|Người lớn thường cho rằng mình đã lỡ cơ hội, nhưng kết luận đó bi quan một cách không cần thiết.
+f|Although acquiring a perfect accent becomes harder with age, vocabulary and comprehension can improve indefinitely.|Tuy có được giọng hoàn hảo khó hơn theo tuổi, vốn từ và khả năng hiểu có thể tiến bộ mãi.
+f|Adults also possess considerable advantages, including discipline, experience, and an awareness of grammar.|Người lớn cũng có những lợi thế đáng kể, gồm kỷ luật, kinh nghiệm và nhận thức về ngữ pháp.
+f|What matters most is regular contact with the language, preferably in situations that you find personally meaningful.|Điều quan trọng nhất là tiếp xúc đều đặn với ngôn ngữ, tốt nhất là trong những tình huống có ý nghĩa với bạn.
+f|A weekly conversation with a friend may be more productive than several hours of reluctant memorization.|Một cuộc trò chuyện hằng tuần với bạn bè có thể hiệu quả hơn mấy tiếng học thuộc miễn cưỡng.
+f|Bilingualism is not a miraculous gift granted in childhood, but a practice that anyone can cultivate.|Song ngữ không phải món quà kỳ diệu chỉ có từ nhỏ, mà là sự rèn luyện ai cũng làm được.
+# de-lang-phi|Một phần thức ăn không bao giờ được ăn
+m|A substantial proportion of the food produced around the world is never actually consumed.|Một phần đáng kể thức ăn sản xuất trên thế giới không bao giờ thật sự được ăn.
+m|This is extraordinary when we consider how many people still experience hunger and malnutrition.|Điều này thật khó tin khi nghĩ đến bao nhiêu người vẫn chịu đói và suy dinh dưỡng.
+m|The causes vary considerably according to the wealth and infrastructure of each country.|Nguyên nhân rất khác nhau tùy vào mức giàu có và cơ sở hạ tầng của mỗi nước.
+m|In poorer regions, losses generally occur before the food reaches the market.|Ở vùng nghèo hơn, thất thoát thường xảy ra trước khi thức ăn đến được chợ.
+m|Without refrigeration or reliable transportation, fruit and vegetables deteriorate within a few days.|Không có kho lạnh hay phương tiện vận chuyển ổn định, rau quả hỏng trong vài ngày.
+m|In wealthier societies, by contrast, a great deal is discarded by supermarkets, restaurants, and households.|Ngược lại, ở những xã hội giàu hơn, siêu thị, nhà hàng và gia đình vứt bỏ rất nhiều.
+m|Perfectly edible vegetables are sometimes rejected merely because their appearance is considered imperfect.|Rau củ hoàn toàn ăn được đôi khi bị loại chỉ vì hình thức bị coi là không đẹp.
+m|Date labels contribute to the confusion, because many consumers misunderstand what they indicate.|Nhãn hạn dùng góp phần gây nhầm lẫn, vì nhiều người mua hiểu sai ý nghĩa của chúng.
+m|A phrase such as best before usually refers to quality, and not necessarily to safety.|Cụm từ như ngon nhất trước ngày thường nói về chất lượng, chứ không nhất thiết về độ an toàn.
+m|When food is wasted, the water, energy, and labor invested in producing it are wasted as well.|Khi thức ăn bị bỏ phí, nước, năng lượng và công sức làm ra nó cũng bị phí theo.
+m|Furthermore, organic waste decomposing in landfills generates methane, a particularly powerful greenhouse gas.|Hơn nữa, rác hữu cơ phân hủy ở bãi rác sinh ra khí metan, một loại khí nhà kính đặc biệt mạnh.
+m|Several countries now encourage or require supermarkets to donate products that remain unsold.|Vài nước nay khuyến khích hoặc yêu cầu siêu thị quyên tặng hàng không bán được.
+m|At home, the most effective measure is unglamorous planning before you go shopping.|Ở nhà, biện pháp hiệu quả nhất là việc lên kế hoạch chẳng có gì hào nhoáng trước khi đi chợ.
+m|Check what you already have, prepare a realistic list, and avoid buying more simply because it is discounted.|Xem mình đã có gì, lập danh sách sát thực tế, và đừng mua thêm chỉ vì giảm giá.
+m|Leftovers, moreover, are the foundation of many excellent traditional dishes, from fried rice to bread pudding.|Hơn nữa, đồ ăn thừa là nền tảng của nhiều món truyền thống tuyệt vời, từ cơm rang đến bánh mì nướng sữa trứng.
+m|It also helps to arrange the refrigerator so that older products remain visible, instead of disappearing behind newer ones.|Sắp xếp tủ lạnh để đồ cũ luôn dễ thấy, thay vì khuất sau đồ mới, cũng có ích.
+m|Freezing small portions immediately after cooking is another inexpensive habit that prevents a great deal of regret.|Cấp đông từng phần nhỏ ngay sau khi nấu là một thói quen ít tốn kém khác giúp ta đỡ tiếc nuối nhiều.
+m|Our grandparents hardly needed to discuss sustainability, because throwing food away was simply unthinkable.|Ông bà ta hầu như chẳng cần bàn về phát triển bền vững, vì vứt thức ăn đi đơn giản là điều không tưởng.
+# de-that-bai|Học được gì từ thất bại
+f|Successful people are regularly invited to describe their achievements, whereas failures are politely forgotten.|Người thành công thường được mời kể về thành tựu, còn thất bại thì bị lịch sự lãng quên.
+f|This creates a distortion known as survivorship bias, which can seriously mislead anyone seeking advice.|Điều này tạo ra sự méo mó gọi là thiên kiến kẻ sống sót, có thể khiến người tìm lời khuyên lầm lạc nghiêm trọng.
+f|A classic illustration comes from the Second World War and the statistician Abraham Wald.|Một minh họa kinh điển đến từ Chiến tranh thế giới thứ hai và nhà thống kê Abraham Wald.
+f|Military officers examined the aircraft returning from combat and recorded where the bullets had struck.|Các sĩ quan xem xét những máy bay trở về từ trận đánh và ghi lại chỗ trúng đạn.
+f|The obvious conclusion was to reinforce the areas with the greatest concentration of damage.|Kết luận hiển nhiên là gia cố những chỗ bị hư hại nhiều nhất.
+f|Wald recommended precisely the opposite, because these planes had managed to survive despite that damage.|Wald khuyên làm điều hoàn toàn ngược lại, vì những máy bay này vẫn sống sót dù bị hư hại như thế.
+f|The aircraft that had been hit elsewhere, notably in the engines, had never come back to be examined.|Những máy bay trúng đạn ở chỗ khác, nhất là ở động cơ, đã không bao giờ trở về để được xem xét.
+f|The same principle applies whenever we study only the winners of any competition.|Nguyên tắc này cũng đúng mỗi khi ta chỉ nghiên cứu những người thắng cuộc.
+f|Thousands of determined individuals may have followed identical strategies and nevertheless failed.|Hàng nghìn người quyết tâm có thể đã làm theo đúng chiến lược đó mà vẫn thất bại.
+f|Examining our own failures, on the other hand, provides information that no success story can offer.|Mặt khác, xem xét thất bại của chính mình cho ta thông tin mà không câu chuyện thành công nào có được.
+f|The analysis must be honest, however, and it should distinguish between bad decisions and bad luck.|Nhưng việc phân tích phải trung thực, và nên phân biệt giữa quyết định tồi và vận xui.
+f|A sensible decision can produce a disappointing outcome, just as a reckless one occasionally succeeds.|Một quyết định hợp lý có thể cho kết quả đáng thất vọng, cũng như quyết định liều lĩnh đôi khi thành công.
+f|Some professionals keep a private journal in which they record their reasoning before the result is known.|Một số người giữ nhật ký riêng, ghi lại lý lẽ của mình trước khi biết kết quả.
+f|Reviewing those notes afterwards is uncomfortable, but it prevents us from rewriting history conveniently.|Xem lại những ghi chép đó về sau thật khó chịu, nhưng nó ngăn ta viết lại quá khứ cho tiện.
+f|Failure is not automatically educational, despite the cheerful slogans we encounter on social media.|Thất bại không tự động dạy ta điều gì, bất chấp những khẩu hiệu vui vẻ trên mạng xã hội.
+f|A useful question is not who was responsible, but which assumption eventually turned out to be mistaken.|Câu hỏi hữu ích không phải là ai chịu trách nhiệm, mà là giả định nào rốt cuộc hóa ra sai.
+f|Sharing the answer with colleagues requires some humility, yet it can spare them from repeating the same experience.|Chia sẻ câu trả lời với đồng nghiệp cần chút khiêm tốn, nhưng có thể giúp họ khỏi lặp lại trải nghiệm đó.
+f|It becomes valuable only when we are courageous enough to investigate it with genuine curiosity.|Nó chỉ quý giá khi ta đủ can đảm tìm hiểu nó với sự tò mò thật sự.
+# de-dai-duong|Thế giới tối đen dưới đáy biển
+m|We possess more detailed maps of the surface of Mars than of most of our own ocean floor.|Ta có bản đồ bề mặt Sao Hỏa chi tiết hơn bản đồ phần lớn đáy đại dương của chính mình.
+m|The comparison is frequently repeated because it exposes how unfamiliar our own planet remains.|Phép so sánh này hay được nhắc lại vì nó cho thấy hành tinh của chính ta vẫn xa lạ đến mức nào.
+m|Sunlight disappears rapidly beneath the surface, and below a thousand meters there is permanent darkness.|Ánh nắng tắt nhanh dưới mặt nước, và dưới một nghìn mét là bóng tối vĩnh viễn.
+m|The pressure at such depths is immense, and the water is only slightly above freezing.|Áp suất ở độ sâu đó cực lớn, và nước chỉ nhỉnh hơn mức đóng băng một chút.
+m|Early scientists understandably assumed that nothing could possibly survive in such a hostile environment.|Các nhà khoa học thời đầu cho rằng không gì sống nổi trong môi trường khắc nghiệt như vậy, điều đó cũng dễ hiểu.
+m|They were spectacularly wrong, as subsequent expeditions have repeatedly demonstrated.|Họ đã sai hoàn toàn, như các chuyến thám hiểm sau này nhiều lần cho thấy.
+m|Numerous species generate their own light through chemical reactions, a phenomenon called bioluminescence.|Nhiều loài tự phát sáng nhờ phản ứng hóa học, hiện tượng gọi là phát quang sinh học.
+m|Some creatures use this illumination to attract prey, while others employ it to confuse their enemies.|Một số sinh vật dùng ánh sáng này để nhử mồi, số khác dùng nó để đánh lạc hướng kẻ thù.
+m|In 1977, researchers near the Galapagos Islands discovered entire communities living around volcanic openings.|Năm 1977, các nhà nghiên cứu gần quần đảo Galapagos phát hiện cả những quần thể sống quanh miệng phun núi lửa.
+m|These organisms depend on chemicals from inside the Earth, rather than on energy from the sun.|Những sinh vật này sống nhờ hóa chất từ lòng Trái Đất, chứ không nhờ năng lượng mặt trời.
+m|The discovery fundamentally altered our assumptions about where life could originate, even on distant worlds.|Phát hiện đó thay đổi tận gốc giả định của ta về nơi sự sống có thể bắt đầu, kể cả ở những thế giới xa xôi.
+m|Unfortunately, human influence has arrived in the deep ocean before human understanding.|Đáng tiếc, ảnh hưởng của con người đã đến đại dương sâu trước cả hiểu biết của con người.
+m|Plastic has been observed even in the Mariana Trench, the deepest location currently known.|Người ta đã thấy nhựa ngay cả ở rãnh Mariana, nơi sâu nhất được biết đến hiện nay.
+m|Companies are also interested in valuable metals scattered across the seabed, which are used in modern electronics.|Các công ty cũng quan tâm đến những kim loại quý rải rác dưới đáy biển, dùng trong thiết bị điện tử hiện đại.
+m|Many scientists recommend extreme caution, since these ecosystems recover exceptionally slowly from any disturbance.|Nhiều nhà khoa học khuyên hết sức thận trọng, vì những hệ sinh thái này hồi phục cực kỳ chậm sau mọi xáo trộn.
+m|Expeditions still return with photographs of creatures that nobody aboard is able to identify with certainty.|Các chuyến thám hiểm vẫn thường mang về ảnh những sinh vật mà không ai trên tàu nhận ra chắc chắn được.
+m|It would be tragic to destroy a world that we have only just begun to explore.|Sẽ thật bi thảm nếu phá hủy một thế giới ta chỉ vừa bắt đầu khám phá.
+# de-tri-hoan|Trì hoãn là chuyện cảm xúc
+f|Procrastination is commonly interpreted as evidence of laziness or poor time management.|Trì hoãn thường được coi là bằng chứng của sự lười biếng hoặc quản lý thời gian kém.
+f|Psychologists increasingly regard it as a problem of managing emotions rather than managing hours.|Các nhà tâm lý học ngày càng xem đó là vấn đề quản lý cảm xúc hơn là quản lý giờ giấc.
+f|We postpone a task because it makes us feel anxious, bored, insecure, or overwhelmed.|Ta hoãn một việc vì nó làm ta lo lắng, chán, thiếu tự tin hoặc quá tải.
+f|Avoiding it provides immediate relief, and the brain quickly learns to repeat whatever feels rewarding.|Né tránh nó cho ta nhẹ nhõm ngay lập tức, và bộ não nhanh chóng học cách lặp lại điều gì dễ chịu.
+f|The relief is temporary, of course, and it is gradually replaced by guilt and increasing pressure.|Tất nhiên sự nhẹ nhõm đó chỉ tạm thời, và dần bị thay bằng cảm giác tội lỗi cùng áp lực tăng dần.
+f|Perfectionists are particularly vulnerable, because an unfinished project can never be judged and found inadequate.|Người cầu toàn đặc biệt dễ mắc, vì dự án chưa xong thì không thể bị đánh giá là chưa đủ tốt.
+f|If the underlying cause is emotional, then a stricter schedule will probably not be sufficient.|Nếu nguyên nhân gốc là cảm xúc, thì một thời khóa biểu chặt hơn có lẽ không đủ.
+f|A more promising strategy is to reduce the initial discomfort until starting seems almost effortless.|Chiến lược hứa hẹn hơn là giảm sự khó chịu ban đầu cho đến khi bắt đầu gần như chẳng tốn sức.
+f|Commit yourself to working for five minutes, with full permission to stop afterwards.|Hãy cam kết làm trong năm phút, và cho mình toàn quyền dừng sau đó.
+f|In practice, continuing is usually much easier than beginning, so you seldom stop immediately.|Trên thực tế, làm tiếp thường dễ hơn bắt đầu nhiều, nên bạn hiếm khi dừng ngay.
+f|It also helps to define the first action precisely, instead of writing something vague and intimidating.|Xác định chính xác hành động đầu tiên cũng có ích, thay vì viết điều gì mơ hồ và đáng sợ.
+f|Prepare the presentation is a source of anxiety, whereas choose three photographs is merely an instruction.|Chuẩn bị bài thuyết trình là nguồn lo lắng, còn chọn ba tấm ảnh thì chỉ là một chỉ dẫn.
+f|Surprisingly, treating yourself with compassion appears to be more effective than severe criticism.|Bất ngờ là đối xử với mình bằng sự cảm thông dường như hiệu quả hơn phê bình gay gắt.
+f|Students who forgive themselves for an earlier delay are often better prepared for the next examination.|Những sinh viên tha thứ cho mình vì lần trì hoãn trước thường chuẩn bị tốt hơn cho kỳ thi sau.
+f|Shame encourages further avoidance, while acceptance makes it possible to try again calmly.|Xấu hổ khiến ta né tránh thêm, còn chấp nhận giúp ta bình tĩnh thử lại.
+f|Consider your surroundings as well, because a tidy desk and a silent phone remove several convenient excuses.|Hãy để ý cả không gian xung quanh, vì bàn gọn và điện thoại im lặng sẽ bớt đi vài cái cớ tiện lợi.
+f|If possible, arrange to work beside somebody else, even if you are both occupied with entirely different projects.|Nếu được, hãy ngồi làm cạnh ai đó, dù hai người bận những việc hoàn toàn khác nhau.
+f|Their quiet presence often makes it slightly harder to escape, and considerably easier to continue.|Sự có mặt lặng lẽ của họ thường khiến ta khó trốn hơn một chút và dễ tiếp tục hơn nhiều.
+f|So if there is something you have been avoiding, perhaps today would be an ideal opportunity.|Vậy nếu có việc gì bạn vẫn đang né tránh, có lẽ hôm nay là dịp lý tưởng.
+# de-toi-gian|Sống tối giản có thật sự đơn giản
+m|Minimalism promises that owning fewer possessions will provide us with greater freedom and clarity.|Lối sống tối giản hứa hẹn rằng sở hữu ít đồ hơn sẽ cho ta nhiều tự do và minh mẫn hơn.
+m|The philosophy is hardly original, since many religious and philosophical traditions have recommended something similar.|Triết lý này chẳng phải mới, vì nhiều truyền thống tôn giáo và triết học đã khuyên điều tương tự.
+m|What is new is its transformation into a fashionable aesthetic of white walls and expensive furniture.|Cái mới là nó đã biến thành một phong cách thời thượng với tường trắng và nội thất đắt tiền.
+m|Critics have observed, with some justification, that discarding possessions is easier when you can afford to replace them.|Người phê phán nhận xét, cũng có phần đúng, rằng bỏ bớt đồ dễ hơn khi bạn đủ tiền mua lại.
+m|For a family with limited resources, keeping an old appliance is not clutter but sensible preparation.|Với gia đình ít điều kiện, giữ lại một thiết bị cũ không phải bừa bộn mà là phòng xa hợp lý.
+m|Nevertheless, the fundamental question behind the movement deserves serious consideration.|Dù vậy, câu hỏi cốt lõi phía sau phong trào này đáng được cân nhắc nghiêm túc.
+m|How much of what we own actually contributes to the life we want to have?|Trong những thứ ta sở hữu, bao nhiêu thật sự góp phần vào cuộc sống ta muốn?
+m|Every object requires space, maintenance, and a small but continuous portion of our attention.|Mỗi món đồ đều cần chỗ để, công chăm sóc và một phần chú ý nhỏ nhưng liên tục của ta.
+m|The same reasoning applies to commitments, subscriptions, and even certain professional ambitions.|Lý lẽ đó cũng đúng với các cam kết, gói đăng ký và cả một số tham vọng nghề nghiệp.
+m|Eliminating them deliberately can be uncomfortable, because our possessions often represent an imagined version of ourselves.|Chủ động bỏ bớt chúng có thể khó chịu, vì đồ đạc thường đại diện cho một phiên bản tưởng tượng của ta.
+m|The dusty guitar in the corner belongs to the musician we always intended to become.|Cây đàn ghi-ta phủ bụi ở góc phòng thuộc về người nhạc sĩ mà ta luôn định trở thành.
+m|Giving it away means acknowledging that we have chosen a different path, and that is a genuine loss.|Cho nó đi nghĩa là thừa nhận ta đã chọn con đường khác, và đó là một mất mát thật sự.
+m|Perhaps a reasonable interpretation of minimalism does not require empty rooms or strict numerical limits.|Có lẽ hiểu tối giản một cách hợp lý thì không cần những căn phòng trống hay giới hạn số lượng nghiêm ngặt.
+m|It simply encourages us to choose consciously, instead of accumulating things automatically.|Nó chỉ khuyến khích ta lựa chọn có ý thức, thay vì tích trữ đồ một cách máy móc.
+m|If a crowded bookshelf brings you profound happiness, then it is certainly not excessive.|Nếu một giá sách chật ních đem lại cho bạn niềm vui sâu sắc, thì chắc chắn nó không hề thừa.
+m|Simplicity, in the end, is not a style of decoration but a clear understanding of our priorities.|Rốt cuộc, đơn giản không phải là một kiểu trang trí mà là hiểu rõ điều gì quan trọng với mình.
+# de-im-lang|Sức mạnh của sự im lặng khi trò chuyện
+f|In most conversations, silence is regarded as an embarrassing interruption that must be eliminated immediately.|Trong hầu hết cuộc trò chuyện, im lặng bị coi là khoảng ngắt đáng ngượng phải xóa ngay.
+f|We introduce irrelevant comments, repeat ourselves, or abruptly change the subject in order to avoid it.|Ta chêm những câu không liên quan, lặp lại lời mình, hoặc đột ngột đổi chủ đề để tránh nó.
+f|Yet experienced negotiators, therapists, and journalists deliberately use silence as a sophisticated instrument.|Vậy mà những người thương lượng, trị liệu và nhà báo giàu kinh nghiệm chủ động dùng im lặng như một công cụ tinh tế.
+f|When an interviewer remains quiet for a few additional seconds, the other person frequently continues speaking.|Khi người phỏng vấn im lặng thêm vài giây, người kia thường nói tiếp.
+f|What emerges at that moment is often more revealing than the carefully prepared answer that preceded it.|Điều được nói ra lúc đó thường tiết lộ nhiều hơn câu trả lời chuẩn bị kỹ trước đó.
+f|Attitudes toward silence, moreover, are profoundly influenced by culture and individual temperament.|Hơn nữa, thái độ với sự im lặng chịu ảnh hưởng sâu sắc của văn hóa và tính khí mỗi người.
+f|In some societies, a considerable pause before responding demonstrates respect and thoughtful consideration.|Ở một số xã hội, dừng khá lâu trước khi đáp thể hiện sự tôn trọng và suy nghĩ chín chắn.
+f|Elsewhere, an identical pause may be interpreted as disagreement, incompetence, or even hostility.|Ở nơi khác, đúng khoảng dừng đó có thể bị hiểu là không đồng ý, kém cỏi hoặc thậm chí thù địch.
+f|Such misunderstandings are particularly common in international meetings conducted in a shared second language.|Những hiểu lầm như vậy đặc biệt hay gặp trong các cuộc họp quốc tế dùng chung một ngoại ngữ.
+f|Fluent speakers dominate the discussion, unaware that their colleagues are still formulating a complicated sentence.|Người nói trôi chảy lấn át cuộc thảo luận, không biết rằng đồng nghiệp vẫn đang sắp xếp một câu phức tạp.
+f|A considerate participant therefore waits slightly longer than feels comfortable before intervening.|Vì vậy, một người tham gia biết ý sẽ chờ lâu hơn mức thoải mái một chút rồi mới lên tiếng.
+f|If you are the one searching for words, you are equally entitled to protect that interval.|Nếu bạn là người đang tìm từ, bạn cũng có quyền giữ khoảng thời gian đó.
+f|An expression such as, let me consider that for a moment, conveys confidence instead of hesitation.|Một câu như, để tôi cân nhắc điều đó một chút, thể hiện sự tự tin thay vì ngập ngừng.
+f|Listening attentively without interrupting is, in fact, among the rarest forms of generosity.|Thật ra, chăm chú lắng nghe mà không ngắt lời là một trong những dạng hào phóng hiếm có nhất.
+f|It communicates that the other person's experience is significant enough to deserve our undivided attention.|Nó cho thấy trải nghiệm của người kia đủ quan trọng để ta dành trọn sự chú ý.
+f|You can practise this deliberately by silently counting to three before you answer a difficult question.|Bạn có thể chủ động luyện điều này bằng cách thầm đếm đến ba trước khi trả lời một câu hỏi khó.
+f|Perhaps eloquence should be measured not only by what we articulate, but also by what we allow others to express.|Có lẽ tài ăn nói nên được đo không chỉ bằng điều ta diễn đạt, mà cả bằng điều ta để người khác bày tỏ.
+# de-ngu|Giấc ngủ không phải thời gian lãng phí
+m|Contemporary culture frequently celebrates exhaustion, as though sleeping very little were evidence of exceptional dedication.|Văn hóa đương đại thường ca ngợi sự kiệt sức, như thể ngủ rất ít là bằng chứng của sự tận tâm phi thường.
+m|Scientific research, however, consistently contradicts this rather destructive assumption.|Tuy nhiên, nghiên cứu khoa học luôn bác bỏ giả định khá tai hại này.
+m|Sleep is not merely an absence of activity, but an extraordinarily complex biological process.|Ngủ không chỉ là không hoạt động, mà là một quá trình sinh học vô cùng phức tạp.
+m|Throughout the night, the brain alternates between several distinct stages, each with a specific function.|Suốt đêm, bộ não luân phiên giữa vài giai đoạn khác nhau, mỗi giai đoạn có chức năng riêng.
+m|During deep sleep, physical restoration takes place, and recent memories are gradually consolidated.|Trong giấc ngủ sâu, cơ thể được phục hồi, và những ký ức mới dần được củng cố.
+m|Dreaming, which typically becomes more prominent toward morning, appears to be associated with emotional regulation.|Việc mơ, thường rõ hơn về sáng, dường như liên quan đến điều hòa cảm xúc.
+m|Consequently, a student who sacrifices sleep to study is undermining precisely the ability they hope to strengthen.|Vì vậy, sinh viên hy sinh giấc ngủ để học đang làm suy yếu đúng cái khả năng mình muốn tăng cường.
+m|Insufficient rest also impairs judgment, reaction time, and the capacity to recognize our own limitations.|Nghỉ không đủ còn làm giảm khả năng phán đoán, tốc độ phản ứng và khả năng nhận ra giới hạn của mình.
+m|That final consequence is particularly insidious, because exhausted people sincerely believe they are functioning normally.|Hậu quả cuối cùng đó đặc biệt nguy hiểm ngầm, vì người kiệt sức thật lòng tin rằng mình vẫn bình thường.
+m|Driving while severely tired can be as hazardous as driving after consuming alcohol.|Lái xe khi quá mệt có thể nguy hiểm như lái xe sau khi uống rượu.
+m|Improving the situation does not necessarily require expensive equipment or complicated supplements.|Cải thiện tình hình không nhất thiết cần thiết bị đắt tiền hay thực phẩm bổ sung phức tạp.
+m|Maintaining a consistent schedule, even at weekends, is probably the most influential single habit.|Giữ giờ giấc đều đặn, kể cả cuối tuần, có lẽ là thói quen có ảnh hưởng lớn nhất.
+m|Reducing artificial light in the evening encourages the natural production of melatonin, the hormone associated with darkness.|Giảm ánh sáng nhân tạo buổi tối giúp cơ thể tự tiết melatonin, loại hormone gắn với bóng tối.
+m|Caffeine deserves particular caution, since it remains in the body considerably longer than most people imagine.|Cần đặc biệt thận trọng với caffeine, vì nó ở lại trong cơ thể lâu hơn nhiều so với phần lớn mọi người nghĩ.
+m|Persistent insomnia, on the other hand, is a medical condition that warrants professional consultation.|Mặt khác, mất ngủ kéo dài là một tình trạng y khoa cần gặp người có chuyên môn.
+m|If you wake up during the night, avoid checking the time, because calculating the remaining hours only increases anxiety.|Nếu tỉnh giấc giữa đêm, đừng xem giờ, vì tính số tiếng còn lại chỉ làm bạn lo thêm.
+m|Ultimately, protecting your sleep is not an indulgence, but the foundation of everything you hope to accomplish.|Rốt cuộc, bảo vệ giấc ngủ không phải là nuông chiều bản thân, mà là nền tảng của mọi điều bạn muốn đạt được.
+# de-ky-uc|Ký ức của bạn có đáng tin không
+f|We instinctively imagine memory as a kind of archive, in which authentic recordings of our experiences are preserved.|Theo bản năng, ta hình dung trí nhớ như một kho lưu trữ, nơi cất giữ những bản ghi chân thật về trải nghiệm.
+f|Contemporary psychology presents a considerably more complicated, and slightly disturbing, interpretation.|Tâm lý học hiện đại đưa ra cách hiểu phức tạp hơn nhiều, và hơi đáng lo.
+f|Remembering is a process of reconstruction, comparable to assembling a story from scattered fragments.|Nhớ lại là quá trình dựng lại, giống như ghép một câu chuyện từ những mảnh rời rạc.
+f|Whenever information is missing, the imagination supplies plausible details without informing us.|Khi thiếu thông tin, trí tưởng tượng tự thêm những chi tiết hợp lý mà không báo cho ta.
+f|The psychologist Elizabeth Loftus demonstrated this phenomenon in a series of influential experiments.|Nhà tâm lý học Elizabeth Loftus đã chứng minh hiện tượng này qua một loạt thí nghiệm có ảnh hưởng lớn.
+f|Participants watched a recording of a traffic accident and subsequently estimated the speed of the vehicles.|Người tham gia xem đoạn phim về một vụ tai nạn giao thông rồi ước lượng tốc độ các xe.
+f|Those who were asked about cars that smashed into each other reported higher speeds than those who heard the verb hit.|Những người được hỏi về các xe tông mạnh vào nhau đưa ra tốc độ cao hơn những người nghe động từ va.
+f|A single word, introduced after the event, had therefore altered the memory itself.|Như vậy, chỉ một từ, đưa vào sau sự việc, đã làm thay đổi chính ký ức.
+f|The implications for the legal system are profound, since testimony frequently depends on sincere recollection.|Hệ quả với hệ thống pháp luật rất sâu sắc, vì lời khai thường dựa vào hồi tưởng chân thành.
+f|A confident witness may be completely honest and, simultaneously, completely mistaken.|Một nhân chứng tự tin có thể hoàn toàn trung thực mà đồng thời hoàn toàn nhầm.
+f|Confidence, unfortunately, is an unreliable indicator of accuracy, particularly after repeated questioning.|Đáng tiếc, sự tự tin là dấu hiệu không đáng tin về độ chính xác, nhất là sau nhiều lần bị hỏi đi hỏi lại.
+f|This flexibility is not necessarily a defect, because it enables us to reinterpret painful experiences constructively.|Sự linh hoạt này không hẳn là khiếm khuyết, vì nó giúp ta diễn giải lại những trải nghiệm đau buồn theo hướng tích cực.
+f|It also permits us to imagine the future, which apparently relies on the same mental machinery.|Nó còn cho phép ta tưởng tượng tương lai, việc dường như dựa vào cùng một cơ chế trí óc.
+f|A practical conclusion is to document significant events promptly, before conversations begin to modify them.|Kết luận thực tế là hãy ghi lại sự kiện quan trọng thật sớm, trước khi các cuộc trò chuyện làm nó thay đổi.
+f|For anything truly important, therefore, a brief written record is worth more than absolute confidence.|Vì vậy, với điều gì thật sự quan trọng, một ghi chép ngắn đáng giá hơn sự tự tin tuyệt đối.
+f|Another is to argue less aggressively about who said what, several years ago, at a family celebration.|Một kết luận khác là bớt cãi gay gắt về chuyện ai đã nói gì, từ nhiều năm trước, trong một bữa tiệc gia đình.
+f|It is entirely possible that everybody at the table is telling the truth, exactly as they reconstructed it.|Hoàn toàn có thể mọi người ở bàn đều đang nói thật, đúng như những gì họ đã tự dựng lại.

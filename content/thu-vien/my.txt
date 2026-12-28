@@ -43,6 +43,7 @@
 6945203|Ngày Chuột chũi dự báo thời tiết
 6923382|Năm con mèo hay năm con thỏ?
 6635366|Người Mỹ mừng ngày Độc lập
+5630153|Làm đèn bí ngô Halloween
 # mt-van-hoa|Văn hóa và nghệ thuật
 7436473|Sách nấu ăn kể chuyện văn hóa Mỹ
 7402747|Văn hóa Creole ở Louisiana
@@ -120,3 +121,19 @@
 7532146|Thuốc giảm cân và bệnh tim
 6080812|Có nên quản lý món người Mỹ ăn?
 7444163|Ngôn ngữ và sức khỏe tinh thần
+7326178|AI dự đoán biến thể của vi-rút
+6647734|COVID và phản ứng miễn dịch trong não
+6287833|Thuốc viên COVID cho nước nghèo
+6677635|WHO và dịch đậu mùa khỉ
+5418565|Các thuật ngữ COVID-19 hay gặp
+5346991|Nguồn gốc từ vaccine
+# mt-thoi-su|Thời sự thế giới
+7251056|Mỹ gia hạn bảo vệ người di cư
+7435756|Bầu cử Mỹ và chính sách đối ngoại
+6896618|Những lãnh đạo thế giới qua đời năm 2022
+7484364|Mỹ thiếu lao động khi nhiều người nghỉ hưu
+7918704|Cựu Tổng thống Jimmy Carter qua đời
+7932830|Jimmy Carter và quân nổi dậy Afghanistan
+7385298|Tranh chấp Essequibo giữa Venezuela và Guyana
+7708239|Kamala Harris tranh cử tổng thống
+7854003|Kết quả bầu cử tổng thống Mỹ 2024

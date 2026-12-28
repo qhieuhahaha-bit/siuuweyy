@@ -55,8 +55,15 @@ for (const d of dictations) {
   for (const w of dictationWords[d.id] ?? []) add(wordText(w), roleFor(wordText(w)), 0.88);
 }
 for (const p of placement) if (p.hear) add(p.hear, softRole, 0.95);
+const long = new URL("../../public/bai-nghe/", import.meta.url);
+for (const f of readdirSync(long).filter((f) => f.endsWith(".json")))
+  for (const [, , en, , marks] of JSON.parse(readFileSync(new URL(f, long), "utf8")).s ?? [])
+    en.split(/\s+/).filter(Boolean).forEach((w, n) => {
+      const t = w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+      if (t && marks?.[2 * n] < 0) add(`${t}.`, softRole, 0.85); // như loneWord trong lib/speech.ts
+    });
 const dir = new URL("../../public/tu-vung/", import.meta.url);
 for (const f of readdirSync(dir))
-  for (const s of JSON.parse(readFileSync(new URL(f, dir), "utf8")))
+  for (const s of [JSON.parse(readFileSync(new URL(f, dir), "utf8"))].flat().filter((s) => s.words)) // thư mục còn có tệp mốc thời gian
     for (const [en, , , ex] of s.words) add(wordText({ en, ex }), roleFor(wordText({ en, ex })), 0.88);
 for (const x of out.values()) console.log(JSON.stringify(x));

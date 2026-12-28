@@ -1,0 +1,20 @@
+{
+"Creators of the tool say it works by estimating the likelihood that a variant will permit it to escape the body’s own immunity defenses.": "Những người tạo ra công cụ này nói nó hoạt động bằng cách ước tính khả năng một biến thể thoát được hệ miễn dịch của cơ thể.",
+"The tool is called EVEscape.": "Công cụ có tên là EVEscape.",
+"It works by processing collected data on the development,": "Nó hoạt động bằng cách xử lý dữ liệu thu thập được về sự phát triển,",
+"or evolution, of a virus over time.": "hay tiến hóa, của vi-rút theo thời gian.",
+"The system also considers detailed biological and structural information related to the virus.": "Hệ thống cũng xem xét thông tin chi tiết về sinh học và cấu trúc liên quan đến vi-rút.",
+"The method is a form of “generative AI,”": "Phương pháp này là một dạng “AI tạo sinh”,",
+"a term describing technology tools designed to operate at human levels.": "thuật ngữ chỉ những công cụ công nghệ được thiết kế để hoạt động ở mức như con người.",
+"EVEscape was developed by researchers from Britain’s University of Oxford": "EVEscape do các nhà nghiên cứu của Đại học Oxford ở Anh",
+"and Harvard Medical School in Boston, Massachusetts.": "và Trường Y Harvard ở Boston, Massachusetts phát triển.",
+"The team’s findings recently appeared in a study in the publication Nature.": "Kết quả của nhóm gần đây được đăng trong một nghiên cứu trên tạp chí Nature.",
+"Many viruses repeatedly mutate in an effort to stay alive and strong.": "Nhiều vi-rút đột biến liên tục để tồn tại và giữ sức mạnh.",
+"This requires viruses to infect living organisms.": "Muốn vậy, vi-rút phải lây nhiễm vào sinh vật sống.",
+"Once inside the body, viruses continue to reproduce and spread.": "Khi đã vào cơ thể, vi-rút tiếp tục sinh sôi và lan rộng.",
+"The U.S. Centers for Disease Control": "Trung tâm Kiểm soát",
+"and Prevention (CDC) explains that repeated mutating creates new variants.": "và Phòng ngừa Dịch bệnh Hoa Kỳ (CDC) giải thích rằng việc đột biến lặp đi lặp lại tạo ra các biến thể mới.",
+"Some of these mutations permit the virus “to spread more easily": "Một số đột biến cho phép vi-rút “lây lan dễ hơn",
+"or make it resistant to treatments or vaccines,” the CDC said.": "hoặc kháng lại thuốc điều trị hay vắc-xin”, CDC cho biết.",
+"The researchers built on previous work involving a tool they created called EVE.": "Các nhà nghiên cứu phát triển dựa trên công trình trước đó với một công cụ họ tạo ra tên là EVE."
+}

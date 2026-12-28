@@ -71,7 +71,7 @@ def last_word(a):
 def one(x):
     import lameenc
     s, t, folder, cache = K
-    v = x["voice"]
+    v = x.get("how", {}).get("voice", x["voice"])
     if v not in cache:
         cache[v] = np.fromfile(f"{folder}/{v}.bin", dtype=np.float32).reshape(-1, 1, 256)
     how = x.get("how", {})  # cách đọc đã nghe kiểm cho từng từ đơn, xem tu-don.json

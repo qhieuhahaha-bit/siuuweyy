@@ -1,0 +1,132 @@
+# de-thuong-luong|Thương lượng hợp đồng với nhà cung cấp
+f|Thank you for making the time to discuss the contract. I appreciate how flexible your team has been so far.|Cảm ơn anh đã dành thời gian bàn về hợp đồng. Tôi rất trân trọng sự linh hoạt của bên anh cho đến giờ.
+m|It is my pleasure. We value this partnership, and we are optimistic that we can reach an agreement today.|Rất hân hạnh. Chúng tôi coi trọng mối hợp tác này, và lạc quan rằng hôm nay có thể đạt được thỏa thuận.
+f|Let me be transparent about our main concern. The proposed price exceeds our budget by a significant amount.|Để tôi nói thẳng mối lo chính. Mức giá đề xuất vượt ngân sách của chúng tôi khá nhiều.
+m|I understand. However, the figure reflects the rising cost of materials, which is largely beyond our control.|Tôi hiểu. Nhưng con số đó phản ánh giá nguyên liệu đang tăng, điều phần lớn nằm ngoài tầm kiểm soát của chúng tôi.
+f|That is a reasonable point. Would you consider a discount if we committed to a longer contract?|Điều đó hợp lý. Bên anh có cân nhắc giảm giá nếu chúng tôi cam kết hợp đồng dài hơn không?
+m|Potentially, yes. A commitment of two years would give us enough stability to negotiate with our own suppliers.|Có thể. Cam kết hai năm sẽ cho chúng tôi đủ ổn định để thương lượng với nhà cung cấp của mình.
+f|Two years is ambitious, but not impossible, provided that the contract includes a clear exit clause.|Hai năm là khá nhiều, nhưng không phải không thể, miễn là hợp đồng có điều khoản chấm dứt rõ ràng.
+m|What kind of clause do you have in mind? We would need adequate protection against a sudden cancellation.|Chị nghĩ đến điều khoản thế nào? Chúng tôi cần được bảo vệ thỏa đáng nếu hợp đồng bị hủy đột ngột.
+f|Either party could terminate the agreement with ninety days of notice, without any financial penalty.|Mỗi bên có thể chấm dứt thỏa thuận nếu báo trước chín mươi ngày, không bị phạt tiền.
+m|Ninety days is acceptable. In exchange, I would like to request faster payment, ideally within fifteen days.|Chín mươi ngày thì được. Đổi lại, tôi muốn đề nghị thanh toán nhanh hơn, tốt nhất là trong mười lăm ngày.
+f|Our accounting department normally requires thirty days, but I could probably persuade them to accept twenty.|Phòng kế toán bên tôi thường cần ba mươi ngày, nhưng có lẽ tôi thuyết phục được họ chấp nhận hai mươi.
+m|Twenty days is a sensible compromise. Then the only remaining issue is responsibility for delayed deliveries.|Hai mươi ngày là mức thỏa hiệp hợp lý. Vậy chỉ còn vấn đề trách nhiệm khi giao hàng trễ.
+f|Delays have been extremely disruptive for us, so we would expect some form of compensation.|Giao hàng trễ đã gây xáo trộn rất lớn cho chúng tôi, nên chúng tôi mong có hình thức bồi thường nào đó.
+m|I propose a modest reduction for every week of delay, except in circumstances that nobody could reasonably anticipate.|Tôi đề xuất giảm một khoản nhỏ cho mỗi tuần trễ, trừ những trường hợp không ai có thể lường trước.
+f|That sounds fair. Could you summarize everything in writing, so that our legal team can review the details?|Nghe công bằng đấy. Anh tóm tắt mọi thứ bằng văn bản để bộ phận pháp lý của chúng tôi xem chi tiết được không?
+m|Certainly. You will receive a revised draft tomorrow morning, and I am confident we can finalize it this week.|Chắc chắn rồi. Sáng mai chị sẽ nhận được bản sửa đổi, và tôi tin tuần này chúng ta hoàn tất được.
+# de-lam-tu-xa|Tranh luận về làm việc từ xa
+m|I am increasingly convinced that remote work is damaging our company culture.|Tôi càng ngày càng tin rằng làm việc từ xa đang làm hại văn hóa công ty mình.
+f|That is quite a dramatic statement. What specifically makes you so pessimistic about it?|Nói vậy nghe khá nặng nề đấy. Cụ thể điều gì khiến anh bi quan thế?
+m|New employees have virtually no opportunity to observe their experienced colleagues or ask spontaneous questions.|Nhân viên mới gần như không có cơ hội quan sát đồng nghiệp giàu kinh nghiệm hay hỏi ngay khi cần.
+f|I accept that it is a genuine disadvantage, but it can be addressed through structured mentoring.|Tôi thừa nhận đó là bất lợi thật, nhưng có thể khắc phục bằng chương trình kèm cặp bài bản.
+m|In theory, perhaps. In practice, those meetings are the first thing to be cancelled when everyone is busy.|Trên lý thuyết thì có lẽ. Trên thực tế, đó là những cuộc họp bị hủy đầu tiên khi ai cũng bận.
+f|Then the underlying problem is management, not the physical location of our desks.|Vậy vấn đề gốc là cách quản lý, chứ không phải bàn làm việc của ta đặt ở đâu.
+m|You have a point. Still, some creative discussions are simply more productive when people share a room.|Chị nói có lý. Nhưng một số cuộc thảo luận sáng tạo đúng là hiệu quả hơn khi mọi người ngồi chung phòng.
+f|Absolutely, and nobody is proposing that we eliminate the office. I am merely arguing for flexibility.|Đúng vậy, và không ai đề nghị bỏ văn phòng. Tôi chỉ ủng hộ sự linh hoạt.
+m|Flexibility sounds attractive, but it creates inequality between those who can work remotely and those who cannot.|Linh hoạt nghe hấp dẫn, nhưng nó tạo ra bất bình đẳng giữa người làm từ xa được và người không thể.
+f|That is a legitimate concern. The people in our warehouse certainly do not have that option.|Đó là mối lo chính đáng. Người làm trong kho của mình chắc chắn không có lựa chọn đó.
+m|Exactly. They might reasonably wonder why their colleagues are treated so differently.|Chính xác. Họ hoàn toàn có thể thắc mắc vì sao đồng nghiệp được đối xử khác như vậy.
+f|We could compensate them in other ways, for example with greater control over their schedules.|Ta có thể bù cho họ theo cách khác, ví dụ cho họ chủ động hơn về lịch làm việc.
+m|That might be a reasonable solution, although it would require careful coordination.|Đó có thể là giải pháp hợp lý, dù cần phối hợp cẩn thận.
+f|Commuting is another factor. Several colleagues spend over two hours a day travelling, which is exhausting.|Việc đi lại cũng là một yếu tố. Vài đồng nghiệp mất hơn hai tiếng mỗi ngày trên đường, rất kiệt sức.
+m|I cannot deny that. My own concentration has improved significantly on the days when I stay at home.|Điều đó tôi không phủ nhận được. Chính tôi cũng tập trung tốt hơn hẳn vào những ngày ở nhà.
+f|So perhaps we actually agree. The office should have a clear purpose instead of being an automatic obligation.|Vậy có lẽ thật ra ta đồng ý với nhau. Văn phòng nên có mục đích rõ ràng thay vì là nghĩa vụ máy móc.
+m|Two or three days together, organized around collaboration, would probably satisfy both of us.|Hai ba ngày làm cùng nhau, sắp xếp quanh việc hợp tác, có lẽ sẽ làm cả hai ta hài lòng.
+f|Let us draft a proposal and invite everyone to comment before anything is officially decided.|Mình soạn một đề xuất rồi mời mọi người góp ý trước khi quyết định chính thức nhé.
+# de-lanh-dao|Phỏng vấn một người quản lý mới
+f|Welcome to the program. You were promoted unexpectedly last year. What was your initial reaction?|Chào mừng anh đến với chương trình. Năm ngoái anh được thăng chức bất ngờ. Phản ứng đầu tiên của anh là gì?
+m|Honestly, I was terrified. I had been an excellent engineer, but I had no experience of supervising people.|Thật lòng là tôi sợ. Tôi từng là kỹ sư giỏi, nhưng không có kinh nghiệm quản lý người khác.
+f|What was the most significant mistake you made in the beginning?|Lúc đầu, sai lầm lớn nhất anh mắc là gì?
+m|I continued doing everyone's work. I genuinely believed that being useful meant solving every technical problem personally.|Tôi vẫn làm việc của mọi người. Tôi thật sự tin rằng có ích nghĩa là tự mình giải quyết mọi vấn đề kỹ thuật.
+f|That sounds exhausting, and presumably frustrating for the rest of your team.|Nghe kiệt sức thật, và chắc cũng khó chịu cho cả nhóm.
+m|Absolutely. A colleague eventually told me that nobody was learning anything, because I never allowed them to struggle.|Đúng vậy. Cuối cùng một đồng nghiệp bảo tôi rằng chẳng ai học được gì, vì tôi không bao giờ để họ tự xoay xở.
+f|How did you respond to such direct criticism from someone you were supervising?|Anh phản ứng thế nào trước lời phê bình thẳng như vậy từ người mình đang quản lý?
+m|I was defensive for about a day. Then I realized that the comment was incredibly generous.|Tôi khó chịu mất khoảng một ngày. Rồi tôi nhận ra lời góp ý đó vô cùng quý.
+f|In what sense was it generous? Many people would have considered it disrespectful.|Quý theo nghĩa nào? Nhiều người sẽ coi đó là thiếu tôn trọng.
+m|It required courage. If your team stops telling you the truth, you become dangerously isolated.|Nói vậy cần can đảm. Nếu nhóm thôi nói thật với bạn, bạn sẽ bị cô lập một cách nguy hiểm.
+f|So what do you do differently now, in practical terms? I imagine it was not easy to change.|Vậy cụ thể bây giờ anh làm gì khác? Tôi đoán thay đổi không dễ.
+m|I ask more questions and offer fewer solutions. I also explain the objective clearly, and leave the method to them.|Tôi hỏi nhiều hơn và đưa ra ít giải pháp hơn. Tôi cũng giải thích rõ mục tiêu, còn cách làm thì để họ chọn.
+f|Doesn't that occasionally lead to mistakes that you could easily have prevented?|Như vậy có lúc nào dẫn đến sai lầm mà anh dễ dàng ngăn được không?
+m|Certainly, but a small mistake is a reasonable investment if someone becomes more independent as a result.|Chắc chắn có, nhưng sai lầm nhỏ là khoản đầu tư hợp lý nếu nhờ đó ai đó tự lập hơn.
+f|What advice would you give to somebody who has recently been appointed to a similar position?|Anh khuyên gì cho người vừa được bổ nhiệm vào vị trí tương tự?
+m|Accept that your success is no longer measured by your own performance, but by the progress of other people.|Hãy chấp nhận rằng thành công của bạn không còn đo bằng việc bạn làm được, mà bằng sự tiến bộ của người khác.
+f|That is a valuable perspective, and I wish somebody had explained it to me ten years ago. Thank you for speaking so openly about your experience.|Đó là góc nhìn quý giá, giá mà mười năm trước có người giải thích cho tôi. Cảm ơn anh đã chia sẻ cởi mở về trải nghiệm của mình.
+m|Thank you for the invitation. I hope somebody finds it reassuring that confusion is completely normal.|Cảm ơn chương trình đã mời. Tôi mong ai đó thấy yên tâm khi biết rằng bối rối là hoàn toàn bình thường.
+# de-phong-van|Buổi phỏng vấn xin việc
+m|Good morning, and thank you for coming. Could you begin by telling me a little about your background?|Chào buổi sáng, cảm ơn em đã đến. Em có thể bắt đầu bằng cách kể một chút về bản thân không?
+f|Of course. I graduated in marketing two years ago, and since then I have worked for a small travel company.|Vâng ạ. Em tốt nghiệp ngành tiếp thị hai năm trước, và từ đó làm cho một công ty du lịch nhỏ.
+m|What were you responsible for there, and which part of the job did you enjoy most?|Ở đó em phụ trách việc gì, và em thích phần nào của công việc nhất?
+f|I managed our social media accounts, but what I really enjoyed was analyzing how customers responded to each campaign.|Em quản lý các tài khoản mạng xã hội, nhưng điều em thật sự thích là phân tích khách hàng phản ứng thế nào với từng chiến dịch.
+m|That's interesting. Can you give me an example of a campaign that did not go according to plan?|Thú vị đấy. Em cho tôi một ví dụ về chiến dịch không diễn ra như kế hoạch được không?
+f|Certainly. Last summer we advertised a beach tour, but almost nobody booked it, even though thousands of people saw the post.|Được ạ. Hè năm ngoái bên em quảng cáo một tour biển, nhưng gần như không ai đặt, dù hàng nghìn người đã xem bài.
+m|How did you find out what the problem was?|Em tìm ra vấn đề bằng cách nào?
+f|I called ten former customers and asked for honest opinions. They told me the price was not clear enough.|Em gọi cho mười khách cũ và xin ý kiến thật lòng. Họ nói giá không đủ rõ ràng.
+m|So you changed the advertisement. Did the results improve after that?|Vậy là em đã sửa quảng cáo. Sau đó kết quả có khá hơn không?
+f|Yes, they did. We didn't fill every seat, but the tour finally made a profit, and I learned to test ideas earlier.|Có ạ. Bên em không kín hết chỗ, nhưng tour cuối cùng cũng có lãi, và em học được cách thử ý tưởng sớm hơn.
+m|I appreciate your honesty. Why are you interested in leaving your current position?|Tôi trân trọng sự thẳng thắn của em. Vì sao em muốn rời vị trí hiện tại?
+f|I have learned a great deal, but the team is very small, and I would like to work with more experienced colleagues.|Em đã học được rất nhiều, nhưng nhóm rất nhỏ, và em muốn làm việc với những đồng nghiệp nhiều kinh nghiệm hơn.
+m|This job can be stressful, especially before a product launch. How do you usually deal with pressure?|Công việc này có thể căng thẳng, nhất là trước khi ra mắt sản phẩm. Em thường xử lý áp lực thế nào?
+f|I make a list, decide what is truly urgent, and tell my manager immediately if a deadline seems unrealistic.|Em lập danh sách, xác định việc nào thật sự gấp, và báo ngay cho quản lý nếu hạn chót có vẻ không khả thi.
+m|That is a sensible approach. Do you have any questions for me about the company?|Cách đó hợp lý. Em có câu hỏi nào cho tôi về công ty không?
+f|Yes. How would you measure success in this role after the first six months?|Có ạ. Sau sáu tháng đầu, anh sẽ đánh giá thành công ở vị trí này như thế nào?
+m|Excellent question. We would expect you to run one complete campaign independently, with support when you need it.|Câu hỏi rất hay. Chúng tôi mong em tự chạy trọn một chiến dịch, và có người hỗ trợ khi em cần.
+f|That sounds like exactly the kind of challenge I am looking for. Thank you for explaining it so clearly.|Nghe đúng là kiểu thử thách em đang tìm. Cảm ơn anh đã giải thích rõ ràng.
+m|It was a pleasure to meet you. We will contact you before the end of next week.|Rất vui được gặp em. Chúng tôi sẽ liên hệ với em trước cuối tuần sau.
+# de-tiet-kiem|Quản lý tiền khi mới đi làm
+m|I received my first salary at the age of twenty-two, and by the end of the month it had completely disappeared.|Tôi nhận tháng lương đầu tiên năm hai mươi hai tuổi, và đến cuối tháng nó đã biến mất hoàn toàn.
+m|The strange thing was that I couldn't remember buying anything particularly expensive.|Điều lạ là tôi không nhớ mình đã mua thứ gì đặc biệt đắt.
+m|A colleague suggested writing down every single expense for thirty days, without trying to change anything.|Một đồng nghiệp gợi ý ghi lại từng khoản chi trong ba mươi ngày, không cố thay đổi gì cả.
+m|The result was embarrassing. Coffee, delivery fees, and forgotten subscriptions were quietly eating my income.|Kết quả thật xấu hổ. Cà phê, phí giao hàng và những gói đăng ký bị quên đang lặng lẽ ăn hết thu nhập của tôi.
+m|None of those purchases was a serious mistake, but together they were larger than my rent.|Không khoản nào là sai lầm nghiêm trọng, nhưng cộng lại chúng lớn hơn cả tiền thuê nhà.
+m|The first improvement I made was to save money automatically on the day my salary arrived.|Thay đổi đầu tiên của tôi là tự động để dành tiền ngay ngày lương về.
+m|If you wait until the end of the month, there is usually nothing left to save.|Nếu chờ đến cuối tháng thì thường chẳng còn gì để tiết kiệm.
+m|I started with a small amount, because an unrealistic goal would only have discouraged me.|Tôi bắt đầu với một khoản nhỏ, vì mục tiêu không thực tế chỉ làm tôi nản.
+m|The second step was to build an emergency fund, so that a broken laptop would not become a crisis.|Bước thứ hai là lập quỹ khẩn cấp, để máy tính hỏng không thành khủng hoảng.
+m|Many experts recommend enough to cover three to six months of basic expenses, although reaching that level takes time.|Nhiều chuyên gia khuyên nên có đủ chi phí cơ bản cho ba đến sáu tháng, dù đạt mức đó cần thời gian.
+m|I also learned to be suspicious of the phrase, you deserve it, whenever it appeared beside a price.|Tôi cũng học cách nghi ngờ câu, bạn xứng đáng có nó, mỗi khi nó đứng cạnh một mức giá.
+m|Before buying something that I don't urgently need, I wait for a week and then decide again.|Trước khi mua thứ không cần gấp, tôi chờ một tuần rồi quyết định lại.
+m|On the other hand, I refuse to feel guilty about spending money on things that really matter to me.|Mặt khác, tôi không chịu thấy tội lỗi khi tiêu tiền cho những thứ thật sự quan trọng với mình.
+m|For me, those things are books and visiting my parents, but your list will probably be different.|Với tôi, đó là sách và những chuyến về thăm bố mẹ, còn danh sách của bạn có lẽ sẽ khác.
+m|A budget is not a punishment. It is simply a decision that you make in advance, while you are calm.|Ngân sách không phải hình phạt. Nó chỉ là quyết định bạn đưa ra từ trước, lúc còn bình tĩnh.
+m|I also talk about money with two close friends, because staying silent about it only made me more anxious.|Tôi cũng nói chuyện tiền bạc với hai người bạn thân, vì im lặng chỉ làm tôi lo hơn.
+m|We compare our mistakes honestly, and nobody is allowed to judge anybody else.|Chúng tôi thật thà so những sai lầm của mình, và không ai được phán xét ai.
+m|I'm certainly not rich, but I sleep better now, and that feeling is worth more than another delivery.|Tôi chắc chắn không giàu, nhưng giờ ngủ ngon hơn, và cảm giác đó đáng giá hơn một lần đặt hàng nữa.
+# de-ca-phe|Hành trình của hạt cà phê
+f|Coffee is part of the daily routine for millions of people, but very few of them think about where it began.|Cà phê là một phần thói quen hằng ngày của hàng triệu người, nhưng rất ít người nghĩ nó bắt đầu từ đâu.
+f|According to a popular legend, an Ethiopian goat herder noticed that his animals became unusually energetic after eating certain red berries.|Theo một truyền thuyết phổ biến, một người chăn dê ở Ethiopia nhận thấy đàn dê hăng hái khác thường sau khi ăn một loại quả đỏ.
+f|Historians cannot confirm the story, but they agree that coffee plants originally grew wild in that region.|Các nhà sử học không xác nhận được câu chuyện, nhưng đồng ý rằng cây cà phê vốn mọc hoang ở vùng đó.
+f|By the fifteenth century, people in Yemen were preparing a drink that we would recognize today.|Đến thế kỷ mười lăm, người dân ở Yemen đã pha một thức uống mà ngày nay ta sẽ nhận ra.
+f|From there it spread through the Middle East, where coffee houses became important places for conversation, music, and business.|Từ đó nó lan khắp Trung Đông, nơi các quán cà phê trở thành chỗ quan trọng để trò chuyện, nghe nhạc và làm ăn.
+f|European visitors were fascinated, and similar establishments soon opened in Venice, London, and Paris.|Du khách châu Âu bị cuốn hút, và những quán tương tự sớm mở ra ở Venice, London và Paris.
+f|In London, some of them were called penny universities, because one coin bought you a drink and an intelligent discussion.|Ở London, một số quán được gọi là đại học một xu, vì một đồng xu mua được cốc cà phê và một cuộc bàn luận thú vị.
+f|The French introduced coffee to Vietnam in the nineteenth century, and the plant adapted well to the central highlands.|Người Pháp đưa cà phê vào Việt Nam ở thế kỷ mười chín, và cây thích nghi tốt với vùng Tây Nguyên.
+f|Vietnam is now one of the largest producers in the world, particularly of a strong variety known as robusta.|Việt Nam nay là một trong những nước sản xuất lớn nhất thế giới, nhất là loại cà phê đậm gọi là robusta.
+f|The local style, prepared slowly with a metal filter, developed its own delicious traditions.|Kiểu pha của người Việt, nhỏ giọt chậm qua phin kim loại, đã tạo nên những nét truyền thống rất ngon.
+f|Fresh milk was once difficult to obtain, so people used sweet condensed milk instead.|Ngày trước sữa tươi khó kiếm, nên người ta dùng sữa đặc có đường thay thế.
+f|In Hanoi, a creative bartender replaced the milk with whipped egg yolk during a time of shortage.|Ở Hà Nội, một người pha chế sáng tạo đã thay sữa bằng lòng đỏ trứng đánh bông vào thời khan hiếm.
+f|The result, egg coffee, tastes almost like a dessert and attracts curious travelers from every continent.|Kết quả là cà phê trứng, có vị gần như món tráng miệng và thu hút du khách tò mò từ mọi châu lục.
+f|Behind every cup, however, there are farmers whose income depends on prices they cannot control.|Nhưng đằng sau mỗi tách cà phê là những người nông dân có thu nhập phụ thuộc vào giá cả họ không kiểm soát được.
+f|Changing weather also threatens many growing regions, since the plants are sensitive to heat and drought.|Thời tiết thay đổi cũng đe dọa nhiều vùng trồng, vì cây cà phê nhạy cảm với nóng và hạn hán.
+f|Many people now deliberately choose coffee from producers who guarantee the growers a more reliable price.|Giờ đây nhiều người chủ động chọn cà phê của những nhà sản xuất bảo đảm giá ổn định hơn cho người trồng.
+f|So the next time you order a coffee, take a moment to appreciate the long journey inside that small cup.|Vậy lần tới khi gọi một tách cà phê, hãy dành chút thời gian trân trọng chặng đường dài trong chiếc cốc nhỏ ấy.
+# de-thien-kien|Khi ta chỉ thấy điều mình muốn tin
+f|Most of us like to imagine that our opinions are the logical result of careful observation.|Hầu hết chúng ta thích nghĩ rằng ý kiến của mình là kết quả hợp lý của việc quan sát cẩn thận.
+f|Psychologists, unfortunately, have demonstrated that the process often operates in the opposite direction.|Đáng tiếc, các nhà tâm lý học đã cho thấy quá trình này thường diễn ra theo chiều ngược lại.
+f|We adopt a belief first, and afterwards we selectively collect evidence that appears to support it.|Ta tin một điều trước, sau đó mới chọn lọc những bằng chứng có vẻ ủng hộ nó.
+f|This tendency is known as confirmation bias, and it affects intelligent people as much as anyone else.|Khuynh hướng này gọi là thiên kiến xác nhận, và nó ảnh hưởng đến người thông minh chẳng kém gì ai.
+f|Suppose you are convinced that a particular colleague is unreliable.|Giả sử bạn tin chắc rằng một đồng nghiệp nào đó không đáng tin.
+f|You will immediately notice every occasion on which they arrive late or miss a deadline.|Bạn sẽ để ý ngay mỗi lần người đó đến muộn hoặc trễ hạn.
+f|Their numerous successes, meanwhile, will be dismissed as exceptions or simply go unnoticed.|Trong khi đó, nhiều thành công của họ sẽ bị coi là ngoại lệ hoặc không được để ý.
+f|The internet has arguably intensified this problem, since any claim can be supported by somebody somewhere.|Có thể nói internet đã làm vấn đề này nặng thêm, vì điều gì cũng có ai đó ở đâu đó ủng hộ.
+f|When we search for information, we frequently phrase the question in a way that guarantees the answer we prefer.|Khi tìm thông tin, ta thường đặt câu hỏi theo cách bảo đảm có được câu trả lời mình thích.
+f|Awareness alone does not eliminate the bias, but several habits can substantially reduce its influence.|Chỉ nhận biết thôi không xóa được thiên kiến, nhưng vài thói quen có thể giảm đáng kể ảnh hưởng của nó.
+f|Before making an important decision, ask what evidence would persuade you to change your mind.|Trước khi quyết định điều quan trọng, hãy tự hỏi bằng chứng nào sẽ thuyết phục mình đổi ý.
+f|If nothing could possibly do so, you are probably defending an identity rather than evaluating an argument.|Nếu chẳng điều gì làm được vậy, có lẽ bạn đang bảo vệ cái tôi chứ không phải đánh giá một lập luận.
+f|It is also worthwhile to discuss your reasoning with someone who genuinely disagrees with you.|Cũng nên bàn về lý lẽ của mình với một người thật sự không đồng ý với bạn.
+f|Listen with the intention of understanding, instead of preparing your response while they are speaking.|Hãy nghe để hiểu, thay vì chuẩn bị câu đáp trả trong lúc họ đang nói.
+f|Changing your opinion can feel embarrassing, but it is actually a sign of intellectual maturity.|Đổi ý có thể khiến bạn thấy ngượng, nhưng thật ra đó là dấu hiệu của sự trưởng thành về trí tuệ.
+f|You can also write down your prediction beforehand, so that you cannot quietly adjust it afterwards.|Bạn cũng có thể ghi dự đoán của mình ra trước, để sau đó không thể lặng lẽ sửa nó đi.
+f|In a group, it is useful to appoint one person whose specific role is to question the popular opinion.|Trong một nhóm, nên cử một người có vai trò riêng là đặt câu hỏi với ý kiến được số đông ưa chuộng.
+f|None of these methods is perfect, but together they create a little distance between you and your first impression.|Không cách nào hoàn hảo, nhưng cùng nhau chúng tạo ra chút khoảng cách giữa bạn và ấn tượng ban đầu.
+f|After all, the objective is not to have been right from the beginning, but to become less wrong eventually.|Xét cho cùng, mục tiêu không phải là đúng ngay từ đầu, mà là dần dần bớt sai.

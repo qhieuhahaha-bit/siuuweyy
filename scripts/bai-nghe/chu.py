@@ -34,16 +34,16 @@ def show(p):
 
 
 def start():
-    global G, D, E, had
+    global G, D, E
     import pocketsphinx, espeakng_loader
     from phonemizer.backend.espeak.wrapper import EspeakWrapper
     from phonemizer.backend import EspeakBackend
     import phien_am
-    G, had = phien_am, set()
+    G = phien_am
     EspeakWrapper.set_library(espeakng_loader.get_library_path())
     EspeakWrapper.set_data_path(espeakng_loader.get_data_path())
     E = EspeakBackend("en-us", with_stress=True)
-    D = pocketsphinx.Decoder(lm=None, loglevel="FATAL", beam=1e-200, wbeam=1e-200, pbeam=1e-200, maxhmmpf=-1, maxwpf=-1, bestpath=False)
+    D = [(pocketsphinx.Decoder(lm=None, loglevel="FATAL", beam=b, wbeam=b, pbeam=b, maxhmmpf=-1, maxwpf=-1, bestpath=False), set()) for b in (1e-200, 1e-300)]
 
 
 def guess(w):
@@ -73,6 +73,11 @@ def sounds(text):
             if cur[0] != want[k]:
                 break
             out.append(cur[1].strip()); cur = ("", ""); k += 1
+    # năm đọc là "eighteen forty-four", không phải "eighteen hundred forty-four"
+    for n, w in enumerate(want[: len(out)]):
+        y = re.findall(r"(?<![\d,.$])1[1-9]\d\d(?![\d,.]\d|\d)", w)
+        if y and y[0][2:] != "00":
+            out[n] = re.sub("h[ˈˌ]?ʌndɹəd ", "ˈO " if y[0][2] == "0" else "", out[n])
     return out if len(out) == len(want) else None
 
 
@@ -82,7 +87,15 @@ def arpa(p):
 
 
 def align(pcm, a, b, text):
-    """(mốc, phiên âm) của một câu nằm từ giây a đến giây b."""
+    """(mốc, phiên âm) của một câu nằm từ giây a đến giây b. Không khớp được thì nới biên và nới ngưỡng rồi thử lại."""
+    for k, l, r in ((0, 0, 0), (1, 0, 0), (1, 0.05, 0.1), (1, 0.03, 0.2), (1, 0.1, 0.2), (1, 0, 0.3), (1, 0.15, 0.3), (1, 0.2, 0.05), (1, 0.3, 0.4)):
+        t, p = once(pcm, max(0, a - l), b + r, text, *D[k])
+        if max(t, default=0) >= 0:
+            break
+    return t, p
+
+
+def once(pcm, a, b, text, D, had):
     ph = sounds(text) or [guess(w) if re.search(r"\w", w) else "" for w in text.split()]
     names, own = [], []
     for n, (w, p) in enumerate(zip(text.split(), ph)):
@@ -165,8 +178,8 @@ if __name__ == "__main__":
         l = json.loads(l)
         S.setdefault(l["id"], []).append(l)
     L = [f.rsplit("/", 1)[1][:-5] for f in glob.glob(R + "public/bai-nghe/*.json")]
-    if len(sys.argv) > 2:  # chỉ làm các bài có mã bắt đầu bằng chữ này
-        L, S = [i for i in L if i.startswith(sys.argv[2])], {i: x for i, x in S.items() if i.startswith(sys.argv[2])}
+    if len(sys.argv) > 2:  # chỉ làm các bài có mã bắt đầu bằng một trong các chữ này
+        L, S = [i for i in L if i.startswith(tuple(sys.argv[2:]))], {i: x for i, x in S.items() if i.startswith(tuple(sys.argv[2:]))}
     n = bad = lost = 0
     fail = []
     with Pool(4, start) as p:

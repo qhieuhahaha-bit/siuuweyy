@@ -68,6 +68,8 @@
 5282264|Công dân số tốt là thế nào?
 6284830|Đối phó bắt nạt qua mạng
 7908673|Học kỹ năng mới bằng chứng chỉ ngắn
+6994154|Đếm âm tiết để viết thơ
+7614325|Sửa bài viết của bạn đọc: tiền tố và mạo từ
 # np-viet-cau|Mẫu câu khi viết
 3427791|Mẫu câu để viết tốt hơn, phần 1
 3459324|Mẫu câu để viết tốt hơn, phần 2
@@ -82,6 +84,8 @@
 6696019|Viết rõ ràng với chủ ngữ trừu tượng
 5957155|Viết đơn giản để nghe thông minh hơn
 7543267|Các loại câu
+4385222|Mệnh đề trạng ngữ chỉ thời gian
+3539624|Cụm phân từ qua bài hát
 # np-thi|Các thì trong tiếng Anh
 3123576|Nhập môn các thì
 2935173|Vui với thì tương lai
@@ -159,3 +163,4 @@
 5930912|Vì sao nói “How come?”
 7045997|Cách đọc năm trong tiếng Anh Mỹ
 6581107|Các cách nói không đồng ý
+7487402|It sure as heck ain’t good nghĩa là gì

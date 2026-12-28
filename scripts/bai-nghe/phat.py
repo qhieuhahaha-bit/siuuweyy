@@ -20,7 +20,7 @@ def cut(i,a,b):
   mean=float(re.search(r'mean_volume: (\S+)',v)[1]);peak=float(re.search(r'max_volume: (\S+)',v)[1]);gain=min(-20-mean,-1.5-peak)
   subprocess.run(['ffmpeg','-v','error','-y','-ss',str(a),'-t',str(round(b-a,2)),'-i',f'm/{i}.mp3','-ac','1','-ar','22050','-af',f'afade=t=in:d=0.05,volume={gain:.1f}dB','-ar','22050','-map_metadata','-1','-c:a','libmp3lame','-b:a','24k','-write_xing','1',o],check=True);marks[i]=n
 marks=json.load(open('marks.json')) if os.path.exists('marks.json') else {}
-folders=[];jobs=[];out=0
+folders=[];jobs=[];fresh=[];out=0
 files=['cong-so','noi-chuyen','them','thanh-ngu','phan-biet','hoc','truyen','my']
 have=set(files)|{'x'}
 assert set(f[:-4] for f in os.listdir(R+'content/thu-vien') if f.endswith('.txt'))<=have,os.listdir(R+'content/thu-vien')
@@ -38,7 +38,10 @@ for f in files:
     text=' '.join(x[2] for x in s);d=json.load(open(f't/{i}.json'));h=hardness(text);stat[i]=h
     band='B1';w=words(text)
     folders[-1][2].append([i,h,t,round(seg[-1][1]-seg[0][0]),len(seg)])
-    json.dump(dict(title=d['title'].strip(),link=d['link'],s=seg,w=w),open(f'{O}{i}.json','w'),ensure_ascii=False,separators=(',',':'));jobs.append((i,a,b))
+    old=json.load(open(f'{O}{i}.json'))['s'] if os.path.exists(f'{O}{i}.json') else []
+    # bài không đổi thì giữ nguyên nghĩa và mốc từng chữ đã có
+    if [x[:3] for x in old]!=seg:json.dump(dict(title=d['title'].strip(),link=d['link'],s=seg,w=w),open(f'{O}{i}.json','w'),ensure_ascii=False,separators=(',',':'));fresh.append(i)
+    jobs.append((i,a,b))
 with Pool(3) as ex:list(ex.map(lambda x:cut(*x),jobs))
 json.dump(marks,open('marks.json','w'))
 def band(h):return 'A2' if h<30 else 'B1' if h<42 else 'B2' if h<54 else 'C1'
@@ -53,4 +56,4 @@ ids={x[0] for x in jobs}
 for f in os.listdir(O):
   if f.rsplit('.',1)[0] not in ids and not f.startswith('de-'):os.remove(O+f)
 v=sorted(stat.values());import collections
-print('bài',len(jobs),'loại',out,'thư mục',len(folders),'giây',min(e[3] for f in folders for e in f[2]),max(e[3] for f in folders for e in f[2]));print([v[len(v)*q//10] for q in range(10)],collections.Counter(e[1] for f in folders for e in f[2]))
+print('bài mới',*fresh);print('bài',len(jobs),'loại',out,'thư mục',len(folders),'giây',min(e[3] for f in folders for e in f[2]),max(e[3] for f in folders for e in f[2]));print([v[len(v)*q//10] for q in range(10)],collections.Counter(e[1] for f in folders for e in f[2]))

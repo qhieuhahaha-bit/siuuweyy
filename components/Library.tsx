@@ -11,7 +11,7 @@ import { ScoreCard, Stars } from "./ScoreCard";
 type Kind = "h" | "c";
 const says = { good: "Bài đạt từ 70%", low: "Bài chưa đạt 70%", none: "Bạn chưa làm bài này" };
 /** Hình đứng cạnh tên mỗi nhóm thư mục, lấy từ tranh đồ vật của các bài học. */
-const pictures: Record<string, string> = { ngan: "goi-ca-phe", de: "noi-ve-tinh-cach", ch: "o-san-bay", tn: "hoi-tham-ban-be", pb: "ta-ngoai-hinh", ht: "nganh-hoc", np: "trong-lop-hoc", tr: "chao-nguoi-moi-gap", mt: "hoi-duong", kh: "ta-trieu-chung" };
+const pictures: Record<string, string> = { ngan: "goi-ca-phe", de: "noi-ve-tinh-cach", kho: "hoi-nha-tuyen-dung", ch: "o-san-bay", tn: "hoi-tham-ban-be", pb: "ta-ngoai-hinh", ht: "nganh-hoc", np: "trong-lop-hoc", tr: "chao-nguoi-moi-gap", mt: "hoi-duong", kh: "ta-trieu-chung" };
 const span = (list: Entry[]) => { const b = bands.filter((x) => list.some((e) => e.band === x.id)); return b.length > 1 ? `${b[0].id} đến ${b.at(-1)!.id}` : b[0]?.id; };
 
 /** Kho bài xếp theo thư mục, dùng chung cho Shadowing và Nghe chép. */

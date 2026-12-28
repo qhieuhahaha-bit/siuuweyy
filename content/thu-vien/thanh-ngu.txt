@@ -84,6 +84,7 @@
 5938829|Nói với người đã đồng ý sẵn
 7288970|Ngôn ngữ rập khuôn trong công việc
 7277458|Đừng vẽ rắn thêm chân
+5256108|Pettifogging, cãi vặt ở Thượng viện
 # tn-ung-xu|Ứng xử với người khác
 7869753|Giao thiệp với người nổi tiếng
 7508387|Mắng cho một trận
@@ -115,6 +116,7 @@
 7158652|Người vụng tay vụng chân
 6499807|Hy vọng không bao giờ tắt
 7604971|Tách cái tốt khỏi cái xấu
+3828570|Lunatic fringe, nhóm cực đoan bên lề
 # tn-gia-dinh|Gia đình và tình cảm
 7480124|Vì sao kết hôn gọi là “thắt nút”?
 7963076|Thế nào là “cặp đôi quyền lực”?
@@ -196,6 +198,7 @@
 7359251|Hiện đại nhất vào lúc này
 6280374|Thả thần đèn ra khỏi chai
 7703514|Trông cậy vào điều gì đó
+4498317|Flip-flop, đôi dép và sự đổi ý
 # tn-con-so|Con số, khoảng cách và nơi chốn
 7128991|Các cụm từ với con số
 7186293|Nhìn đâu cũng thấy đôi

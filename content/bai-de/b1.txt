@@ -1,0 +1,114 @@
+# de-thue-nha|Đi xem căn hộ cho thuê
+f|Hello, I'm here to see the apartment that was advertised online. Is it still available?|Chào anh, tôi đến xem căn hộ đăng trên mạng. Nó còn trống không ạ?
+m|Yes, it is. Come in. The previous tenant moved out last weekend, so everything has just been cleaned.|Còn chị ạ. Mời chị vào. Người thuê trước vừa dọn đi cuối tuần rồi, nên mọi thứ mới được lau dọn.
+f|It's brighter than I expected. Does the living room get direct sunlight in the afternoon?|Sáng hơn tôi nghĩ. Phòng khách buổi chiều có nắng chiếu thẳng vào không?
+m|Only for about an hour. The windows face southeast, so it is pleasant in the morning and cool later on.|Chỉ khoảng một tiếng thôi. Cửa sổ hướng đông nam, nên buổi sáng dễ chịu và về sau thì mát.
+f|That's good to know. The advertisement mentioned that the rent includes some of the bills.|Biết vậy thì tốt. Quảng cáo có nói tiền thuê đã gồm một số hóa đơn.
+m|It covers water and internet. Electricity is separate, and you pay according to what you actually use.|Đã gồm nước và internet. Điện tính riêng, chị trả theo mức dùng thực tế.
+f|I noticed a dark patch on the bathroom ceiling. Has there been a leak recently?|Tôi thấy có vết sẫm trên trần phòng tắm. Gần đây có bị rò nước không ạ?
+m|There was a small leak upstairs in March. The pipe has been repaired, but the ceiling hasn't been repainted yet.|Hồi tháng Ba tầng trên có rò một chút. Ống đã sửa rồi, nhưng trần chưa sơn lại.
+f|I would want that finished before I move in, and I'd prefer to have the promise in writing.|Tôi muốn việc đó xong trước khi dọn vào, và muốn có cam kết bằng văn bản.
+m|That's perfectly reasonable. I can add it to the contract, together with the date of the repair.|Hoàn toàn hợp lý. Tôi có thể ghi vào hợp đồng, kèm ngày sửa.
+f|How much is the deposit, and under what conditions would you keep part of it?|Tiền cọc bao nhiêu, và trong trường hợp nào anh sẽ giữ lại một phần?
+m|The deposit is equal to two months of rent. I only keep money if something is seriously damaged.|Cọc bằng hai tháng tiền thuê. Tôi chỉ giữ tiền nếu có thứ gì hư hỏng nặng.
+f|In that case, let's take photographs of every room together, so that nobody can disagree later.|Vậy mình cùng chụp ảnh từng phòng nhé, để sau này không ai cãi được.
+m|I wish all my tenants were so organized. Do you have any pets, by the way?|Giá mà người thuê nào cũng kỹ như chị. Nhân tiện, chị có nuôi thú cưng không?
+f|Just one elderly cat who sleeps for most of the day. Would that be a problem?|Chỉ có một con mèo già, ngủ gần cả ngày. Có vấn đề gì không anh?
+m|Not at all, as long as the neighbors don't complain about the noise. Are you planning to stay long?|Không sao, miễn là hàng xóm không than phiền vì ồn. Chị định ở lâu không?
+f|At least a year, and possibly longer if my contract at work is extended.|Ít nhất một năm, và có thể lâu hơn nếu hợp đồng công việc của tôi được gia hạn.
+m|Wonderful. Take a day to think about it, and call me if you have any other questions.|Tuyệt quá. Chị cứ suy nghĩ một ngày, có câu hỏi gì khác thì gọi cho tôi.
+# de-khieu-nai|Khiếu nại một món hàng bị lỗi
+m|Customer service, this is Daniel speaking. How can I help you today?|Bộ phận chăm sóc khách hàng, tôi là Daniel. Hôm nay tôi giúp gì được cho chị?
+f|Hi, Daniel. I ordered a coffee machine from your website, and it stopped working after only three days.|Chào anh Daniel. Tôi đặt một máy pha cà phê trên trang của các anh, và mới ba ngày nó đã hỏng.
+m|I'm very sorry to hear that. Could you describe what happens when you try to use it?|Tôi rất tiếc khi nghe vậy. Chị tả giúp tôi chuyện gì xảy ra khi chị dùng máy được không?
+f|The light comes on and I can hear a strange noise, but no water comes through, no matter what I press.|Đèn sáng và tôi nghe tiếng kêu lạ, nhưng nước không chảy ra, dù tôi bấm gì đi nữa.
+m|I see. Have you already tried cleaning the filter, as the instructions recommend?|Tôi hiểu rồi. Chị đã thử rửa bộ lọc như hướng dẫn chưa ạ?
+f|Yes, twice. I also watched the video on your website and followed every step carefully.|Rồi, hai lần. Tôi cũng đã xem video trên trang web và làm theo cẩn thận từng bước.
+m|Thank you for being so thorough. In that case, it sounds as if the pump is faulty.|Cảm ơn chị đã làm kỹ như vậy. Thế thì có vẻ máy bơm bị lỗi.
+f|What are my options? To be honest, I'm rather disappointed, because it was a birthday present for my father.|Tôi có những lựa chọn nào? Thật lòng thì tôi khá thất vọng, vì đó là quà sinh nhật cho bố tôi.
+m|I completely understand. You can either receive a replacement or get a full refund within five working days.|Tôi hoàn toàn hiểu. Chị có thể nhận máy mới hoặc được hoàn tiền đầy đủ trong năm ngày làm việc.
+f|I'd prefer a replacement, provided that it arrives before Saturday. That's when the family is getting together.|Tôi muốn đổi máy, với điều kiện hàng đến trước thứ Bảy. Hôm đó cả nhà tụ họp.
+m|Let me check with the warehouse. Yes, if I send it by express delivery, it should reach you on Thursday.|Để tôi hỏi kho. Được chị ạ, nếu tôi gửi chuyển phát nhanh thì thứ Năm sẽ đến.
+f|And who pays for returning the broken machine? The box is quite heavy.|Còn ai trả phí gửi lại máy hỏng? Cái hộp khá nặng.
+m|We do, naturally. The driver will collect it when the new one is delivered, so you won't need to go anywhere.|Tất nhiên là bên tôi trả. Tài xế sẽ lấy máy cũ khi giao máy mới, nên chị không phải đi đâu.
+f|That would be extremely helpful. Could you confirm all of this by email, please?|Vậy thì tiện quá. Anh xác nhận tất cả qua email giúp tôi nhé?
+m|I'm sending it right now. I have also added a small discount for your next order, as an apology.|Tôi đang gửi ngay đây. Tôi cũng thêm một khoản giảm giá nhỏ cho đơn sau của chị để xin lỗi.
+f|I appreciate that. I was prepared for a long argument, but you've made this surprisingly easy.|Tôi rất cảm kích. Tôi đã chuẩn bị tinh thần cãi nhau lâu, nhưng anh làm mọi chuyện dễ dàng bất ngờ.
+m|That's what we're here for. Is there anything else I can do for you today?|Đó là việc của chúng tôi mà. Hôm nay tôi còn giúp gì được cho chị không?
+f|No, that's everything. I'll keep your message, just in case something goes wrong again. Thank you, Daniel, and have a good afternoon.|Không, thế là đủ rồi. Tôi sẽ giữ tin nhắn của anh phòng khi lại có trục trặc. Cảm ơn anh Daniel, chúc anh buổi chiều tốt lành.
+# de-hoc-nau|Học nấu ăn khi sống một mình
+f|When I moved to the city for university, I could prepare exactly two dishes, and one of them was instant noodles.|Khi lên thành phố học đại học, tôi nấu được đúng hai món, và một trong hai là mì gói.
+f|For the first few months I ordered almost everything I ate, which seemed convenient until I checked my bank account.|Mấy tháng đầu tôi đặt gần như mọi bữa ăn, có vẻ tiện cho đến khi tôi xem tài khoản ngân hàng.
+f|I was spending nearly half of my budget on food that arrived cold and wrapped in layers of plastic.|Tôi đang tiêu gần nửa ngân sách cho đồ ăn giao đến đã nguội và bọc nhiều lớp nhựa.
+f|So I made an agreement with myself: I would cook dinner at least four times a week.|Vì vậy tôi giao kèo với chính mình: mỗi tuần nấu bữa tối ít nhất bốn lần.
+f|The beginning was a complete disaster. I burned the rice, forgot the salt, and once set off the smoke alarm.|Ban đầu là thảm họa hoàn toàn. Tôi làm cháy cơm, quên muối, và có lần làm chuông báo khói kêu.
+f|My neighbor, a retired chef, knocked on the door to make sure that I was still alive.|Hàng xóm của tôi, một đầu bếp đã nghỉ hưu, gõ cửa để xem tôi còn sống không.
+f|Instead of laughing, he gave me a piece of advice that I have never forgotten.|Thay vì cười, ông cho tôi một lời khuyên tôi không bao giờ quên.
+f|Don't collect a hundred recipes, he said. Choose five, and repeat them until you no longer need instructions.|Đừng sưu tầm cả trăm công thức, ông nói. Hãy chọn năm món, và nấu đi nấu lại cho đến khi không cần hướng dẫn nữa.
+f|I followed his suggestion, and gradually I began to understand why each step was necessary.|Tôi làm theo, và dần dần bắt đầu hiểu vì sao mỗi bước lại cần thiết.
+f|Garlic burns quickly, so it goes in after the onion. Meat needs to rest, otherwise it loses its juice.|Tỏi nhanh cháy nên cho vào sau hành. Thịt cần để nghỉ, nếu không sẽ mất nước ngọt.
+f|Once you understand the principle, you can replace one ingredient with another without being afraid.|Khi hiểu nguyên tắc rồi, bạn có thể thay nguyên liệu này bằng nguyên liệu khác mà không sợ.
+f|I also discovered that planning is more important than talent, especially when you are hungry and tired.|Tôi cũng phát hiện rằng lên kế hoạch quan trọng hơn tài năng, nhất là khi vừa đói vừa mệt.
+f|On Sundays I wash the vegetables and cook a large pot of soup, which saves me during a busy week.|Chủ nhật tôi rửa rau và nấu một nồi súp to, nhờ vậy mà sống sót qua tuần bận rộn.
+f|These days, my friends come over every month, and everybody is responsible for bringing one dish.|Bây giờ tháng nào bạn bè cũng đến chơi, và mỗi người có trách nhiệm mang một món.
+f|My cooking is still far from perfect, but nobody has complained, and the smoke alarm has been silent for a year.|Tôi nấu vẫn còn xa mới hoàn hảo, nhưng chưa ai than phiền, và chuông báo khói đã im cả năm nay.
+f|I still burn the rice occasionally, but now I laugh about it and simply open a window.|Thỉnh thoảng tôi vẫn làm cháy cơm, nhưng giờ tôi chỉ cười và mở cửa sổ ra.
+f|What surprised me most is that cooking has become the quietest and most relaxing part of my evening.|Điều làm tôi ngạc nhiên nhất là nấu ăn đã thành phần yên tĩnh và thư giãn nhất trong buổi tối của tôi.
+f|If you are living alone for the first time, start with something simple, and be patient with yourself.|Nếu lần đầu bạn sống một mình, hãy bắt đầu với món đơn giản, và kiên nhẫn với bản thân.
+# de-chay-bo|Lần đầu chạy nửa marathon
+f|If you had told me two years ago that I would run a half marathon, I would have laughed.|Nếu hai năm trước bạn bảo tôi sẽ chạy nửa marathon, chắc tôi đã cười.
+f|At school I was always the last person to finish, and I invented creative excuses to avoid sports lessons.|Hồi đi học tôi luôn là người về cuối, và hay bịa lý do sáng tạo để trốn giờ thể dục.
+f|Everything changed when my doctor warned me that sitting for ten hours a day was damaging my health.|Mọi thứ thay đổi khi bác sĩ cảnh báo rằng ngồi mười tiếng mỗi ngày đang làm hại sức khỏe của tôi.
+f|I decided to start running, mainly because it was free and did not require any special equipment.|Tôi quyết định bắt đầu chạy, chủ yếu vì nó miễn phí và không cần dụng cụ đặc biệt.
+f|My first attempt lasted for about four minutes, and I had to hold on to a tree to breathe.|Lần thử đầu tiên kéo dài khoảng bốn phút, và tôi phải bám vào một cái cây để thở.
+f|A more experienced runner in the park noticed me and gave me some unexpectedly simple advice.|Một người chạy giàu kinh nghiệm trong công viên để ý thấy và cho tôi lời khuyên đơn giản bất ngờ.
+f|You are running too fast, she said. If you can't have a conversation, slow down.|Em chạy nhanh quá, cô ấy nói. Nếu không nói chuyện được thì hãy chậm lại.
+f|So I alternated between running and walking, and every week I made the running part slightly longer.|Vì vậy tôi xen kẽ chạy với đi bộ, và mỗi tuần kéo dài phần chạy thêm một chút.
+f|Progress was slow, and there were rainy mornings when staying in bed seemed like a much better idea.|Tiến bộ chậm, và có những sáng mưa mà nằm trên giường có vẻ là ý hay hơn nhiều.
+f|What kept me going was a group of strangers who met at the same corner every Saturday.|Điều giữ tôi tiếp tục là một nhóm người lạ gặp nhau ở cùng góc phố mỗi thứ Bảy.
+f|Nobody cared about my speed. They only cared whether I came back the following week.|Chẳng ai quan tâm tôi chạy nhanh hay chậm. Họ chỉ quan tâm tuần sau tôi có quay lại không.
+f|After eight months, one of them signed me up for a half marathon without asking for my permission.|Sau tám tháng, một người trong nhóm đăng ký cho tôi chạy nửa marathon mà không hỏi ý.
+f|On the day of the race I was so nervous that I put my shirt on backwards.|Hôm thi tôi hồi hộp đến mức mặc áo ngược.
+f|The last three kilometers were painful, but an old man beside me kept telling terrible jokes until we finished.|Ba ki-lô-mét cuối rất đau, nhưng một ông cụ chạy cạnh cứ kể chuyện cười dở tệ cho đến khi chúng tôi về đích.
+f|My time was not impressive, and I came nowhere near the front, but I cried when I crossed the line.|Thành tích của tôi không có gì đáng nể, và còn cách rất xa nhóm đầu, nhưng tôi đã khóc khi qua vạch đích.
+f|Since then I have run two more races, and I have been slower each time without feeling disappointed.|Từ đó tôi đã chạy thêm hai cuộc đua, lần nào cũng chậm hơn mà không hề thất vọng.
+f|Running has given me better sleep, a few good friends, and an excuse to eat a large breakfast.|Chạy bộ cho tôi giấc ngủ ngon hơn, vài người bạn tốt và một cái cớ để ăn bữa sáng thật to.
+f|If you want to begin, don't buy expensive shoes immediately. Just go out for ten minutes and see how you feel.|Nếu bạn muốn bắt đầu, đừng mua giày đắt tiền ngay. Cứ ra ngoài mười phút rồi xem mình thấy thế nào.
+f|I had always believed that I was not a sporty person, and that was simply a story I had been telling myself.|Tôi luôn tin mình không phải người có khiếu thể thao, và đó chỉ là câu chuyện tôi vẫn tự kể với mình.
+# de-tinh-nguyen|Mùa hè dạy học ở vùng núi
+m|Last summer I spent six weeks teaching English in a small village in the mountains.|Mùa hè năm ngoái tôi dạy tiếng Anh sáu tuần ở một ngôi làng nhỏ trên núi.
+m|I arrived with a suitcase full of games, photographs, and lesson plans that I was extremely proud of.|Tôi đến với một va li đầy trò chơi, tranh ảnh và giáo án mà tôi rất tự hào.
+m|By the end of the first morning, I realized that almost none of my plans would work.|Hết buổi sáng đầu tiên, tôi nhận ra hầu như không kế hoạch nào của mình dùng được.
+m|There were thirty children between the ages of six and fourteen, all sitting in the same classroom.|Có ba mươi em từ sáu đến mười bốn tuổi, tất cả ngồi chung một lớp.
+m|Some of them could already introduce themselves, while others had never held a pencil for very long.|Một số em đã biết tự giới thiệu, còn số khác chưa bao giờ cầm bút lâu.
+m|The electricity was unreliable, so the videos I had carefully prepared were completely useless.|Điện chập chờn, nên những video tôi chuẩn bị kỹ hoàn toàn vô dụng.
+m|That evening, the local teacher invited me to dinner and listened patiently to my complaints.|Tối hôm đó, thầy giáo trong làng mời tôi ăn cơm và kiên nhẫn nghe tôi than thở.
+m|Then he asked a question that changed my attitude. Have you asked the older children to help you?|Rồi thầy hỏi một câu làm thay đổi thái độ của tôi. Em đã nhờ các em lớn giúp chưa?
+m|The next day I divided the class into small teams, and each team had a teenager as its leader.|Hôm sau tôi chia lớp thành các nhóm nhỏ, mỗi nhóm có một em lớn làm nhóm trưởng.
+m|The older students took their responsibility seriously, and the noise suddenly became productive.|Các em lớn rất nghiêm túc với trách nhiệm, và tiếng ồn bỗng trở nên có ích.
+m|We learned the names of plants while walking through the forest, and we counted in English while collecting water.|Chúng tôi học tên cây khi đi trong rừng, và đếm bằng tiếng Anh khi đi lấy nước.
+m|In return, the children taught me words in their own language and laughed at my pronunciation.|Đổi lại, bọn trẻ dạy tôi từ trong tiếng của các em và cười cách tôi phát âm.
+m|I had imagined myself as someone who would come and solve problems, which now seems rather arrogant.|Tôi từng hình dung mình là người đến để giải quyết vấn đề, giờ nghĩ lại thấy khá kiêu ngạo.
+m|Six weeks is not long enough to transform a school, but it is long enough to encourage a few people.|Sáu tuần không đủ để thay đổi một ngôi trường, nhưng đủ để khích lệ vài người.
+m|One girl told me that she wanted to become a guide and show visitors her mountains.|Một em gái nói với tôi rằng em muốn làm hướng dẫn viên và giới thiệu núi quê mình cho du khách.
+m|When I left, the children gave me a notebook full of drawings, which I still keep beside my desk.|Khi tôi rời đi, bọn trẻ tặng tôi một cuốn vở đầy tranh vẽ, đến giờ tôi vẫn để cạnh bàn làm việc.
+m|I still receive messages from her, and her English is improving much faster than my pronunciation.|Đến giờ tôi vẫn nhận tin nhắn của em, và tiếng Anh của em tiến bộ nhanh hơn nhiều so với cách tôi phát âm tiếng của em.
+# de-xe-dien|Có nên đổi sang xe máy điện
+m|My old motorbike broke down again this morning. I'm seriously thinking about buying an electric one.|Sáng nay xe máy cũ của tớ lại hỏng. Tớ đang nghĩ nghiêm túc đến chuyện mua xe điện.
+f|I switched last year, and overall I'm satisfied. But it depends on how far you travel every day.|Tớ đổi từ năm ngoái, nhìn chung là hài lòng. Nhưng còn tùy mỗi ngày cậu đi bao xa.
+m|About twenty kilometers, mostly in traffic. Would the battery last for the whole day?|Khoảng hai mươi cây số, chủ yếu trong phố đông. Pin có đủ cả ngày không?
+f|Easily. I ride a similar distance, and I normally charge mine every two or three nights.|Thoải mái. Tớ đi quãng tương tự, và thường hai ba tối mới sạc một lần.
+m|That's better than I expected. Where do you charge it? I live on the fourth floor.|Tốt hơn tớ tưởng. Cậu sạc ở đâu? Tớ ở tầng bốn.
+f|The battery can be removed, so I carry it upstairs. It's a little heavy, but I've got used to it.|Pin tháo ra được nên tớ mang lên nhà. Hơi nặng một chút, nhưng quen rồi.
+m|I have to admit that I'm worried about safety. I've read several articles about battery fires.|Phải thú nhận là tớ lo chuyện an toàn. Tớ đã đọc vài bài về cháy pin.
+f|It's a reasonable concern. Buy from a reliable manufacturer, use the original charger, and never charge it near the exit.|Lo vậy là hợp lý. Hãy mua của hãng đáng tin, dùng đúng bộ sạc chính hãng, và đừng bao giờ sạc gần lối thoát.
+m|Why not near the exit? I would have thought that was the most convenient place.|Sao lại không gần lối ra? Tớ cứ tưởng chỗ đó tiện nhất.
+f|Because if something went wrong, the fire would block your way out. Most people never consider that.|Vì nếu có sự cố, lửa sẽ chặn đường ra của cậu. Hầu hết mọi người không nghĩ đến điều đó.
+m|Good point. What about the cost? The electric models seem more expensive at first.|Nói đúng đấy. Còn chi phí thì sao? Xe điện lúc đầu có vẻ đắt hơn.
+f|They often are, but electricity is cheaper than petrol, and there is no oil to change.|Thường là vậy, nhưng điện rẻ hơn xăng, và không phải thay dầu.
+m|And eventually the battery will have to be replaced, which can't be cheap. I need to include that in my calculation.|Rồi sớm muộn gì cũng phải thay pin, chắc không rẻ. Tớ phải tính cả khoản đó nữa.
+f|That's true. You should compare the guarantee offered by each company before making a decision.|Đúng thế. Cậu nên so sánh chế độ bảo hành của từng hãng trước khi quyết định.
+m|Is there anything that you genuinely miss about your old bike?|Có điều gì ở chiếc xe cũ mà cậu thật sự nhớ không?
+f|Long trips are less spontaneous, because I have to plan where to charge. But I don't miss the noise at all.|Đi xa thì bớt ngẫu hứng, vì phải tính trước chỗ sạc. Nhưng tớ chẳng nhớ tiếng ồn chút nào.
+m|Would you let me try yours this weekend? I'd feel more confident after a test ride. I promise to return it with a full battery.|Cuối tuần này cho tớ thử xe cậu nhé? Chạy thử rồi tớ sẽ yên tâm hơn. Tớ hứa trả xe với pin đầy.
+f|Of course, but bring your own helmet, and be careful. It's so quiet that pedestrians don't hear you coming.|Được chứ, nhưng nhớ mang mũ bảo hiểm và cẩn thận nhé. Xe êm đến mức người đi bộ không nghe thấy cậu tới.

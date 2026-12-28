@@ -1,7 +1,7 @@
 "use client";
 import { useSyncExternalStore } from "react";
 import { audio } from "./audio";
-import { castVoice, clipName, genders, phrases, roleFor, studioVoice, type Role } from "./voices";
+import { castVoice, clipName, genders, phrases, roleFor, softRole, studioVoice, type Role } from "./voices";
 
 /** Mặt nước trên trang lắng nghe sự kiện này để gợn sóng khi có tiếng nói. */
 export const ripple = () => window.dispatchEvent(new Event("water:ripple"));
@@ -178,12 +178,14 @@ export function speak(items: Spoken[], rate = 0.95, done?: () => void) {
 }
 
 let sound: { src: string; x: Promise<AudioBuffer> } | null = null; // giữ tệp vừa giải mã, vì các chữ trong một câu nằm cùng tệp
-/** Phát đúng một chữ cắt từ bản thu gốc. Không có mốc hoặc không tải được thì đọc bằng giọng của máy. */
+/** Câu để thu riêng cho một chữ không tìm được mốc trong bản thu gốc. */
+export const loneWord = (w: string) => `${w}.`;
+/** Phát đúng một chữ cắt từ bản thu gốc. Không có mốc thì phát bản thu riêng của chữ đó; không tải được thì đọc bằng giọng của máy. */
 export async function playWord(id: string, word: string, src: string, from: number, to: number) {
   stopSpeaking();
   const me = run;
   const machine = () => me === run && speak([{ id, text: word, live: true }]);
-  if (from < 0 || to <= from) return machine();
+  if (from < 0 || to <= from) return speak([{ id, text: loneWord(word), as: softRole }]);
   const ctx = audio();
   void ctx.resume(); // phải gọi ngay trong lúc bấm, nếu không iPhone chặn tiếng
   set(id);

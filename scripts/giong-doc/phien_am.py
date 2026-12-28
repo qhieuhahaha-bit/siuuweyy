@@ -12,6 +12,7 @@ words = {
     "transform": "tɹænsfˈɔɹm", "confine": "kənfˈIn", "consist": "kənsˈɪst", "invite": "ɪnvˈIt", "impress": "ɪmpɹˈɛs", "discard": "dɪskˈɑɹd",
     "Mai": "mˈI", "Emily": "ˈɛməli", "Ryan": "ɹˈIən", "Touché": "tuʃˈA", "verified": "vˈɛɹəfˌId", "whistleblowers": "wˈɪsᵊlblˌOəɹz",
     "refresh": "ɹəfɹˈɛʃ", "rewrite": "ɹiɹˈIt", "restart": "ɹistˈɑɹt", "athletic": "æθlˈɛTɪk", "athletics": "æθlˈɛTɪks",
+    "Hermann": "hˈɜɹmən", "Ebbinghaus": "ˈɛbɪŋhˌWs", "Gio": "zˈʌ", "poorer": "pˈʊɹəɹ", "Wald": "wˈɔld", "Galapagos": "ɡəlˈɑpəɡəs", "Mariana": "mˌɛɹiˈænə", "Loftus": "lˈɔftəs", "Santa": "sˈæntə", "Claus": "klˈɔz", "Clement": "klˈɛmənt", "Clark": "klˈɑɹk", "Moore": "mˈʊɹ", "Moore's": "mˈʊɹz", "Moore’s": "mˈʊɹz", "Nicholas": "nˈɪkələs", "Ohio": "OhˈIO", "Vance": "vˈæns", "J.D": "ʤˌAdˈi", "St": "sˈAnt", "1789": "sˌɛvəntˈin ˌATi nˈIn", "1797": "sˌɛvəntˈin nˌIndi sˈɛvən",
 }
 phrases = [
     (r"\bAn(?=[.,?!]|$)", "ˈɑn"), (r"(?<=Hoi )An\b", "ˈɑn"), (r"(?<=Nguyen )Du\b", "zˈu"), (r"\bSon(?= Tra)", "sˈɑn"), (r"^bow(?=\. The actors)", "bˈW"),
