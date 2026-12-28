@@ -223,8 +223,8 @@ function Turn({ q, done, settle }: Q<"tune">) {
       if (!live.current) return;
       setPhase("idle");
       if (!x) return setError("Chưa nghe rõ giọng bạn. Hãy nói to hơn và gần micro hơn.");
-      const ok = q.up ? x.end > 1.5 : x.end < -1.5;
-      const did = x.end > 1.5 ? "đi lên" : x.end < -1.5 ? "đi xuống" : "gần như ngang";
+      const ok = q.up ? x.end > 0.5 : x.end < 0.3; // mức tách được các bản thu mẫu lên giọng và xuống giọng
+      const did = x.end > 0.5 ? "đi lên" : x.end < (q.up ? -0.5 : 0.3) ? "đi xuống" : "gần như ngang";
       if (!ok && tries < 1) { setTries(1); return setError(`Cuối câu giọng bạn ${did}. Thử lại một lần nữa.`); }
       settle({ ok, note: `Cuối câu giọng bạn ${did}, câu này cần ${q.up ? "đi lên" : "đi xuống"}.` });
     } catch (e) {

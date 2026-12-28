@@ -1,5 +1,5 @@
 import { linking, melody, plain, ruleText, sounds, type Example, type Rule, type Sound } from "./ipa";
-import { moreExamples } from "./ipa-rules";
+import { moreExamples, unclear } from "./ipa-rules";
 import { firstMeanings, morePairs, moreWords, wordSounds } from "./ipa-words";
 
 export type SoundWord = { show: string; vi?: string };
@@ -74,7 +74,8 @@ export function linkDrill(rules: Rule[], mic: boolean): Ask[] {
 export function tuneDrill(rules: Rule[], mic: boolean): Ask[] {
   const one = rules.length === 1 ? rules[0].id : "";
   const get = (id: string) => mix(allMelody.find((r) => r.id === id)!.examples);
-  const up = get("cau-hoi-co-khong"), down = mix([...get(one && one !== "cau-hoi-co-khong" && one !== "nhan-tu" ? one : "cau-hoi-wh").slice(0, 10), ...(one ? [] : get("cau-ke").slice(0, 10))]);
+  const clear = (id: string) => get(id).filter((e) => !unclear.has(e.show));
+  const up = clear("cau-hoi-co-khong"), down = mix([...clear(one && one !== "cau-hoi-co-khong" && one !== "nhan-tu" ? one : "cau-hoi-wh").slice(0, 10), ...(one ? [] : get("cau-ke").slice(0, 10))]);
   const stress = get("nhan-tu").map((e): Ask => ({ kind: "stress", e }));
   if (one === "nhan-tu") return [...stress.slice(0, mic ? 7 : 10), ...(mic ? get("nhan-tu").slice(0, 3).map((e): Ask => ({ kind: "say", text: ruleText(e.show), show: e.show, word: false })) : [])];
   // Nghe xen kẽ câu lên giọng và câu xuống giọng thì mới phải phân biệt

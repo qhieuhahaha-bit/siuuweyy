@@ -514,3 +514,6 @@ When do you usually eat? ↘|Bạn thường ăn lúc mấy giờ?
 Why are they here? ↘|Sao họ lại ở đây?
 How does it work? ↘|Nó hoạt động thế nào?`,
 };
+
+/** Câu có bản thu lên xuống giọng chưa rõ khi đo: vẫn làm ví dụ, không dùng để hỏi “giọng lên hay xuống”. */
+export const unclear = new Set(["They got married last year. ↘", "The food was delicious. ↘", "I usually wake up at seven. ↘", "My birthday is in May. ↘", "Are you ready? ↗", "Have you eaten yet? ↗", "Can I sit here? ↗", "Does it hurt? ↗", "Will it rain today? ↗", "Do you speak French? ↗", "Is he married? ↗", "Do we need tickets? ↗", "Are they friends? ↗", "Are we lost? ↗", "Why are you laughing? ↘", "How often do you exercise? ↘", "Why don't we walk? ↘"]);
