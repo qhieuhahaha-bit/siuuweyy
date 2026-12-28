@@ -2,6 +2,7 @@
 import { ArrowsClockwiseIcon, BooksIcon, ChatsCircleIcon, HouseIcon, PathIcon } from "@phosphor-icons/react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { Glider } from "./Glider";
 
 const items = [
   { href: "/", label: "Trang chủ", icon: HouseIcon, on: (p: string) => p === "/" },
@@ -15,6 +16,7 @@ export function Sidebar() {
   const path = usePathname();
   return (
     <nav className="side" aria-label="Công cụ học">
+      <Glider target="[aria-current] .side-icon" at={path} />
       <ul>
         {items.map(({ href, label, full, icon: Icon, on }) => (
           <li key={href}>

@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { useUser } from "@/lib/auth";
 import { watchProgress } from "@/lib/progress";
+import { Glider } from "./Glider";
 import { Logo } from "./Logo";
 
 const links = [
@@ -22,6 +23,7 @@ export function Header({ name }: { name: string }) {
     <header className="site-head">
       <Link href="/" className="brand"><Logo />{name}</Link>
       <nav className="top-nav" aria-label="Các trang học">
+        <Glider target="[aria-current]" at={path} />
         {links.map((l) => <Link key={l.href} href={l.href} aria-current={path === l.href ? "page" : undefined}>{l.label}</Link>)}
       </nav>
       <div className="head-tools">

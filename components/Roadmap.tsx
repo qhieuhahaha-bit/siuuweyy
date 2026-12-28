@@ -6,6 +6,7 @@ import type { Stage } from "@/lib/curriculum";
 import { pictureOf } from "@/lib/pictures";
 import { useDone } from "@/lib/progress";
 import { wordSets } from "@/lib/vocabulary-index";
+import { Glider } from "./Glider";
 
 // Mỗi chặng có một mép nước riêng
 const waves = {
@@ -17,18 +18,20 @@ const waves = {
 export const levels = { sand: "mất gốc", shallow: "cơ bản", deep: "tự tin hơn" };
 
 export function Roadmap({ stages, ready, level, filter }: { stages: Stage[]; ready: string[]; level: 2 | 3; filter?: boolean }) {
-  const [only, setOnly] = useState<Stage["id"] | null>(null);
+  const [only, setOnly] = useState<Stage["id"] | null>();
   const done = useDone();
   const H = `h${level}` as "h2" | "h3";
   return (
     <>
     {filter && (
       <div className="controls wrap filter" role="group" aria-label="Lọc theo trình độ">
+        <Glider target='[aria-pressed="true"]' at={only ?? ""} />
         <button className="toggle" aria-pressed={!only} onClick={() => setOnly(null)}>Tất cả trình độ</button>
         {stages.map((s) => <button key={s.id} className="toggle" aria-pressed={only === s.id} onClick={() => setOnly(s.id)}>{s.name}: {levels[s.id]}</button>)}
       </div>
     )}
-    <ol className="stages">
+    {/* key mới để nước dâng lại mỗi lần đổi trình độ; lần mở trang đầu tiên thì đứng yên */}
+    <ol key={only ?? "all"} className="stages" data-rise={only === undefined ? undefined : ""}>
       {stages.filter((s) => !only || s.id === only).map((stage) => (
         <li key={stage.id} className={`stage stage-${stage.id}`}>
           <svg className="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
@@ -44,12 +47,12 @@ export function Roadmap({ stages, ready, level, filter }: { stages: Stage[]; rea
             </div>
           </div>
           <div className="units">
-            {stage.units.map((u) => {
+            {stage.units.map((u, n) => {
               const open = u.lessons.some((l) => ready.includes(l.slug));
               const pic = pictureOf(u.lessons[0]?.slug ?? "");
               const finished = u.lessons.filter((l) => done.includes(l.slug)).length;
               return (
-                <details key={u.slug} className="unit" open={open && !filter}>
+                <details key={u.slug} className="unit" style={{ "--i": n } as React.CSSProperties} open={open && !filter}>
                   <summary>
                     {pic && <img src={pic.src} alt="" width={1200} height={675} loading="lazy" />}
                     <span className="unit-title">{u.title}</span>

@@ -452,6 +452,40 @@ dialog::backdrop { background: rgb(11 54 64 / 0.6); }
   .lesson-title { align-content: end; padding: 3rem 3rem 1rem var(--edge); }
   .lesson { margin-inline: var(--edge); }
 }
+/* Chuyển động khi bấm */
+.glider { position: absolute; z-index: 0; top: 0; left: 0; border-radius: 99px; opacity: 0; pointer-events: none; transition: transform 0.5s var(--ease), width 0.5s var(--ease), height 0.5s var(--ease), opacity 0.2s; }
+.filter { position: relative; }
+.filter .glider { background: #d5f1f8; box-shadow: inset 0 0 0 1px var(--deep); }
+.filter .toggle { position: relative; }
+.filter[data-glide] .toggle[aria-pressed="true"] { background: none; border-color: transparent; }
+.side ul { position: relative; }
+.side .glider { background: var(--ink); }
+.side[data-glide] [aria-current] .side-icon { background: none; }
+.top-nav { position: relative; }
+.top-nav .glider { background: var(--ink); }
+.top-nav a { position: relative; }
+.top-nav[data-glide] [aria-current] { background: none; }
+.side-icon svg { transition: transform 0.45s var(--ease); }
+.side a:hover svg { transform: translateY(-2px); }
+.side [aria-current] svg { animation: hop 0.5s var(--ease); }
+.btn, .toggle, .pill, .round, .top-nav a, .side li a { transition: background-color 0.18s, color 0.18s, border-color 0.18s, scale 0.25s var(--ease); }
+:is(.btn, .toggle, .pill, .round, .top-nav a, .side li a):active { scale: 0.95; }
+/* Đổi trình độ: nước dâng lên, rồi các khóa học nổi lên lần lượt */
+[data-rise] .stage { animation: rise 0.75s var(--ease) backwards; }
+[data-rise] .stage-head { animation: float 0.7s 0.1s var(--ease) backwards; }
+[data-rise] .unit { animation: float 0.6s calc(0.18s + var(--i) * 0.07s) var(--ease) backwards; }
+/* Mở khóa học: danh sách bài trải xuống từ từ. Trình duyệt cũ mở ngay như trước. */
+.unit { interpolate-size: allow-keywords; }
+.unit::details-content { height: 0; overflow: clip; transition: height 0.45s var(--ease), content-visibility 0.45s allow-discrete; }
+.unit[open]::details-content { height: auto; }
+.unit summary img { transition: scale 0.4s var(--ease); }
+.unit summary:hover img { scale: 1.05; }
+.unit summary:active img { scale: 0.97; }
+.caret { transition-duration: 0.45s; }
+@keyframes hop { 40% { transform: translateY(-5px) scale(1.12); } }
+@keyframes rise { from { transform: translateY(9rem); } }
+@keyframes float { from { opacity: 0; transform: translateY(1.75rem); } }
+
 @media (max-width: 480px) {
   .head-tools .round { display: none; }
   .line { grid-template-columns: 48px minmax(0, 1fr) 48px; gap: 0.75rem; }
@@ -467,7 +501,7 @@ dialog::backdrop { background: rgb(11 54 64 / 0.6); }
   .card { aspect-ratio: auto; height: 16rem; }
 }
 @media (prefers-reduced-motion: reduce) {
-  * { transition-duration: 0.01ms !important; }
+  *, ::before, ::after, ::details-content { transition-duration: 0.01ms !important; animation: none !important; }
 }
 .plain { background: none; border: 0; padding: 0; gap: 0.4rem; color: var(--deep); text-decoration: underline; }
 .card-vi { font-size: clamp(1.75rem, 1.4rem + 1.5cqw, 2.5rem); }
