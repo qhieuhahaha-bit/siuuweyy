@@ -1,17 +1,22 @@
-import type { Vocab } from "./words";
 import type { Band } from "./shadowing";
 
-/** Bài nghe chép. Có video thì mỗi đoạn là một khoảng thời gian trong video, không thì là bản thu của trang. */
-export type Segment = { en: string; vi: string; from?: number; to?: number };
+/** src: đoạn cắt từ bản tin thật. Không có src thì nghe bản thu của trang. */
+export type Segment = { en: string; vi: string; src?: string };
 export type Dictation = {
   id: string; band: Band; title: string; about: string; voice: "f" | "m";
-  segments: Segment[]; words: (Vocab & { level: string })[];
-  video?: { id: string; title: string; by: string; link: string };
+  segments: Segment[];
+  source?: { title: string; link: string };
 };
 const own = (id: string, band: Band, voice: "f" | "m", title: string, about: string, text: string): Dictation => ({
-  id, band, voice, title, about, words: [],
+  id, band, voice, title, about,
   segments: text.trim().split("\n").map((l) => { const [en, vi] = l.split("|"); return { en, vi }; }),
 });
+/** Giọng thật từ VOA Learning English. Chữ và âm thanh của VOA thuộc phạm vi công cộng, dùng lại thì ghi nguồn:
+ *  https://learningenglish.voanews.com/p/6861.html. Không dùng bài lấy lại của AP, Reuters, AFP. */
+const real = (id: string, band: Band, title: string, about: string, source: Dictation["source"], text: string): Dictation => {
+  const d = own(id, band, "f", title, about, text);
+  return { ...d, source, segments: d.segments.map((s, i) => ({ ...s, src: `/giong-that/${id}-${i + 1}.mp3` })) };
+};
 
 export const dictations: Dictation[] = [
   own("nc-phong-cua-toi", "A1", "f", "Phòng của tôi", "Một căn phòng nhỏ ở nhà trọ.", `
@@ -56,6 +61,24 @@ I had no experience, and the first harvest was a disaster.|Mình chẳng có kin
 Fortunately, my neighbors shared their knowledge with me.|May mắn là hàng xóm đã chia sẻ hiểu biết của họ với mình.
 Now I supply vegetables to several local restaurants.|Giờ mình cung cấp rau cho vài nhà hàng trong vùng.
 I earn less than before, but I've never regretted it.|Mình kiếm được ít hơn trước, nhưng chưa bao giờ hối hận.`),
+  real("voa-mon-tu", "B1", "Món ăn và chữ “dish”", "Một từ quen thuộc với nhiều nghĩa.", { title: "How to 'Dish Up' Something Good", link: "https://learningenglish.voanews.com/a/how-to-dish-up-something-good/7980848.html" }, `
+A dish can be the object on which you serve food.|Từ “dish” có thể là vật bạn dùng để đựng đồ ăn.
+But, a dish can also mean a specially prepared food.|Nhưng “dish” cũng có thể là một món được chế biến riêng.
+Do you have a signature dish?|Bạn có món tủ nào không?
+Our signature is how we sign our names.|Chữ ký là cách ta viết tên mình.
+So, a signature dish is a dish we are known for making well.|Vì vậy món tủ là món mà ai cũng biết ta nấu ngon.
+In a way, it identifies us.|Theo một cách nào đó, nó nói lên ta là ai.
+My signature dish is sweet potato rosemary dinner rolls.|Món tủ của tôi là bánh mì cuộn khoai lang và hương thảo.
+I am often asked to make them, especially for holiday parties.|Tôi thường được nhờ làm món này, nhất là cho các bữa tiệc dịp lễ.`),
+  real("voa-om-viec", "B1", "Ôm quá nhiều việc", "Khi cuộc sống bận tới mức quá sức.", { title: "Sometimes We 'Spread Ourself Too Thin'", link: "https://learningenglish.voanews.com/a/sometimes-we-spread-ourself-too-thin-/7940837.html" }, `
+Taking care of our health is also important.|Chăm sóc sức khỏe của mình cũng quan trọng.
+And let’s not forget about our personal projects, our interests, and our friendships.|Và đừng quên những dự án riêng, sở thích và tình bạn của chúng ta.
+With everything on our plate, it is easy to feel overwhelmed, overextended, and overcommitted.|Khi có quá nhiều việc phải lo, ta dễ thấy ngợp, quá tải và ôm đồm.
+However, if we try to do too much, we may spread ourselves too thin.|Tuy nhiên, nếu cố làm quá nhiều, ta có thể bị dàn trải quá mức.
+This expression means we have taken on too much.|Cụm này nghĩa là ta đã nhận quá nhiều việc.
+We are pushed to the limit.|Ta bị đẩy tới giới hạn.
+People who are spread too thin, take on too many jobs, projects, or goals.|Người bị dàn trải quá mức nhận quá nhiều công việc, dự án hoặc mục tiêu.
+The heavy load requires more energy or attention than they possess.|Gánh nặng đó cần nhiều sức lực và sự chú ý hơn mức họ có.`),
   own("nc-giac-ngu", "B2", "f", "Vì sao cần ngủ đủ?", "Giấc ngủ và trí nhớ.", `
 We often treat sleep as a luxury rather than a necessity.|Chúng ta thường coi giấc ngủ là thứ xa xỉ hơn là điều cần thiết.
 In reality, your brain remains remarkably active at night.|Thực ra, ban đêm não bạn vẫn hoạt động rất mạnh.
@@ -70,6 +93,19 @@ Recycling helps, but it is hardly a complete solution.|Tái chế có ích, như
 Much of our waste is never collected in the first place.|Phần nhiều rác của chúng ta vốn chẳng bao giờ được thu gom.
 The most practical approach is to reduce what we consume.|Cách thực tế nhất là giảm những gì ta tiêu dùng.
 Carrying your own bottle may seem trivial, but habits spread quickly.|Mang theo chai riêng có vẻ nhỏ nhặt, nhưng thói quen lan rất nhanh.`),
+  real("voa-yellowstone", "B2", "Dưới lòng Yellowstone", "Công viên quốc gia nằm trên một siêu núi lửa.", { title: "Yellowstone: The World’s First National Park", link: "https://learningenglish.voanews.com/a/yellowstone-the-world-s-first-national-park/7974034.html" }, `
+Most of the park lies within the western state of Wyoming.|Phần lớn công viên nằm trong bang Wyoming ở miền Tây.
+The park is unusual because of what lies underneath it.|Công viên này khác thường vì những gì nằm bên dưới nó.
+It sits on top of an ancient super volcano, known as the Yellowstone Caldera.|Nó nằm trên một siêu núi lửa cổ, có tên là hõm chảo Yellowstone.
+The caldera remains an active volcano.|Hõm chảo này vẫn là một núi lửa đang hoạt động.
+A lake of hot liquid rock is about six kilometers under the park.|Một hồ đá lỏng nóng nằm sâu khoảng sáu ki-lô-mét dưới công viên.
+Experts say this lake is under huge amounts of pressure.|Các chuyên gia nói hồ này chịu áp suất cực lớn.
+The pressure and heat cause geysers to shoot hot water out of the ground and mud to boil at Yellowstone.|Áp suất và sức nóng làm mạch nước phun nước nóng lên khỏi mặt đất và làm bùn sôi ở Yellowstone.`),
+  real("voa-shadowing", "B2", "Vì sao nên shadowing", "Một giáo viên phát âm giải thích.", { title: "Improve Your Pronunciation By 'Shadowing' Others", link: "https://learningenglish.voanews.com/a/improve-your-english-pronunciation-shadowing-others/3339007.html" }, `
+Yoshida wants English learners to look for details that are important to native speakers.|Yoshida muốn người học tiếng Anh tìm những chi tiết quan trọng với người bản xứ.
+These details are not only sounds, she notes.|Bà lưu ý rằng những chi tiết này không chỉ là âm.
+Native speakers also communicate by using pauses, and by saying some words more forcefully than others.|Người bản xứ còn truyền đạt bằng cách ngắt nghỉ và nhấn một số từ mạnh hơn những từ khác.
+As a result, native speakers might not understand an English learner even if the learner pronounces sounds correctly.|Vì vậy, người bản xứ có thể không hiểu người học, kể cả khi người học phát âm đúng từng âm.`),
   own("nc-quyet-dinh", "C1", "f", "Quá nhiều lựa chọn", "Khi càng nhiều lựa chọn càng khó hài lòng.", `
 We tend to assume that more choice inevitably leads to greater happiness.|Ta thường cho rằng nhiều lựa chọn hơn tất yếu dẫn tới hạnh phúc hơn.
 Yet an abundance of options can leave us paralyzed.|Thế nhưng quá nhiều phương án có thể khiến ta tê liệt.

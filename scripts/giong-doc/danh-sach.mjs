@@ -50,7 +50,7 @@ for (const x of shadows) {
 for (const g of grammar) for (const e of [...g.examples, ...g.build]) add(e.en, roleFor(e.en), 0.9);
 for (const d of dictations) {
   const speed = bands.find((b) => b.id === d.band).speed;
-  for (const s of d.segments) add(s.en, dictationRole(d.voice, d.id), speed);
+  for (const s of d.segments) if (!s.src) add(s.en, dictationRole(d.voice, d.id), speed);
   for (const w of dictationWords[d.id] ?? []) add(wordText(w), roleFor(wordText(w)), 0.88);
 }
 for (const p of placement) if (p.hear) add(p.hear, softRole, 0.95);

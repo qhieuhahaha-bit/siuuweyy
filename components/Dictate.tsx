@@ -10,7 +10,7 @@ import { dictationRole } from "@/lib/voices";
 import { BandPicker } from "./BandPicker";
 import { WordItem } from "./WordSet";
 
-const items = dictations.map((d) => ({ id: d.id, band: d.band, title: d.title, note: d.about }));
+const items = dictations.map((d) => ({ id: d.id, band: d.band, title: d.title, note: d.source ? `Giọng thật từ VOA. ${d.about}` : d.about }));
 const steps = ["Nghe và chép", "Cả bài", "Từ mới"];
 
 export function Dictate() {
@@ -20,7 +20,7 @@ export function Dictate() {
   const next = dictations[(dictations.indexOf(d) + 1) % dictations.length];
   return (
     <>
-      <p className="lead">Bài được chia thành từng đoạn ngắn. Nghe bao nhiêu lần cũng được, gõ lại những gì bạn nghe thấy rồi bấm kiểm tra.</p>
+      <p className="lead">Bài được chia thành từng đoạn ngắn. Nghe bao nhiêu lần cũng được, gõ lại những gì bạn nghe thấy rồi bấm kiểm tra. Từ B1 có thêm bài cắt từ chương trình của đài VOA.</p>
       <BandPicker list={items} at={items.find((x) => x.id === d.id)!} open={open} />
       <Practice key={d.id} d={d} next={() => open(next.id)} nextTitle={next.title} />
     </>
@@ -50,12 +50,12 @@ function Practice({ d, next, nextTitle }: { d: Dictation; next: () => void; next
 
   useEffect(() => { if (all) finishTask(`c:${d.id}`); }, [all, d.id]);
 
-  const play = (n: number) => (speaking === `nc${n}` ? stopSpeaking() : speak([{ id: `nc${n}`, text: d.segments[n].en, as: role }], slow ? 0.65 : 0.95));
+  const play = (n: number) => (speaking === `nc${n}` ? stopSpeaking() : speak([{ id: `nc${n}`, text: d.segments[n].en, as: role, src: d.segments[n].src }], slow ? 0.65 : 0.95));
   const move = (n: number, listen = false) => {
     stopSpeaking();
     setI(n);
     requestAnimationFrame(() => input.current?.focus({ preventScroll: true }));
-    if (listen) speak([{ id: `nc${n}`, text: d.segments[n].en, as: role }], slow ? 0.65 : 0.95);
+    if (listen) speak([{ id: `nc${n}`, text: d.segments[n].en, as: role, src: d.segments[n].src }], slow ? 0.65 : 0.95);
   };
   const go = (n: number) => {
     stopSpeaking();
@@ -76,6 +76,7 @@ function Practice({ d, next, nextTitle }: { d: Dictation; next: () => void; next
         {shown.map((x, n) => <button key={x} aria-current={n === step ? "step" : undefined} onClick={() => go(n)}>{x}</button>)}
       </nav>
       <h2 id="bai-chep" ref={heading} tabIndex={-1}>{d.title}</h2>
+      {d.source && <p className="small">Giọng thật, cắt từ bài <a className="link" href={d.source.link} target="_blank" rel="noreferrer" lang="en">{d.source.title}</a> của VOA Learning English (learningenglish.voanews.com).</p>}
       {step === 0 && (
         <>
           <ol className="shadow-dots" aria-label="Các đoạn trong bài">
@@ -118,7 +119,7 @@ function Practice({ d, next, nextTitle }: { d: Dictation; next: () => void; next
       )}
       {step === 1 && (
         <>
-          <div className="controls"><button className="btn" onClick={() => (speaking ? stopSpeaking() : speak(d.segments.map((x, n) => ({ id: `nc${n}`, text: x.en, as: role })), slow ? 0.65 : 0.95))}>{speaking ? <><StopIcon weight="fill" aria-hidden /> Dừng</> : <><SpeakerHighIcon weight="fill" aria-hidden /> Nghe cả bài</>}</button></div>
+          <div className="controls"><button className="btn" onClick={() => (speaking ? stopSpeaking() : speak(d.segments.map((x, n) => ({ id: `nc${n}`, text: x.en, as: role, src: x.src })), slow ? 0.65 : 0.95))}>{speaking ? <><StopIcon weight="fill" aria-hidden /> Dừng</> : <><SpeakerHighIcon weight="fill" aria-hidden /> Nghe cả bài</>}</button></div>
           <ol className="whole">{d.segments.map((x, n) => <li key={n} data-on={speaking === `nc${n}`}><span className="rule-en" lang="en">{x.en}</span><span className="vi">{x.vi}</span></li>)}</ol>
           <div className="controls">{words ? <button className="btn" onClick={() => go(2)}>Học từ mới <ArrowRightIcon aria-hidden /></button> : <button className="btn" onClick={next}>Bài tiếp: {nextTitle} <ArrowRightIcon aria-hidden /></button>}</div>
         </>

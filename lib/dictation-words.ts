@@ -40,4 +40,30 @@ export const dictationWords: Record<string, (Vocab & { level: string })[]> = {
     {"en": "compelling", "ipa": "/kəmˈpelɪŋ/", "vi": "thuyết phục", "ex": "She told a compelling story.", "exVi": "Cô ấy kể một câu chuyện cuốn hút.", "level": "C1"},
     {"en": "comprehensive", "ipa": "/ˌkɑːmpriˈhensɪv/", "vi": "toàn diện, đầy đủ", "ex": "This is a comprehensive guide.", "exVi": "Đây là một cẩm nang đầy đủ.", "level": "B2"},
   ],
+  "voa-mon-tu": [
+    {"en": "object", "ipa": "/ˈɑːbdʒekt/", "vi": "đồ vật", "ex": "What is that strange object?", "exVi": "Cái vật lạ kia là gì vậy?", "level": "B2"},
+    {"en": "identify", "ipa": "/aɪˈdentəˌfaɪ/", "vi": "nhận ra, xác định", "ex": "Can you identify this plant?", "exVi": "Bạn nhận ra cây này không?", "level": "B2"},
+    {"en": "signature", "ipa": "/ˈsɪɡnətʃɚ/", "vi": "chữ ký", "ex": "Your signature goes here.", "exVi": "Bạn ký tên ở đây.", "level": "B1"},
+    {"en": "signature dish", "ipa": "", "vi": "món tủ", "ex": "Fish soup is my mom's signature dish.", "exVi": "Canh cá là món tủ của mẹ mình.", "level": ""},
+    {"en": "be known for", "ipa": "", "vi": "nổi tiếng vì", "ex": "This town is known for its coffee.", "exVi": "Thị trấn này nổi tiếng vì cà phê.", "level": ""},
+  ],
+  "voa-om-viec": [
+    {"en": "overwhelmed", "ipa": "/ˌoʊvɚˈwelmd/", "vi": "ngợp, quá tải", "ex": "I feel overwhelmed at work.", "exVi": "Mình thấy ngợp với công việc.", "level": "B1"},
+    {"en": "possess", "ipa": "/pəˈzes/", "vi": "có, sở hữu", "ex": "She possesses a great sense of humor.", "exVi": "Cô ấy có khiếu hài hước.", "level": "B1"},
+    {"en": "energy", "ipa": "/ˈenɚdʒi/", "vi": "sức lực, năng lượng", "ex": "I have no energy today.", "exVi": "Hôm nay mình chẳng còn sức.", "level": "B2"},
+    {"en": "religious", "ipa": "/rɪˈlɪdʒəs/", "vi": "thuộc tôn giáo", "ex": "It is a religious holiday.", "exVi": "Đó là một ngày lễ tôn giáo.", "level": "B1"},
+    {"en": "spread yourself too thin", "ipa": "", "vi": "ôm quá nhiều việc cùng lúc", "ex": "Don't spread yourself too thin this term.", "exVi": "Kỳ này đừng ôm quá nhiều việc.", "level": ""},
+    {"en": "push to the limit", "ipa": "", "vi": "đẩy tới giới hạn", "ex": "The race pushed him to the limit.", "exVi": "Cuộc đua đẩy anh ấy tới giới hạn.", "level": ""},
+  ],
+  "voa-yellowstone": [
+    {"en": "volcano", "ipa": "/vɑːlˈkeɪnoʊ/", "vi": "núi lửa", "ex": "The volcano is still active.", "exVi": "Ngọn núi lửa vẫn còn hoạt động.", "level": "B1"},
+    {"en": "underneath", "ipa": "/ˌʌndɚˈniːθ/", "vi": "bên dưới", "ex": "The key is underneath the mat.", "exVi": "Chìa khóa ở dưới tấm thảm.", "level": "B2"},
+    {"en": "liquid", "ipa": "/ˈlɪkwəd/", "vi": "chất lỏng", "ex": "This liquid turns blue when heated.", "exVi": "Chất lỏng này chuyển xanh khi đun nóng.", "level": "B1"},
+    {"en": "under pressure", "ipa": "", "vi": "chịu áp suất, chịu áp lực", "ex": "She stays calm under pressure.", "exVi": "Cô ấy vẫn bình tĩnh khi chịu áp lực.", "level": ""},
+  ],
+  "voa-shadowing": [
+    {"en": "forcefully", "ipa": "/ˈfɔːrsfəli/", "vi": "một cách mạnh mẽ", "ex": "She spoke forcefully about the problem.", "exVi": "Cô ấy nói rất mạnh mẽ về vấn đề đó.", "level": "B2"},
+    {"en": "pause", "ipa": "/pɔːz/", "vi": "quãng ngừng", "ex": "There was a long pause.", "exVi": "Có một quãng ngừng dài.", "level": "B1"},
+    {"en": "as a result", "ipa": "", "vi": "kết quả là", "ex": "It rained. As a result, we stayed home.", "exVi": "Trời mưa, thế là bọn mình ở nhà.", "level": ""},
+  ],
 };

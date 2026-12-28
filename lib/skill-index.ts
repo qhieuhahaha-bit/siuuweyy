@@ -87,8 +87,12 @@ export const dictations: Row[] = [
   ["nc-o-san-bay","A2","Thông báo ở sân bay"],
   ["nc-thoi-quen","B1","Xây một thói quen"],
   ["nc-nong-trai","B1","Rời thành phố"],
+  ["voa-mon-tu","B1","Món ăn và chữ “dish”"],
+  ["voa-om-viec","B1","Ôm quá nhiều việc"],
   ["nc-giac-ngu","B2","Vì sao cần ngủ đủ?"],
   ["nc-rac-nhua","B2","Chuyện chai nhựa"],
+  ["voa-yellowstone","B2","Dưới lòng Yellowstone"],
+  ["voa-shadowing","B2","Vì sao nên shadowing"],
   ["nc-quyet-dinh","C1","Quá nhiều lựa chọn"],
   ["nc-ngon-ngu-mat-dan","C1","Khi một ngôn ngữ biến mất"],
 ];
