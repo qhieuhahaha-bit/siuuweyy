@@ -5,7 +5,7 @@ from misaki import en
 words = {
     "Nguyen": "nwˈɪn", "Quoc": "kwˈɑk", "Hieu": "hjˈu", "Linh": "lˈɪn", "Ms": "mˌɪz", "Sara": "sˈɛɹə", "Anna": "ˈænə",
     "Hoa": "hwˈɑ", "Nhi": "njˈi", "Ngọc": "nˈɑk", "Bình": "bˈɪn", "Binh": "bˈɪn", "Minh": "mˈɪn", "Thu": "tˈu", "Lâm": "lˈʌm",
-    "Giang": "zˈɑŋ", "Quỳnh": "kwˈɪn", "Hải": "hˈI", "Huy": "hwˈi", "Hue": "hwˈA", "Lan": "lˈɑn", "Trang": "ʧˈɑŋ", "Hoi": "hˈY",
+    "Giang": "zˈɑŋ", "Quỳnh": "kwˈɪn", "Hải": "hˈI", "Huy": "hwˈi", "Hue": "hwˈA", "Lan": "lˈɑn", "Trang": "ʧˈɑŋ", "Hoi": "hˈY", "Sapa": "sˈɑpə",
     "Nang": "nˈɑŋ", "Lat": "lˈɑt", "Chi": "ʧˈi", "Ly": "lˈi", "Tet": "tˈɛt", "Gogh": "ɡˈO", "Darwin": "dˈɑɹwən", "Eww": "ˈiu", "Hmm": "hˈʌm",
     "headphone": "hˈɛdfˌOn", "headphones": "hˈɛdfˌOnz", "café": "kæfˈA", "café's": "kæfˈAz", "testified": "tˈɛstəfˌId", "denied": "dənˈId",
     "defied": "dəfˈId", "enquiry": "ˈɪnkwəɹi", "hometown": "hˈOmtˌWn", "blonde": "blˈɑnd", "bowed": "bˈWd",
@@ -26,6 +26,9 @@ def phonemes(text: str) -> str:
     p, tokens = _g(text)
     if "❓" in p:
         raise ValueError(f"Chưa có phiên âm: {text} -> {p}")
+    # Từ đứng một mình phải được nhấn rõ, kể cả từ chức năng như "they", "you"
+    if "ˈ" not in p and p.count("ˌ") == 1:
+        p = p.replace("ˌ", "ˈ")
     # Bản thu "từ. Câu ví dụ.": từ đứng một mình đọc giống trong câu, để động từ không bị nhấn như danh từ
     if len(tokens) > 2 and tokens[1].text == ".":
         head = tokens[0]

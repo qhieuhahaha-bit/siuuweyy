@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { TodayCard } from "@/components/MyPlan";
+import { Phases } from "@/components/Phases";
 import { Roadmap } from "@/components/Roadmap";
 import { getContent } from "@/lib/content";
 import { onlyReady } from "@/lib/curriculum";
@@ -19,6 +20,7 @@ export default async function Page() {
       <p className="lead">{units.length} khóa học theo chủ đề, {total} bài, chia theo ba trình độ. Hiện có {ready.length} bài học được ngay{ready.length < total ? ", các bài khác đang soạn" : ""}.</p>
       <TodayCard stages={onlyReady(stages, ready)} />
       </div>
+      <Phases />
       <Roadmap stages={stages} ready={ready} level={2} filter />
     </div>
   );

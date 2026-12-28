@@ -7,16 +7,23 @@ const { lessons } = await import("../../lib/lessons.ts");
 const { moreLessons } = await import("../../lib/lessons-more.ts");
 const { greeting } = await import("../../lib/greeting.ts");
 const { scenes } = await import("../../lib/chat.ts");
+const { linking, melody, ruleText, soundText, sounds } = await import("../../lib/ipa.ts");
+const { bands, shadows } = await import("../../lib/shadowing.ts");
+const { shadowWords } = await import("../../lib/shadow-words.ts");
+const { placement } = await import("../../lib/plan.ts");
+const { grammar } = await import("../../lib/grammar.ts");
+const { dictations } = await import("../../lib/dictation.ts");
+const { dictationWords } = await import("../../lib/dictation-words.ts");
 const { personGender, pictureOf } = await import("../../lib/pictures.ts");
-const { castDialogue, clipName, hash, roleFor, softRole, speakRole, studioVoice, wordText } = await import("../../lib/voices.ts");
+const { castDialogue, clipName, dictationRole, hash, roleFor, softRole, speakRole, studioVoice, wordText } = await import("../../lib/voices.ts");
 
 const out = new Map();
-const add = (text, role, speed) => {
+const add = (text, role, speed, up) => {
   const voice = studioVoice(role);
   const file = clipName(text, voice);
   const old = out.get(file);
   if (old && (old.text !== text || old.voice !== voice)) throw new Error(`Trùng tên tệp: ${old.text} | ${text}`);
-  if (!old) out.set(file, { file, voice, speed: +(speed * (role.gender === "m" ? 0.94 : 1)).toFixed(3), text }); // giọng nam vốn đọc nhanh hơn
+  if (!old) out.set(file, { file, voice, speed: +(speed * (role.gender === "m" ? 0.94 : 1)).toFixed(3), text, ...(up && { up }) }); // giọng nam vốn đọc nhanh hơn
 };
 for (const g of greeting) add(g, softRole, 0.95);
 for (const s of scenes) add(s.open, roleFor(s.id), 0.92);
@@ -30,6 +37,23 @@ for (const [slug, c] of Object.entries({ ...lessons, ...moreLessons })) {
   const pic = pictureOf(slug);
   if (pic) add(pic.en, roleFor(pic.en), 0.88);
 }
+for (const w of sounds.flatMap((x) => [...x.words, ...(x.pair ?? [])])) add(soundText(w), softRole, 0.85);
+for (const r of [...linking, ...melody]) for (const e of r.examples) add(ruleText(e.show), roleFor(ruleText(e.show)), 0.9, e.show.includes("↗"));
+for (const x of shadows) {
+  const speed = bands.find((b) => b.id === x.band).speed;
+  for (const swap of [0, 1]) {
+    const roles = castDialogue(x.lines.map((l) => l.who), (who) => personGender(who, who === x.lines[0].who), hash(x.id) + swap);
+    for (const l of x.lines) add(l.en, roles[l.who], speed);
+  }
+  for (const w of shadowWords[x.id] ?? []) add(wordText(w), roleFor(wordText(w)), 0.88);
+}
+for (const g of grammar) for (const e of [...g.examples, ...g.build]) add(e.en, roleFor(e.en), 0.9);
+for (const d of dictations) {
+  const speed = bands.find((b) => b.id === d.band).speed;
+  for (const s of d.segments) add(s.en, dictationRole(d.voice, d.id), speed);
+  for (const w of dictationWords[d.id] ?? []) add(wordText(w), roleFor(wordText(w)), 0.88);
+}
+for (const p of placement) if (p.hear) add(p.hear, softRole, 0.95);
 const dir = new URL("../../public/tu-vung/", import.meta.url);
 for (const f of readdirSync(dir))
   for (const s of JSON.parse(readFileSync(new URL(f, dir), "utf8")))

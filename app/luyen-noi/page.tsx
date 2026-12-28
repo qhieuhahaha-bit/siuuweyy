@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { SpeakRoom } from "@/components/SpeakRoom";
+import { PracticeTabs } from "@/components/PracticeTabs";
 import { getContent } from "@/lib/content";
 
 export const revalidate = 300;
@@ -15,7 +16,8 @@ export default async function Page() {
   })).filter((u) => u.lessons.length);
   return (
     <div className="wrap simple">
-      <h1>Luyện nói</h1>
+      <h1>Câu mẫu</h1>
+      <PracticeTabs />
       <p className="lead">Nghe câu mẫu, bấm micro rồi nói lại. Máy cho biết đã nghe ra những từ nào.</p>
       <Suspense><SpeakRoom units={units} /></Suspense>
     </div>

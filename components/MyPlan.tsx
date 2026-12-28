@@ -6,6 +6,8 @@ import { useRef, useState } from "react";
 import { useUser } from "@/lib/auth";
 import type { Stage } from "@/lib/curriculum";
 import { dateText, datesFor, weekdayOf } from "@/lib/plan";
+import { phaseOf, phases } from "@/lib/phases";
+import { isPractice } from "@/lib/practice";
 import { currentDay, finishedOn, usePlan, type Plan } from "@/lib/plan-store";
 import { authReady } from "@/lib/supabase/config";
 import { today } from "@/lib/words";
@@ -49,6 +51,7 @@ export function MyPlan({ stages }: { stages: Stage[] }) {
     );
 
   const total = plan.days.length;
+  const phase = phases.find((p) => p.id === phaseOf(plan.answers))!;
   const perWeek = plan.answers.weekdays.length;
   // Hôm nay đã học xong hoặc là ngày nghỉ thì chưa mở buổi tiếp theo, trừ khi người học muốn học trước
   const rest = !t.over && early !== t.day && (t.finished.length > 0 || !t.studyDay) && !plan.ticks.some((x) => x.startsWith(`${t.day}.`));
@@ -81,6 +84,13 @@ export function MyPlan({ stages }: { stages: Stage[] }) {
             <TaskList plan={plan} day={t.finished[0]} stages={stages} />
           </details>
         )}
+      </section>
+
+      <section className="plan-phase" aria-labelledby="giai-doan">
+        <h2 id="giai-doan">Giai đoạn {phase.id}: {phase.name}</h2>
+        <p className="lead">{phase.goal}</p>
+        <p><b>Đích đến:</b> {phase.output}</p>
+        <Link className="link" href="/lo-trinh#bon-giai-doan">Xem cả bốn giai đoạn</Link>
       </section>
 
       <section className="plan-all" aria-labelledby="ca-lo-trinh">
@@ -144,7 +154,7 @@ export function TodayCard({ stages }: { stages: Stage[] }) {
 export function BackToPlan() {
   const path = usePathname();
   const plan = usePlan();
-  if (!plan || !/^\/(bai-hoc|tu-vung|on-tap|luyen-noi)(\/|$)/.test(path)) return null;
+  if (!plan || !(/^\/(bai-hoc|tu-vung|on-tap|giao-tiep-ai)(\/|$)/.test(path) || isPractice(path))) return null;
   const day = currentDay(plan);
   // Vừa xong việc cuối của buổi thì vẫn hiện, để người học biết mình đã xong
   const [last] = finishedOn(plan, today());

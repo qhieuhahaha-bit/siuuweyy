@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { useUser } from "@/lib/auth";
+import { isPractice } from "@/lib/practice";
 import { watchProgress } from "@/lib/progress";
 import { Glider } from "./Glider";
 import { Logo } from "./Logo";
@@ -12,7 +13,7 @@ const links = [
   { href: "/", label: "Trang chủ" },
   { href: "/lo-trinh", label: "Lộ trình" },
   { href: "/chu-de", label: "Chủ đề" },
-  { href: "/luyen-noi", label: "Luyện nói" },
+  { href: "/luyen-tap", label: "Luyện tập" },
 ];
 
 export function Header() {
@@ -24,7 +25,7 @@ export function Header() {
       <Link href="/" className="brand"><Logo /></Link>
       <nav className="top-nav" aria-label="Các trang học">
         <Glider target="[aria-current]" at={path} />
-        {links.map((l) => <Link key={l.href} href={l.href} aria-current={path === l.href || (l.href === "/lo-trinh" && path.startsWith("/lo-trinh/")) ? "page" : undefined}>{l.label}</Link>)}
+        {links.map((l) => <Link key={l.href} href={l.href} aria-current={path === l.href || (l.href === "/lo-trinh" && path.startsWith("/lo-trinh/")) || (l.href === "/luyen-tap" && isPractice(path)) ? "page" : undefined}>{l.label}</Link>)}
       </nav>
       <div className="head-tools">
         <Link className="round" href="/tu-vung#tim-tu" aria-label="Tìm từ vựng"><MagnifyingGlassIcon aria-hidden /></Link>

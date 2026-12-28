@@ -9,7 +9,7 @@ const events = ["pointerdown", "pointermove", "keydown", "scroll"] as const;
 
 /** Đếm thời gian học ở các trang bài học. Rời thẻ, hoặc một phút không làm gì mà máy cũng không đọc, thì không đếm. */
 export function StudyClock() {
-  const studying = /^\/(bai-hoc|tu-vung|on-tap|luyen-noi|giao-tiep-ai)(\/|$)/.test(usePathname());
+  const studying = /^\/(bai-hoc|tu-vung|on-tap|luyen-noi|phat-am|shadowing|nghe-chep|ngu-phap|giao-tiep-ai)(\/|$)/.test(usePathname());
   useEffect(() => {
     if (!studying) return;
     let last = Date.now();

@@ -68,24 +68,28 @@ const voicesReady = (s: SpeechSynthesis) =>
     check();
   });
 
+export const clipUrl = (text: string, role: Role) => `/giong/${clipName(text, studioVoice(role))}.mp3`;
 /** live: câu mới sinh ra, chắc chắn chưa có bản thu. */
 export type Spoken = { id: string; text: string; as?: Role; live?: boolean };
 /**
  * Đọc lần lượt các câu. id cho biết câu nào đang được đọc. Không nêu vai thì chọn nam hoặc nữ theo câu đầu.
  * Ưu tiên bản thu có ngữ điệu trong /giong; câu chưa có bản thu thì dùng giọng của máy.
  */
-export function speak(items: Spoken[], rate = 0.95) {
+export function speak(items: Spoken[], rate = 0.95, done?: () => void) {
   const me = ++run;
   const s = synth();
   const busy = Boolean(s?.speaking || s?.pending);
   quiet();
   s?.cancel();
   const other = roleFor(items[0]?.text ?? "");
-  const clip = (i: number) => `/giong/${clipName(items[i].text, studioVoice(items[i].as ?? other))}.mp3`;
+  const clip = (i: number) => clipUrl(items[i].text, items[i].as ?? other);
 
   const next = (i: number) => {
     if (me !== run) return;
-    if (i >= items.length) return set(null);
+    if (i >= items.length) {
+      set(null);
+      return done?.();
+    }
     set(items[i].id);
     if (items[i].live) return void machine(i, 0);
     const p = (player ??= new Audio());

@@ -1,15 +1,17 @@
 "use client";
-import { CheckIcon } from "@phosphor-icons/react";
+import { CheckIcon, SpeakerHighIcon } from "@phosphor-icons/react";
 import { useRef, useState } from "react";
 import type { Stage } from "@/lib/curriculum";
-import { buildPlan, goals, levelFor, placement, weaks, weekdayNames, type Answers } from "@/lib/plan";
+import { buildPlan, goals, placement, weaks, weekdayNames, type Answers } from "@/lib/plan";
+import { PER_PHASE, phaseFor, phases, selfRatings, testedPhase, type Phase } from "@/lib/phases";
 import { createPlan, usePlan } from "@/lib/plan-store";
 import { useDone } from "@/lib/progress";
+import { speak, stopSpeaking } from "@/lib/speech";
 import { wordSets } from "@/lib/vocabulary-index";
+import { softRole } from "@/lib/voices";
 import { dayMinutes, viewTask } from "./PlanTasks";
-import { levels } from "./Roadmap";
 
-type Draft = Partial<Answers> & { fresh?: boolean; goal?: Answers["goals"][number] };
+type Draft = Partial<Answers> & { fresh?: boolean; self?: Phase; goal?: Answers["goals"][number] };
 const week = [1, 2, 3, 4, 5, 6, 0];
 const unsure = "Mình không biết";
 
@@ -17,18 +19,22 @@ const unsure = "Mình không biết";
 export function PlanQuiz({ stages, onEnd }: { stages: Stage[]; onEnd: () => void }) {
   const old = usePlan();
   const done = useDone();
-  const [a, setA] = useState<Draft>(() => (old ? { ...old.answers, goals: old.answers.goals ?? [(old.answers as Draft).goal ?? "daily"], level: undefined } : { goals: [], topics: [], weekdays: [1, 3, 5] }));
+  const [a, setA] = useState<Draft>(() => (old ? { ...old.answers, goals: old.answers.goals ?? [(old.answers as Draft).goal ?? "daily"], level: undefined, phase: undefined } : { goals: [], topics: [], weekdays: [1, 3, 5] }));
   const [test, setTest] = useState<(number | undefined)[]>([]);
   const [at, setAt] = useState(0);
   const title = useRef<HTMLHeadingElement>(null);
   const put = (x: Draft) => setA({ ...a, ...x });
 
-  const right = placement.filter((q, i) => test[i] === q.answer).length;
-  const advised = a.fresh ? "sand" : levelFor(right);
-  const steps = ["goal", "level", ...(a.fresh === false ? placement.map((_, i) => `test${i}`) : []), "topics", "weak", "minutes", "weekdays", "weeks", "end"];
+  const right = placement.map((q, i) => test[i] === q.answer);
+  const tested = testedPhase(right);
+  const advised: Phase = a.fresh ? 1 : phaseFor(a.self ?? 1, tested);
+  // Trượt bậc nào thì dừng ở bậc đó, không bắt người mới làm tiếp các câu khó
+  const asked = placement.map((_, i) => i).filter((i) => Math.floor(i / PER_PHASE) < tested);
+  const steps = ["goal", "level", ...(a.fresh === false ? ["self", ...asked.map((i) => `test${i}`)] : []), "topics", "weak", "minutes", "weekdays", "weeks", "end"];
   const step = steps[at];
   const n = step.startsWith("test") ? Number(step.slice(4)) : -1;
   const go = (d: number) => {
+    stopSpeaking();
     setAt(at + d);
     requestAnimationFrame(() => title.current?.focus());
   };
@@ -66,9 +72,10 @@ export function PlanQuiz({ stages, onEnd }: { stages: Stage[]; onEnd: () => void
       ok: a.fresh !== undefined,
       body: one(a.fresh, [
         { id: true, label: "Mình học lại từ đầu", note: "Bắt đầu với câu chào và những từ quen nhất." },
-        { id: false, label: "Mình biết một ít rồi", note: `Làm ${placement.length} câu ngắn để chọn đúng trình độ.` },
-      ], (fresh) => put({ fresh, level: undefined })),
+        { id: false, label: "Mình biết một ít rồi", note: `Tự đánh giá rồi làm tối đa ${placement.length} câu ngắn, có cả câu nghe.` },
+      ], (fresh) => put({ fresh, phase: undefined })),
     },
+    self: { q: "Câu nào giống bạn nhất?", note: "Chọn theo cảm nhận của bạn. Phần sau có câu hỏi để kiểm tra lại.", ok: !!a.self, body: one(a.self, selfRatings, (self) => put({ self, phase: undefined })) },
     topics: { q: "Bạn muốn học sớm chủ đề nào?", note: "Chọn bao nhiêu cũng được. Bỏ trống thì chủ đề được chọn theo mục tiêu của bạn.", ok: true, body: many(a.topics ?? [], stages.flatMap((s) => s.units).map((u) => ({ id: u.slug, label: u.title })), (topics) => put({ topics })) },
     weak: { q: "Điều gì làm bạn khó nói chuyện nhất?", note: "Phần này được luyện thêm trong lộ trình.", ok: !!a.weak, body: one(a.weak, weaks, (weak) => put({ weak })) },
     minutes: {
@@ -86,7 +93,8 @@ export function PlanQuiz({ stages, onEnd }: { stages: Stage[]; onEnd: () => void
   };
 
   if (step === "end") {
-    const answers: Answers = { goals: goals.filter((g) => aims.includes(g.id)).map((g) => g.id), level: a.level ?? advised, topics: a.topics ?? [], weak: a.weak!, minutes: a.minutes!, weekdays: [...a.weekdays!].sort(), weeks: a.weeks! };
+    const answers: Answers = { goals: goals.filter((g) => aims.includes(g.id)).map((g) => g.id), level: phases.find((p) => p.id === (a.phase ?? advised))!.stage, phase: a.phase ?? advised, topics: a.topics ?? [], weak: a.weak!, minutes: a.minutes!, weekdays: [...a.weekdays!].sort(), weeks: a.weeks! };
+    const phase = phases.find((p) => p.id === answers.phase)!;
     // Bộ từ đã học trong lộ trình trước thì không xếp lại
     const known = old ? old.days.flatMap((d, i) => d.filter((t, j) => t[0] === "b" && old.ticks.includes(`${i}.${j}`)).map((t) => t.slice(2))) : [];
     const days = buildPlan(answers, stages, wordSets, done, known);
@@ -94,11 +102,13 @@ export function PlanQuiz({ stages, onEnd }: { stages: Stage[]; onEnd: () => void
     return (
       <div className="plan-quiz">
         <h2 ref={title} tabIndex={-1}>Lộ trình dành cho bạn</h2>
-        <p className="lead">{days.length} buổi trong {answers.weeks} tuần, mỗi buổi khoảng {answers.minutes} phút: {count("d")} bài hội thoại mới và {count("b")} bộ từ.</p>
+        <p className="lead">{days.length} buổi trong {answers.weeks} tuần, mỗi buổi khoảng {answers.minutes} phút: {count("d")} bài hội thoại, {count("b")} bộ từ và {["i", "g", "h", "c"].reduce((n, k) => n + count(k), 0)} bài phát âm, ngữ pháp, shadowing, nghe chép.</p>
         <div className="plan-level">
-          <p>{a.fresh === false ? `Bạn trả lời đúng ${right} trên ${placement.length} câu, nên bắt đầu từ ${stages.find((s) => s.id === advised)!.name}. Bạn đổi được nếu thấy chưa hợp.` : "Bạn bắt đầu từ Bờ cát. Bạn đổi được nếu thấy chưa hợp."}</p>
-          <div className="controls" role="group" aria-label="Trình độ bắt đầu">
-            {stages.map((s) => <button key={s.id} className="toggle" aria-pressed={answers.level === s.id} onClick={() => put({ level: s.id })}>{s.name}: {levels[s.id]}</button>)}
+          <h3>Giai đoạn {phase.id}: {phase.name}</h3>
+          <p>{phase.goal} Đích đến: {phase.output.charAt(0).toLowerCase() + phase.output.slice(1)}</p>
+          <p>{a.fresh === false ? `Bạn đúng ${right.filter((x, i) => x && asked.includes(i)).length} trên ${asked.length} câu, hợp với giai đoạn ${tested}.${advised < tested ? ` Bạn tự thấy phần nói chưa tới mức đó, nên lộ trình bắt đầu từ giai đoạn ${advised}.` : ""} Bạn đổi được nếu thấy chưa hợp.` : "Bạn học lại từ đầu nên bắt đầu ở giai đoạn 1. Bạn đổi được nếu thấy quá dễ."}</p>
+          <div className="controls" role="group" aria-label="Giai đoạn bắt đầu">
+            {phases.map((p) => <button key={p.id} className="toggle" aria-pressed={phase.id === p.id} onClick={() => put({ phase: p.id })}>{p.id}. {p.name}</button>)}
           </div>
         </div>
         <h3>Ba buổi đầu</h3>
@@ -119,9 +129,9 @@ export function PlanQuiz({ stages, onEnd }: { stages: Stage[]; onEnd: () => void
   const s = n >= 0
     ? {
         q: placement[n].q,
-        note: `Câu kiểm tra ${n + 1} trên ${placement.length}. Không biết thì cứ chọn “${unsure}”.`,
+        note: `Câu kiểm tra ${n + 1}. ${placement[n].hear ? "Bấm nghe rồi chọn, nghe lại được nhiều lần. " : ""}Không biết thì cứ chọn “${unsure}”.`,
         ok: test[n] !== undefined,
-        body: one(test[n], [...placement[n].options, unsure].map((label, id) => ({ id: label === unsure ? -1 : id, label })), (v) => setTest(Object.assign([...test], { [n]: v }))),
+        body: <>{placement[n].hear && <div className="controls"><button className="toggle" onClick={() => speak([{ id: "xep-lop", text: placement[n].hear!, as: softRole }], 0.95)}><SpeakerHighIcon weight="fill" aria-hidden /> Nghe câu này</button></div>}{one(test[n], [...placement[n].options, unsure].map((label, id) => ({ id: label === unsure ? -1 : id, label })), (v) => setTest(Object.assign([...test], { [n]: v })))}</>,
       }
     : screens[step];
   return (

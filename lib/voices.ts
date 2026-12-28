@@ -80,6 +80,7 @@ export function clipName(text: string, voice: string) {
 }
 /** Từ và câu ví dụ đọc liền trong một bản thu. */
 export const wordText = (w: { en: string; ex: string }) => `${w.en}. ${w.ex}`;
+export const dictationRole = (gender: Gender, id: string): Role => ({ gender, seed: hash(id), nth: 0 });
 export const speakRole = (i: number): Role => ({ gender: i % 2 ? "m" : "f", seed: i >> 1, nth: 0 });
 
 /** Cho giọng của máy bớt đều đều: đọc từng câu, câu hỏi và câu cảm lên giọng, câu kể hạ dần. */

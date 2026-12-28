@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { useUser } from "@/lib/auth";
 import { dailyLimit, levels, maxLength, scenes, splitReply, type Turn } from "@/lib/chat";
 import { listen, useCanListen, type Recognition } from "@/lib/listen";
-import { usePlan } from "@/lib/plan-store";
+import { finishTask, usePlan } from "@/lib/plan-store";
 import { speak, stopSpeaking, useSpeakingId } from "@/lib/speech";
 import { roleFor } from "@/lib/voices";
 
@@ -96,6 +96,7 @@ export function Chat({ ready }: { ready: boolean }) {
       if (!r.ok) throw new Error(data.error);
       setTalks((t) => ({ ...t, [scene.id]: [...next, { role: "model", text: data.text }] }));
       setLeft(data.left);
+      if (next.filter((x) => x.role === "user").length === 5) finishTask("a"); // trò chuyện đủ năm lượt
       // Người học vừa nói thì AI cũng trả lời thành tiếng
       if (aloud && input.current) void read(splitReply(data.text).say, next.length);
     } catch (e) {

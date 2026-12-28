@@ -1,10 +1,7 @@
-import { NextResponse } from "next/server";
 import { levels, maxLength, scenes, type Turn } from "@/lib/chat";
-import { authReady } from "@/lib/supabase/config";
-import { serverClient } from "@/lib/supabase/server";
+import { aiReady, askGemini, say, takeTurn } from "@/lib/gemini";
 
 export const maxDuration = 30;
-const say = (error: string, status: number) => NextResponse.json({ error }, { status });
 
 const rules = `You are helping a Vietnamese beginner practise spoken English through role play.
 - Stay in the role. Reply in 1 to 3 short, simple sentences, then ask one easy question.
@@ -25,43 +22,18 @@ function readTurns(v: unknown): Turn[] | null {
 }
 
 export async function POST(request: Request) {
-  const key = process.env.GEMINI_API_KEY?.trim();
-  if (!key || !authReady) return say("Phần trò chuyện chưa được bật.", 503);
+  if (!aiReady()) return say("Phần trò chuyện chưa được bật.", 503);
   const body = await request.json().catch(() => null);
   const turns = readTurns(body?.turns);
   const scene = scenes.find((s) => s.id === body?.scene);
   const level = levels.find((l) => l.id === body?.level) ?? levels[1];
   if (!turns || !scene) return say("Tin nhắn chưa hợp lệ. Hãy viết lại ngắn hơn.", 400);
 
-  const db = await serverClient();
-  const { data: { user } } = await db.auth.getUser();
-  if (!user) return say("Hãy đăng nhập lại để tiếp tục trò chuyện.", 401);
-  const { data: left, error } = await db.rpc("use_ai_turn");
-  if (error) return say("Chưa kiểm tra được số lượt hôm nay. Hãy thử lại sau.", 503);
-  if (left < 0) return say("Bạn đã dùng hết lượt trò chuyện hôm nay. Mai quay lại nhé.", 429);
-
-  const model = process.env.GEMINI_MODEL?.trim() || "gemini-flash-latest";
-  try {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
-      method: "POST",
-      headers: { "content-type": "application/json", "x-goog-api-key": key },
-      signal: AbortSignal.timeout(25000),
-      body: JSON.stringify({
-        systemInstruction: { parts: [{ text: `${rules}\n- ${level.en}\n\nRole: ${scene.en} You already said: "${scene.open}"` }] },
-        contents: turns.map((t) => ({ role: t.role, parts: [{ text: t.text }] })),
-        generationConfig: { maxOutputTokens: 2048 },
-      }),
-    });
-    if (!r.ok) {
-      console.error("Gemini", r.status, (await r.text()).slice(0, 300));
-      return say(r.status === 429 ? "AI đang quá tải. Hãy đợi một phút rồi thử lại." : "AI chưa trả lời được. Hãy thử lại sau.", 502);
-    }
-    const data = await r.json();
-    const parts: { text?: string; thought?: boolean }[] = data.candidates?.[0]?.content?.parts ?? [];
-    const text = parts.filter((p) => !p.thought).map((p) => p.text ?? "").join("").trim();
-    if (!text) return say("AI không trả lời câu này. Hãy thử nói cách khác.", 502);
-    return NextResponse.json({ text: text.slice(0, 2000), left });
-  } catch {
-    return say("AI trả lời quá lâu. Hãy thử lại.", 504);
-  }
+  const left = await takeTurn();
+  if (typeof left !== "number") return left;
+  return askGemini(
+    `${rules}\n- ${level.en}\n\nRole: ${scene.en} You already said: "${scene.open}"`,
+    turns.map((t) => ({ role: t.role, parts: [{ text: t.text }] })),
+    left,
+  );
 }

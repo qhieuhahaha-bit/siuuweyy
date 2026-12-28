@@ -1,6 +1,7 @@
 // Dựng lộ trình cá nhân từ câu trả lời. Không dùng AI: cùng câu trả lời luôn cho cùng lộ trình.
 import type { Stage } from "./curriculum";
 import type { Question } from "./lessons";
+import { phaseOf, skillQueue, type Phase } from "./phases";
 import type { WordSet } from "./vocabulary-index";
 
 export type Goal = "daily" | "travel" | "study" | "work" | "movies";
@@ -8,6 +9,7 @@ export type Weak = "listen" | "speak" | "words" | "react";
 export type Answers = {
   goals: Goal[]; // chọn được nhiều mục tiêu
   level: Stage["id"];
+  phase?: Phase; // lộ trình cũ chưa có
   topics: string[]; // mã khóa học muốn ưu tiên
   weak: Weak;
   minutes: 10 | 20 | 30 | 40;
@@ -17,6 +19,7 @@ export type Answers = {
 
 /** Mỗi việc là một mã ngắn, để lưu được cả lộ trình trong vài KB:
  *  d nghe hội thoại, w thẻ từ của bài, n luyện nói, k câu hỏi cuối bài, r nghe lại, s nói lại, p đóng vai,
+ *  i luyện âm IPA, g ngữ pháp, h shadowing, c nghe chép, a trò chuyện với AI,
  *  b học bộ từ, x kiểm tra lại bộ từ, o ôn từ đến hạn, t bài kiểm tra 10 câu. */
 export type Task = string;
 
@@ -35,16 +38,21 @@ export const weaks: { id: Weak; label: string }[] = [
 ];
 export const weekdayNames = ["Chủ nhật", "Thứ hai", "Thứ ba", "Thứ tư", "Thứ năm", "Thứ sáu", "Thứ bảy"];
 
-/** Hai câu cho mỗi trình độ, xếp từ dễ đến khó. */
-export const placement: Question[] = [
-  { q: "Có người hỏi: “What's your name?” Bạn trả lời thế nào?", options: ["I'm fine, thanks.", "My name is Linh.", "I'm twenty."], answer: 1, why: "" },
-  { q: "Chọn câu đúng.", options: ["She have a brother.", "She has a brother.", "She is have a brother."], answer: 1, why: "" },
-  { q: "Bạn muốn gọi một ly cà phê. Câu nào lịch sự?", options: ["Can I get a coffee, please?", "Give me coffee now.", "I am a coffee."], answer: 0, why: "" },
-  { q: "“I went to the market yesterday.” Người nói đi chợ khi nào?", options: ["Ngày mai", "Mỗi ngày", "Hôm qua"], answer: 2, why: "" },
-  { q: "Chọn từ còn thiếu: “I've lived here ___ three years.”", options: ["since", "for", "from"], answer: 1, why: "" },
-  { q: "“Could you speak up a little?” Người nói muốn gì?", options: ["Bạn nói to hơn một chút", "Bạn nói ít lại", "Bạn đứng lên"], answer: 0, why: "" },
+/** Ba câu cho mỗi giai đoạn: ngữ pháp, cách dùng, nghe. hear là câu được đọc lên. */
+export const placement: (Question & { hear?: string })[] = [
+  { q: "Chọn từ còn thiếu: “My sister ___ in a bank.”", options: ["work", "works", "working"], answer: 1, why: "" },
+  { q: "Có người nói: “Nice to meet you!” Bạn đáp thế nào?", options: ["Nice to meet you, too!", "I'm twenty.", "Yes, please."], answer: 0, why: "" },
+  { q: "Người nói dậy lúc mấy giờ?", hear: "I get up at six thirty every morning.", options: ["7 giờ 30", "6 giờ 13", "6 giờ 30"], answer: 2, why: "" },
+  { q: "Chọn từ còn thiếu: “We ___ to the beach yesterday.”", options: ["went", "go", "goed"], answer: 0, why: "" },
+  { q: "“Do you have this in a larger size?” Người nói muốn gì?", options: ["Mua thêm một cái", "Tìm cỡ lớn hơn", "Trả lại hàng"], answer: 1, why: "" },
+  { q: "Người nói báo điều gì?", hear: "I'm sorry, but the kitchen closes in ten minutes.", options: ["Bếp mở cửa lúc mười giờ", "Bếp sắp đóng cửa", "Đồ ăn hết rồi"], answer: 1, why: "" },
+  { q: "Chọn từ còn thiếu: “I've lived here ___ three years.”", options: ["since", "from", "for"], answer: 2, why: "" },
+  { q: "“We've run out of milk.” Câu này nghĩa là gì?", options: ["Nhà hết sữa rồi", "Sữa bị đổ ra ngoài", "Chúng tôi chạy đi mua sữa"], answer: 0, why: "" },
+  { q: "Người nói thấy khách sạn thế nào?", hear: "Although the hotel was expensive, we didn't regret staying there.", options: ["Đắt nên tiếc tiền", "Rẻ và tốt", "Đắt nhưng đáng tiền"], answer: 2, why: "" },
+  { q: "Chọn cụm còn thiếu: “If she had called me, I ___ her.”", options: ["will help", "would have helped", "had helped"], answer: 1, why: "" },
+  { q: "“That's easier said than done.” Câu này nghĩa là gì?", options: ["Nói thì dễ, làm mới khó", "Làm xong rồi hãy nói", "Việc này rất dễ"], answer: 0, why: "" },
+  { q: "Người nói nghĩ gì về bộ phim?", hear: "I wouldn't say it was a bad film, but I'd hardly recommend it.", options: ["Phim rất dở", "Phim hay, nên xem", "Không dở, nhưng không khuyên xem"], answer: 2, why: "" },
 ];
-export const levelFor = (right: number): Stage["id"] => (right >= 5 ? "deep" : right >= 3 ? "shallow" : "sand");
 
 // Bộ từ hợp với từng khóa học. Dấu * ở cuối: mọi bộ có mã bắt đầu như vậy.
 const themes: Record<string, string[]> = {
@@ -96,7 +104,7 @@ export function pickSets(a: Answers, sets: WordSet[], known: string[]) {
   }).map((s) => s.slug);
 }
 
-export const minutesOf = (t: Task) => (t[0] === "b" ? 10 : 5);
+export const minutesOf = (t: Task) => ("bghca".includes(t[0]) ? 10 : 5);
 const CHECK = 6; // cứ 6 buổi có một buổi ôn và kiểm tra
 
 export function buildPlan(a: Answers, stages: Stage[], sets: WordSet[], done: string[] = [], known: string[] = []): Task[][] {
@@ -128,6 +136,12 @@ export function buildPlan(a: Answers, stages: Stage[], sets: WordSet[], done: st
     learned.push(s);
     return [`b:${s}`];
   };
+  const queue = skillQueue(phaseOf(a));
+  // Nghe không kịp thì học bài nghe trước, ngại nói thì học bài nói trước; các bài còn lại giữ thứ tự
+  const first = a.weak === "listen" ? "c" : a.weak === "speak" ? "h" : a.weak === "react" ? "h" : "";
+  if (first) queue.unshift(...queue.splice(queue.findIndex((x) => x[0][0] === first), 1));
+  let used = 0;
+  const skill = (): Task[] => queue[used++ % queue.length];
   let turn = 0;
   const focus = (kind: Weak = a.weak): Task[] => {
     // Quay lại bài cách đây vài buổi; những buổi đầu thì dùng bài gần nhất
@@ -151,11 +165,11 @@ export function buildPlan(a: Answers, stages: Stage[], sets: WordSet[], done: st
       if (a.minutes >= 30) day.push(...focus(), ...focus(other()));
       if (a.minutes >= 40) day.push(...part());
     } else if (a.minutes === 10) {
-      const step = (i - Math.floor(i / CHECK)) % 4;
-      day = step === 1 ? set() : step === 3 ? [...review, ...focus()] : part();
-    } else if (a.minutes === 20) day = [...part(), ...(i % 2 ? [...review, ...focus()] : set())];
-    else if (a.minutes === 30) day = [...review, ...part(), ...set(), ...focus()];
-    else day = [...review, ...part(), ...part(), ...set(), ...focus()];
+      const step = (i - Math.floor(i / CHECK)) % 5;
+      day = step === 1 ? set() : step === 3 ? skill() : step === 4 ? [...review, ...focus()] : part();
+    } else if (a.minutes === 20) day = [...part(), ...(i % 3 === 0 ? set() : i % 3 === 1 ? skill() : [...review, ...focus()])];
+    else if (a.minutes === 30) day = [...review, ...part(), ...(i % 2 ? skill() : set()), ...focus()];
+    else day = [...review, ...part(), ...skill(), ...set(), ...focus()];
     // Vừa học bài nào trong buổi thì phần luyện thêm của bài đó đổi sang kỹ năng khác
     day = day.map((t) => (t[0] === "s" && day.includes(`n${t.slice(1)}`) ? `r${t.slice(1)}` : t[0] === "r" && day.includes(`d${t.slice(1)}`) ? `s${t.slice(1)}` : t));
     return [...new Set(day)];

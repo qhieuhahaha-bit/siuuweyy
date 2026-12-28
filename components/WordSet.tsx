@@ -27,7 +27,7 @@ function makeQuiz(words: Vocab[]): (Question & { en: string })[] {
   });
 }
 
-export function WordItem({ w, known }: { w: Vocab; known?: boolean }) {
+export function WordItem({ w, known, tag }: { w: Vocab; known?: boolean; tag?: string }) {
   return (
     <li>
       <button className="mini-disc" aria-label={`Nghe: ${w.en}`} onClick={() => speak([{ id: w.en, text: wordText(w) }], 0.85)}><SpeakerHighIcon aria-hidden /></button>
@@ -36,6 +36,7 @@ export function WordItem({ w, known }: { w: Vocab; known?: boolean }) {
           <span className="word-en" lang="en">{w.en}</span>
           <span className="ipa" lang="en">{w.ipa}</span>
           <span>{w.vi}</span>
+          {tag && <span className="level-tag">{tag}</span>}
           {known && <span className="known"><CheckIcon weight="bold" aria-hidden /> Đã nhớ</span>}
         </p>
         <p className="word-ex" lang="en">{w.ex}</p>

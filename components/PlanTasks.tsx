@@ -1,7 +1,8 @@
 "use client";
-import { ArrowsClockwiseIcon, CardsIcon, CheckIcon, HeadphonesIcon, MicrophoneIcon, SealQuestionIcon, type Icon } from "@phosphor-icons/react";
+import { ArrowsClockwiseIcon, CardsIcon, ChatsCircleIcon, CheckIcon, EarIcon, HeadphonesIcon, MicrophoneIcon, PencilLineIcon, SealQuestionIcon, SpeakerHighIcon, WaveformIcon, type Icon } from "@phosphor-icons/react";
 import Link from "next/link";
 import type { Stage } from "@/lib/curriculum";
+import { dictations, grammar, shadows, sounds } from "@/lib/skill-index";
 import { minutesOf, type Task } from "@/lib/plan";
 import { setTick, type Plan } from "@/lib/plan-store";
 import { wordSets } from "@/lib/vocabulary-index";
@@ -22,6 +23,19 @@ export function viewTask(t: Task, stages: Stage[]): View | null {
     return kind === "b"
       ? { icon: CardsIcon, name: `Học bộ từ “${title}”`, hint: "Đọc danh sách một lượt, rồi học bằng thẻ lật.", href: `/tu-vung/${slug}` }
       : { icon: SealQuestionIcon, name: `Kiểm tra lại bộ từ “${title}”`, hint: "Từ nào sai sẽ quay lại mục Ôn tập.", href: `/tu-vung/${slug}#kiem-tra` };
+  }
+  if (kind === "a") return { icon: ChatsCircleIcon, name: "Nói tiếng Anh 10 phút", hint: "Trò chuyện với AI. Chưa đăng nhập thì tự nói thành tiếng về một chuyện hôm nay, không dùng tiếng Việt.", href: "/giao-tiep-ai" };
+  const skill = { i: sounds, g: grammar, h: shadows, c: dictations }[kind];
+  if (skill) {
+    const name = skill.find((x) => x[0] === slug)?.[2];
+    if (!name) return null;
+    const views: Record<string, View> = {
+      i: { icon: SpeakerHighIcon, name: `Luyện âm /${name}/`, hint: "Xem cách đặt miệng, nghe ba từ mẫu rồi nói theo.", href: `/phat-am?am=${slug}` },
+      g: { icon: PencilLineIcon, name: `Ngữ pháp: ${name}`, hint: "Đọc mẫu câu, làm sáu câu hỏi, xếp ba câu.", href: `/ngu-phap/${slug}` },
+      h: { icon: WaveformIcon, name: `Shadowing “${name}”`, hint: "Nghe một câu, nói lại, xem mình khác bản mẫu ở đâu.", href: `/shadowing?bai=${slug}` },
+      c: { icon: EarIcon, name: `Nghe chép “${name}”`, hint: "Nghe từng đoạn ngắn rồi gõ lại.", href: `/nghe-chep?bai=${slug}` },
+    };
+    return views[kind];
   }
   const title = lessonTitle(stages, slug);
   if (!title) return null;
