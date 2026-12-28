@@ -1,4 +1,4 @@
-# Học tiếng Anh cùng RonalHieu
+# RonalHieu English
 
 Website học tiếng Anh giao tiếp hằng ngày miễn phí, xây bằng Next.js (Node.js) và TypeScript.
 
@@ -28,12 +28,9 @@ Cách chính là dùng trang quản trị, xem `docs/TRANG-QUAN-TRI.md`. Khi ch�
 - `lib/lessons.ts`: nội dung từng bài. Bài nào có nội dung ở đây sẽ tự mở trên website.
 - `content/tu-vung`: kho 5.001 từ, mỗi dòng gồm từ, nghĩa, câu ví dụ và bản dịch. Sửa xong chạy `npm run tu-vung`, lệnh này báo lỗi nếu trùng từ hoặc thiếu ví dụ.
 - `scripts/tranh`: tranh minh họa vẽ bằng mã. Sửa xong chạy `npm run tranh` để tạo lại `public/tranh`.
-- `components/Logo.tsx`: dấu tạm ở góc trên bên trái, thay bằng logo chính thức tại đây.
+- `components/Logo.tsx` và `public/logo`: logo chính thức.
 - `app/globals.css`: màu và kiểu chữ, khai báo ở đầu file.
 
-## Chưa làm
-
-- Logo chính thức
 
 ## Lộ trình cá nhân
 

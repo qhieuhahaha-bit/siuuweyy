@@ -15,13 +15,13 @@ const links = [
   { href: "/luyen-noi", label: "Luyện nói" },
 ];
 
-export function Header({ name }: { name: string }) {
+export function Header() {
   const path = usePathname();
   const user = useUser();
   useEffect(watchProgress, []);
   return (
     <header className="site-head">
-      <Link href="/" className="brand"><Logo />{name}</Link>
+      <Link href="/" className="brand"><Logo /></Link>
       <nav className="top-nav" aria-label="Các trang học">
         <Glider target="[aria-current]" at={path} />
         {links.map((l) => <Link key={l.href} href={l.href} aria-current={path === l.href || (l.href === "/lo-trinh" && path.startsWith("/lo-trinh/")) ? "page" : undefined}>{l.label}</Link>)}
