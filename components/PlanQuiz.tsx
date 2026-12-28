@@ -1,14 +1,15 @@
 "use client";
 import { CheckIcon, SpeakerHighIcon } from "@phosphor-icons/react";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Stage } from "@/lib/curriculum";
-import { buildPlan, goals, placement, weaks, weekdayNames, type Answers } from "@/lib/plan";
+import { buildPlan, datesFor, easySets, EASY, goals, monthText, pickSets, placement, sessionsFor, weaks, weekdayNames, type Answers, type PerDay } from "@/lib/plan";
 import { PER_PHASE, phaseFor, phases, selfRatings, testedPhase, type Phase } from "@/lib/phases";
 import { createPlan, usePlan } from "@/lib/plan-store";
 import { useDone } from "@/lib/progress";
 import { speak, stopSpeaking } from "@/lib/speech";
 import { wordSets } from "@/lib/vocabulary-index";
 import { softRole } from "@/lib/voices";
+import { loadAll, today, useMemory } from "@/lib/words";
 import { dayMinutes, viewTask } from "./PlanTasks";
 
 type Draft = Partial<Answers> & { fresh?: boolean; self?: Phase; goal?: Answers["goals"][number] };
@@ -30,7 +31,7 @@ export function PlanQuiz({ stages, onEnd }: { stages: Stage[]; onEnd: () => void
   const advised: Phase = a.fresh ? 1 : phaseFor(a.self ?? 1, tested);
   // Trượt bậc nào thì dừng ở bậc đó, không bắt người mới làm tiếp các câu khó
   const asked = placement.map((_, i) => i).filter((i) => Math.floor(i / PER_PHASE) < tested);
-  const steps = ["goal", "level", ...(a.fresh === false ? ["self", ...asked.map((i) => `test${i}`)] : []), "topics", "weak", "minutes", "weekdays", "weeks", "end"];
+  const steps = ["goal", "level", ...(a.fresh === false ? ["self", ...asked.map((i) => `test${i}`)] : []), "topics", "weak", "minutes", "weekdays", "words", "end"];
   const step = steps[at];
   const n = step.startsWith("test") ? Number(step.slice(4)) : -1;
   const go = (d: number) => {
@@ -59,6 +60,18 @@ export function PlanQuiz({ stages, onEnd }: { stages: Stage[]; onEnd: () => void
     </div>
   );
 
+  const phaseId = a.phase ?? advised;
+  const answers: Answers = { goals: goals.filter((g) => (a.goals ?? []).includes(g.id)).map((g) => g.id), level: phases.find((p) => p.id === phaseId)!.stage, phase: phaseId, topics: a.topics ?? [], weak: a.weak ?? "listen", minutes: a.minutes ?? 10, weekdays: [...(a.weekdays ?? [])].sort(), words: a.words ?? 10 };
+  // Từ đã học thì không xếp lại
+  const memory = useMemory();
+  const [stock, setStock] = useState<Map<string, string[]> | null>(null);
+  useEffect(() => { loadAll().then((all) => setStock(new Map(all.map((s) => [s.slug, s.words.map((w) => w[0])])))).catch(() => {}); }, []);
+  const countOf = (slugs: string[], skip: boolean) => slugs.reduce((n, s) => n + (skip && stock ? stock.get(s)!.filter((w) => !memory[w]).length : wordSets.find((x) => x.slug === s)!.count), 0);
+  const fresh = countOf(pickSets(answers, wordSets, []), true);
+  const easy = countOf(easySets(answers, wordSets), false);
+  const endOf = (words: PerDay) => { const n = sessionsFor({ ...answers, words }, fresh, easy); return { n, date: datesFor(n, answers.weekdays, today(), false).at(-1) ?? today() }; };
+  const num = (n: number) => n.toLocaleString("vi");
+
   const aims = a.goals ?? [];
   const screens: Record<string, { q: string; note?: string; ok: boolean; body: React.ReactNode }> = {
     goal: {
@@ -79,30 +92,34 @@ export function PlanQuiz({ stages, onEnd }: { stages: Stage[]; onEnd: () => void
     topics: { q: "Bạn muốn học sớm chủ đề nào?", note: "Chọn bao nhiêu cũng được. Bỏ trống thì chủ đề được chọn theo mục tiêu của bạn.", ok: true, body: many(a.topics ?? [], stages.flatMap((s) => s.units).map((u) => ({ id: u.slug, label: u.title })), (topics) => put({ topics })) },
     weak: { q: "Điều gì làm bạn khó nói chuyện nhất?", note: "Phần này được luyện thêm trong lộ trình.", ok: !!a.weak, body: one(a.weak, weaks, (weak) => put({ weak })) },
     minutes: {
-      q: "Mỗi buổi bạn học được bao lâu?",
+      q: "Ngoài học từ, mỗi buổi bạn luyện nghe nói được bao lâu?",
       ok: !!a.minutes,
       body: one<Answers["minutes"]>(a.minutes, [
-        { id: 10, label: "10 phút", note: "Mỗi buổi một, hai việc nhỏ." },
-        { id: 20, label: "20 phút", note: "Hai buổi xong một bài." },
-        { id: 30, label: "30 phút", note: "Thêm một bộ từ và luyện điểm yếu mỗi buổi." },
-        { id: 40, label: "40 phút", note: "Mỗi buổi trọn một bài và một bộ từ." },
+        { id: 10, label: "10 phút", note: "Mỗi buổi một bài ngắn: hội thoại, shadowing hoặc phát âm." },
+        { id: 20, label: "20 phút", note: "Buổi nào cũng có shadowing, thêm nửa bài hội thoại hoặc luyện điểm yếu." },
+        { id: 30, label: "30 phút", note: "Thêm phát âm, ngữ pháp, nghe chép và luyện điểm yếu." },
+        { id: 40, label: "40 phút", note: "Mỗi buổi đủ cả các phần trên." },
       ], (minutes) => put({ minutes })),
     },
     weekdays: { q: "Bạn học vào những ngày nào?", note: a.weekdays?.length ? `${a.weekdays.length} buổi mỗi tuần.` : "Chọn ít nhất một ngày.", ok: !!a.weekdays?.length, body: many(a.weekdays ?? [], week.map((d) => ({ id: d, label: weekdayNames[d] })), (weekdays) => put({ weekdays })) },
-    weeks: { q: "Bạn muốn lộ trình dài bao lâu?", note: "Học xong, bạn làm tiếp lộ trình mới từ chỗ đã dừng.", ok: !!a.weeks, body: one<Answers["weeks"]>(a.weeks, [{ id: 4, label: "4 tuần" }, { id: 8, label: "8 tuần" }, { id: 12, label: "12 tuần" }], (weeks) => put({ weeks })) },
+    words: {
+      q: "Mỗi buổi bạn học bao nhiêu từ mới?",
+      note: `Trình độ của bạn có ${num(fresh)} từ mới cần học. Học ít mà đều dễ giữ hơn học nhiều rồi bỏ.`,
+      ok: !!a.words,
+      body: one<PerDay>(a.words, ([10, 15, 20, 30] as const).map((n) => ({ id: n, label: `${n} từ`, note: `Hết sau ${endOf(n).n} buổi, khoảng ${monthText(endOf(n).date)}.` })), (words) => put({ words })),
+    },
   };
 
   if (step === "end") {
-    const answers: Answers = { goals: goals.filter((g) => aims.includes(g.id)).map((g) => g.id), level: phases.find((p) => p.id === (a.phase ?? advised))!.stage, phase: a.phase ?? advised, topics: a.topics ?? [], weak: a.weak!, minutes: a.minutes!, weekdays: [...a.weekdays!].sort(), weeks: a.weeks! };
     const phase = phases.find((p) => p.id === answers.phase)!;
-    // Bộ từ đã học trong lộ trình trước thì không xếp lại
-    const known = old ? old.days.flatMap((d, i) => d.filter((t, j) => t[0] === "b" && old.ticks.includes(`${i}.${j}`)).map((t) => t.slice(2))) : [];
-    const days = buildPlan(answers, stages, wordSets, done, known);
+    const days = buildPlan(answers, stages, fresh, easy, done);
+    const talk = new Set(days.flat().filter((t) => "ighc".includes(t[0]))).size;
     const count = (k: string) => new Set(days.flat().filter((t) => t[0] === k)).size;
     return (
       <div className="plan-quiz">
         <h2 ref={title} tabIndex={-1}>Lộ trình dành cho bạn</h2>
-        <p className="lead">{days.length} buổi trong {answers.weeks} tuần, mỗi buổi khoảng {answers.minutes} phút: {count("d")} bài hội thoại, {count("b")} bộ từ và {["i", "g", "h", "c"].reduce((n, k) => n + count(k), 0)} bài phát âm, ngữ pháp, shadowing, nghe chép.</p>
+        <p className="lead">{days.length} buổi, {answers.weekdays.length} buổi mỗi tuần, học đều thì xong vào {monthText(endOf(answers.words!).date)}. Trong đó có {num(fresh)} từ mới, {count("d")} bài hội thoại và {talk} bài phát âm, ngữ pháp, shadowing, nghe chép.</p>
+        {easy > 0 && <p>{num(easy)} từ dễ hơn trình độ của bạn được kiểm tra nhanh, mỗi buổi {EASY} từ. Từ nào biết rồi thì bỏ qua, từ nào sai mới vào lịch học.</p>}
         <div className="plan-level">
           <h3>Giai đoạn {phase.id}: {phase.name}</h3>
           <p>{phase.goal} Đích đến: {phase.output.charAt(0).toLowerCase() + phase.output.slice(1)}</p>

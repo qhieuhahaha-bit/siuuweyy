@@ -10,7 +10,7 @@ export const toVocab = ([en, ipa, vi, ex, exVi]: VocabRow): Vocab => ({ en, ipa,
 
 /** Mỗi từ đã học: [mức nhớ, ngày cần ôn, lúc học gần nhất]. Nhớ đúng thì ngày ôn lùi xa dần. */
 type Memory = Record<string, [box: number, due: number, at: number]>;
-const gaps = [0, 1, 3, 7, 14, 30];
+const gaps = [0, 1, 3, 7, 14, 30, 75, 150];
 const EMPTY: Memory = {};
 const GUEST = "ronalhieu:tu";
 const keyOf = (id?: string) => (id ? `${GUEST}:${id}` : GUEST);
@@ -90,6 +90,8 @@ export function grade(en: string, right: boolean) {
   emit();
   if (owner) later(owner, 2000);
 }
+/** Từ đã từng học, kể cả từ đang quên. Dùng khi chọn từ mới cho buổi học. */
+export const remembered = () => read();
 export const useMemory = () => useSyncExternalStore(subscribe, read, () => EMPTY);
 export const isKnown = (m: Memory, en: string) => (m[en]?.[0] ?? 0) > 0;
 
@@ -104,6 +106,13 @@ export function loadAll() {
   })).then((x) => x.flat());
   all.catch(() => (all = null));
   return all;
+}
+/** Chỗ bắt đầu và kết thúc của riêng từ đó trong bản thu "từ. câu ví dụ", tính bằng phần trăm giây. */
+let marks: Promise<Record<string, [number, number]>> | null = null;
+export function loadMarks() {
+  marks ??= fetch("/tu-vung/moc.json").then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))));
+  marks.catch(() => (marks = null));
+  return marks;
 }
 export function shuffle<T>(list: T[]) {
   const a = [...list];

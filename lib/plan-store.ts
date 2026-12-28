@@ -1,12 +1,17 @@
 "use client";
 import { useSyncExternalStore } from "react";
 import { currentUser, onUser } from "./auth";
-import type { Answers, Task } from "./plan";
+import { EASY, easySets, pickSets, type Answers, type Task } from "./plan";
 import { supabase } from "./supabase/client";
-import { today } from "./words";
+import { wordSets } from "./vocabulary-index";
+import { loadAll, remembered, today, toVocab, type Vocab } from "./words";
 
 /** ticks: "buổi.việc" đã xong. finish: ngày học xong của từng buổi. */
-export type Plan = { id: number; at: number; answers: Answers; days: Task[][]; ticks: string[]; finish: Record<string, number> };
+export type Plan = { id: number; at: number; answers: Answers; days: Task[][]; ticks: string[]; finish: Record<string, number>;
+  picked?: Record<string, string[]>; // từ của vài buổi gần đây, chốt lúc mở buổi
+  easy?: number; // đã kiểm tra nhanh bao nhiêu từ dễ
+  extra?: string[]; // từ dễ trả lời sai, được đưa vào lịch học
+};
 
 const GUEST = "ronalhieu:lo-trinh";
 const keyOf = (id?: string) => (id ? `${GUEST}:${id}` : GUEST);
@@ -111,12 +116,61 @@ export function setTick(day: number, i: number, on: boolean) {
   else delete finish[day];
   save({ ...p, ticks, finish });
 }
+const KEEP = 8;
+const rowsOf = async (slugs: string[]) => {
+  const all = new Map((await loadAll()).map((s) => [s.slug, s.words]));
+  return slugs.flatMap((s) => all.get(s) ?? []);
+};
+const asWords = async (list: string[]): Promise<Vocab[]> => {
+  const all = new Map((await loadAll()).flatMap((s) => s.words.map((w) => [w[0], w] as const)));
+  return list.flatMap((w) => (all.has(w) ? [toVocab(all.get(w)!)] : []));
+};
+/** Từ mới của một buổi. Lần đầu mở buổi thì chọn các từ chưa học tiếp theo rồi giữ nguyên, để cả ngày thấy cùng một danh sách. */
+export async function wordsOf(day: number) {
+  const before = read();
+  const per = Number(before?.days[day]?.find((t) => t[0] === "m")?.slice(2) ?? 0);
+  if (!before || !per) return [];
+  if (before.picked?.[day]) return asWords(before.picked[day]);
+  const main = (await rowsOf(pickSets(before.answers, wordSets, []))).map((w) => w[0]);
+  const p = read();
+  if (!p || p.id !== before.id) return [];
+  if (p.picked?.[day]) return asWords(p.picked[day]);
+  const memory = remembered();
+  // Từ dễ mà trả lời sai được học trước, nhưng chỉ chiếm tối đa nửa buổi
+  const extra = (p.extra ?? []).filter((w) => !memory[w]);
+  const rest = main.filter((w) => !memory[w]);
+  const list = [...extra.slice(0, Math.max(Math.ceil(per / 2), per - rest.length)), ...rest].slice(0, per);
+  const old = Object.entries(p.picked ?? {}).sort((a, b) => Number(b[0]) - Number(a[0])).slice(0, KEEP - 1);
+  save({ ...p, picked: { ...Object.fromEntries(old), [day]: list } });
+  return asWords(list);
+}
+/** Từ của các buổi gần đây, để kiểm tra lại. */
+export const recentWords = async () => asWords([...new Set(Object.values(read()?.picked ?? {}).flat())].filter((w) => remembered()[w]));
+/** Lượt từ dễ tiếp theo cần kiểm tra nhanh, kèm số từ còn lại. */
+export async function easyWords() {
+  const p = read();
+  if (!p) return { list: [], pool: [], left: 0 };
+  const pool = (await rowsOf(easySets(p.answers, wordSets))).map(toVocab);
+  const at = p.easy ?? 0;
+  return { list: pool.slice(at, at + EASY), pool, left: Math.max(0, pool.length - at) };
+}
+/** Ghi một câu trả lời của lượt kiểm tra nhanh. Từ sai vào lịch học, đủ một buổi thì lộ trình dài thêm một buổi. */
+export function gradeEasy(en: string, right: boolean) {
+  const p = read();
+  if (!p?.answers.words) return;
+  const extra = p.extra ?? [];
+  const add = !right && !extra.includes(en);
+  const per = p.answers.words;
+  const days = add && extra.length % per === 0 ? [...p.days, ["o", `m:${per}`]] : p.days;
+  save({ ...p, easy: (p.easy ?? 0) + 1, extra: add ? [...extra, en] : extra, days });
+}
+
 /** Học xong ở trang khác thì tự đánh dấu việc tương ứng của buổi đang học. */
 export function finishTask(task: Task) {
   const p = read();
   if (!p) return;
   const day = currentDay(p);
-  const i = p.days[day]?.indexOf(task) ?? -1;
+  const i = p.days[day]?.findIndex((t) => t === task || (task === "m" && t[0] === "m")) ?? -1;
   if (i >= 0 && !p.ticks.includes(`${day}.${i}`)) setTick(day, i, true);
 }
 

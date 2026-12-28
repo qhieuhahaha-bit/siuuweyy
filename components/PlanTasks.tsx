@@ -2,12 +2,15 @@
 import { ArrowsClockwiseIcon, CardsIcon, ChatsCircleIcon, CheckIcon, EarIcon, HeadphonesIcon, MicrophoneIcon, PencilLineIcon, SealQuestionIcon, SpeakerHighIcon, WaveformIcon, type Icon } from "@phosphor-icons/react";
 import Link from "next/link";
 import type { Stage } from "@/lib/curriculum";
-import { dictations, grammar, shadows, sounds } from "@/lib/skill-index";
-import { minutesOf, type Task } from "@/lib/plan";
+import { dictations, grammar, long, shadows, sounds } from "@/lib/skill-index";
+import { EASY, minutesOf, type Task } from "@/lib/plan";
 import { setTick, type Plan } from "@/lib/plan-store";
 import { wordSets } from "@/lib/vocabulary-index";
 import { today, useMemory } from "@/lib/words";
+import { WordPeek } from "./DayWords";
 
+const talks = [...shadows, ...long];
+const chepBai = [...dictations, ...long];
 type View = { icon: Icon; name: string; hint: string; href: string };
 const setTitle = (slug: string) => wordSets.find((s) => s.slug === slug)?.title;
 const lessonTitle = (stages: Stage[], slug: string) => stages.flatMap((s) => s.units).flatMap((u) => u.lessons).find((l) => l.slug === slug)?.title;
@@ -17,6 +20,9 @@ export function viewTask(t: Task, stages: Stage[]): View | null {
   const [kind, slug] = t.split(":");
   if (kind === "o") return { icon: ArrowsClockwiseIcon, name: "Ôn từ đến hạn", hint: "Lật lại những từ sắp quên.", href: "/on-tap" };
   if (kind === "t") return { icon: SealQuestionIcon, name: "Bài kiểm tra 10 câu", hint: "Câu hỏi lấy từ các bài bạn đã học.", href: "/on-tap#kiem-tra" };
+  if (kind === "m") return { icon: CardsIcon, name: `Học ${slug} từ mới`, hint: "Xem danh sách, lật thẻ, rồi làm ba phần kiểm tra.", href: "/lo-trinh/tu-hom-nay" };
+  if (kind === "z") return { icon: SealQuestionIcon, name: "Kiểm tra lại từ của các buổi vừa rồi", hint: "Tối đa 20 từ, trộn ba kiểu câu hỏi.", href: "/lo-trinh/tu-hom-nay/on-lai" };
+  if (kind === "v") return { icon: SealQuestionIcon, name: `Kiểm tra nhanh ${EASY} từ dễ`, hint: "Từ nào biết rồi thì bỏ qua, từ nào sai thì vào lịch học.", href: "/lo-trinh/tu-hom-nay/tu-de" };
   if (kind === "b" || kind === "x") {
     const title = setTitle(slug);
     if (!title) return null;
@@ -25,7 +31,7 @@ export function viewTask(t: Task, stages: Stage[]): View | null {
       : { icon: SealQuestionIcon, name: `Kiểm tra lại bộ từ “${title}”`, hint: "Từ nào sai sẽ quay lại mục Ôn tập.", href: `/tu-vung/${slug}#kiem-tra` };
   }
   if (kind === "a") return { icon: ChatsCircleIcon, name: "Nói tiếng Anh 10 phút", hint: "Trò chuyện với AI. Chưa đăng nhập thì tự nói thành tiếng về một chuyện hôm nay, không dùng tiếng Việt.", href: "/giao-tiep-ai" };
-  const skill = { i: sounds, g: grammar, h: shadows, c: dictations }[kind];
+  const skill = { i: sounds, g: grammar, h: talks, c: chepBai }[kind];
   if (skill) {
     const name = skill.find((x) => x[0] === slug)?.[2];
     if (!name) return null;
@@ -70,6 +76,7 @@ export function TaskList({ plan, day, stages }: { plan: Plan; day: number; stage
             <div>
               {v ? <Link href={v.href}>{name}</Link> : <span>{name}</span>}
               <p className="small">{hint}</p>
+              {t[0] === "m" && <WordPeek day={day} />}
             </div>
             <span className="task-time">{minutesOf(t)} phút</span>
             <button className="tick-box" role="checkbox" aria-checked={done} aria-label={`Đã xong: ${name}`} onClick={() => setTick(day, i, !done)}><CheckIcon weight="bold" aria-hidden /></button>

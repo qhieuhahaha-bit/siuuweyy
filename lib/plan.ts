@@ -1,7 +1,7 @@
 // Dựng lộ trình cá nhân từ câu trả lời. Không dùng AI: cùng câu trả lời luôn cho cùng lộ trình.
 import type { Stage } from "./curriculum";
 import type { Question } from "./lessons";
-import { phaseOf, skillQueue, type Phase } from "./phases";
+import { phaseOf, practiceQueues, type Phase } from "./phases";
 import type { WordSet } from "./vocabulary-index";
 
 export type Goal = "daily" | "travel" | "study" | "work" | "movies";
@@ -14,13 +14,18 @@ export type Answers = {
   weak: Weak;
   minutes: 10 | 20 | 30 | 40;
   weekdays: number[]; // 0 là Chủ nhật
-  weeks: 4 | 8 | 12;
+  weeks?: 4 | 8 | 12; // chỉ có ở lộ trình cũ
+  words?: PerDay; // số từ mới mỗi buổi; lộ trình học hết kho từ
 };
 
-/** Mỗi việc là một mã ngắn, để lưu được cả lộ trình trong vài KB:
+export type PerDay = 10 | 15 | 20 | 30;
+
+/** Mỗi việc là một mã ngắn, để lưu gọn được cả lộ trình:
  *  d nghe hội thoại, w thẻ từ của bài, n luyện nói, k câu hỏi cuối bài, r nghe lại, s nói lại, p đóng vai,
  *  i luyện âm IPA, g ngữ pháp, h shadowing, c nghe chép, a trò chuyện với AI,
- *  b học bộ từ, x kiểm tra lại bộ từ, o ôn từ đến hạn, t bài kiểm tra 10 câu. */
+ *  o ôn từ đến hạn, t bài kiểm tra 10 câu,
+ *  m:20 học 20 từ mới của buổi, z kiểm tra lại từ của các buổi vừa rồi, v kiểm tra nhanh từ dễ hơn trình độ.
+ *  Chỉ có ở lộ trình cũ: b học bộ từ, x kiểm tra lại bộ từ. */
 export type Task = string;
 
 export const goals: { id: Goal; label: string; units: string[] }[] = [
@@ -104,17 +109,50 @@ export function pickSets(a: Answers, sets: WordSet[], known: string[]) {
   }).map((s) => s.slug);
 }
 
-export const minutesOf = (t: Task) => ("bghca".includes(t[0]) ? 10 : 5);
-const CHECK = 6; // cứ 6 buổi có một buổi ôn và kiểm tra
+/** Bộ từ thuộc các chặng dễ hơn trình độ của người học. */
+export const easySets = (a: Answers, sets: WordSet[]) => sets.filter((s) => order.indexOf(s.stage) < order.indexOf(a.level)).map((s) => s.slug);
+export const EASY = 40; // số từ dễ được hỏi trong một lượt kiểm tra nhanh
 
-export function buildPlan(a: Answers, stages: Stage[], sets: WordSet[], done: string[] = [], known: string[] = []): Task[][] {
+const shortTalk = /^[a-z]+:(sh-|nc-|voa-)/;
+/** Bài dài từ 2 phút, nói theo hay chép lại từng câu đều lâu hơn bài ngắn. */
+export function minutesOf(t: Task) {
+  if (t[0] === "m") return Math.ceil(Number(t.slice(2)) * 0.7);
+  if ("hc".includes(t[0]) && !shortTalk.test(t)) return t[0] === "h" ? 15 : 20;
+  return "bghca".includes(t[0]) ? 10 : 5; // luyện một âm (i), nghe, nói, ôn: 5 phút
+}
+const CHECK = 6; // cứ 6 buổi có một buổi kiểm tra lại từ và bài cũ
+/** Hết từ mới thì vẫn đủ một tháng luyện nghe nói. */
+export const sessionsFor = (a: Answers, words: number, easy: number) => Math.max(Math.ceil(words / a.words!), Math.ceil(easy / EASY), a.weekdays.length * 4);
+
+/** words: số từ mới phải học, easy: số từ dễ cần kiểm tra nhanh. Lộ trình dài đúng bằng số buổi để học hết từ. */
+export function buildPlan(a: Answers, stages: Stage[], words: number, easy: number, done: string[] = []): Task[][] {
   const lessons = pickLessons(a, stages, done);
-  const words = pickSets(a, sets, known);
+  const { talk, other } = practiceQueues(phaseOf(a), a.minutes === 10);
+  const kind = { listen: "c", speak: "h", react: "h", words: "g" }[a.weak];
+  const first = other.findIndex((t) => t[0] === kind);
+  if (first > 0) other.unshift(...other.splice(first, 1));
   const seen: string[] = [];
-  const learned: string[] = [];
   const half: Task[][] = []; // nửa bài: nghe và học từ, rồi hôm sau nói và trả lời câu hỏi
-  let again = 0;
-
+  let [again, turn] = [0, 0];
+  const sum = (d: Task[]) => d.reduce((n, t) => n + minutesOf(t), 0);
+  /** Bài tiếp theo của hàng đợi mà vừa số phút còn lại; bài vừa lấy xuống cuối hàng. */
+  const take = (queue: Task[], left: number): Task[] => {
+    const at = queue.findIndex((t) => minutesOf(t) <= left);
+    if (at < 0) return [];
+    const [t] = queue.splice(at, 1);
+    queue.push(t);
+    return [t];
+  };
+  const shadow = (left: number) => take(talk, left);
+  const skill = (left: number): Task[] => {
+    const one = take(other, left);
+    // Hai âm trong bảng âm thì học chung một buổi
+    const pair = one[0]?.[0] === "i" && left >= 10 ? other.findIndex((t) => t[0] === "i" && t !== one[0]) : -1;
+    if (pair < 0) return one;
+    const [t] = other.splice(pair, 1);
+    other.push(t);
+    return [...one, t];
+  };
   const part = (): Task[] => {
     if (!half.length) {
       const l = lessons.shift();
@@ -122,54 +160,38 @@ export function buildPlan(a: Answers, stages: Stage[], sets: WordSet[], done: st
         half.push([`d:${l}`, `w:${l}`], [`n:${l}`, `k:${l}`]);
         seen.push(l);
       } else {
-        // Hết bài mới: học lại các bài cũ, lần này nghe lại rồi nói lại
+        // Hết bài hội thoại mới: xen kẽ bài kỹ năng với nghe và nói lại bài cũ
         const pool = seen.length ? seen : done;
-        const old = pool[again++ % (pool.length || 1)];
-        half.push(old ? [`r:${old}`, `s:${old}`] : ["t"]);
+        const old = pool[Math.floor(again / 2) % (pool.length || 1)];
+        half.push(again++ % 2 && old ? [`r:${old}`, `s:${old}`] : skill(10));
       }
     }
     return half.shift()!;
   };
-  const set = (): Task[] => {
-    const s = words.shift();
-    if (!s) return ["o"];
-    learned.push(s);
-    return [`b:${s}`];
-  };
-  const queue = skillQueue(phaseOf(a));
-  // Nghe không kịp thì học bài nghe trước, ngại nói thì học bài nói trước; các bài còn lại giữ thứ tự
-  const first = a.weak === "listen" ? "c" : a.weak === "speak" ? "h" : a.weak === "react" ? "h" : "";
-  if (first) queue.unshift(...queue.splice(queue.findIndex((x) => x[0][0] === first), 1));
-  let used = 0;
-  const skill = (): Task[] => queue[used++ % queue.length];
-  let turn = 0;
-  const focus = (kind: Weak = a.weak): Task[] => {
+  const focus = (weak: Weak): Task[] => {
     // Quay lại bài cách đây vài buổi; những buổi đầu thì dùng bài gần nhất
     const pool = seen.length ? seen : done;
     const old = pool[Math.max(0, pool.length - 2 - (turn++ % 3))];
-    if (kind === "words") {
-      const s = learned[Math.max(0, learned.length - 2 - (turn % 3))];
-      if (s) return [`x:${s}`];
-    }
-    if (!old) return [];
-    return [`${kind === "speak" ? "s" : kind === "react" ? "p" : "r"}:${old}`];
+    return old ? [`${{ speak: "s", react: "p", words: "w", listen: "r" }[weak]}:${old}`] : [];
   };
-  const other = (): Weak => (a.weak === "listen" ? "speak" : "listen");
-
-  return Array.from({ length: a.weeks * a.weekdays.length }, (_, i) => {
-    const review: Task[] = i ? ["o"] : [];
-    let day: Task[];
+  const total = sessionsFor(a, words, easy);
+  return Array.from({ length: total }, (_, i) => {
+    const fresh = Math.min(a.words!, words - i * a.words!);
+    let day: Task[] = [...(i ? ["o"] : []), ...(fresh > 0 ? [`m:${fresh}`] : []), ...(i * EASY < easy ? ["v"] : [])];
+    const more: Task[] = [];
+    const left = () => a.minutes - sum(more);
     if (i % CHECK === CHECK - 1) {
-      day = ["o", "t"];
-      if (a.minutes >= 20) day.push(...set());
-      if (a.minutes >= 30) day.push(...focus(), ...focus(other()));
-      if (a.minutes >= 40) day.push(...part());
-    } else if (a.minutes === 10) {
-      const step = (i - Math.floor(i / CHECK)) % 5;
-      day = step === 1 ? set() : step === 3 ? skill() : step === 4 ? [...review, ...focus()] : part();
-    } else if (a.minutes === 20) day = [...part(), ...(i % 3 === 0 ? set() : i % 3 === 1 ? skill() : [...review, ...focus()])];
-    else if (a.minutes === 30) day = [...review, ...part(), ...(i % 2 ? skill() : set()), ...focus()];
-    else day = [...review, ...part(), ...skill(), ...set(), ...focus()];
+      day.push("z", "t");
+      if (a.minutes >= 20) more.push(...shadow(a.minutes));
+    } else if (a.minutes === 10) more.push(...[part, () => shadow(10), part, () => shadow(10), () => skill(10)][(i - Math.floor(i / CHECK)) % 5]());
+    else {
+      // Buổi nào cũng có shadowing, phần còn lại lần lượt là hội thoại, kỹ năng khác và điểm yếu
+      more.push(...shadow(a.minutes));
+      if (left() >= 10) more.push(...(a.minutes === 20 && i % 3 === 2 ? skill(left()) : part()));
+      if (left() >= 10) more.push(...skill(left()));
+      if (left() >= 5) more.push(...focus(a.weak));
+    }
+    day.push(...more);
     // Vừa học bài nào trong buổi thì phần luyện thêm của bài đó đổi sang kỹ năng khác
     day = day.map((t) => (t[0] === "s" && day.includes(`n${t.slice(1)}`) ? `r${t.slice(1)}` : t[0] === "r" && day.includes(`d${t.slice(1)}`) ? `s${t.slice(1)}` : t));
     return [...new Set(day)];
@@ -183,6 +205,11 @@ export function datesFor(count: number, weekdays: number[], today: number, skipT
   for (let d = today + (skipToday ? 1 : 0); out.length < count && weekdays.length; d++) if (weekdays.includes(weekdayOf(d))) out.push(d);
   return out;
 }
+/** Tháng học xong, ví dụ "tháng 6 năm 2028". */
+export const monthText = (day: number) => {
+  const d = new Date(day * 86400000);
+  return `tháng ${d.getUTCMonth() + 1} năm ${d.getUTCFullYear()}`;
+};
 export const dateText = (day: number) => {
   const d = new Date(day * 86400000);
   return `${weekdayNames[d.getUTCDay()]}, ${d.getUTCDate()}/${d.getUTCMonth() + 1}`;

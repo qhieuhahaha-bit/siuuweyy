@@ -1,5 +1,5 @@
 import type { Stage } from "./curriculum";
-import { dictations, grammar, shadows, sounds } from "./skill-index";
+import { dictations, grammar, long, shadows, sounds } from "./skill-index";
 
 export type Phase = 1 | 2 | 3 | 4;
 /** Bốn giai đoạn của lộ trình. Mỗi giai đoạn dùng một chặng bài học và một nhóm bài kỹ năng. */
@@ -45,6 +45,23 @@ export function skillQueue(from: Phase): string[][] {
     const rows = [ipa, pick(grammar, p.id === 1 ? ["A1", "A2"] : p.bands, "g"), pick(shadows, p.bands, "h"), pick(dictations, p.bands, "c"), ...(p.id === 4 ? [[["a"], ["a"], ["a"], ["a"]]] : [])];
     return Array.from({ length: Math.max(...rows.map((r) => r.length)) }, (_, i) => rows.flatMap((r) => r.slice(i, i + 1))).flat();
   });
+}
+
+/** Hai hàng đợi cho lộ trình học hết kho từ: bài shadowing của mỗi buổi, và phát âm, ngữ pháp, nghe chép.
+ *  short: chỉ lấy bài ngắn, cho người có 10 phút luyện mỗi buổi. */
+export function practiceQueues(from: Phase, short: boolean) {
+  const later = phases.filter((p) => p.id >= from);
+  const mix = (a: string[], b: string[]) => Array.from({ length: Math.max(a.length, b.length) }, (_, i) => [...a.slice(i, i + 1), ...b.slice(i, i + 1)]).flat();
+  const of = (list: typeof grammar, bands: string[], kind: string) => list.filter((x) => bands.includes(x[1])).map((x) => `${kind}:${x[0]}`);
+  const talk = later.flatMap((p) => mix(of(shadows, p.bands, "h"), short ? [] : of(long, p.bands, "h")));
+  const other = later.flatMap((p) => {
+    const ipa = p.id === 1 ? sounds.map((s) => `i:${s[0]}`) : p.id === 2 && from === 2 ? hard.map((s) => `i:${s}`) : [];
+    // Bài dài vừa shadowing thì khá lâu sau mới gặp lại ở phần nghe chép
+    const dict = [...of(dictations, p.bands, "c"), ...(short ? [] : of(long, p.bands, "c").reverse())];
+    const rest = mix(of(grammar, p.id === 1 ? ["A1", "A2"] : p.bands, "g"), dict);
+    return [...mix(ipa, rest), ...(p.id === 4 ? ["a", "a", "a", "a"] : [])];
+  });
+  return { talk, other };
 }
 
 /** Phần tự đánh giá trước bài kiểm tra. */

@@ -5,7 +5,7 @@ import { finishTask } from "@/lib/plan-store";
 import { loadAll, shuffle, today, toVocab, useMemory, type Vocab } from "@/lib/words";
 import { Flashcards } from "./Flashcards";
 
-const size = 20;
+const size = 40;
 
 export function Review() {
   const memory = useMemory();
@@ -55,7 +55,7 @@ export function Review() {
   return (
     <>
       <p className="account-count">{due.length ? `Hôm nay có ${due.length} từ cần ôn` : "Hôm nay không có từ nào cần ôn"}</p>
-      <p className="lead">Bạn đã học {learned.length} từ, đang nhớ {known} từ. Từ bạn nhớ sẽ trở lại sau 1, 3, 7, 14 rồi 30 ngày. Từ bạn quên trở lại ngay trong ngày.</p>
+      <p className="lead">Bạn đã học {learned.length} từ, đang nhớ {known} từ. Từ bạn nhớ sẽ trở lại sau 1, 3, 7, 14, 30, 75 rồi 150 ngày. Từ bạn quên trở lại ngay trong ngày.</p>
       <div className="controls">
         {due.length > 0 && <button className="btn" onClick={start} disabled={state === "loading"}>{state === "loading" ? "Đang tải" : `Ôn ${Math.min(size, due.length)} từ`}</button>}
         <Link className={due.length ? "toggle" : "btn"} href="/tu-vung">Học thêm từ mới</Link>

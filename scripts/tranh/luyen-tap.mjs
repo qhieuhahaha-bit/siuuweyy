@@ -43,6 +43,11 @@ export const practiceArt = {
     glints([[1120, 392, 160, 0.8], [1150, 410, 100, 0.8], [600, 430, 140], [780, 470, 150, 0.5]]) + tower(1462, 268, 0.56) + swell(438, "#4fb4c9", -30) +
     `<g transform="translate(1060 420) rotate(-17)">${r(-170, -62, 250, 124, "#d9f2f4", 56, 'opacity="0.92"')}${p("M66 -40H132C142 -40 148 -34 148 -24V24C148 34 142 40 132 40H66Z", "#d9f2f4", 'opacity="0.92"')}${r(144, -25, 44, 50, C.wood, 8)}${r(-130, -38, 176, 76, "#fff6ea", 10)}${l("M-108 -16H14M-108 2H22M-108 20H-26", C.deep, 6)}${r(-142, -44, 22, 88, C.sun, 11)}${l("M-140 -42C-90 -56 -10 -58 50 -52", "#fff", 7, 'opacity="0.9"')}</g>` +
     swell(476, "#2ba3ba", 70) + swell(528, "#0f92aa", 20)),
+  // Rương từ vựng trên bãi cát: mỗi thẻ chữ là một từ
+  "tu-vung": paint(day, sunAt(day, 900, 240, 42) + karst(560, 340, 120, day.far[0]) + karst(1260, 400, 170, day.far[1]) + gull(760, 120, 1) + gull(690, 156, 0.7),
+    glints([[600, 420, 140], [820, 400, 110, 0.8], [700, 470, 150, 0.5]]) + sandbar(860, 446, 820, 130) + palm(1520, 470, 0.9) +
+    [[1030, 300, -14, C.paper, "Aa"], [1130, 250, 6, "#fff6ea", "Hi"], [1236, 306, 15, C.paper, "&"]].map(([x, y, a, col, t]) => `<g transform="translate(${x} ${y}) rotate(${a})">${r(-44, -58, 88, 116, col, 12)}<text x="0" y="14" font-family="Georgia,serif" font-size="44" text-anchor="middle" fill="${C.deep}">${t === "&" ? "&amp;" : t}</text>${l("M-22 34H22", C.sand, 5)}</g>`).join("") +
+    g(1132, 500, 1, r(-150, -112, 300, 112, C.wood, 10) + r(-150, -112, 300, 20, C.sun) + r(-106, -112, 20, 112, C.sun) + r(86, -112, 20, 112, C.sun) + r(-20, -104, 40, 46, C.deep, 8) + c(0, -84, 7, C.sun)) + swell(534, "#35b3cb", 30)),
   "ngu-phap": paint(day, sunAt(day, 820, 230, 40) + karst(600, 400, 150, day.far[0]) + karst(940, 420, 200, day.far[1]) + gull(760, 110, 1) + gull(680, 150, 0.7),
     glints([[560, 410, 140], [760, 440, 120], [640, 490, 170, 0.5]]) + l("M860 470V560M990 470V570M1120 470V570M1250 470V570M1380 470V570M1510 470V570", C.wood2, 18) +
     [C.wood, "#c99a80", C.coral, C.wood, C.teal, "#c99a80", C.wood, C.sun, "#c99a80", C.wood, C.deep].map((col, i) => r(820 + i * 72, 442, 66, 30, col, 5)).join("") +

@@ -5,12 +5,12 @@ import { usePathname } from "next/navigation";
 import { useRef, useState } from "react";
 import { useUser } from "@/lib/auth";
 import type { Stage } from "@/lib/curriculum";
-import { dateText, datesFor, weekdayOf } from "@/lib/plan";
+import { dateText, datesFor, monthText, weekdayOf } from "@/lib/plan";
 import { phaseOf, phases } from "@/lib/phases";
 import { isPractice } from "@/lib/practice";
 import { currentDay, finishedOn, usePlan, type Plan } from "@/lib/plan-store";
 import { authReady } from "@/lib/supabase/config";
-import { today } from "@/lib/words";
+import { today, useMemory } from "@/lib/words";
 import { PlanQuiz } from "./PlanQuiz";
 import { dayMinutes, TaskList, viewTask } from "./PlanTasks";
 
@@ -31,9 +31,11 @@ export function MyPlan({ stages }: { stages: Stage[] }) {
   const plan = usePlan();
   const user = useUser();
   const [asking, setAsking] = useState(false);
+  const [whole, setWhole] = useState(false);
   const [early, setEarly] = useState<number | null>(null);
   const top = useRef<HTMLHeadingElement>(null);
   const t = useToday(plan);
+  const learned = Object.keys(useMemory()).length;
   const end = () => {
     setAsking(false);
     setEarly(null);
@@ -78,6 +80,7 @@ export function MyPlan({ stages }: { stages: Stage[] }) {
             <TaskList plan={plan} day={t.day} stages={stages} />
           </>
         )}
+        {!plan.answers.words && !t.over && <p className="small">Lộ trình này được tạo trước khi có phần từ mới mỗi ngày. <button className="link plain" onClick={() => setAsking(true)}>Trả lời lại câu hỏi</button> để có lộ trình học hết 5.001 từ.</p>}
         {t.finished.length > 0 && (
           <details className="today-done">
             <summary>Xem lại buổi {t.finished[0] + 1} vừa xong</summary>
@@ -95,10 +98,13 @@ export function MyPlan({ stages }: { stages: Stage[] }) {
 
       <section className="plan-all" aria-labelledby="ca-lo-trinh">
         <h2 id="ca-lo-trinh">Cả lộ trình</h2>
-        <p className="lead">Đã xong {Object.keys(plan.finish).length} trên {total} buổi. Lỡ một ngày cũng không sao, các buổi sau tự lùi lại.</p>
+        <p className="lead">Đã xong {Object.keys(plan.finish).length} trên {total} buổi{plan.answers.words ? <>, đã học {learned.toLocaleString("vi")} từ. Đều đặn thì xong vào {monthText(t.dates.at(-1) ?? t.now)}</> : ""}. Lỡ một ngày cũng không sao, các buổi sau tự lùi lại.</p>
         <progress className="bar" value={Object.keys(plan.finish).length} max={total} aria-label={`Đã xong ${Object.keys(plan.finish).length} trên ${total} buổi`} />
         {Array.from({ length: Math.ceil(total / perWeek) }, (_, w) => {
           const from = w * perWeek;
+          // Lộ trình có thể dài hơn trăm tuần, nên chỉ mở sẵn vài tuần quanh hôm nay
+          const here = Math.floor(Math.min(t.day, total - 1) / perWeek);
+          if (!whole && Math.ceil(total / perWeek) > 12 && (w < here - 1 || w > here + 4)) return null;
           const list = plan.days.slice(from, from + perWeek);
           const done = list.filter((_, i) => plan.finish[from + i] !== undefined).length;
           return (
@@ -120,6 +126,7 @@ export function MyPlan({ stages }: { stages: Stage[] }) {
             </details>
           );
         })}
+        {!whole && Math.ceil(total / perWeek) > 12 && <button className="link plain" onClick={() => setWhole(true)}>Xem cả {Math.ceil(total / perWeek)} tuần</button>}
         <div className="controls">
           <button className="toggle" onClick={() => setAsking(true)}>Trả lời lại câu hỏi</button>
           <Link className="link" href="/lo-trinh">Xem tất cả khóa học</Link>

@@ -28,7 +28,8 @@ Cách chính là dùng trang quản trị, xem `docs/TRANG-QUAN-TRI.md`. Khi ch�
 - `lib/lessons.ts`: nội dung từng bài. Bài nào có nội dung ở đây sẽ tự mở trên website.
 - `content/tu-vung`: kho 5.001 từ, mỗi dòng gồm từ, nghĩa, câu ví dụ và bản dịch. Sửa xong chạy `npm run tu-vung`, lệnh này báo lỗi nếu trùng từ hoặc thiếu ví dụ.
 - `scripts/tranh`: tranh minh họa vẽ bằng mã. Sửa xong chạy `npm run tranh` để tạo lại `public/tranh`.
-- `public/giong`: giọng đọc thu sẵn bằng Kokoro-82M (Apache 2.0). Tên tệp tính từ câu và giọng, nên sửa hay thêm câu thì cần thu bổ sung (từ đơn của trang phát âm có cách đọc riêng trong `tu-don.json`): `npm run -s giong-doc > cau.jsonl`, rồi chạy `scripts/giong-doc/doc.py` (cách dùng ở đầu tệp). Câu chưa thu vẫn nghe được bằng giọng của máy.
+- `public/giong`: giọng đọc thu sẵn bằng Kokoro-82M (Apache 2.0). Tên tệp tính từ câu và giọng, nên sửa hay thêm câu thì cần thu bổ sung (từ đơn của trang phát âm có cách đọc riêng trong `tu-don.json`): `npm run -s giong-doc > cau.jsonl`, rồi chạy `scripts/giong-doc/doc.py` (cách dùng ở đầu tệp). Câu chưa thu vẫn nghe được bằng giọng của máy. Riêng tên Nguyễn Quốc Hiếu trong lời chào được đọc bằng giọng tiếng Việt của Supertonic 3 (OpenRAIL-M) rồi ghép vào.
+- `public/tu-vung/moc.json`: chỗ hết từ trong từng bản thu "từ. câu ví dụ", để bài kiểm tra chỉ phát riêng từ đó. Thêm từ thì chạy lại `scripts/bai-nghe/tu-vung.py`.
 - `lib/ipa.ts`, `lib/shadowing.ts`, `lib/dictation.ts`, `lib/grammar.ts`: bài phát âm, shadowing, nghe chép và ngữ pháp. Thêm hay đổi tên bài xong chạy `npm run muc-luc` để lộ trình thấy bài mới.
 - `lib/ipa-words.ts`, `lib/ipa-rules.ts`: từ và câu ví dụ thêm cho trang phát âm. `lib/ipa-drill.ts` ra đề các bài luyện tự chấm và giữ link video YouTube của từng âm.
 - `content/thu-vien`: danh sách bài nghe dài lấy từ VOA Learning English, xếp theo thư mục. `lib/library-index.ts` và `public/bai-nghe` được tạo từ danh sách này, xem `scripts/bai-nghe/README.md`.
