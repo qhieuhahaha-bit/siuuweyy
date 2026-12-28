@@ -1014,3 +1014,13 @@ dialog::backdrop { background: rgb(11 54 64 / 0.6); }
 .my-plan > .scene-top h1 { max-width: 12ch; }
 .sea.my-plan > .sea-life { width: 100cqw; }
 .sea.stats { gap: 1.25rem; }
+
+/* Trang Chủ đề: tranh nổi trên nền nước, hiện dần theo thanh cuộn */
+.sea .topics img { box-shadow: 0 0 0 5px #fff; transition: transform 0.5s var(--ease); }
+.sea .topics a:hover img { transform: translateY(-6px) rotate(-0.6deg); }
+.sea > .topic-pick { margin-top: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .topic-group .topics li { animation: float linear backwards; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+  }
+}

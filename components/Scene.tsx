@@ -1,6 +1,6 @@
-type Art = "luyen-tap" | "phat-am" | "shadowing" | "nghe-chep" | "ngu-phap" | "luyen-noi" | "giao-tiep-ai" | "tu-vung" | "lo-trinh" | "on-tap";
+type Art = "luyen-tap" | "phat-am" | "shadowing" | "nghe-chep" | "ngu-phap" | "luyen-noi" | "giao-tiep-ai" | "tu-vung" | "lo-trinh" | "on-tap" | "chu-de";
 // Dải tranh có hình nổi riêng (<tên>-noi.svg), nhấp nhô trên nền đứng yên
-const floating: Art[] = ["tu-vung", "on-tap", "lo-trinh", "luyen-tap", "luyen-noi", "giao-tiep-ai"];
+const floating: Art[] = ["tu-vung", "on-tap", "lo-trinh", "chu-de", "luyen-tap", "luyen-noi", "giao-tiep-ai"];
 
 /** Dải tranh biển đầu trang: mây trôi, hải âu, sóng vỗ, và đàn cá ở đáy trang. Tựa đề nằm trên nền trời ở bên trái, hình nằm bên phải. */
 export function Scene({ art, small, children }: { art: Art; small?: boolean; children: React.ReactNode }) {

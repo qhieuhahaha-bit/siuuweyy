@@ -35,6 +35,7 @@ const turtle = (x, y, s) => g(x, y, s,
   p("M104 -30C124 -58 150 -84 184 -82C214 -80 226 -54 210 -36C192 -18 156 -8 108 0Z", C.leaf2) + c(188, -60, 6, C.ink) + c(186, -62, 2, "#fff") + l("M196 -42C204 -40 210 -42 216 -48", C.ink, 3.5) +
   p("M-116 4C-112 -72 -56 -112 4 -112S120 -72 124 4C60 22 -56 22 -116 4Z", C.wood) + p("M-124 2C-60 20 64 20 132 2C132 14 120 22 108 24C48 34 -44 34 -100 24C-114 22 -124 14 -124 2Z", "#f3dfd2") +
   l("M4 -108L-34 -72L-22 -26H32L44 -72ZM-34 -72L-92 -56M44 -72L100 -56M-22 -26L-46 10M32 -26L56 10", C.wood2, 7));
+const stall = (x, y, s, col, light, goods) => g(x, y, s, r(-88, -178, 176, 178, light) + r(-88, -66, 176, 66, C.wood) + r(-98, -72, 196, 14, C.wood2, 4) + goods + [0, 1, 2, 3, 4, 5].map((i) => p(`M${-105 + i * 35} -196H${-70 + i * 35}V-150a17.5 17.5 0 0 1 -35 0Z`, i % 2 ? "#fff" : col)).join("") + r(-109, -206, 218, 14, C.deep, 5));
 const card = ([x, y, a, col, t]) => `<g transform="translate(${x} ${y}) rotate(${a})">${r(-44, -58, 88, 116, col, 12)}<text x="0" y="14" font-family="Georgia,serif" font-size="44" text-anchor="middle" fill="${C.deep}">${t === "&" ? "&amp;" : t}</text>${l("M-22 34H22", C.sand, 5)}</g>`;
 
 export const practiceArt = {
@@ -61,6 +62,12 @@ export const practiceArt = {
     glints([[560, 410, 130, 0.8], [900, 400, 100, 0.7], [1120, 414, 90, 0.8]]) + isle(1450, 424, 300, 58) + p("M1330 424C1350 372 1400 348 1450 350S1552 380 1572 424Z", "#5c9f90") + tower(1470, 360, 0.78) + palm(1560, 414, 0.42) + flag(1368, 414, 0.9, C.coral, 4) +
     isle(1180, 462, 220, 44) + palm(1236, 462, 0.4) + flag(1140, 456, 0.95, C.teal, 3) + isle(930, 500, 210, 42) + plant(985, 500, 0.5, C.sand) + flag(890, 494, 1, C.sun, 2) + isle(660, 480, 170, 36) + flag(660, 474, 0.9, C.leaf2, 1) +
     l("M756 484Q790 474 818 488M1040 496Q1066 488 1072 474M1296 454Q1310 446 1308 432", "#fff", 7, 'stroke-dasharray="1 17"') + swell(536, "#35b3cb", 30)),
+  // Phố nhỏ bên bến thuyền: mỗi gian hàng, mỗi mũi tên là một tình huống
+  "chu-de": paint(day, sunAt(day, 800, 230, 40) + karst(540, 310, 110, day.far[0]) + karst(880, 360, 150, day.far[1]),
+    glints([[560, 420, 140, 0.8], [720, 450, 120], [600, 490, 170, 0.5]]) + sandbar(860, 446, 840, 140) + palm(1560, 470, 0.86) +
+    stall(1176, 486, 1, C.coral, "#fff6ea", r(-52, -100, 34, 30, C.deep, 5) + l("M-18 -92q14 5 0 15", C.deep, 5) + l("M-43 -108q6 -9 0 -17M-28 -108q6 -9 0 -17", C.sand, 3.5) + r(14, -96, 26, 30, C.sun, 4) + r(46, -88, 22, 22, C.leaf2, 4)) +
+    stall(1412, 490, 1.06, C.teal, "#e4f6f9", c(-46, -78, 12, C.coral) + c(-24, -78, 12, C.sun) + c(-35, -96, 12, C.coral) + p("M10 -66L22 -108H52L64 -66Z", C.coral) + l("M26 -108Q37 -126 48 -108", C.wood2, 4)) +
+    g(955, 496, 1, l("M0 6V-214", C.wood2, 13) + p("M-12 -204H74L96 -184L74 -164H-12Z", C.coral) + p("M12 -154H-74L-96 -134L-74 -114H12Z", C.sun) + p("M-12 -104H60L82 -84L60 -64H-12Z", C.teal) + l("M8 -184H62M-62 -134H-8M8 -84H48", "#fff", 5)) + swell(538, "#35b3cb", 30)),
   // Rùa biển quay lại bãi cũ, mang theo các thẻ từ: từ đã học rồi sẽ trở lại
   "on-tap": paint(day, sunAt(day, 820, 236, 42) + karst(560, 320, 110, day.far[0]) + karst(960, 380, 160, day.far[1]),
     glints([[600, 420, 140], [760, 440, 120, 0.8], [660, 480, 150, 0.5]]) + sandbar(820, 442, 860, 140) + palm(1540, 470, 0.92) + plant(1452, 480, 0.6, C.sand) + turtle(1150, 476, 1.05) + swell(538, "#35b3cb", 40)),
@@ -91,6 +98,7 @@ export const floats = {
   "tu-vung": float([[1030, 300, -14, C.paper, "Aa"], [1130, 250, 6, "#fff6ea", "Hi"], [1236, 306, 15, C.paper, "&"]].map(card).join("")),
   "on-tap": float([[1050, 268, -13, C.paper, "Aa"], [1160, 226, 5, "#fff6ea", "Hi"], [1272, 262, 14, C.paper, "&"]].map(card).join("")),
   "lo-trinh": float(boat(778, 446, 0.62, C.sun)),
+  "chu-de": float(boat(690, 452, 0.95, C.sun)),
   "luyen-tap": float(boat(850, 418, 0.7) + boat(1130, 446, 1.15, C.sun)),
   "luyen-noi": float(bubble(1040, 190, 216, false) + bubble(1262, 158, 166, true, "#fff6ea")),
   "giao-tiep-ai": float(bubble(1030, 206, 216, false) + bubble(1262, 166, 166, true, "#fff6ea")),
