@@ -3,7 +3,7 @@ import { PlayIcon, SpeakerHighIcon, StopIcon, UserSwitchIcon } from "@phosphor-i
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import type { Line } from "@/lib/lessons";
 import { personGender, pictureOf, portraitOf } from "@/lib/pictures";
-import { speak, stopSpeaking, useSpeakingId, useSpeechFailed, useCanSwap, useVoiceKinds } from "@/lib/speech";
+import { speak, stopSpeaking, useSpeakingId, useSpeechFailed, useCanSwap, useDeviceVoice, useVoiceKinds } from "@/lib/speech";
 import { castDialogue, hash } from "@/lib/voices";
 
 /** scene: mã bài, để lấy tranh minh họa của bài đó. */
@@ -15,8 +15,9 @@ export function Dialogue({ lines, id, scene }: { lines: Line[]; id: string; scen
   const playing = now?.startsWith(`${id}:`) ?? false;
   const [swap, setSwap] = useState(0);
   const kinds = useVoiceKinds();
-  const canSwap = useCanSwap();
-  const roles = useMemo(() => castDialogue(lines.map((l) => l.who), (who) => personGender(who, who === lines[0].who), hash(id) + swap), [lines, id, swap]);
+  const device = useDeviceVoice(); // chỉ khi phải dùng giọng của máy mới cần các ghi chú bên dưới
+  const canSwap = useCanSwap() || !device;
+  const roles = useMemo(() => castDialogue(lines.map((l) => l.who), (who) => personGender(who, who === lines[0].who), hash(scene ?? id) + swap), [lines, id, scene, swap]);
   const items = lines.map((l, i) => ({ id: `${id}:${i}`, text: l.en, as: roles[l.who] }));
   const rate = slow ? 0.65 : 0.95;
   const list = useRef<HTMLOListElement>(null);
@@ -40,10 +41,10 @@ export function Dialogue({ lines, id, scene }: { lines: Line[]; id: string; scen
         </button>
         <button className="toggle" aria-pressed={slow} onClick={() => setSlow(!slow)}>Đọc chậm</button>
         <button className="toggle" aria-pressed={vi} onClick={() => setVi(!vi)}>Hiện tiếng Việt</button>
-        {canSwap && <button className="toggle" onClick={() => { stopSpeaking(); setSwap(swap + 1); }}><UserSwitchIcon aria-hidden /> Đổi giọng</button>}
+        {canSwap && <button className="toggle" onClick={() => { stopSpeaking(); setSwap(1 - swap); }}><UserSwitchIcon aria-hidden /> Đổi giọng</button>}
       </div>
-      {kinds === "unknown" && <p className="small">Máy này không cho biết giọng nào là nam hay nữ, nên hai người được phân biệt bằng giọng trầm và giọng cao. Mở bằng Microsoft Edge trên máy tính để có giọng nam và nữ tự nhiên hơn.</p>}
-      {(kinds === "f" || kinds === "m") && <p className="small">Máy này chỉ có giọng {kinds === "f" ? "nữ" : "nam"} tiếng Anh, nên giọng {kinds === "f" ? "nam" : "nữ"} được chỉnh từ giọng đó. Mở bằng Microsoft Edge trên máy tính để có giọng nam và nữ tự nhiên hơn.</p>}
+      {device && kinds === "unknown" && <p className="small">Máy này không cho biết giọng nào là nam hay nữ, nên hai người được phân biệt bằng giọng trầm và giọng cao. Mở bằng Microsoft Edge trên máy tính để có giọng nam và nữ tự nhiên hơn.</p>}
+      {device && (kinds === "f" || kinds === "m") && <p className="small">Máy này chỉ có giọng {kinds === "f" ? "nữ" : "nam"} tiếng Anh, nên giọng {kinds === "f" ? "nam" : "nữ"} được chỉnh từ giọng đó. Mở bằng Microsoft Edge trên máy tính để có giọng nam và nữ tự nhiên hơn.</p>}
       {failed && <p className="notice" role="status">Trình duyệt này không phát được giọng đọc tiếng Anh. Hãy thử Chrome, Edge hoặc Safari.</p>}
       <ol className="lines" ref={list}>
         {lines.map((l, i) => {

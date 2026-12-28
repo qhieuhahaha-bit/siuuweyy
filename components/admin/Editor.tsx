@@ -135,7 +135,7 @@ export function Editor(props: Props) {
   const tools = (key: ListKey, i: number, name: string, sound?: string) => (
     <div className="row-tools">
       <span>{name}</span>
-      {sound !== undefined && <button type="button" aria-label={`Nghe ${name}`} disabled={!sound.trim()} onClick={() => speak([{ id: "editor", text: sound }])}><SpeakerHighIcon aria-hidden /></button>}
+      {sound !== undefined && <button type="button" aria-label={`Nghe ${name}`} disabled={!sound.trim()} onClick={() => speak([{ id: "editor", text: sound, live: true }])}><SpeakerHighIcon aria-hidden /></button>}
       <button type="button" aria-label={`Đưa ${name} lên`} disabled={i === 0} onClick={() => move(key, i, -1)}><ArrowUpIcon aria-hidden /></button>
       <button type="button" aria-label={`Đưa ${name} xuống`} disabled={i === c[key].length - 1} onClick={() => move(key, i, 1)}><ArrowDownIcon aria-hidden /></button>
       <button type="button" aria-label={`Bỏ ${name}`} onClick={() => remove(key, i)}><TrashIcon aria-hidden /></button>

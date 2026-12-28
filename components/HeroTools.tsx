@@ -20,7 +20,7 @@ export function HeroIntro({ start }: { start: string }) {
   const play = () => {
     if (on) return stopSpeaking();
     speak(greeting.map((text, i) => ({ id: `hero:${i}`, text, as: softRole })), 0.92);
-    if ("speechSynthesis" in window) startMusic();
+    startMusic();
   };
   return (
     <>

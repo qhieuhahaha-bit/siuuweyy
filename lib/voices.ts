@@ -62,3 +62,28 @@ export function castDialogue(names: string[], genderOfPerson: (who: string) => G
   }
   return roles;
 }
+
+// Giọng thu sẵn (Kokoro). Đổi danh sách này thì phải chạy lại scripts/giong-doc.
+const studio = { f: ["af_heart", "af_bella", "af_sarah"], m: ["am_fenrir", "am_michael", "am_puck"] };
+export const studioVoice = (r: Role) => (r.soft ? "af_heart" : studio[r.gender][(r.seed + r.nth) % 3]);
+/** Tên tệp thu sẵn của một câu, tính từ chính câu đó: sửa câu thì tên đổi theo, không bao giờ phát nhầm bản cũ. */
+export function clipName(text: string, voice: string) {
+  let a = 0xdeadbeef, b = 0x41c6ce57;
+  for (const c of `${voice}|${text.normalize("NFC").trim()}`) {
+    const n = c.codePointAt(0)!;
+    a = Math.imul(a ^ n, 2654435761);
+    b = Math.imul(b ^ n, 1597334677);
+  }
+  a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909);
+  b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
+  return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36);
+}
+/** Từ và câu ví dụ đọc liền trong một bản thu. */
+export const wordText = (w: { en: string; ex: string }) => `${w.en}. ${w.ex}`;
+export const speakRole = (i: number): Role => ({ gender: i % 2 ? "m" : "f", seed: i >> 1, nth: 0 });
+
+/** Cho giọng của máy bớt đều đều: đọc từng câu, câu hỏi và câu cảm lên giọng, câu kể hạ dần. */
+export function phrases(text: string) {
+  const parts = text.replace(/\s+/g, " ").trim().split(/(?<!\b(?:Mr|Ms|Mrs|Dr|Prof|St)\.)(?<=[.!?…]["”']?) (?=["“]?[A-Z0-9])/);
+  return parts.map((t, i) => (/\?["”']?$/.test(t) ? { t, pitch: 1.08, rate: 0.98 } : /!["”']?$/.test(t) ? { t, pitch: 1.12, rate: 1.04 } : { t, pitch: i % 2 ? 0.95 : 1, rate: i % 2 ? 0.95 : 1 }));
+}

@@ -2,6 +2,7 @@
 import { ArrowsClockwiseIcon, SpeakerHighIcon } from "@phosphor-icons/react";
 import { useEffect, useRef, useState } from "react";
 import { speak, stopSpeaking } from "@/lib/speech";
+import { wordText } from "@/lib/voices";
 import { grade, type Vocab } from "@/lib/words";
 
 /** Lật từng thẻ rồi tự đánh giá. Từ chưa nhớ quay lại ở cuối lượt. */
@@ -49,7 +50,7 @@ export function Flashcards({ words, children, onDone }: { words: Vocab[]; childr
         </span>
       </button>
       <div className="controls">
-        <button className="toggle" onClick={() => speak([{ id: "card", text: w.en }, { id: "card", text: w.ex }], 0.85)}><SpeakerHighIcon weight="fill" aria-hidden /> Nghe</button>
+        <button className="toggle" onClick={() => speak([{ id: "card", text: wordText(w) }], 0.85)}><SpeakerHighIcon weight="fill" aria-hidden /> Nghe</button>
         <button className="toggle" onClick={() => answer(false)}>Chưa nhớ</button>
         <button className="btn" onClick={() => answer(true)}>Đã nhớ</button>
       </div>

@@ -49,7 +49,7 @@ export function Chat({ ready }: { ready: boolean }) {
     list.current?.scrollTo({ top: list.current.scrollHeight });
   }, [turns.length, busy, scene]);
 
-  const read = (say: string, n: number) => speak([{ id: `ai${n}`, text: say, as: roleFor(scene.id) }], 0.9);
+  const read = (say: string, n: number) => speak([{ id: `ai${n}`, text: say, as: roleFor(scene.id), live: say !== scene.open }], 0.9);
   const choose = (s: Scene) => {
     if (s.id === scene.id) return;
     rec.current?.abort();

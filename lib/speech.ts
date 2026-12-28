@@ -1,6 +1,6 @@
 "use client";
 import { useSyncExternalStore } from "react";
-import { castVoice, genders, roleFor, type Role } from "./voices";
+import { castVoice, clipName, genders, phrases, roleFor, studioVoice, type Role } from "./voices";
 
 /** Mặt nước trên trang lắng nghe sự kiện này để gợn sóng khi có tiếng nói. */
 export const ripple = () => window.dispatchEvent(new Event("water:ripple"));
@@ -39,10 +39,23 @@ const subscribeVoices = (l: () => void) => {
 export const useCanSwap = () => useSyncExternalStore(subscribeVoices, () => { const g = genders(synth()?.getVoices() ?? []); return g.f > 1 || g.m > 1; }, () => false);
 export const useVoiceKinds = () => useSyncExternalStore(subscribeVoices, voiceKinds, () => null);
 
+let device = false; // đã phải dùng giọng của máy vì câu nào đó chưa có bản thu
+export const useDeviceVoice = () => useSyncExternalStore(subscribe, () => device, () => false);
+
+let player: HTMLAudioElement | null = null; // dùng một thẻ cho mọi câu, vì iPhone chỉ cho phát tiếp trên thẻ đã được người dùng bấm
+let wait: ReturnType<typeof setTimeout> | undefined;
 let current: SpeechSynthesisUtterance | null = null; // giữ tham chiếu, nếu không Chrome có thể bỏ mất sự kiện kết thúc
+function quiet() {
+  current = null;
+  clearTimeout(wait);
+  if (player) {
+    player.onended = player.onerror = player.onplaying = null;
+    player.pause();
+  }
+}
 export function stopSpeaking() {
   run++;
-  current = null;
+  quiet();
   synth()?.cancel();
   set(null);
 }
@@ -55,39 +68,77 @@ const voicesReady = (s: SpeechSynthesis) =>
     check();
   });
 
-export type Spoken = { id: string; text: string; as?: Role };
-/** Đọc lần lượt các câu. id cho biết câu nào đang được đọc. Không nêu vai thì chọn nam hoặc nữ theo câu đầu. */
-export async function speak(items: Spoken[], rate = 0.95) {
-  const s = synth();
-  if (!s) return set(null, true);
+/** live: câu mới sinh ra, chắc chắn chưa có bản thu. */
+export type Spoken = { id: string; text: string; as?: Role; live?: boolean };
+/**
+ * Đọc lần lượt các câu. id cho biết câu nào đang được đọc. Không nêu vai thì chọn nam hoặc nữ theo câu đầu.
+ * Ưu tiên bản thu có ngữ điệu trong /giong; câu chưa có bản thu thì dùng giọng của máy.
+ */
+export function speak(items: Spoken[], rate = 0.95) {
   const me = ++run;
-  const busy = s.speaking || s.pending;
-  s.cancel();
-  s.resume();
-  set(items[0]?.id ?? null);
-  if (!s.getVoices().length) await voicesReady(s);
-  // Chrome và Edge đôi khi bỏ qua câu mới nếu đọc ngay sau khi vừa hủy câu cũ
-  if (busy) await new Promise((r) => setTimeout(r, 60));
+  const s = synth();
+  const busy = Boolean(s?.speaking || s?.pending);
+  quiet();
+  s?.cancel();
   const other = roleFor(items[0]?.text ?? "");
-  const next = (i: number, offline = false) => {
+  const clip = (i: number) => `/giong/${clipName(items[i].text, studioVoice(items[i].as ?? other))}.mp3`;
+
+  const next = (i: number) => {
     if (me !== run) return;
     if (i >= items.length) return set(null);
+    set(items[i].id);
+    if (items[i].live) return void machine(i, 0);
+    const p = (player ??= new Audio());
+    const instead = () => {
+      if (me !== run) return;
+      quiet();
+      if (!device) {
+        device = true;
+        listeners.forEach((l) => l());
+      }
+      void machine(i, 0);
+    };
+    p.onplaying = () => {
+      clearTimeout(wait);
+      ripple();
+    };
+    p.onended = () => (wait = setTimeout(() => next(i + 1), 260)); // nghỉ một nhịp giữa hai câu
+    p.onerror = instead;
+    wait = setTimeout(instead, 6000); // mạng quá chậm
+    p.src = clip(i);
+    p.playbackRate = p.defaultPlaybackRate = rate < 0.8 ? 0.74 : 1;
+    p.play().catch((e: DOMException) => {
+      if (me === run && e.name === "NotAllowedError") {
+        quiet();
+        set(null, true);
+      }
+    });
+    if (items[i + 1] && !items[i + 1].live) fetch(clip(i + 1)).catch(() => {}); // tải trước câu sau
+  };
+
+  const machine = async (i: number, part: number, offline = false): Promise<void> => {
+    if (!s) return set(null, true);
+    s.resume();
+    if (!s.getVoices().length) await voicesReady(s);
+    // Chrome và Edge đôi khi bỏ qua câu mới nếu đọc ngay sau khi vừa hủy câu cũ
+    if (busy && !i && !part) await new Promise((r) => setTimeout(r, 60));
+    if (me !== run) return;
     const all = s.getVoices();
     const local = all.filter((v) => v.localService);
     const { voice, pitch } = castVoice(offline && local.length ? local : all, items[i].as ?? other);
-    const u = (current = new SpeechSynthesisUtterance(items[i].text));
+    const list = phrases(items[i].text);
+    const u = (current = new SpeechSynthesisUtterance(list[part].t));
     if (voice) u.voice = voice;
     u.lang = voice?.lang.replace("_", "-") ?? "en-US";
-    u.rate = rate;
-    u.pitch = pitch;
-    u.onend = () => u === current && next(i + 1);
+    u.rate = rate * list[part].rate;
+    u.pitch = pitch * list[part].pitch;
+    u.onend = () => u === current && (part + 1 < list.length ? void machine(i, part + 1, offline) : next(i + 1));
     u.onerror = (e) => {
       if (me !== run || u !== current || e.error === "canceled" || e.error === "interrupted") return;
       // Giọng trên mạng bị lỗi thì thử lại bằng giọng cài sẵn trong máy
-      if (!offline && voice && !voice.localService && local.length) next(i, true);
+      if (!offline && voice && !voice.localService && local.length) void machine(i, part, true);
       else set(null, true);
     };
-    set(items[i].id);
     ripple();
     s.speak(u);
   };

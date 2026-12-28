@@ -28,6 +28,7 @@ Cách chính là dùng trang quản trị, xem `docs/TRANG-QUAN-TRI.md`. Khi ch�
 - `lib/lessons.ts`: nội dung từng bài. Bài nào có nội dung ở đây sẽ tự mở trên website.
 - `content/tu-vung`: kho 5.001 từ, mỗi dòng gồm từ, nghĩa, câu ví dụ và bản dịch. Sửa xong chạy `npm run tu-vung`, lệnh này báo lỗi nếu trùng từ hoặc thiếu ví dụ.
 - `scripts/tranh`: tranh minh họa vẽ bằng mã. Sửa xong chạy `npm run tranh` để tạo lại `public/tranh`.
+- `public/giong`: giọng đọc thu sẵn bằng Kokoro-82M (Apache 2.0). Tên tệp tính từ câu và giọng, nên sửa hay thêm câu thì cần thu bổ sung: `npm run -s giong-doc > cau.jsonl`, rồi chạy `scripts/giong-doc/doc.py` (cách dùng ở đầu tệp). Câu chưa thu vẫn nghe được bằng giọng của máy.
 - `components/Logo.tsx` và `public/logo`: logo chính thức.
 - `app/globals.css`: màu và kiểu chữ, khai báo ở đầu file.
 

@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Question } from "@/lib/lessons";
 import { finishTask } from "@/lib/plan-store";
 import { speak, stopSpeaking, useSpeechFailed } from "@/lib/speech";
+import { wordText } from "@/lib/voices";
 import { grade, isKnown, shuffle, useMemory, type Vocab } from "@/lib/words";
 import { Flashcards } from "./Flashcards";
 import { Quiz } from "./Lesson";
@@ -29,7 +30,7 @@ function makeQuiz(words: Vocab[]): (Question & { en: string })[] {
 export function WordItem({ w, known }: { w: Vocab; known?: boolean }) {
   return (
     <li>
-      <button className="mini-disc" aria-label={`Nghe: ${w.en}`} onClick={() => speak([{ id: w.en, text: w.en }, { id: w.en, text: w.ex }], 0.85)}><SpeakerHighIcon aria-hidden /></button>
+      <button className="mini-disc" aria-label={`Nghe: ${w.en}`} onClick={() => speak([{ id: w.en, text: wordText(w) }], 0.85)}><SpeakerHighIcon aria-hidden /></button>
       <div>
         <p className="word-head">
           <span className="word-en" lang="en">{w.en}</span>

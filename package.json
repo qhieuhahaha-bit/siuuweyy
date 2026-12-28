@@ -12,7 +12,8 @@
     "typecheck": "tsc --noEmit",
     "tu-vung": "node scripts/tao-tu-vung.mjs",
     "tranh": "node scripts/ve-tranh.mjs",
-    "bai-hoc": "node --experimental-strip-types --no-warnings scripts/tao-bai-hoc.mjs"
+    "bai-hoc": "node --experimental-strip-types --no-warnings scripts/tao-bai-hoc.mjs",
+    "giong-doc": "node --experimental-strip-types --no-warnings scripts/giong-doc/danh-sach.mjs"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",

@@ -33,6 +33,7 @@ export default function Page() {
         <p>Từ được chọn theo độ thông dụng trong dữ liệu <a href="https://github.com/rspeer/wordfreq">wordfreq</a> (CC BY-SA 4.0). Dữ liệu này gộp nhiều nguồn, có phụ đề phim từ <a href="http://www.opensubtitles.org/">OpenSubtitles</a> và danh sách SUBTLEX của Marc Brysbaert cùng cộng sự, vốn được chia sẻ tự do. Mức độ khó tham khảo bộ dữ liệu của <a href="https://github.com/Maximax67/cefrpy">cefrpy</a>, có dùng danh sách <a href="https://cefr-j.org/">CEFR-J</a>.</p>
         <p>Phiên âm giọng Mỹ được chuyển tự động từ <a href="http://www.speech.cs.cmu.edu/cgi-bin/cmudict">CMU Pronouncing Dictionary</a>. Từ có nhiều cách đọc chỉ hiện một cách.</p>
         <p>Nghĩa tiếng Việt và câu ví dụ do AI soạn riêng cho website này, có thể còn chỗ chưa chuẩn.</p>
+        <p>Giọng đọc trong bài học và kho từ là giọng nhân tạo, thu sẵn bằng <a href="https://github.com/hexgrad/kokoro">Kokoro</a> (Apache 2.0).</p>
       </section>
     </div>
   );

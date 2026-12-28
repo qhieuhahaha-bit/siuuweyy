@@ -6,6 +6,7 @@ import type { LessonContent, Question, Word } from "@/lib/lessons";
 import { finishTask } from "@/lib/plan-store";
 import { markDone } from "@/lib/progress";
 import { speak, stopSpeaking } from "@/lib/speech";
+import { wordText } from "@/lib/voices";
 import { Dialogue } from "./Dialogue";
 import { Speaking } from "./Speaking";
 
@@ -75,7 +76,7 @@ function Cards({ words }: { words: Word[] }) {
       </button>
       <div className="controls">
         <button className="toggle" onClick={() => move(-1)}>Từ trước</button>
-        <button className="btn" onClick={() => speak([{ id: "card", text: `${w.en}. ${w.ex}` }], 0.85)}>
+        <button className="btn" onClick={() => speak([{ id: "card", text: wordText(w) }], 0.85)}>
           <SpeakerHighIcon weight="fill" aria-hidden /> Nghe từ và ví dụ
         </button>
         <button className="toggle" onClick={() => move(1)}>Từ tiếp</button>
