@@ -28,36 +28,52 @@ const tower = (x, y, s) => g(x, y, s, p("M-34 0L-24 -190H24L34 0Z", C.paper) + p
 const bubble = (x, y, w, flip, fill = "#fff") => g(x, y, 1, r(-w / 2, -38, w, 76, fill, 34) + p(flip ? `M${w / 2 - 62} 30L${w / 2 - 24} 30L${w / 2 - 22} 64Z` : `M${-w / 2 + 62} 30L${-w / 2 + 24} 30L${-w / 2 + 22} 64Z`, fill) + l(`M${-w / 2 + 34} 0q12 -20 24 0t24 0t24 0${w > 170 ? "t24 0t24 0" : ""}`, C.teal, 6));
 const sandbar = (x, y, w, h = 60) => p(`M${x} ${y + h}C${x + w * 0.12} ${y + 8} ${x + w * 0.34} ${y - 6} ${x + w * 0.55} ${y}S${x + w * 0.96} ${y + 20} ${x + w} ${y + h}Z`, "#f3dfd2");
 
+const isle = (x, y, w, h) => p(`M${x - w / 2} ${y + h * 0.4}C${x - w * 0.36} ${y - h * 0.2} ${x - w * 0.14} ${y - h * 0.3} ${x} ${y - h * 0.24}S${x + w * 0.4} ${y - h * 0.1} ${x + w / 2} ${y + h * 0.4}C${x + w * 0.3} ${y + h * 0.7} ${x - w * 0.3} ${y + h * 0.7} ${x - w / 2} ${y + h * 0.4}Z`, "#f3dfd2");
+const flag = (x, y, s, col, n) => g(x, y, s, l("M0 4V-104", C.wood2, 6) + p("M3 -104C26 -116 44 -92 72 -102V-52C44 -42 26 -66 3 -54Z", col) + `<text x="36" y="-65" font-family="Georgia,serif" font-size="36" text-anchor="middle" fill="${n === 3 ? "#fff" : C.ink}">${n}</text>`);
+const turtle = (x, y, s) => g(x, y, s,
+  p("M96 -6C140 -2 168 24 186 44C150 48 108 40 84 18ZM-92 -4C-128 6 -150 28 -156 48C-124 46 -88 34 -72 14Z", C.leaf) + p("M-104 -18C-122 -16 -134 -6 -142 6C-126 10 -110 6 -98 -2Z", C.leaf) +
+  p("M104 -30C124 -58 150 -84 184 -82C214 -80 226 -54 210 -36C192 -18 156 -8 108 0Z", C.leaf2) + c(188, -60, 6, C.ink) + c(186, -62, 2, "#fff") + l("M196 -42C204 -40 210 -42 216 -48", C.ink, 3.5) +
+  p("M-116 4C-112 -72 -56 -112 4 -112S120 -72 124 4C60 22 -56 22 -116 4Z", C.wood) + p("M-124 2C-60 20 64 20 132 2C132 14 120 22 108 24C48 34 -44 34 -100 24C-114 22 -124 14 -124 2Z", "#f3dfd2") +
+  l("M4 -108L-34 -72L-22 -26H32L44 -72ZM-34 -72L-92 -56M44 -72L100 -56M-22 -26L-46 10M32 -26L56 10", C.wood2, 7));
+const card = ([x, y, a, col, t]) => `<g transform="translate(${x} ${y}) rotate(${a})">${r(-44, -58, 88, 116, col, 12)}<text x="0" y="14" font-family="Georgia,serif" font-size="44" text-anchor="middle" fill="${C.deep}">${t === "&" ? "&amp;" : t}</text>${l("M-22 34H22", C.sand, 5)}</g>`;
+
 export const practiceArt = {
-  "luyen-tap": paint(day, sunAt(day, 1010, 236) + karst(620, 360, 120, day.far[0]) + karst(860, 420, 170, day.far[1]) + gull(880, 120, 1.1) + gull(960, 160, 0.8) + gull(800, 178, 0.7),
-    glints([[930, 392, 150, 0.8], [960, 410, 90, 0.8], [700, 430, 110], [500, 460, 150], [1060, 450, 120], [860, 500, 170, 0.5]]) + boat(850, 418, 0.7) + boat(1130, 446, 1.15, C.sun) +
+  "luyen-tap": paint(day, sunAt(day, 1010, 236) + karst(620, 360, 120, day.far[0]) + karst(860, 420, 170, day.far[1]),
+    glints([[930, 392, 150, 0.8], [960, 410, 90, 0.8], [700, 430, 110], [500, 460, 150], [1060, 450, 120], [860, 500, 170, 0.5]]) +
     p("M1290 420C1310 330 1370 300 1440 296C1530 290 1580 320 1610 330V470H1280Z", "#3c8472") + p("M1250 470C1290 392 1370 360 1450 366S1580 390 1610 396V520H1230Z", "#5c9f90") + tower(1440, 330, 0.92) + palm(1548, 372, 0.52) + sandbar(1180, 446, 520, 70) + swell(520, "#35b3cb", 60)),
-  "phat-am": paint(day, sunAt(day, 760, 250, 38) + karst(560, 330, 110, day.far[0]) + karst(1240, 420, 190, day.far[1]) + gull(900, 110, 1) + gull(700, 160, 0.7),
+  "phat-am": paint(day, sunAt(day, 760, 250, 38) + karst(560, 330, 110, day.far[0]) + karst(1240, 420, 190, day.far[1]),
     glints([[600, 420, 140], [820, 400, 90, 0.8], [720, 470, 170, 0.5]]) + sandbar(900, 440, 760, 130) + palm(1500, 470, 0.95) + palm(1420, 474, 0.66) +
     [96, 146, 200, 258].map((k, i) => l(`M${1010 - k * 0.72} ${410 - k * 0.78}A${k * 1.06} ${k * 1.06} 0 0 0 ${1010 - k * 0.86} ${410 + k * 0.5}`, [C.coral, C.teal, C.sun, C.deep][i], 9, `opacity="${1 - i * 0.16}"`)).join("") +
     g(1120, 420, 1.15, p("M-96 40C-128 -6 -104 -66 -44 -84C10 -100 70 -78 96 -34C118 -30 142 -20 158 0C140 14 120 20 100 20C76 62 -50 92 -96 40Z", C.blush) + p("M-96 40C-116 8 -106 -34 -74 -44C-40 -54 -14 -24 -24 10C-34 44 -72 62 -96 40Z", C.coral) + p("M-88 30C-100 8 -92 -20 -70 -26C-48 -32 -34 -10 -42 12C-50 32 -74 44 -88 30Z", "#b85f4a") + l("M-30 -82C-4 -50 -2 20 -26 64M12 -90C38 -54 42 14 20 60M52 -78C76 -48 82 0 64 42M90 -46C104 -26 106 -4 98 16", "#c98f7a", 6)) + swell(530, "#35b3cb", 40)),
-  shadowing: paint(day, sunAt(day, 1420, 180, 40) + karst(520, 300, 100, day.far[0]) + karst(1290, 380, 130, day.far[0]) + gull(1180, 100, 1) + gull(1090, 140, 0.8),
+  shadowing: paint(day, sunAt(day, 1420, 180, 40) + karst(520, 300, 100, day.far[0]) + karst(1290, 380, 130, day.far[0]),
     glints([[560, 410, 130], [420, 460, 160, 0.5], [1420, 410, 120, 0.7]]) + swell(420, "#5fc8db", -80) + whale(1010, 392, 0.98, C.teal, "#e4f6f9", C.deep) + whale(1400, 424, 0.58, "#4fc0d8", "#f3fbfc", C.teal) +
     swell(462, "#35b3cb", 30) + l("M640 486q30 -30 60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0t60 0", "#e9fafc", 6, 'opacity="0.8"') + swell(516, "#1ea6be", 90)),
-  "nghe-chep": paint(dusk, sunAt(dusk, 1200, 260, 52) + karst(600, 340, 120, dusk.far[0]) + karst(1330, 360, 170, dusk.far[1]) + gull(860, 130, 0.9) + gull(940, 104, 0.7),
+  "nghe-chep": paint(dusk, sunAt(dusk, 1200, 260, 52) + karst(600, 340, 120, dusk.far[0]) + karst(1330, 360, 170, dusk.far[1]),
     glints([[1120, 392, 160, 0.8], [1150, 410, 100, 0.8], [600, 430, 140], [780, 470, 150, 0.5]]) + tower(1462, 268, 0.56) + swell(438, "#4fb4c9", -30) +
     `<g transform="translate(1060 420) rotate(-17)">${r(-170, -62, 250, 124, "#d9f2f4", 56, 'opacity="0.92"')}${p("M66 -40H132C142 -40 148 -34 148 -24V24C148 34 142 40 132 40H66Z", "#d9f2f4", 'opacity="0.92"')}${r(144, -25, 44, 50, C.wood, 8)}${r(-130, -38, 176, 76, "#fff6ea", 10)}${l("M-108 -16H14M-108 2H22M-108 20H-26", C.deep, 6)}${r(-142, -44, 22, 88, C.sun, 11)}${l("M-140 -42C-90 -56 -10 -58 50 -52", "#fff", 7, 'opacity="0.9"')}</g>` +
     swell(476, "#2ba3ba", 70) + swell(528, "#0f92aa", 20)),
   // Rương từ vựng trên bãi cát: mỗi thẻ chữ là một từ
-  "tu-vung": paint(day, sunAt(day, 900, 240, 42) + karst(560, 340, 120, day.far[0]) + karst(1260, 400, 170, day.far[1]) + gull(760, 120, 1) + gull(690, 156, 0.7),
+  "tu-vung": paint(day, sunAt(day, 900, 240, 42) + karst(560, 340, 120, day.far[0]) + karst(1260, 400, 170, day.far[1]),
     glints([[600, 420, 140], [820, 400, 110, 0.8], [700, 470, 150, 0.5]]) + sandbar(860, 446, 820, 130) + palm(1520, 470, 0.9) +
-    [[1030, 300, -14, C.paper, "Aa"], [1130, 250, 6, "#fff6ea", "Hi"], [1236, 306, 15, C.paper, "&"]].map(([x, y, a, col, t]) => `<g transform="translate(${x} ${y}) rotate(${a})">${r(-44, -58, 88, 116, col, 12)}<text x="0" y="14" font-family="Georgia,serif" font-size="44" text-anchor="middle" fill="${C.deep}">${t === "&" ? "&amp;" : t}</text>${l("M-22 34H22", C.sand, 5)}</g>`).join("") +
     g(1132, 500, 1, r(-150, -112, 300, 112, C.wood, 10) + r(-150, -112, 300, 20, C.sun) + r(-106, -112, 20, 112, C.sun) + r(86, -112, 20, 112, C.sun) + r(-20, -104, 40, 46, C.deep, 8) + c(0, -84, 7, C.sun)) + swell(534, "#35b3cb", 30)),
-  "ngu-phap": paint(day, sunAt(day, 820, 230, 40) + karst(600, 400, 150, day.far[0]) + karst(940, 420, 200, day.far[1]) + gull(760, 110, 1) + gull(680, 150, 0.7),
+  // Bốn hòn đảo có cờ, nối nhau bằng tuyến thuyền: bốn giai đoạn của lộ trình
+  "lo-trinh": paint(day, sunAt(day, 1080, 214, 40) + karst(540, 300, 100, day.far[0]) + karst(860, 340, 140, day.far[1]) + karst(1240, 300, 110, day.far[0]),
+    glints([[560, 410, 130, 0.8], [900, 400, 100, 0.7], [1120, 414, 90, 0.8]]) + isle(1450, 424, 300, 58) + p("M1330 424C1350 372 1400 348 1450 350S1552 380 1572 424Z", "#5c9f90") + tower(1470, 360, 0.78) + palm(1560, 414, 0.42) + flag(1368, 414, 0.9, C.coral, 4) +
+    isle(1180, 462, 220, 44) + palm(1236, 462, 0.4) + flag(1140, 456, 0.95, C.teal, 3) + isle(930, 500, 210, 42) + plant(985, 500, 0.5, C.sand) + flag(890, 494, 1, C.sun, 2) + isle(660, 480, 170, 36) + flag(660, 474, 0.9, C.leaf2, 1) +
+    l("M756 484Q790 474 818 488M1040 496Q1066 488 1072 474M1296 454Q1310 446 1308 432", "#fff", 7, 'stroke-dasharray="1 17"') + swell(536, "#35b3cb", 30)),
+  // Rùa biển quay lại bãi cũ, mang theo các thẻ từ: từ đã học rồi sẽ trở lại
+  "on-tap": paint(day, sunAt(day, 820, 236, 42) + karst(560, 320, 110, day.far[0]) + karst(960, 380, 160, day.far[1]),
+    glints([[600, 420, 140], [760, 440, 120, 0.8], [660, 480, 150, 0.5]]) + sandbar(820, 442, 860, 140) + palm(1540, 470, 0.92) + plant(1452, 480, 0.6, C.sand) + turtle(1150, 476, 1.05) + swell(538, "#35b3cb", 40)),
+  "ngu-phap": paint(day, sunAt(day, 820, 230, 40) + karst(600, 400, 150, day.far[0]) + karst(940, 420, 200, day.far[1]),
     glints([[560, 410, 140], [760, 440, 120], [640, 490, 170, 0.5]]) + l("M860 470V560M990 470V570M1120 470V570M1250 470V570M1380 470V570M1510 470V570", C.wood2, 18) +
     [C.wood, "#c99a80", C.coral, C.wood, C.teal, "#c99a80", C.wood, C.sun, "#c99a80", C.wood, C.deep].map((col, i) => r(820 + i * 72, 442, 66, 30, col, 5)).join("") +
     l("M860 442V356M1010 442V356M1160 442V356", C.wood2, 10) + l("M860 366Q935 412 1010 366Q1085 412 1160 366", "#f7efe6", 6) + [935, 1085].map((x, i) => l(`M${x} 389V404`, C.ink, 3) + e(x, 422, 17, 20, i ? C.sun : C.coral)).join("") +
     g(1390, 442, 1, r(-160, -150, 330, 150, "#ffe7bd") + r(-130, -112, 84, 112, C.wood2, 4) + r(-16, -112, 150, 66, "#a9dce8", 4) + l("M59 -112V-46M-16 -79H134", C.paper, 5) + p("M-212 -140C-180 -214 -90 -250 0 -262C100 -250 190 -214 222 -140C130 -160 -120 -160 -212 -140Z", C.coral) + p("M-212 -140C-120 -160 130 -160 222 -140L216 -126C120 -146 -112 -146 -206 -126Z", "#b85f4a")) + plant(1200, 446, 0.55, C.sand) + swell(522, "#35b3cb", 50)),
-  "luyen-noi": paint(day, sunAt(day, 1130, 226, 46) + karst(560, 340, 120, day.far[0]) + karst(1180, 460, 180, day.far[1]) + gull(700, 130, 0.9),
-    glints([[540, 420, 140], [1060, 394, 130, 0.8]]) + bubble(1040, 190, 216, false) + bubble(1262, 158, 166, true, "#fff6ea") +
+  "luyen-noi": paint(day, sunAt(day, 1130, 226, 46) + karst(560, 340, 120, day.far[0]) + karst(1180, 460, 180, day.far[1]),
+    glints([[540, 420, 140], [1060, 394, 130, 0.8]]) +
     [[930, "Linh", "wave", false, C.coral], [1370, "Tom", "point", true, C.teal]].map(([x, n, pose, flip, col]) => g(x, 436, 0.86, person(people[n], { pose, flip })) + p(`M${x - 170} 428H${x + 170}C${x + 150} 500 ${x + 110} 520 ${x} 520S${x - 150} 500 ${x - 170} 428Z`, C.wood2) + p(`M${x - 170} 428H${x + 170}L${x + 162} 454H${x - 162}Z`, col)).join("") + swell(498, "#35b3cb", 20) + swell(536, "#1ea6be", 90)),
-  "giao-tiep-ai": paint(day, sunAt(day, 760, 240, 38) + karst(560, 320, 110, day.far[0]) + karst(860, 380, 150, day.far[1]) + gull(720, 120, 0.9),
-    glints([[600, 420, 140], [820, 400, 110, 0.8]]) + bubble(1030, 206, 216, false) + bubble(1262, 166, 166, true, "#fff6ea") + whale(980, 420, 0.82, C.teal, "#e4f6f9", C.deep) + swell(478, "#35b3cb", 20) +
+  "giao-tiep-ai": paint(day, sunAt(day, 760, 240, 38) + karst(560, 320, 110, day.far[0]) + karst(860, 380, 150, day.far[1]),
+    glints([[600, 420, 140], [820, 400, 110, 0.8]]) + whale(980, 420, 0.82, C.teal, "#e4f6f9", C.deep) + swell(478, "#35b3cb", 20) +
     g(1440, 440, 0.95, person(people.Linh, { pose: "wave", flip: true })) + l("M1262 470V580M1580 470V580", C.wood2, 20) + r(1246, 452, 400, 96, C.deep, 8) + l("M1300 466V540M1360 466V540M1420 466V540M1480 466V540M1540 466V540", "#0a5a6b", 4) + r(1226, 434, 420, 26, "#c99a80", 10) + swell(526, "#1ea6be", 90)),
 };
 
@@ -67,5 +83,31 @@ const fish = (x, y, s, col, fin) => g(x, y, s, p("M-46 0C-30 -30 20 -32 46 0C20 
 const star = (x, y, s, col) => g(x, y, s, p("M0 -30C6 -30 8 -12 12 -9C18 -6 34 -8 34 -2C32 6 18 8 16 14C14 22 22 32 16 35C8 36 4 24 0 24S-8 36 -16 35C-22 32 -14 22 -16 14C-18 8 -32 6 -34 -2C-34 -8 -18 -6 -12 -9C-8 -12 -6 -30 0 -30Z", col));
 /** Đáy biển ở cuối trang, nền trong suốt để thấy màu nước của trang. */
 export const seabed = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 340">${p("M0 262C220 196 460 262 720 240S1220 186 1600 236V341H0Z", "#f3e4da")}${weed(150, 268, 1, C.leaf2)}${weed(226, 270, 0.66, C.leaf)}${coral(330, 262, 0.9, C.coral)}${coral(1290, 240, 1.15, "#e79a86")}${weed(1420, 246, 1.1, C.leaf2)}${weed(1498, 250, 0.72, C.leaf)}${p("M1130 252C1140 206 1180 190 1214 200C1246 208 1258 234 1256 254Z", "#a9c9cf")}${p("M64 282C70 250 100 240 122 248C142 254 150 268 150 284Z", "#a9c9cf")}
-${fish(560, 128, 0.9, C.sun, "#d99a3c")}${fish(660, 172, 0.6, C.coral, "#b85f4a")}${fish(1000, 92, 0.75, "#4fc0d8", C.deep)}${[[470, 120, 7], [488, 84, 5], [476, 52, 9], [1096, 60, 7], [1080, 26, 5]].map(([x, y, k]) => `<circle cx="${x}" cy="${y}" r="${k}" fill="none" stroke="#6fb9c9" stroke-width="3"/>`).join("")}
 ${p("M0 292C260 240 520 300 820 272S1330 236 1600 272V341H0Z", "#ecdad0")}${star(860, 300, 0.7, C.coral)}${star(420, 306, 0.5, C.sun)}</svg>`;
+
+// Lớp nổi: cùng khung với dải tranh, website cho nhấp nhô bằng CSS (.scene-float)
+const float = (body) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -120 ${W} ${H + 120}">${body}</svg>`;
+export const floats = {
+  "tu-vung": float([[1030, 300, -14, C.paper, "Aa"], [1130, 250, 6, "#fff6ea", "Hi"], [1236, 306, 15, C.paper, "&"]].map(card).join("")),
+  "on-tap": float([[1050, 268, -13, C.paper, "Aa"], [1160, 226, 5, "#fff6ea", "Hi"], [1272, 262, 14, C.paper, "&"]].map(card).join("")),
+  "lo-trinh": float(boat(778, 446, 0.62, C.sun)),
+  "luyen-tap": float(boat(850, 418, 0.7) + boat(1130, 446, 1.15, C.sun)),
+  "luyen-noi": float(bubble(1040, 190, 216, false) + bubble(1262, 158, 166, true, "#fff6ea")),
+  "giao-tiep-ai": float(bubble(1030, 206, 216, false) + bubble(1262, 166, 166, true, "#fff6ea")),
+};
+const one = (w, h, body) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}">${body}</svg>`;
+const tile = (body) => one(800, 120, body).replace("<svg ", '<svg preserveAspectRatio="none" ');
+const crest = (y, fill, extra = "") => p(`M0 ${y}C130 ${y - 34} 270 ${y - 34} 400 ${y}S670 ${y + 34} 800 ${y}V121H0Z`, fill, extra);
+/** Hình rời cho website chuyển động: mây, hải âu, cá, mép sóng lặp, và hình đầu mỗi chặng từ vựng. */
+export const sprites = {
+  may: one(300, 110, e(150, 78, 146, 30, "#fff") + e(108, 54, 62, 40, "#fff") + e(188, 50, 72, 46, "#fff")),
+  "hai-au": one(260, 110, gull(70, 70, 1.3) + gull(150, 36, 1) + gull(214, 78, 0.85)),
+  "ca-vang": one(150, 80, fish(60, 40, 1, C.sun, "#d99a3c")),
+  "ca-cam": one(150, 80, fish(60, 40, 1, C.coral, "#b85f4a")),
+  "ca-xanh": one(150, 80, fish(60, 40, 1, "#4fc0d8", C.deep)),
+  "song-trang": tile(crest(50, "#fff", 'opacity="0.55"')),
+  "song-nen": tile(crest(50, PAGE)),
+  "chang-sand": one(420, 300, sandbar(0, 236, 420, 70) + palm(320, 262, 0.72) + l("M150 262V96", C.wood2, 9) + p("M36 128C52 58 100 34 150 32S248 58 264 128C214 104 86 104 36 128Z", C.coral) + p("M108 110C112 66 128 40 150 32C172 40 188 66 192 110C164 104 136 104 108 110Z", "#fff6ea") + star(222, 262, 0.6, C.sun)),
+  "chang-shallow": one(420, 300, sunAt(day, 300, 96, 34) + boat(180, 206, 1.35, "#fff6ea") + p("M0 236C70 212 140 262 210 236S350 212 420 236V270C350 296 280 246 210 270S70 296 0 270Z", "#35b3cb")),
+  "chang-deep": one(420, 300, whale(176, 200, 0.62, "#4fc0d8", "#e4f6f9", C.teal) + [[52, 70, 9], [76, 38, 6], [380, 236, 8]].map(([x, y, k]) => `<circle cx="${x}" cy="${y}" r="${k}" fill="none" stroke="#9fdcea" stroke-width="3"/>`).join("")),
+};

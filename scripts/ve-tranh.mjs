@@ -6,7 +6,7 @@ import { places } from "./tranh/noi-chon.mjs";
 import { props } from "./tranh/do-vat.mjs";
 import { person } from "./tranh/nguoi.mjs";
 import { hero } from "./tranh/bien.mjs";
-import { practiceArt, seabed } from "./tranh/luyen-tap.mjs";
+import { floats, practiceArt, seabed, sprites } from "./tranh/luyen-tap.mjs";
 import { C, g, slug } from "./tranh/net.mjs";
 
 const out = "public/tranh";
@@ -19,7 +19,7 @@ for (const [name, look] of Object.entries(people)) {
   writeFileSync(`${out}/nguoi/${slug(name)}.svg`, svg(160, 160, `<rect width="160" height="160" fill="${bg}"/>${g(80, 158, 0.61, person(look, { pose: "none" }))}`));
 }
 writeFileSync(`${out}/bien.svg`, hero);
-for (const [name, art] of Object.entries({ ...practiceArt, "day-bien": seabed })) writeFileSync(`${out}/luyen/${name}.svg`, art.replace(/(\d+\.\d)\d+/g, "$1").replace(/\n/g, ""));
+for (const [name, art] of Object.entries({ ...practiceArt, "day-bien": seabed, ...sprites, ...Object.fromEntries(Object.entries(floats).map(([k, v]) => [`${k}-noi`, v])) })) writeFileSync(`${out}/luyen/${name}.svg`, art.replace(/(\d+\.\d)\d+/g, "$1").replace(/\n/g, ""));
 const index = {};
 for (const [id, s] of Object.entries(scenes)) {
   const cast = s.who.map((n) => people[n] ?? (() => { throw new Error(`${id}: chưa có ${n}`); })());

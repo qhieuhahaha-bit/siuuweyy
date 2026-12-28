@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { Reveal } from "@/components/Reveal";
+import { Scene } from "@/components/Scene";
 import { SetList } from "@/components/SetList";
 import { WordSearch } from "@/components/WordSearch";
 import { stages } from "@/lib/curriculum";
@@ -10,9 +12,12 @@ const n = (x: number) => x.toLocaleString("vi-VN");
 export default function Page() {
   return (
     <div className="words-page">
-      <div className="wrap page-head">
-        <h1>Từ vựng</h1>
-        <p className="lead">{n(wordTotal)} từ thông dụng, chia thành {wordSets.length} bộ nhỏ theo ba chặng. Mỗi từ có phiên âm, nghĩa và một câu ví dụ.</p>
+      <Reveal />
+      <div className="wrap simple sea sea-part">
+        <Scene art="tu-vung">
+          <h1>Từ vựng</h1>
+          <p className="lead">{n(wordTotal)} từ thông dụng, chia thành {wordSets.length} bộ nhỏ theo ba chặng. Mỗi từ có phiên âm, nghĩa và một câu ví dụ.</p>
+        </Scene>
         <WordSearch />
       </div>
       {stages.map((stage) => {
@@ -20,7 +25,8 @@ export default function Page() {
         if (!sets.length) return null;
         return (
           <section key={stage.id} id={stage.id} className={`set-stage stage-${stage.id}`}>
-            <div>
+            <div className="set-head">
+              <img src={`/tranh/luyen/chang-${stage.id}.svg`} alt="" width={420} height={300} loading="lazy" />
               <h2>{stage.name}</h2>
               <p>{n(sets.reduce((t, s) => t + s.count, 0))} từ trong {sets.length} bộ</p>
             </div>

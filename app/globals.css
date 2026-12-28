@@ -582,7 +582,6 @@ dialog::backdrop { background: rgb(11 54 64 / 0.6); }
 /* Trang tiến độ */
 .my-plan > .plan-tabs { width: min(100%, 36rem); margin: 0; }
 .stats { gap: 1.25rem; }
-.stats .stats-hello { display: grid; gap: 0.5rem; margin-block: 0.75rem 0.5rem; }
 .stat-row { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
 .stat-row li, .stat-card { border-radius: 1.5rem; background: #eef6f7; }
 .stat-row li { display: flex; align-items: center; gap: 1.1rem; padding: 1.25rem; }
@@ -886,7 +885,7 @@ dialog::backdrop { background: rgb(11 54 64 / 0.6); }
 
 /* Phần Luyện tập: trang là một vùng biển, đầu trang là mặt nước, cuộn xuống là đáy biển */
 .shell:has(.sea) { background: #ecdad0; }
-.shell:has(.sea) main { background: linear-gradient(#eff9fb, #e3f4f8 45%, #cfecf4); }
+.shell:has(.sea) main { background: linear-gradient(#eff9fb 42rem, #cfecf4); }
 .sea { padding-block: 0 clamp(11rem, 24cqw, 21rem); position: relative; }
 .sea::after { content: ""; position: absolute; z-index: 0; bottom: 0; left: calc(-1 * var(--edge)); width: 100cqw; height: clamp(9rem, 21.3cqw, 18rem); background: url("/tranh/luyen/day-bien.svg") center bottom / cover no-repeat; pointer-events: none; }
 .sea > * { position: relative; z-index: 1; }
@@ -942,3 +941,76 @@ dialog::backdrop { background: rgb(11 54 64 / 0.6); }
 .test-parts h3 { font-size: 1.625rem; line-height: 1.3; }
 .word-peek { margin-top: 0.35rem; color: var(--deep); font-weight: 500; line-height: 1.5; }
 .sea > .plan-tabs { width: min(100%, 36rem); margin: 0; }
+
+/* Dải tranh sống: mây, hải âu, sóng và cá chỉ dùng transform nên nhẹ máy. Ai tắt hiệu ứng thì mọi thứ đứng yên. */
+.scene-top > .scene-live { position: absolute; bottom: 0; left: calc(-1 * var(--edge)); width: 100cqw; max-width: none; height: calc(100% + 8rem); overflow: hidden; pointer-events: none; display: block; }
+.scene-live > * { position: absolute; display: block; }
+.scene-live > i, .sea-life > i { background: center / contain no-repeat; }
+.scene-float { inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; object-position: 100% 100%; animation: bob 5.5s ease-in-out infinite alternate; }
+.cloud { --w: 15cqw; left: 0; top: 11%; width: var(--w); height: calc(var(--w) * 0.37); background-image: url("/tranh/luyen/may.svg") !important; opacity: 0.85; transform: translateX(62cqw); animation: drift 95s -52s linear infinite; }
+.cloud:nth-child(2) { --w: 9cqw; top: 25%; opacity: 0.7; transform: translateX(38cqw); animation-duration: 130s; animation-delay: -52s; }
+.cloud:nth-child(3) { --w: 11cqw; top: 5%; opacity: 0.6; transform: translateX(84cqw); animation-duration: 115s; animation-delay: -92s; }
+.gulls { right: 34%; top: 24%; width: 9cqw; min-width: 4.5rem; aspect-ratio: 260 / 110; background-image: url("/tranh/luyen/hai-au.svg") !important; animation: glide 16s ease-in-out infinite alternate; }
+.surf { left: 0; bottom: -1px; width: 200cqw; height: clamp(2.6rem, 6cqw, 6.5rem); background: url("/tranh/luyen/song-trang.svg") 0 0 / 50cqw 100% repeat-x !important; animation: surf 17s linear infinite; }
+.surf + .surf { height: clamp(1.8rem, 4.2cqw, 4.5rem); background-image: url("/tranh/luyen/song-nen.svg") !important; animation-duration: 26s; animation-direction: reverse; }
+.sea > .sea-life { position: absolute; z-index: 0; bottom: 0; left: calc(-1 * var(--edge)); width: 100cqw; height: clamp(11rem, 24cqw, 21rem); overflow: hidden; pointer-events: none; }
+.sea-life > * { position: absolute; }
+.fish { left: 0; top: 20%; width: clamp(3.2rem, 7cqw, 6.5rem); aspect-ratio: 150 / 80; background-image: url("/tranh/luyen/ca-vang.svg") !important; transform: translateX(36cqw); animation: swim 46s -28s linear infinite; }
+.fish:nth-child(2) { top: 46%; width: clamp(2.4rem, 4.8cqw, 4.5rem); background-image: url("/tranh/luyen/ca-cam.svg") !important; transform: translateX(44cqw); animation-duration: 62s; animation-delay: -33s; }
+.fish:nth-child(3) { top: 8%; width: clamp(2.8rem, 5.8cqw, 5.5rem); background-image: url("/tranh/luyen/ca-xanh.svg") !important; transform: translateX(66cqw) scaleX(-1); animation: swim-back 54s -36s linear infinite; }
+.air { left: 30%; bottom: 34%; width: 0.9rem; height: 0.9rem; border: 2px solid #6fb9c9; border-radius: 50%; animation: air 7s ease-in infinite; }
+.air:nth-of-type(5) { left: 31.4%; width: 0.6rem; height: 0.6rem; animation-delay: -2.6s; }
+.air:nth-of-type(6) { left: 69%; animation-delay: -4.4s; animation-duration: 9s; }
+.air:nth-of-type(7) { left: 70.2%; width: 0.55rem; height: 0.55rem; animation-delay: -1.2s; animation-duration: 8s; }
+@container page (max-width: 40rem) {
+  .scene-top > .scene-live { height: 19rem; }
+  .scene-float { object-position: 86% 100%; }
+  .cloud { --w: 30cqw; top: 6%; }
+  .cloud:nth-child(2) { --w: 20cqw; top: 22%; }
+  .cloud:nth-child(3) { --w: 24cqw; top: 1%; }
+  .surf { background-size: 100cqw 100% !important; animation-name: surf-wide; }
+  .fish:nth-child(3) { top: 14%; }
+}
+@keyframes surf-wide { to { transform: translateX(-100cqw); } }
+@keyframes bob { from { transform: translateY(0.35rem); } to { transform: translateY(-0.55rem); } }
+@keyframes drift { from { transform: translateX(-20cqw); } to { transform: translateX(105cqw); } }
+@keyframes glide { from { transform: translate(5cqw, 0.8rem); } 50% { transform: translate(-1cqw, -0.6rem); } to { transform: translate(-7cqw, 0.5rem); } }
+@keyframes surf { to { transform: translateX(-50cqw); } }
+@keyframes swim { from { transform: translateX(105cqw); } 50% { transform: translate(48cqw, 1rem); } to { transform: translateX(-10cqw); } }
+@keyframes swim-back { from { transform: translateX(-10cqw) scaleX(-1); } 50% { transform: translate(48cqw, -0.8rem) scaleX(-1); } to { transform: translateX(105cqw) scaleX(-1); } }
+@keyframes air { from { opacity: 0; transform: none; } 15% { opacity: 1; } to { opacity: 0; transform: translate(0.6rem, -9rem); } }
+
+/* Trang có vùng biển ở trên, bên dưới là các chặng màu: đáy biển nối vào bãi cát */
+.shell:has(.sea-part) main { background: #ecdad0; }
+.sea-part::before { content: ""; position: absolute; inset: 0 auto 0 calc(-1 * var(--edge)); width: 100cqw; background: linear-gradient(#eff9fb 42rem, #cfecf4); }
+:is(.roadmap-page, .words-page):has(.sea-part) { padding-top: 0; }
+.sea-part ~ .set-stage { margin-top: 0; }
+.sea-part ~ .stages { margin-top: 0; }
+.sea-part ~ .filter { margin-top: 1rem; }
+.sea-part ~ .filter .toggle { background: #fff; }
+.sea-part ~ .source { margin-block: 0; padding-block: 3.5rem 1rem; }
+.sea-part > .field, .sea-part > .word-search { margin-top: 0; }
+.set-head { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 1.5rem; align-items: end; }
+.set-head > * { grid-column: 1; }
+.set-head > img { grid-area: 1 / 2 / 3 / 3; width: clamp(7rem, 24cqw, 17rem); height: auto; margin-block: -1.5rem -0.5rem; animation: bob 5.5s ease-in-out infinite alternate; }
+.stage-sand .set-head > img { animation: none; }
+
+/* Bốn giai đoạn: mỗi giai đoạn một cảnh */
+.sea > .phases { width: 100%; padding-top: 2.5rem; }
+.phases .phase-pic { position: relative; align-self: start; }
+.phase-pic img { width: 100%; max-width: 13rem; height: auto; aspect-ratio: 1.15; object-fit: cover; border-radius: 48% 52% 55% 45% / 55% 48% 52% 45%; transition: border-radius 0.8s var(--ease); }
+.phases li:hover .phase-pic img { border-radius: 55% 45% 47% 53% / 46% 55% 45% 54%; }
+.phase-pic .phase-no { position: absolute; left: 0; bottom: -0.75rem; display: grid; place-items: center; width: 4rem; height: 4rem; border-radius: 50%; background: var(--deep); color: #fff; font-size: 2.25rem; line-height: 1; }
+@media (min-width: 900px) { .phases ol > li { grid-template-columns: 13rem minmax(0, 1fr) minmax(0, 1.2fr); } }
+.sea .phases li[data-show="wait"]:not(:focus-within) { opacity: 0; }
+.sea .phases li[data-show="in"] { animation: float 0.8s var(--ease) backwards; }
+.phases li[data-show="in"] .phase-pic img { animation: bubble 0.9s 0.1s var(--ease) backwards; }
+
+/* Thẻ trên nền nước: nền trắng để nổi lên và dễ đọc */
+.sea :is(.today, .plan-week ol > li, .plan-preview > li, .stat-row li, .stat-card) { background: #fff; }
+.sea .plan-week li[data-now] { background: #dff4fa; }
+.sea .options [role="radio"]:not([aria-checked="true"]) { background: #fff; }
+.sea .options small, .sea .stat-row p { color: #3a565d; }
+.my-plan > .scene-top h1 { max-width: 12ch; }
+.sea.my-plan > .sea-life { width: 100cqw; }
+.sea.stats { gap: 1.25rem; }

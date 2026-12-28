@@ -10,6 +10,8 @@ import { currentDay, usePlan } from "@/lib/plan-store";
 import { useDone } from "@/lib/progress";
 import { mondayOf, streak } from "@/lib/streak";
 import { today, useMemory } from "@/lib/words";
+import { PlanTabs } from "./PlanTabs";
+import { Scene } from "./Scene";
 
 const parts = [["d", "hoi-thoai"], ["w", "tu-vung"], ["n", "luyen-noi"], ["k", "kiem-tra"]];
 const short = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
@@ -21,7 +23,7 @@ export function Stats({ stages }: { stages: Stage[] }) {
   const memory = useMemory();
   const days = useActivity();
   const [back, setBack] = useState(0);
-  if (plan === undefined) return <p className="lead" role="status">Đang mở tiến độ của bạn.</p>;
+  if (plan === undefined) return <><Scene art="lo-trinh"><h1>Tiến độ</h1></Scene><PlanTabs /><p className="lead" role="status">Đang mở tiến độ của bạn.</p></>;
 
   const now = today();
   const words = Object.values(memory);
@@ -56,10 +58,11 @@ export function Stats({ stages }: { stages: Stage[] }) {
 
   return (
     <>
-      <div className="stats-hello">
+      <Scene art="lo-trinh">
         <h1>Xin chào{name ? `, ${name}` : ""}!</h1>
         <p className="lead">Theo dõi hành trình học tiếng Anh của bạn.</p>
-      </div>
+      </Scene>
+      <PlanTabs />
       <ul className="stat-row">
         <li><BookOpenIcon aria-hidden /><p>Bài đã học<strong>{done.length}</strong></p></li>
         <li><CardsIcon aria-hidden /><p>Từ đã học<strong>{words.length.toLocaleString("vi-VN")}</strong></p></li>

@@ -12,7 +12,9 @@ import { currentDay, finishedOn, usePlan, type Plan } from "@/lib/plan-store";
 import { authReady } from "@/lib/supabase/config";
 import { today, useMemory } from "@/lib/words";
 import { PlanQuiz } from "./PlanQuiz";
+import { PlanTabs } from "./PlanTabs";
 import { dayMinutes, TaskList, viewTask } from "./PlanTasks";
+import { Scene } from "./Scene";
 
 const home = "/lo-trinh/cua-toi";
 
@@ -41,7 +43,7 @@ export function MyPlan({ stages }: { stages: Stage[] }) {
     setEarly(null);
     requestAnimationFrame(() => top.current?.focus());
   };
-  const heading = <h1 ref={top} tabIndex={-1}>Lộ trình của bạn</h1>;
+  const heading = <><Scene art="lo-trinh"><h1 ref={top} tabIndex={-1}>Lộ trình của bạn</h1></Scene><PlanTabs /></>;
   if (plan === undefined) return <>{heading}<p className="lead" role="status">Đang mở lộ trình của bạn.</p></>;
   if (asking || !plan || !t)
     return (
