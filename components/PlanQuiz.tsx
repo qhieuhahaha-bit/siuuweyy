@@ -9,7 +9,7 @@ import { wordSets } from "@/lib/vocabulary-index";
 import { dayMinutes, viewTask } from "./PlanTasks";
 import { levels } from "./Roadmap";
 
-type Draft = Partial<Answers> & { fresh?: boolean };
+type Draft = Partial<Answers> & { fresh?: boolean; goal?: Answers["goals"][number] };
 const week = [1, 2, 3, 4, 5, 6, 0];
 const unsure = "Mình không biết";
 
@@ -17,7 +17,7 @@ const unsure = "Mình không biết";
 export function PlanQuiz({ stages, onEnd }: { stages: Stage[]; onEnd: () => void }) {
   const old = usePlan();
   const done = useDone();
-  const [a, setA] = useState<Draft>(() => (old ? { ...old.answers, level: undefined } : { topics: [], weekdays: [1, 3, 5] }));
+  const [a, setA] = useState<Draft>(() => (old ? { ...old.answers, goals: old.answers.goals ?? [(old.answers as Draft).goal ?? "daily"], level: undefined } : { goals: [], topics: [], weekdays: [1, 3, 5] }));
   const [test, setTest] = useState<(number | undefined)[]>([]);
   const [at, setAt] = useState(0);
   const title = useRef<HTMLHeadingElement>(null);
@@ -33,16 +33,17 @@ export function PlanQuiz({ stages, onEnd }: { stages: Stage[]; onEnd: () => void
     requestAnimationFrame(() => title.current?.focus());
   };
 
-  const one = <T,>(value: T | undefined, list: { id: T; label: string; note?: string }[], pick: (v: T) => void) => (
-    <div className="options" role="radiogroup" aria-labelledby="cau-hoi">
+  const rows = <T,>(several: boolean, chosen: (id: T) => boolean, list: { id: T; label: string; note?: string }[], pick: (v: T) => void) => (
+    <div className="options" role={several ? "group" : "radiogroup"} aria-labelledby="cau-hoi">
       {list.map((o) => (
-        <button key={String(o.id)} role="radio" aria-checked={value === o.id} onClick={() => pick(o.id)}>
+        <button key={String(o.id)} role={several ? "checkbox" : "radio"} aria-checked={chosen(o.id)} onClick={() => pick(o.id)}>
           <b>{o.label}{o.note && <small>{o.note}</small>}</b>
-          {value === o.id && <CheckIcon weight="bold" aria-hidden />}
+          {chosen(o.id) && <CheckIcon weight="bold" aria-hidden />}
         </button>
       ))}
     </div>
   );
+  const one = <T,>(value: T | undefined, list: { id: T; label: string; note?: string }[], pick: (v: T) => void) => rows(false, (id) => value === id, list, pick);
   const many = <T,>(value: T[], list: { id: T; label: string }[], pick: (v: T[]) => void) => (
     <div className="controls chips" role="group" aria-labelledby="cau-hoi">
       {list.map((o) => {
@@ -52,8 +53,14 @@ export function PlanQuiz({ stages, onEnd }: { stages: Stage[]; onEnd: () => void
     </div>
   );
 
+  const aims = a.goals ?? [];
   const screens: Record<string, { q: string; note?: string; ok: boolean; body: React.ReactNode }> = {
-    goal: { q: "Bạn học tiếng Anh để làm gì?", ok: !!a.goal, body: one(a.goal, goals, (goal) => put({ goal })) },
+    goal: {
+      q: "Bạn học tiếng Anh để làm gì?",
+      note: "Chọn được nhiều câu trả lời. Lộ trình sẽ xen kẽ các mục tiêu bạn chọn.",
+      ok: aims.length > 0,
+      body: rows(true, (id) => aims.includes(id), goals, (id) => put({ goals: aims.includes(id) ? aims.filter((g) => g !== id) : [...aims, id] })),
+    },
     level: {
       q: "Bạn đang ở đâu?",
       ok: a.fresh !== undefined,
@@ -79,7 +86,7 @@ export function PlanQuiz({ stages, onEnd }: { stages: Stage[]; onEnd: () => void
   };
 
   if (step === "end") {
-    const answers: Answers = { goal: a.goal!, level: a.level ?? advised, topics: a.topics ?? [], weak: a.weak!, minutes: a.minutes!, weekdays: [...a.weekdays!].sort(), weeks: a.weeks! };
+    const answers: Answers = { goals: goals.filter((g) => aims.includes(g.id)).map((g) => g.id), level: a.level ?? advised, topics: a.topics ?? [], weak: a.weak!, minutes: a.minutes!, weekdays: [...a.weekdays!].sort(), weeks: a.weeks! };
     // Bộ từ đã học trong lộ trình trước thì không xếp lại
     const known = old ? old.days.flatMap((d, i) => d.filter((t, j) => t[0] === "b" && old.ticks.includes(`${i}.${j}`)).map((t) => t.slice(2))) : [];
     const days = buildPlan(answers, stages, wordSets, done, known);

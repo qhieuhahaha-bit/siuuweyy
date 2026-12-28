@@ -6,7 +6,7 @@ import type { WordSet } from "./vocabulary-index";
 export type Goal = "daily" | "travel" | "study" | "work" | "movies";
 export type Weak = "listen" | "speak" | "words" | "react";
 export type Answers = {
-  goal: Goal;
+  goals: Goal[]; // chọn được nhiều mục tiêu
   level: Stage["id"];
   topics: string[]; // mã khóa học muốn ưu tiên
   weak: Weak;
@@ -65,7 +65,10 @@ const inTheme = (set: string, unit: string) => (themes[unit] ?? []).some((t) => 
 const order: Stage["id"][] = ["sand", "shallow", "deep"];
 
 /** Khóa ưu tiên: chủ đề người học tự chọn đứng trước, rồi tới chủ đề hợp với mục tiêu. */
-const priority = (a: Answers) => [...new Set([...a.topics, ...goals.find((g) => g.id === a.goal)!.units])];
+const priority = (a: Answers) => [...new Set([...a.topics, ...inTurn(goalUnits(a))])];
+const goalUnits = (a: Answers) => goals.filter((g) => a.goals.includes(g.id)).map((g) => g.units);
+/** Lấy lần lượt mỗi danh sách một phần tử, để mục tiêu nào cũng được học sớm. */
+const inTurn = <T,>(lists: T[][]) => Array.from({ length: Math.max(0, ...lists.map((l) => l.length)) }, (_, i) => lists.flatMap((l) => l.slice(i, i + 1))).flat();
 
 export function pickLessons(a: Answers, stages: Stage[], done: string[]) {
   const from = order.indexOf(a.level);
@@ -74,7 +77,7 @@ export function pickLessons(a: Answers, stages: Stage[], done: string[]) {
   // Người mất gốc luôn bắt đầu bằng vài bài chào hỏi và số đếm, rồi tới chủ đề mình cần
   const base = a.level === "sand" ? ["chao-hoi", "so-va-thoi-gian"].flatMap((u) => all.find((x) => x.slug === u)?.lessons.slice(0, 2) ?? []) : [];
   const wanted = all.filter((u) => a.topics.includes(u.slug));
-  const suited = units.filter((u) => priority(a).includes(u.slug));
+  const suited = inTurn(goalUnits(a).map((g) => units.filter((u) => g.includes(u.slug))));
   const list = [...base, ...[...wanted, ...suited, ...units].flatMap((u) => u.lessons)].map((l) => l.slug);
   return [...new Set(list)].filter((s) => !done.includes(s));
 }
@@ -83,7 +86,7 @@ export function pickSets(a: Answers, sets: WordSet[], known: string[]) {
   const wanted = priority(a);
   return order.slice(order.indexOf(a.level)).flatMap((stage) => {
     const all = sets.filter((s) => s.stage === stage && !known.includes(s.slug));
-    const themed = wanted.flatMap((u) => all.filter((s) => inTheme(s.slug, u)));
+    const themed = inTurn(wanted.map((u) => all.filter((s) => inTheme(s.slug, u))));
     const mine = [...new Set(themed)];
     const rest = all.filter((s) => !mine.includes(s));
     // Xen kẽ: một bộ từ thông dụng, một bộ theo chủ đề của người học
