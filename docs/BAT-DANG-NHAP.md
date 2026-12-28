@@ -5,7 +5,7 @@ Tên menu trên Supabase, Google và Vercel có thể thay đổi đôi chút.
 
 ## 1. Tạo dự án và bảng dữ liệu
 1. Vào https://supabase.com, tạo tài khoản rồi tạo một dự án mới. Chọn khu vực gần Việt Nam, ví dụ Singapore.
-2. Mở **SQL Editor**, dán toàn bộ nội dung file `supabase/migrations/0001_lesson_progress.sql`, bấm **Run**. Chỉ chạy một lần.
+2. Mở **SQL Editor**. Dán toàn bộ nội dung từng file trong `supabase/migrations`, bấm **Run**, theo đúng thứ tự `0001`, `0002`, `0003`, `0004`. Mỗi file chỉ chạy một lần.
 
 ## 2. Đưa website lên Vercel
 1. Vào Vercel, chọn **Add New > Project**, chọn repo này. Đặt tên dự án `ronalhieuvagiaotiep`.
@@ -36,6 +36,13 @@ Dịch vụ email có sẵn của Supabase **chỉ gửi tới thành viên tron
 - **Tạm thời:** tắt yêu cầu xác nhận email trong phần nhà cung cấp **Email**. Học viên đăng ký là dùng được ngay, nhưng quên mật khẩu chưa hoạt động, và có thể có người đăng ký bằng email không phải của họ.
 
 Đăng nhập bằng Google không cần bước này.
+
+## 6. Bật Giao tiếp với AI
+Phần này cần học viên đăng nhập để đếm lượt mỗi ngày, nên phải xong bước 1 đến 3 trước.
+1. Vào https://aistudio.google.com, tạo khóa API Gemini.
+2. Trên Vercel, thêm biến `GEMINI_API_KEY`, đánh dấu **Sensitive**, rồi **Redeploy**. Không đặt tên có `NEXT_PUBLIC_` vì khi đó ai cũng xem được khóa.
+
+Google yêu cầu người dùng từ 18 tuổi. Với gói miễn phí, Google có thể dùng nội dung trò chuyện để cải thiện sản phẩm. Trang trò chuyện đã ghi rõ hai điều này.
 
 ## Chạy trên máy
 Chép `.env.example` thành `.env.local`, điền hai giá trị ở bước 2, rồi chạy `npm run dev`.

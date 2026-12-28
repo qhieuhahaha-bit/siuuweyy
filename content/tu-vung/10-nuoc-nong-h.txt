@@ -185,6 +185,13 @@ environmental|thuộc môi trường|This is an environmental problem.|Đây là
 hometown|quê nhà|I miss my hometown.|Mình nhớ quê.
 oak|cây sồi|The table is made of oak.|Bàn làm bằng gỗ sồi.
 sandy|có cát|We walked along the sandy beach.|Bọn mình đi dọc bãi cát.
+lighthouse|ngọn hải đăng|We climbed the lighthouse.|Bọn mình leo lên ngọn hải đăng.
+hamster|chuột hamster|My hamster sleeps all day.|Chuột hamster của mình ngủ cả ngày.
+seagull|chim mòng biển|A seagull stole my chips.|Một con mòng biển cướp khoai của mình.
+squirrel|con sóc|A squirrel ran up the tree.|Một con sóc chạy lên cây.
+leopard|con báo|The leopard hunts at night.|Con báo săn mồi ban đêm.
+pebble|viên sỏi|I picked up a smooth pebble.|Mình nhặt một viên sỏi nhẵn.
+seashell|vỏ sò|We collected seashells.|Bọn mình nhặt vỏ sò.
 # Sức khỏe và cơ thể 1
 ill|ốm|She has been ill for a week.|Cô ấy ốm cả tuần nay.
 breathing|sự thở|Her breathing is slow and deep.|Hơi thở cô ấy chậm và sâu.
@@ -215,6 +222,10 @@ historical|thuộc lịch sử|I enjoy historical films.|Mình thích phim lịc
 contestant|thí sinh|Each contestant sings two songs.|Mỗi thí sinh hát hai bài.
 warrior|chiến binh|The warrior fought alone.|Chiến binh chiến đấu một mình.
 fantasy|kỳ ảo, tưởng tượng|I love fantasy books.|Mình mê sách kỳ ảo.
+lantern|đèn lồng|Hoi An is full of lanterns.|Hội An đầy đèn lồng.
+mural|tranh tường|There's a big mural on the wall.|Trên tường có bức tranh lớn.
+puppet|con rối|The kids watched a puppet show.|Bọn trẻ xem múa rối.
+quotation|câu trích dẫn|I love this quotation.|Mình thích câu trích dẫn này.
 # Cảm xúc và con người 1
 grace|sự duyên dáng|She dances with grace.|Cô ấy nhảy thật duyên dáng.
 dude|anh bạn (thân mật)|Dude, that was awesome!|Ê bạn, đỉnh quá!
@@ -226,6 +237,13 @@ disappoint|làm thất vọng|I don't want to disappoint you.|Mình không muố
 merry|vui vẻ|Merry Christmas!|Giáng sinh vui vẻ!
 competitive|ganh đua, cạnh tranh|My brother is very competitive.|Anh mình rất hiếu thắng.
 crush|cảm nắng; nghiền|I had a crush on her in school.|Hồi đi học mình thầm thích cô ấy.
+shrug|nhún vai|He just shrugged.|Anh ấy chỉ nhún vai.
+wink|nháy mắt|She winked at me.|Cô ấy nháy mắt với mình.
+optimism|sự lạc quan|I like your optimism.|Mình thích sự lạc quan của bạn.
+moody|hay thay đổi tâm trạng|My brother is moody today.|Hôm nay em trai mình khó ở.
+grumpy|cáu kỉnh|I'm grumpy without coffee.|Không có cà phê là mình cáu.
+goodwill|thiện chí|We did it as a sign of goodwill.|Bọn mình làm vậy để tỏ thiện chí.
+proudly|một cách tự hào|She proudly showed her medal.|Cô ấy tự hào khoe huy chương.
 # Khoa học và công nghệ 1
 access|quyền truy cập|Do you have access to the internet?|Bạn có truy cập được mạng không?
 finding|phát hiện (nghiên cứu)|The finding surprised the doctors.|Phát hiện này làm các bác sĩ ngạc nhiên.
