@@ -29,7 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Sidebar />
           <main id="noi-dung" tabIndex={-1}><StudyClock /><BackToPlan />{children}</main>
           <footer className="site-foot wrap">
-            <img className="foot-logo" src="/logo/day-du.webp" alt={`${name}. Speak, Connect, Grow`} width={1308} height={280} loading="lazy" />
+            <img className="foot-logo" src="/logo/day-du.webp" alt={`${name}. Speak, Connect, Grow`} width={980} height={340} loading="lazy" />
             <p>Miễn phí cho mọi người học. <Link href="/tu-vung#nguon">Nguồn từ vựng</Link></p>
           </footer>
         </div>
