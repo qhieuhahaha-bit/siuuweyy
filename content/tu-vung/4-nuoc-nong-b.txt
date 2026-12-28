@@ -1,0 +1,210 @@
+# Đi máy bay
+flight|chuyến bay|My flight is at six.|Chuyến bay của mình lúc sáu giờ.
+passenger|hành khách|All passengers must wear seat belts.|Mọi hành khách phải thắt dây an toàn.
+passport|hộ chiếu|Can I see your passport?|Cho tôi xem hộ chiếu.
+luggage|hành lý|My luggage didn't arrive.|Hành lý của tôi chưa tới.
+baggage|hành lý (Mỹ)|Where is the baggage claim?|Khu lấy hành lý ở đâu?
+suitcase|va li|My suitcase is too heavy.|Va li của mình nặng quá.
+pack|đóng gói; gói|I haven't packed yet.|Mình chưa xếp đồ.
+terminal|nhà ga sân bay|Which terminal do we need?|Mình cần tới nhà ga nào?
+departure|sự khởi hành|Departure is at noon.|Giờ khởi hành là buổi trưa.
+arrival|sự đến nơi|Call me on arrival.|Tới nơi thì gọi mình nhé.
+delay|sự trễ; làm trễ|There is a two-hour delay.|Bị trễ hai tiếng.
+cancel|hủy|They canceled our flight.|Họ hủy chuyến bay của bọn mình.
+airline|hãng hàng không|Which airline are you flying with?|Bạn bay hãng nào?
+pilot|phi công|The pilot spoke to the passengers.|Phi công nói chuyện với hành khách.
+runway|đường băng|The plane is on the runway.|Máy bay đang ở đường băng.
+wing|cánh|I had a seat over the wing.|Mình ngồi ngay trên cánh máy bay.
+aisle|lối đi giữa hai hàng|I'd like an aisle seat.|Tôi muốn ghế cạnh lối đi.
+abroad|ở nước ngoài|She studied abroad for a year.|Cô ấy du học một năm.
+customs|hải quan|We waited an hour at customs.|Bọn mình đợi một tiếng ở hải quan.
+visa|thị thực|Do I need a visa for Japan?|Tôi có cần visa đi Nhật không?
+# Đi du lịch
+tour|chuyến tham quan|We took a tour of the old town.|Bọn mình đi tham quan phố cổ.
+tourist|khách du lịch|The beach is full of tourists.|Bãi biển đầy khách du lịch.
+guide|hướng dẫn viên; hướng dẫn|Our guide spoke good English.|Hướng dẫn viên nói tiếng Anh tốt.
+journey|hành trình|The journey took ten hours.|Hành trình mất mười tiếng.
+destination|điểm đến|What is your final destination?|Điểm đến cuối của bạn là đâu?
+adventure|cuộc phiêu lưu|Traveling alone was an adventure.|Đi du lịch một mình là cả một cuộc phiêu lưu.
+explore|khám phá|I want to explore the city.|Mình muốn khám phá thành phố.
+discover|phát hiện|We discovered a quiet beach.|Bọn mình tìm ra một bãi biển yên tĩnh.
+vacation|kỳ nghỉ (Mỹ)|We're on vacation this week.|Tuần này nhà mình đi nghỉ.
+souvenir|quà lưu niệm|I bought a small souvenir.|Mình mua một món quà lưu niệm nhỏ.
+sightseeing|ngắm cảnh, tham quan|We went sightseeing all day.|Bọn mình đi tham quan cả ngày.
+photograph|bức ảnh|This is a photograph of my hometown.|Đây là bức ảnh quê mình.
+tent|cái lều|We slept in a tent.|Bọn mình ngủ trong lều.
+hike|đi bộ đường dài|We hiked for five hours.|Bọn mình leo núi năm tiếng.
+trail|đường mòn|The trail is easy to follow.|Đường mòn này dễ đi.
+scenery|phong cảnh|The scenery was amazing.|Phong cảnh đẹp mê hồn.
+resort|khu nghỉ dưỡng|We stayed at a beach resort.|Nhà mình ở khu nghỉ dưỡng ven biển.
+cruise|chuyến đi biển bằng tàu|They went on a cruise in Ha Long.|Họ đi du thuyền ở Hạ Long.
+backpacker|dân du lịch ba lô|The hostel is full of backpackers.|Nhà trọ đầy dân du lịch ba lô.
+hostel|nhà trọ giường tầng|We stayed in a cheap hostel.|Bọn mình ở nhà trọ rẻ tiền.
+# Trên đường
+highway|đường cao tốc|The highway was empty at night.|Ban đêm cao tốc vắng tanh.
+lane|làn đường|Stay in the right lane.|Đi làn bên phải.
+crossing|chỗ sang đường|Use the crossing to get to the park.|Đi chỗ sang đường để tới công viên.
+cross|băng qua|Look both ways before you cross.|Nhìn hai bên trước khi sang đường.
+sign|biển báo; ký|Follow the signs to the airport.|Đi theo biển báo ra sân bay.
+signal|tín hiệu|There's no phone signal here.|Ở đây không có sóng điện thoại.
+speeding|chạy quá tốc độ|He got a ticket for speeding.|Anh ấy bị phạt vì chạy quá tốc độ.
+fuel|nhiên liệu|We're almost out of fuel.|Sắp hết xăng rồi.
+engine|động cơ|The engine won't start.|Máy không nổ.
+tire|lốp xe|I have a flat tire.|Xe mình bị xẹp lốp.
+brake|phanh|The brakes on this bike are bad.|Phanh xe này kém lắm.
+helmet|mũ bảo hiểm|Always wear a helmet.|Luôn đội mũ bảo hiểm.
+motorcycle|xe máy|He rides a motorcycle to work.|Anh ấy đi xe máy đi làm.
+bicycle|xe đạp|She fell off her bicycle.|Cô ấy ngã xe đạp.
+van|xe tải nhỏ, xe van|We rented a van for the trip.|Bọn mình thuê xe van cho chuyến đi.
+vehicle|phương tiện|No vehicles are allowed here.|Cấm xe vào đây.
+subway|tàu điện ngầm|The subway is faster than the bus.|Tàu điện ngầm nhanh hơn xe buýt.
+platform|sân ga; nền tảng|The train leaves from platform two.|Tàu chạy ở sân ga số hai.
+ferry|phà|We took the ferry to the island.|Bọn mình đi phà ra đảo.
+crash|tai nạn; đâm|Nobody was hurt in the crash.|Không ai bị thương trong vụ đâm xe.
+# Tìm đường và khoảng cách
+direction|phương hướng|We're going in the wrong direction.|Mình đang đi sai hướng.
+route|tuyến đường|This route is much shorter.|Đường này ngắn hơn nhiều.
+distance|khoảng cách|It's a short distance from here.|Cách đây không xa.
+nearby|gần đây|Is there a pharmacy nearby?|Gần đây có hiệu thuốc không?
+location|vị trí|Send me your location.|Gửi mình vị trí của bạn.
+locate|xác định vị trí|I can't locate the hotel.|Mình không tìm ra khách sạn.
+opposite|đối diện; trái ngược|The bank is opposite the school.|Ngân hàng đối diện trường học.
+beside|bên cạnh|Come and sit beside me.|Lại ngồi cạnh mình này.
+below|bên dưới|The temperature is below zero.|Nhiệt độ dưới không độ.
+beyond|phía bên kia, vượt quá|The village is beyond that hill.|Ngôi làng ở phía bên kia đồi.
+toward|về phía|She walked toward the door.|Cô ấy đi về phía cửa.
+forward|về phía trước|Take one step forward.|Bước lên một bước.
+backward|về phía sau|He took a step backward.|Anh ấy lùi lại một bước.
+apart|cách xa nhau|The two houses are far apart.|Hai ngôi nhà cách xa nhau.
+ahead|phía trước|The road ahead is closed.|Đường phía trước bị chặn.
+edge|mép, rìa|Don't stand near the edge.|Đừng đứng gần mép.
+entrance|lối vào|The entrance is on the left.|Lối vào ở bên trái.
+exit|lối ra|Take the next exit.|Đi lối ra tiếp theo.
+reach|tới, với tới|We reached the top at noon.|Bọn mình lên tới đỉnh lúc trưa.
+lost|bị lạc|I think we're lost.|Mình nghĩ mình bị lạc rồi.
+# Trong phố
+downtown|khu trung tâm|Let's go downtown tonight.|Tối nay vào trung tâm đi.
+neighborhood|khu phố|I live in a quiet neighborhood.|Mình sống ở khu phố yên tĩnh.
+sidewalk|vỉa hè (Mỹ)|Walk on the sidewalk.|Đi trên vỉa hè nhé.
+square|quảng trường; hình vuông|People danced in the square.|Người ta nhảy múa ở quảng trường.
+museum|bảo tàng|The museum closes at five.|Bảo tàng đóng cửa lúc năm giờ.
+cinema|rạp phim|There's a new cinema near here.|Gần đây có rạp phim mới.
+stadium|sân vận động|The stadium was full.|Sân vận động kín chỗ.
+zoo|sở thú|The kids love going to the zoo.|Bọn trẻ thích đi sở thú.
+supermarket|siêu thị|I'm at the supermarket.|Mình đang ở siêu thị.
+mall|trung tâm mua sắm|They met at the mall.|Họ gặp nhau ở trung tâm mua sắm.
+bakery|tiệm bánh|The bakery opens at six.|Tiệm bánh mở cửa lúc sáu giờ.
+pharmacy|hiệu thuốc|Is there a pharmacy around here?|Quanh đây có hiệu thuốc không?
+gym|phòng tập|I go to the gym after work.|Tan làm mình đi tập.
+pool|bể bơi|The hotel has a small pool.|Khách sạn có bể bơi nhỏ.
+playground|sân chơi|There's a playground behind the school.|Sau trường có sân chơi.
+fountain|đài phun nước|Meet me by the fountain.|Gặp mình ở đài phun nước.
+statue|bức tượng|That statue is very old.|Bức tượng đó rất cổ.
+castle|lâu đài|We visited a castle in France.|Bọn mình thăm một lâu đài ở Pháp.
+palace|cung điện|The king lived in this palace.|Nhà vua từng sống ở cung điện này.
+temple|đền, chùa|Take off your shoes in the temple.|Vào chùa thì cởi giày ra.
+# Ở khách sạn
+lobby|sảnh|I'll wait for you in the lobby.|Mình đợi bạn ở sảnh.
+reception|quầy lễ tân|Ask at reception for a map.|Hỏi quầy lễ tân lấy bản đồ nhé.
+receptionist|lễ tân|The receptionist was very helpful.|Cô lễ tân rất nhiệt tình.
+elevator|thang máy|Take the elevator to the tenth floor.|Đi thang máy lên tầng mười.
+balcony|ban công|Our room has a balcony.|Phòng bọn mình có ban công.
+upstairs|tầng trên|The kids are upstairs.|Bọn trẻ ở trên gác.
+downstairs|tầng dưới|Breakfast is served downstairs.|Bữa sáng ở tầng dưới.
+suite|phòng hạng sang|They stayed in the best suite.|Họ ở phòng hạng sang nhất.
+available|còn trống, sẵn có|Is this room available tonight?|Tối nay phòng này còn trống không?
+booking|việc đặt chỗ|I'd like to change my booking.|Tôi muốn đổi đặt phòng.
+facility|cơ sở, tiện ích|The hotel has great sports facilities.|Khách sạn có khu thể thao rất tốt.
+include|bao gồm|Does the price include breakfast?|Giá đã gồm bữa sáng chưa?
+extra|thêm|Can we get an extra bed?|Cho chúng tôi thêm một giường được không?
+fee|phí|There is a small fee for parking.|Đỗ xe mất một khoản phí nhỏ.
+deposit|tiền đặt cọc|You have to pay a deposit.|Bạn phải trả tiền cọc.
+heating|hệ thống sưởi|The heating doesn't work.|Máy sưởi không chạy.
+noisy|ồn ào|The street is noisy at night.|Buổi tối đường phố ồn ào.
+spare|dự phòng, rảnh|Do you have a spare key?|Bạn có chìa khóa dự phòng không?
+manage|xoay xở, quản lý|We managed to find a cheap room.|Bọn mình xoay được một phòng rẻ.
+reserve|đặt trước|I reserved a room with a sea view.|Tôi đã đặt phòng nhìn ra biển.
+# Địa lý
+ocean|đại dương|The ocean is very deep.|Đại dương rất sâu.
+coast|bờ biển|They drove along the coast.|Họ lái xe dọc bờ biển.
+shore|bờ|The boat came back to shore.|Con thuyền trở về bờ.
+bay|vịnh|The boats are in the bay.|Thuyền đậu trong vịnh.
+lake|cái hồ|We had a picnic by the lake.|Bọn mình dã ngoại bên hồ.
+stream|con suối|A small stream runs behind the house.|Con suối nhỏ chảy sau nhà.
+waterfall|thác nước|The waterfall is an hour away.|Thác nước cách đây một tiếng.
+valley|thung lũng|The town lies in a green valley.|Thị trấn nằm trong thung lũng xanh.
+desert|sa mạc|It hardly rains in the desert.|Sa mạc hầu như không mưa.
+jungle|rừng rậm|Tigers live in the jungle.|Hổ sống trong rừng rậm.
+cave|hang động|The cave was dark and cold.|Hang động tối và lạnh.
+cliff|vách đá|Don't go too close to the cliff.|Đừng lại quá gần vách đá.
+volcano|núi lửa|The volcano is still active.|Núi lửa này vẫn còn hoạt động.
+wave|con sóng; vẫy tay|The waves are huge today.|Hôm nay sóng to.
+sand|cát|There's sand in my shoes.|Có cát trong giày mình.
+rainbow|cầu vồng|Look, a rainbow!|Nhìn kìa, cầu vồng!
+continent|châu lục|Asia is the largest continent.|Châu Á là châu lục lớn nhất.
+border|biên giới|We crossed the border by bus.|Bọn mình qua biên giới bằng xe buýt.
+region|vùng|This region is famous for tea.|Vùng này nổi tiếng về trà.
+countryside|miền quê|I love the quiet countryside.|Mình yêu miền quê yên tĩnh.
+# Cây cối, mùa vụ
+leaf|cái lá|A leaf fell on my head.|Một chiếc lá rơi lên đầu mình.
+branch|cành cây; chi nhánh|A bird sat on the branch.|Con chim đậu trên cành.
+root|rễ|The roots go deep into the ground.|Rễ ăn sâu xuống đất.
+seed|hạt giống|Plant the seeds in spring.|Gieo hạt vào mùa xuân.
+soil|đất trồng|The soil here is good for rice.|Đất ở đây hợp trồng lúa.
+wood|gỗ|The table is made of wood.|Cái bàn làm bằng gỗ.
+wooden|bằng gỗ|They live in a wooden house.|Họ sống trong nhà gỗ.
+bush|bụi cây|The ball is in the bushes.|Quả bóng ở trong bụi cây.
+crop|vụ mùa, cây trồng|Rice is the main crop here.|Lúa là cây trồng chính ở đây.
+harvest|thu hoạch|They harvest rice in October.|Họ gặt lúa vào tháng Mười.
+field|cánh đồng; lĩnh vực|The kids flew kites in the field.|Bọn trẻ thả diều ngoài đồng.
+grain|hạt, ngũ cốc|Not a grain of rice was left.|Không còn một hạt cơm nào.
+bark|vỏ cây; sủa|The dog barks at strangers.|Con chó sủa người lạ.
+bloom|nở hoa|The trees bloom in March.|Cây ra hoa vào tháng Ba.
+sunshine|ánh nắng|Enjoy the sunshine!|Tận hưởng nắng đẹp nhé!
+sunlight|ánh sáng mặt trời|This plant needs a lot of sunlight.|Cây này cần nhiều nắng.
+shade|bóng râm|Let's sit in the shade.|Mình ngồi chỗ râm đi.
+shadow|cái bóng|The boy is scared of his shadow.|Cậu bé sợ cái bóng của mình.
+wildlife|động vật hoang dã|The park is full of wildlife.|Khu bảo tồn có rất nhiều động vật hoang dã.
+pine|cây thông|The hills are covered with pine trees.|Đồi phủ đầy cây thông.
+# Con vật nhỏ, con vật lớn
+insect|côn trùng|I'm afraid of insects.|Mình sợ côn trùng.
+ant|con kiến|There are ants in the sugar.|Có kiến trong đường.
+bee|con ong|A bee landed on the flower.|Con ong đậu lên bông hoa.
+butterfly|con bướm|A yellow butterfly flew past.|Một con bướm vàng bay qua.
+spider|con nhện|There's a spider on the wall.|Có con nhện trên tường.
+mosquito|con muỗi|The mosquitoes here are terrible.|Muỗi ở đây kinh khủng.
+worm|con giun, con sâu|There is a worm in my apple.|Có con sâu trong quả táo của mình.
+sheep|con cừu|The sheep are on the hill.|Đàn cừu ở trên đồi.
+goat|con dê|The goat ate my hat.|Con dê ăn mất mũ của mình.
+donkey|con lừa|The donkey carried our bags.|Con lừa chở túi cho bọn mình.
+wolf|con sói|We heard a wolf at night.|Ban đêm bọn mình nghe tiếng sói.
+fox|con cáo|A fox ran across the road.|Một con cáo chạy qua đường.
+deer|con hươu, nai|We saw a deer in the forest.|Bọn mình thấy một con nai trong rừng.
+frog|con ếch|The frog jumped into the pond.|Con ếch nhảy xuống ao.
+turtle|con rùa|Turtles can live for a long time.|Rùa sống rất lâu.
+whale|cá voi|Whales are not fish.|Cá voi không phải là cá.
+dolphin|cá heo|Dolphins swam next to the boat.|Cá heo bơi cạnh thuyền.
+shark|cá mập|Are there sharks in this sea?|Biển này có cá mập không?
+puppy|chó con|The puppy follows me everywhere.|Con chó con theo mình khắp nơi.
+kitten|mèo con|We found a kitten in the street.|Bọn mình nhặt được mèo con ngoài đường.
+# Người thân và các mốc đời
+aunt|cô, dì, bác gái|My aunt lives in Hue.|Cô mình sống ở Huế.
+cousin|anh chị em họ|I have twelve cousins.|Mình có mười hai anh chị em họ.
+nephew|cháu trai (của cô, chú)|My nephew just started school.|Cháu trai mình vừa vào lớp một.
+niece|cháu gái (của cô, chú)|I bought a doll for my niece.|Mình mua búp bê cho cháu gái.
+grandma|bà (thân mật)|Grandma is cooking lunch.|Bà đang nấu bữa trưa.
+grandpa|ông (thân mật)|Grandpa tells funny stories.|Ông hay kể chuyện vui.
+grandparent|ông hoặc bà|My grandparents raised me.|Ông bà nuôi mình lớn.
+twin|sinh đôi|They are twins.|Hai bạn ấy sinh đôi.
+teenager|thiếu niên|Their son is a teenager now.|Con trai họ giờ là thiếu niên rồi.
+teen|tuổi teen|The film is popular with teens.|Phim này được tuổi teen thích.
+childhood|tuổi thơ|I had a happy childhood.|Mình có tuổi thơ hạnh phúc.
+youth|tuổi trẻ|He was a dancer in his youth.|Hồi trẻ ông ấy là vũ công.
+marriage|hôn nhân|They have a happy marriage.|Họ có cuộc hôn nhân hạnh phúc.
+married|đã kết hôn|Are you married?|Bạn lập gia đình chưa?
+bride|cô dâu|The bride looked beautiful.|Cô dâu trông thật đẹp.
+divorce|ly hôn|Her parents got a divorce.|Bố mẹ cô ấy đã ly hôn.
+pregnant|mang thai|My sister is pregnant.|Chị mình đang mang thai.
+born|được sinh ra|I was born in 2003.|Mình sinh năm 2003.
+relative|họ hàng|We visit relatives at Tet.|Tết nhà mình đi thăm họ hàng.
+elderly|cao tuổi|Give your seat to elderly people.|Nhường ghế cho người cao tuổi.

@@ -3,6 +3,7 @@ import { CaretDownIcon, CheckIcon } from "@phosphor-icons/react";
 import Link from "next/link";
 import type { Stage } from "@/lib/curriculum";
 import { useDone } from "@/lib/progress";
+import { wordSets } from "@/lib/vocabulary-index";
 
 // Mỗi chặng có một mép nước riêng
 const waves = {
@@ -23,7 +24,12 @@ export function Roadmap({ stages, ready, level }: { stages: Stage[]; ready: stri
           </svg>
           <div className="stage-head">
             <H>{stage.name}</H>
-            <p>{stage.summary}</p>
+            <div>
+              <p>{stage.summary}</p>
+              <Link className="link" href={`/tu-vung#${stage.id}`}>
+                Học {wordSets.reduce((n, s) => n + (s.stage === stage.id ? s.count : 0), 0).toLocaleString("vi-VN")} từ của chặng này
+              </Link>
+            </div>
           </div>
           <div className="units">
             {stage.units.map((u) => {

@@ -1,0 +1,210 @@
+# Nhìn từ đầu tới chân
+appearance|vẻ ngoài|She cares about her appearance.|Cô ấy để ý vẻ ngoài.
+handsome|đẹp trai|Your brother is handsome.|Anh trai bạn đẹp trai đấy.
+gorgeous|lộng lẫy|You look gorgeous tonight.|Tối nay bạn lộng lẫy quá.
+ugly|xấu xí|I think that building is ugly.|Mình thấy tòa nhà kia xấu.
+attractive|hấp dẫn, cuốn hút|He has an attractive smile.|Anh ấy có nụ cười cuốn hút.
+slim|mảnh mai|She is tall and slim.|Cô ấy cao và mảnh mai.
+blonde|tóc vàng|The blonde girl is my cousin.|Cô gái tóc vàng là em họ mình.
+curly|xoăn|He has curly hair.|Anh ấy có tóc xoăn.
+haircut|kiểu tóc, cắt tóc|I need a haircut.|Mình cần đi cắt tóc.
+beard|râu quai nón|My uncle has a long beard.|Bác mình có bộ râu dài.
+makeup|đồ trang điểm|She rarely wears makeup.|Cô ấy ít khi trang điểm.
+tattoo|hình xăm|He has a small tattoo on his arm.|Anh ấy có hình xăm nhỏ trên tay.
+height|chiều cao|What is your height?|Bạn cao bao nhiêu?
+weigh|cân nặng|How much do you weigh?|Bạn nặng bao nhiêu?
+lip|môi|My lips are dry.|Môi mình bị khô.
+tongue|lưỡi|I burned my tongue.|Mình bị bỏng lưỡi.
+chin|cằm|He has a scar on his chin.|Anh ấy có vết sẹo ở cằm.
+cheek|má|The baby has pink cheeks.|Em bé có đôi má hồng.
+forehead|trán|She kissed him on the forehead.|Cô ấy hôn lên trán cậu bé.
+throat|cổ họng|My throat is sore.|Mình bị đau họng.
+# Bên trong cơ thể
+chest|ngực|He felt a pain in his chest.|Ông ấy thấy đau ở ngực.
+stomach|dạ dày, bụng|My stomach hurts.|Mình đau bụng.
+belly|cái bụng|The dog likes belly rubs.|Con chó thích được xoa bụng.
+hip|hông|She hurt her hip in the fall.|Bà ấy ngã đau hông.
+ankle|mắt cá chân|I twisted my ankle.|Mình bị trẹo mắt cá.
+toe|ngón chân|I hit my toe on the chair.|Mình đập ngón chân vào ghế.
+elbow|khuỷu tay|Take your elbows off the table.|Đừng chống khuỷu tay lên bàn.
+wrist|cổ tay|She wears a watch on her left wrist.|Cô ấy đeo đồng hồ ở cổ tay trái.
+thumb|ngón tay cái|He held up his thumb.|Anh ấy giơ ngón cái lên.
+nail|móng tay; đinh|She painted her nails red.|Cô ấy sơn móng đỏ.
+muscle|cơ bắp|My muscles hurt after the gym.|Tập xong cơ bắp mình đau nhức.
+breath|hơi thở|Take a deep breath.|Hít một hơi thật sâu.
+breathe|thở|I can't breathe in here.|Trong này mình không thở nổi.
+sweat|mồ hôi|He was covered in sweat.|Người anh ấy đẫm mồ hôi.
+tear|nước mắt; xé|She had tears in her eyes.|Cô ấy rưng rưng nước mắt.
+bite|cắn; miếng cắn|Does your dog bite?|Chó nhà bạn có cắn không?
+swallow|nuốt|It hurts when I swallow.|Mình nuốt thấy đau.
+blind|mù|The old dog is almost blind.|Con chó già gần như mù.
+deaf|điếc|He is deaf in one ear.|Ông ấy điếc một bên tai.
+asleep|đang ngủ|The baby is finally asleep.|Cuối cùng em bé cũng ngủ.
+# Ốm đau
+illness|căn bệnh|She missed school because of illness.|Bạn ấy nghỉ học vì bệnh.
+disease|bệnh tật|This disease is very rare.|Bệnh này rất hiếm.
+fever|sốt|The child has a high fever.|Đứa bé sốt cao.
+headache|đau đầu|I have a bad headache.|Mình đau đầu quá.
+cough|ho|He has a bad cough.|Anh ấy ho nặng.
+flu|bệnh cúm|I was in bed with the flu.|Mình bị cúm nằm một chỗ.
+sore|đau nhức|My back is sore.|Lưng mình đau nhức.
+dizzy|chóng mặt|I feel dizzy.|Mình thấy chóng mặt.
+injury|chấn thương|He couldn't play because of an injury.|Anh ấy không thi đấu được vì chấn thương.
+injure|làm bị thương|Two people were injured.|Có hai người bị thương.
+wound|vết thương|Keep the wound clean.|Giữ vết thương sạch nhé.
+bleed|chảy máu|Your nose is bleeding.|Bạn đang chảy máu mũi kìa.
+pill|viên thuốc|Take one pill after dinner.|Uống một viên sau bữa tối.
+bandage|băng gạc|Put a bandage on the cut.|Dán băng vào vết đứt.
+dentist|nha sĩ|I'm afraid of the dentist.|Mình sợ đi nha sĩ.
+clinic|phòng khám|The clinic is closed today.|Hôm nay phòng khám đóng cửa.
+ambulance|xe cứu thương|Call an ambulance!|Gọi xe cứu thương đi!
+emergency|trường hợp khẩn cấp|Call this number in an emergency.|Có việc khẩn cấp thì gọi số này.
+appointment|cuộc hẹn|I have an appointment at three.|Tôi có hẹn lúc ba giờ.
+medical|thuộc về y tế|She needs medical help.|Cô ấy cần được chăm sóc y tế.
+# Sống khỏe
+diet|chế độ ăn|He is on a diet.|Anh ấy đang ăn kiêng.
+fitness|thể lực|I joined a fitness class.|Mình tham gia lớp thể hình.
+vitamin|vitamin|Oranges are full of vitamin C.|Cam có nhiều vitamin C.
+yoga|yoga|I do yoga twice a week.|Mình tập yoga tuần hai buổi.
+jog|chạy bộ chậm|We jog around the lake.|Bọn mình chạy bộ quanh hồ.
+stretch|duỗi, giãn cơ|Stretch before you run.|Giãn cơ trước khi chạy nhé.
+relax|thư giãn|Just relax and enjoy the music.|Cứ thư giãn và nghe nhạc đi.
+calm|bình tĩnh|Please stay calm.|Hãy bình tĩnh.
+stress|căng thẳng|Work gives me a lot of stress.|Công việc làm mình căng thẳng nhiều.
+smoking|việc hút thuốc|Smoking is not allowed here.|Ở đây cấm hút thuốc.
+smoke|khói; hút thuốc|My dad doesn't smoke anymore.|Bố mình không hút thuốc nữa.
+cigarette|điếu thuốc lá|He smoked his last cigarette in May.|Anh ấy hút điếu cuối hồi tháng Năm.
+drunk|say rượu|He was too drunk to walk.|Anh ấy say tới mức không đi nổi.
+quit|từ bỏ|She quit smoking last year.|Cô ấy bỏ thuốc năm ngoái.
+energy|năng lượng|Kids have so much energy.|Trẻ con nhiều năng lượng thật.
+recover|hồi phục|He is recovering well.|Anh ấy đang hồi phục tốt.
+heal|lành lại|The cut will heal soon.|Vết đứt sẽ sớm lành.
+cure|chữa khỏi|There is no cure for a cold.|Cảm lạnh thì không có thuốc chữa.
+balance|sự cân bằng|I lost my balance and fell.|Mình mất thăng bằng và ngã.
+regular|đều đặn|Regular exercise helps you sleep.|Tập đều đặn giúp ngủ ngon.
+# Vui, buồn, giận
+emotion|cảm xúc|He doesn't show his emotions.|Anh ấy không để lộ cảm xúc.
+mood|tâm trạng|She's in a good mood today.|Hôm nay cô ấy vui vẻ.
+joy|niềm vui|The baby brought us so much joy.|Em bé mang lại cho nhà mình bao niềm vui.
+happiness|hạnh phúc|Money can't buy happiness.|Tiền không mua được hạnh phúc.
+upset|buồn bực|Why are you so upset?|Sao bạn bực thế?
+mad|tức giận; điên|My mom is mad at me.|Mẹ đang giận mình.
+anger|cơn giận|He tried to hide his anger.|Anh ấy cố giấu cơn giận.
+annoy|làm phiền, chọc tức|That noise annoys me.|Tiếng ồn đó làm mình bực.
+nervous|hồi hộp|I'm nervous about the interview.|Mình hồi hộp vì buổi phỏng vấn.
+scared|sợ hãi|I was scared of the dark as a kid.|Hồi nhỏ mình sợ bóng tối.
+scare|làm sợ|You scared me!|Bạn làm mình giật cả mình!
+scary|đáng sợ|That was a scary movie.|Phim đó đáng sợ thật.
+jealous|ghen tị|Are you jealous of him?|Bạn ghen với anh ấy à?
+embarrassed|xấu hổ, ngượng|I was so embarrassed.|Mình ngượng chín mặt.
+ashamed|hổ thẹn|You should be ashamed of yourself.|Bạn nên thấy xấu hổ đi.
+disappointed|thất vọng|We were disappointed with the food.|Bọn mình thất vọng về đồ ăn.
+confused|bối rối|I'm confused. Can you explain again?|Mình rối quá. Bạn giải thích lại nhé?
+surprised|ngạc nhiên|I was surprised to see him there.|Mình ngạc nhiên khi thấy anh ấy ở đó.
+grateful|biết ơn|I'm grateful for your help.|Mình biết ơn sự giúp đỡ của bạn.
+sadness|nỗi buồn|There was sadness in her voice.|Giọng cô ấy có nỗi buồn.
+# Tính nết con người
+personality|tính cách|She has a warm personality.|Cô ấy có tính cách ấm áp.
+character|nhân vật; tính cách|Who is your favorite character?|Bạn thích nhân vật nào nhất?
+confident|tự tin|He looks confident on stage.|Anh ấy trông tự tin trên sân khấu.
+confidence|sự tự tin|Speaking every day builds confidence.|Nói mỗi ngày giúp bạn tự tin hơn.
+generous|hào phóng|It was generous of you to pay.|Bạn hào phóng quá khi trả tiền.
+selfish|ích kỷ|Don't be so selfish.|Đừng ích kỷ thế.
+gentle|dịu dàng|Be gentle with the baby.|Nhẹ nhàng với em bé nhé.
+rude|thô lỗ|It's rude to interrupt people.|Ngắt lời người khác là thô lỗ.
+stupid|ngu ngốc|I made a stupid mistake.|Mình mắc lỗi ngớ ngẩn.
+silly|ngớ ngẩn|Don't be silly!|Đừng ngớ ngẩn!
+foolish|dại dột|It was foolish to go alone.|Đi một mình thật dại dột.
+wise|khôn ngoan|That was a wise decision.|Quyết định đó khôn ngoan.
+creative|sáng tạo|She is very creative with food.|Cô ấy rất sáng tạo trong nấu ăn.
+talented|có tài|He is a talented artist.|Anh ấy là họa sĩ tài năng.
+loyal|trung thành|Dogs are loyal animals.|Chó là loài vật trung thành.
+reliable|đáng tin cậy|My old car is still reliable.|Xe cũ của mình vẫn đáng tin.
+stubborn|bướng bỉnh|My son is as stubborn as his father.|Con trai tôi bướng y như bố nó.
+greedy|tham lam|Don't be greedy. Leave some for me.|Đừng tham thế. Để phần mình với.
+curious|tò mò|Children are naturally curious.|Trẻ con vốn tò mò.
+weird|kỳ quặc|I had a weird dream last night.|Đêm qua mình mơ kỳ lắm.
+# Tình bạn, tình yêu
+friendship|tình bạn|Our friendship started in school.|Tình bạn của bọn mình bắt đầu từ hồi đi học.
+relationship|mối quan hệ|They have a good relationship.|Họ có mối quan hệ tốt.
+romantic|lãng mạn|It was a romantic dinner.|Đó là bữa tối lãng mạn.
+lover|người yêu; người mê|My mom is a real cat lover.|Mẹ mình mê mèo thật sự.
+hug|ôm|Give me a hug.|Ôm mình một cái nào.
+trust|tin tưởng|You can trust me.|Bạn có thể tin mình.
+promise|lời hứa; hứa|I promise I'll be on time.|Mình hứa sẽ đúng giờ.
+support|ủng hộ, hỗ trợ|My family always supports me.|Gia đình luôn ủng hộ mình.
+forgive|tha thứ|Please forgive me.|Hãy tha thứ cho mình.
+apologize|xin lỗi|You should apologize to her.|Bạn nên xin lỗi cô ấy.
+argue|tranh cãi|They argue about money a lot.|Họ hay cãi nhau chuyện tiền.
+argument|cuộc cãi vã; lập luận|We had an argument last night.|Tối qua bọn mình cãi nhau.
+lie|nói dối; nằm|Don't lie to me.|Đừng nói dối mình.
+cheat|gian lận|He cheated on the test.|Cậu ấy gian lận trong bài thi.
+tease|trêu chọc|My brothers always tease me.|Các anh hay trêu mình.
+gossip|chuyện tầm phào|I don't listen to gossip.|Mình không nghe chuyện ngồi lê đôi mách.
+respect|tôn trọng|I respect your opinion.|Mình tôn trọng ý kiến của bạn.
+care|quan tâm; chăm sóc|Take care of yourself.|Giữ gìn sức khỏe nhé.
+stranger|người lạ|Don't talk to strangers.|Đừng nói chuyện với người lạ.
+enemy|kẻ thù|The cat and the dog are enemies.|Mèo với chó là kẻ thù.
+# Nói sao cho rõ
+discuss|thảo luận|Let's discuss it tomorrow.|Mai mình bàn chuyện này nhé.
+discussion|cuộc thảo luận|We had a long discussion.|Bọn mình bàn bạc rất lâu.
+describe|miêu tả|Can you describe the man?|Bạn miêu tả người đàn ông đó được không?
+description|sự miêu tả|Read the description first.|Đọc phần mô tả trước nhé.
+mention|nhắc tới|He didn't mention the price.|Anh ấy không nhắc gì đến giá.
+reply|trả lời|She didn't reply to my message.|Cô ấy không trả lời tin nhắn mình.
+respond|phản hồi|Please respond by Friday.|Vui lòng phản hồi trước thứ Sáu.
+response|câu trả lời, phản hồi|I'm still waiting for a response.|Mình vẫn đang chờ phản hồi.
+suggest|đề xuất|I suggest we take a taxi.|Mình đề xuất đi taxi.
+suggestion|lời đề xuất|Do you have any suggestions?|Bạn có đề xuất gì không?
+advice|lời khuyên|Can I give you some advice?|Mình khuyên bạn một câu được không?
+advise|khuyên|The doctor advised me to rest.|Bác sĩ khuyên mình nghỉ ngơi.
+warn|cảnh báo|I warned you about him.|Mình đã cảnh báo bạn về anh ta rồi.
+warning|lời cảnh báo|He left without warning.|Anh ấy đi mà không báo trước.
+request|yêu cầu|I have a small request.|Mình có một yêu cầu nhỏ.
+admit|thừa nhận|I admit I was wrong.|Mình thừa nhận mình sai.
+deny|phủ nhận|He denied everything.|Anh ta phủ nhận mọi thứ.
+interrupt|ngắt lời|Sorry to interrupt you.|Xin lỗi đã ngắt lời bạn.
+disagree|không đồng ý|I'm afraid I disagree.|Mình e là không đồng ý.
+opinion|ý kiến|What's your opinion?|Ý kiến của bạn thế nào?
+# Giọng và lời
+shout|hét|Don't shout, I can hear you.|Đừng hét, mình nghe được mà.
+yell|la hét|Mom yelled at us to come down.|Mẹ quát bọn mình xuống nhà.
+scream|gào thét|I heard someone scream.|Mình nghe có người hét.
+whisper|thì thầm|She whispered something in my ear.|Cô ấy thì thầm gì đó vào tai mình.
+joke|câu đùa|It was only a joke.|Đùa thôi mà.
+kidding|đùa|I'm just kidding.|Mình đùa thôi.
+swear|thề; chửi thề|I swear I didn't do it.|Mình thề là mình không làm.
+chat|trò chuyện|We chatted over coffee.|Bọn mình vừa uống cà phê vừa tán gẫu.
+accent|giọng địa phương|She has a British accent.|Cô ấy có giọng Anh.
+pronounce|phát âm|How do you pronounce this word?|Từ này phát âm thế nào?
+pronunciation|cách phát âm|Your pronunciation is improving.|Phát âm của bạn đang tiến bộ.
+phrase|cụm từ|Learn this phrase by heart.|Học thuộc cụm từ này nhé.
+grammar|ngữ pháp|English grammar is not so hard.|Ngữ pháp tiếng Anh không quá khó.
+vocabulary|vốn từ|Reading builds your vocabulary.|Đọc sách giúp tăng vốn từ.
+dictionary|từ điển|Look it up in the dictionary.|Tra từ điển đi.
+meaning|ý nghĩa|I don't know the meaning of this word.|Mình không biết nghĩa từ này.
+translate|dịch|Can you translate this for me?|Bạn dịch giúp mình cái này nhé?
+translation|bản dịch|The translation isn't perfect.|Bản dịch chưa hoàn hảo.
+fluent|trôi chảy|She is fluent in three languages.|Cô ấy nói trôi chảy ba thứ tiếng.
+communicate|giao tiếp|We communicate by email.|Bọn mình liên lạc qua email.
+# Suy nghĩ và ý định
+consider|cân nhắc|I'm considering a new job.|Mình đang cân nhắc đổi việc.
+expect|mong đợi, dự kiến|I expect her at six.|Mình đoán sáu giờ cô ấy tới.
+suppose|cho là, đoán|I suppose you're right.|Mình đoán là bạn đúng.
+realize|nhận ra|I didn't realize it was so late.|Mình không nhận ra đã muộn thế.
+recognize|nhận ra (người, vật)|I didn't recognize you!|Mình không nhận ra bạn!
+notice|để ý; thông báo|Did you notice her new haircut?|Bạn có để ý kiểu tóc mới của cô ấy không?
+intend|có ý định|I didn't intend to hurt you.|Mình không có ý làm bạn đau.
+decision|quyết định|It was a hard decision.|Đó là quyết định khó khăn.
+doubt|nghi ngờ|I doubt he will come.|Mình ngờ là anh ấy sẽ không tới.
+wonder|tự hỏi|I wonder where she is.|Không biết cô ấy ở đâu nhỉ.
+focus|tập trung|Focus on your work.|Tập trung vào việc của bạn đi.
+concentrate|tập trung chú ý|I can't concentrate with this noise.|Ồn thế này mình không tập trung được.
+ignore|phớt lờ|Just ignore him.|Kệ anh ta đi.
+compare|so sánh|Compare the prices before you buy.|So giá trước khi mua nhé.
+solve|giải quyết|We solved the problem together.|Bọn mình cùng giải quyết vấn đề.
+solution|giải pháp|There must be a solution.|Hẳn phải có giải pháp.
+remind|nhắc nhở|Remind me to call Dad.|Nhắc mình gọi cho bố nhé.
+regret|hối tiếc|I regret saying that.|Mình hối tiếc vì đã nói thế.
+prove|chứng minh|Can you prove it?|Bạn chứng minh được không?
+judgment|sự phán đoán|I trust your judgment.|Mình tin vào sự phán đoán của bạn.

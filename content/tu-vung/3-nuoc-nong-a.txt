@@ -1,0 +1,147 @@
+# Trong nhà và đồ dùng
+apartment|căn hộ|We live in a small apartment.|Nhà mình sống trong căn hộ nhỏ.
+rent|thuê; tiền thuê|How much is the rent?|Tiền thuê bao nhiêu?
+furniture|đồ nội thất|The furniture is all new.|Đồ nội thất mới toàn bộ.
+couch|ghế dài, sofa|He fell asleep on the couch.|Anh ấy ngủ quên trên ghế sofa.
+shelf|cái kệ|The cups are on the top shelf.|Cốc ở kệ trên cùng.
+blanket|cái chăn|Do you need another blanket?|Bạn cần thêm chăn không?
+pillow|cái gối|This pillow is too hard.|Cái gối này cứng quá.
+sheet|ga giường; tờ giấy|I changed the bed sheets today.|Hôm nay mình đã thay ga giường.
+curtain|rèm cửa|Close the curtains, please.|Kéo rèm lại giúp mình.
+carpet|tấm thảm|The dog slept on the carpet.|Con chó ngủ trên tấm thảm.
+bucket|cái xô|Fill the bucket with warm water.|Đổ nước ấm đầy xô.
+brush|bàn chải; chải|Brush your teeth before bed.|Đánh răng trước khi ngủ nhé.
+soap|xà phòng|There's no soap in the bathroom.|Trong phòng tắm hết xà phòng rồi.
+towel|khăn tắm|Can I have a clean towel?|Cho tôi xin khăn sạch được không?
+toilet|bồn cầu, nhà vệ sinh|The toilet is at the end of the hall.|Nhà vệ sinh ở cuối hành lang.
+sink|bồn rửa; chìm|Leave the plates in the sink.|Cứ để đĩa trong bồn rửa.
+garage|nhà để xe|The car is in the garage.|Xe ở trong nhà để xe.
+drawer|ngăn kéo|My socks are in the top drawer.|Tất của mình ở ngăn kéo trên cùng.
+trash|rác|Could you take out the trash?|Bạn mang rác ra ngoài được không?
+garbage|rác thải|The garbage truck comes on Tuesday.|Xe rác đến vào thứ Ba.
+# Trong bếp
+oven|lò nướng|The chicken is in the oven.|Gà đang ở trong lò.
+fridge|tủ lạnh|Put the milk back in the fridge.|Cất sữa lại vào tủ lạnh đi.
+pan|cái chảo|Heat the pan first.|Làm nóng chảo trước.
+pot|cái nồi|A pot of soup is on the stove.|Có nồi súp trên bếp.
+fork|cái nĩa|I dropped my fork.|Mình làm rơi nĩa rồi.
+stick|que; dính|The rice sticks to the pot.|Cơm bị dính nồi.
+boil|đun sôi, luộc|Boil the eggs for ten minutes.|Luộc trứng mười phút.
+fry|chiên, rán|Fry the fish until it's golden.|Rán cá tới khi vàng.
+bake|nướng (lò)|She bakes bread every Sunday.|Chủ nhật nào cô ấy cũng nướng bánh mì.
+roast|quay, nướng|We roasted a duck for dinner.|Nhà mình quay một con vịt cho bữa tối.
+grill|vỉ nướng; nướng|He's grilling meat in the yard.|Anh ấy đang nướng thịt ngoài sân.
+slice|lát; thái lát|I'd like two slices of bread.|Cho mình hai lát bánh mì.
+melt|tan chảy|The ice is melting.|Đá đang tan.
+stir|khuấy|Stir the sauce slowly.|Khuấy nước sốt từ từ.
+pour|rót, đổ|Pour me some tea, please.|Rót cho mình chút trà nhé.
+recipe|công thức nấu ăn|This is my grandma's recipe.|Đây là công thức của bà mình.
+ingredient|nguyên liệu|You only need four ingredients.|Bạn chỉ cần bốn nguyên liệu.
+raw|sống, chưa chín|I don't eat raw fish.|Mình không ăn cá sống.
+frozen|đông lạnh|We bought some frozen peas.|Bọn mình mua ít đậu đông lạnh.
+chef|đầu bếp|The chef came out to say hello.|Đầu bếp ra chào khách.
+# Đồ ăn nhiều hơn
+butter|bơ|I'd like bread and butter.|Cho mình bánh mì với bơ.
+honey|mật ong|I put honey in my tea.|Mình cho mật ong vào trà.
+sauce|nước sốt|The sauce is a little spicy.|Nước sốt hơi cay.
+pepper|hạt tiêu; ớt chuông|Add salt and pepper.|Thêm muối và tiêu.
+garlic|tỏi|I love the smell of garlic.|Mình thích mùi tỏi.
+onion|hành tây|Onions make me cry.|Hành tây làm mình chảy nước mắt.
+lemon|quả chanh vàng|She drinks water with lemon.|Cô ấy uống nước với chanh.
+grape|quả nho|These grapes have no seeds.|Nho này không có hạt.
+strawberry|dâu tây|We picked strawberries in Da Lat.|Bọn mình hái dâu ở Đà Lạt.
+corn|ngô, bắp|They sell grilled corn at night.|Buổi tối người ta bán ngô nướng.
+bean|hạt đậu|I made soup with black beans.|Mình nấu súp đậu đen.
+mushroom|nấm|Do you want mushrooms on your pizza?|Bạn muốn cho nấm lên pizza không?
+salad|món rau trộn|I'll have a salad, please.|Cho tôi món salad.
+sandwich|bánh mì kẹp|He took a sandwich to work.|Anh ấy mang bánh mì kẹp đi làm.
+pizza|bánh pizza|We ordered pizza last night.|Tối qua bọn mình gọi pizza.
+pasta|mì Ý|She cooks great pasta.|Cô ấy nấu mì Ý rất ngon.
+steak|bít tết|How would you like your steak?|Bạn muốn bít tết chín cỡ nào?
+sausage|xúc xích|The kids want sausages for lunch.|Bọn trẻ muốn ăn xúc xích buổi trưa.
+pork|thịt lợn|He doesn't eat pork.|Anh ấy không ăn thịt lợn.
+seafood|hải sản|The seafood here is very fresh.|Hải sản ở đây rất tươi.
+# Đồ ngọt, đồ uống và ăn vặt
+cookie|bánh quy|She baked cookies for the class.|Cô ấy nướng bánh quy cho cả lớp.
+biscuit|bánh quy (Anh)|Would you like a biscuit with your tea?|Bạn dùng bánh quy với trà không?
+candy|kẹo|Too much candy is bad for your teeth.|Ăn nhiều kẹo hại răng.
+pie|bánh nướng có nhân|Mom made an apple pie.|Mẹ làm bánh táo.
+dessert|món tráng miệng|What's for dessert?|Tráng miệng có gì vậy?
+snack|đồ ăn vặt|I need a snack before the gym.|Mình cần ăn nhẹ trước khi đi tập.
+popcorn|bỏng ngô|Let's share a box of popcorn.|Mình ăn chung một hộp bỏng ngô đi.
+nut|hạt (quả hạch)|I'm allergic to nuts.|Mình dị ứng các loại hạt.
+coconut|quả dừa|Fresh coconut water is so good.|Nước dừa tươi ngon thật.
+soda|nước ngọt có ga|I stopped drinking soda.|Mình bỏ uống nước ngọt rồi.
+wine|rượu vang|They ordered a bottle of red wine.|Họ gọi một chai vang đỏ.
+alcohol|rượu, đồ uống có cồn|I don't drink alcohol.|Mình không uống rượu bia.
+straw|ống hút; rơm|Can I get a straw?|Cho mình xin ống hút.
+thirsty|khát|I'm so thirsty after that run.|Chạy xong mình khát quá.
+spicy|cay|Is this dish spicy?|Món này có cay không?
+sour|chua|This orange is too sour.|Quả cam này chua quá.
+bitter|đắng|Black coffee is bitter.|Cà phê đen thì đắng.
+tasty|ngon miệng|That was a tasty lunch.|Bữa trưa ngon thật.
+flavor|hương vị|What flavor of ice cream do you want?|Bạn muốn kem vị gì?
+vegetarian|người ăn chay|She's a vegetarian.|Cô ấy ăn chay.
+# Đi ăn ngoài
+cafe|quán cà phê|Let's meet at the cafe.|Mình gặp ở quán cà phê nhé.
+bill|hóa đơn|Can we have the bill, please?|Cho chúng tôi tính tiền.
+tip|tiền boa; mẹo|We left a small tip.|Bọn mình để lại ít tiền boa.
+reservation|sự đặt chỗ|I have a reservation for two.|Tôi đã đặt bàn hai người.
+serve|phục vụ|They serve breakfast until ten.|Họ phục vụ bữa sáng tới mười giờ.
+service|dịch vụ|The service was slow today.|Hôm nay phục vụ chậm.
+serving|suất ăn|One serving is enough for me.|Một suất là đủ với mình.
+takeaway|đồ ăn mang về|We got a takeaway for dinner.|Bọn mình mua đồ mang về ăn tối.
+portion|khẩu phần|The portions here are huge.|Khẩu phần ở đây rất lớn.
+treat|chiêu đãi; đối xử|Dinner is my treat.|Bữa tối mình đãi.
+crowd|đám đông|I don't like big crowds.|Mình không thích chỗ đông người.
+complain|phàn nàn|He complained about the cold food.|Anh ấy phàn nàn vì đồ ăn nguội.
+complaint|lời phàn nàn|I'd like to make a complaint.|Tôi muốn khiếu nại.
+recommend|gợi ý, giới thiệu|What do you recommend?|Bạn gợi ý món nào?
+prefer|thích hơn|I prefer tea to coffee.|Mình thích trà hơn cà phê.
+borrow|mượn|Can I borrow your charger?|Cho mình mượn sạc nhé?
+refuse|từ chối|He refused to pay.|Anh ta từ chối trả tiền.
+pub|quán rượu (Anh)|They watched the match in a pub.|Họ xem trận đấu ở quán rượu.
+buffet|tiệc tự chọn|The hotel has a breakfast buffet.|Khách sạn có buffet sáng.
+napkin|khăn ăn|Could I have a napkin?|Cho tôi xin khăn ăn.
+# Mặc gì hôm nay
+pants|quần dài|These pants are too long.|Quần này dài quá.
+jeans|quần bò|I wear jeans almost every day.|Gần như ngày nào mình cũng mặc quần bò.
+suit|bộ vest; hợp với|He wore a suit to the wedding.|Anh ấy mặc vest đi đám cưới.
+tie|cà vạt; buộc|Can you tie my shoes?|Buộc dây giày giúp con với?
+belt|thắt lưng|I need a belt with these pants.|Quần này mình phải đeo thắt lưng.
+glove|găng tay|My gloves are in the car.|Găng tay mình ở trong xe.
+scarf|khăn quàng|She gave me a wool scarf.|Cô ấy tặng mình khăn len.
+sweater|áo len|Bring a sweater, it's cold.|Mang áo len theo, trời lạnh đấy.
+uniform|đồng phục|We wear a uniform at school.|Ở trường bọn mình mặc đồng phục.
+boot|giày bốt|My boots are full of water.|Giày bốt của mình ngập nước.
+heel|gót chân, giày cao gót|I can't walk in high heels.|Mình không đi được giày cao gót.
+sleeve|tay áo|This shirt has long sleeves.|Áo này tay dài.
+zip|khóa kéo; kéo khóa|Zip up your jacket.|Kéo khóa áo khoác lên.
+jewelry|trang sức|She doesn't wear much jewelry.|Cô ấy ít đeo trang sức.
+necklace|vòng cổ|This necklace was my mother's.|Vòng cổ này là của mẹ mình.
+wallet|ví tiền|I left my wallet at home.|Mình để quên ví ở nhà.
+purse|ví, túi nữ|Her phone is in her purse.|Điện thoại ở trong túi cô ấy.
+backpack|ba lô|My backpack is full of books.|Ba lô của mình đầy sách.
+comfortable|thoải mái|This chair is so comfortable.|Cái ghế này thoải mái quá.
+casual|thường ngày, giản dị|The office is quite casual.|Văn phòng ăn mặc khá thoải mái.
+# Giặt giũ, việc nhà
+laundry|đồ giặt|I do the laundry on Saturday.|Thứ Bảy mình giặt đồ.
+iron|bàn ủi; sắt|I need to iron this shirt.|Mình phải ủi cái áo này.
+sweep|quét|Sweep the floor, please.|Quét nhà giúp mình.
+wipe|lau|Wipe the table after dinner.|Lau bàn sau bữa tối nhé.
+dust|bụi|There's dust on the TV.|Trên TV có bụi.
+mess|đống bừa bộn|Sorry about the mess.|Xin lỗi vì nhà bừa quá.
+messy|bừa bộn|His room is always messy.|Phòng cậu ấy lúc nào cũng bừa.
+neat|gọn gàng|She keeps her desk neat.|Cô ấy giữ bàn gọn gàng.
+tidy|ngăn nắp; dọn|Tidy your room before you go out.|Dọn phòng trước khi đi chơi.
+arrange|sắp xếp|She arranged the flowers in a vase.|Cô ấy cắm hoa vào lọ.
+repair|sửa chữa|He repaired the old radio.|Ông ấy sửa cái đài cũ.
+replace|thay thế|We need to replace this bulb.|Phải thay bóng đèn này.
+painting|bức tranh; việc sơn|That painting is beautiful.|Bức tranh kia đẹp quá.
+hang|treo|Hang your coat here.|Treo áo khoác ở đây.
+fold|gấp|Fold the paper in half.|Gấp đôi tờ giấy.
+storage|chỗ chứa đồ|This flat has no storage.|Căn hộ này không có chỗ chứa đồ.
+pile|đống|There's a pile of clothes on the bed.|Có một đống quần áo trên giường.
+lock|khóa|Did you lock the door?|Bạn khóa cửa chưa?
+knock|gõ|Someone is knocking on the door.|Có ai đang gõ cửa.
+hammer|cái búa|Do you have a hammer?|Bạn có búa không?

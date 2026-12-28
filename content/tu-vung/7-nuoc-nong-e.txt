@@ -1,0 +1,210 @@
+# Điện thoại và máy tính
+device|thiết bị|Turn off all devices, please.|Vui lòng tắt mọi thiết bị.
+laptop|máy tính xách tay|I left my laptop on the bus.|Mình để quên laptop trên xe buýt.
+keyboard|bàn phím|This keyboard is too small.|Bàn phím này nhỏ quá.
+battery|pin|My battery is almost dead.|Máy mình sắp hết pin.
+charge|sạc; tính phí|I need to charge my phone.|Mình cần sạc điện thoại.
+charger|cục sạc|Did you bring your charger?|Bạn có mang sạc không?
+password|mật khẩu|I forgot my password.|Mình quên mật khẩu rồi.
+download|tải xuống|Download the app for free.|Tải ứng dụng miễn phí.
+upload|tải lên|I uploaded the photos last night.|Tối qua mình đã tải ảnh lên.
+update|cập nhật|Your phone needs an update.|Điện thoại bạn cần cập nhật.
+delete|xóa|I deleted the message by mistake.|Mình lỡ xóa tin nhắn.
+click|nhấp chuột|Click on the picture to open it.|Nhấp vào ảnh để mở.
+link|đường dẫn|Can you send me the link?|Gửi mình đường dẫn được không?
+app|ứng dụng|This app helps me learn words.|Ứng dụng này giúp mình học từ.
+software|phần mềm|The software is easy to use.|Phần mềm này dễ dùng.
+user|người dùng|The site has a million users.|Trang này có một triệu người dùng.
+network|mạng lưới|The network is down again.|Mạng lại sập rồi.
+digital|kỹ thuật số|I have a digital copy of the book.|Mình có bản điện tử của cuốn sách.
+technology|công nghệ|Technology changes every year.|Công nghệ thay đổi mỗi năm.
+robot|người máy|A robot cleans our floor.|Robot lau nhà cho nhà mình.
+# Truyền thông và mạng xã hội
+social|thuộc xã hội|I spend too much time on social media.|Mình dành quá nhiều thời gian cho mạng xã hội.
+media|truyền thông|The media loves this story.|Giới truyền thông thích câu chuyện này.
+channel|kênh|What channel is the game on?|Trận đấu chiếu kênh nào?
+comment|bình luận|She left a nice comment.|Cô ấy để lại bình luận dễ thương.
+article|bài báo|I read an article about coffee.|Mình đọc một bài báo về cà phê.
+headline|tiêu đề báo|Did you see today's headlines?|Bạn xem tin chính hôm nay chưa?
+broadcast|phát sóng|The match is broadcast live.|Trận đấu được phát trực tiếp.
+audience|khán giả|The audience loved the show.|Khán giả rất thích buổi diễn.
+follower|người theo dõi|He has a thousand followers.|Anh ấy có một nghìn người theo dõi.
+blog|blog, nhật ký mạng|She writes a travel blog.|Cô ấy viết blog du lịch.
+profile|hồ sơ cá nhân|I like your profile picture.|Mình thích ảnh đại diện của bạn.
+privacy|sự riêng tư|I care about my privacy.|Mình coi trọng sự riêng tư.
+private|riêng tư|This is a private conversation.|Đây là cuộc nói chuyện riêng.
+personal|cá nhân|Can I ask a personal question?|Mình hỏi chuyện riêng được không?
+publish|xuất bản, đăng|Her first book was published in May.|Cuốn đầu tay của cô ấy ra tháng Năm.
+publisher|nhà xuất bản|The publisher liked her story.|Nhà xuất bản thích truyện của cô ấy.
+author|tác giả|Who is the author of this book?|Ai là tác giả cuốn sách này?
+review|bài đánh giá; ôn lại|The film got good reviews.|Phim được đánh giá tốt.
+rumor|tin đồn|It's only a rumor.|Chỉ là tin đồn thôi.
+celebrity|người nổi tiếng|The hotel is popular with celebrities.|Người nổi tiếng hay ở khách sạn này.
+# Đi xem phim
+scene|cảnh|The last scene made me cry.|Cảnh cuối làm mình khóc.
+script|kịch bản|The script was written in a week.|Kịch bản được viết trong một tuần.
+episode|tập phim|I watched three episodes last night.|Tối qua mình xem ba tập.
+series|loạt phim, chuỗi|This is my favorite series.|Đây là loạt phim mình thích nhất.
+comedy|hài kịch|I feel like watching a comedy.|Mình muốn xem phim hài.
+horror|kinh dị|I hate horror movies.|Mình ghét phim kinh dị.
+cartoon|phim hoạt hình|Kids love this cartoon.|Trẻ con mê phim hoạt hình này.
+documentary|phim tài liệu|We watched a documentary about whales.|Bọn mình xem phim tài liệu về cá voi.
+trailer|đoạn giới thiệu phim|The trailer looks exciting.|Đoạn giới thiệu trông hấp dẫn.
+subtitle|phụ đề|I watch films with English subtitles.|Mình xem phim có phụ đề tiếng Anh.
+plot|cốt truyện|The plot was hard to follow.|Cốt truyện khó theo dõi.
+ending|kết thúc|I didn't like the ending.|Mình không thích cái kết.
+role|vai diễn; vai trò|She played the role of a queen.|Cô ấy đóng vai nữ hoàng.
+fairness|sự công bằng|The story is about love and fairness.|Câu chuyện nói về tình yêu và sự công bằng.
+award|giải thưởng|The film won three awards.|Phim giành ba giải thưởng.
+magic|phép thuật|I believed in magic as a child.|Hồi bé mình tin vào phép thuật.
+ghost|con ma|Do you believe in ghosts?|Bạn có tin có ma không?
+monster|quái vật|There's a monster under my bed!|Có quái vật dưới gầm giường!
+vampire|ma cà rồng|It's a love story about a vampire.|Đó là chuyện tình về ma cà rồng.
+zombie|thây ma|The city is full of zombies in this film.|Trong phim, thành phố đầy thây ma.
+# Sách và truyện
+novel|tiểu thuyết|I'm reading a French novel.|Mình đang đọc tiểu thuyết Pháp.
+chapter|chương|I'm on the last chapter.|Mình đọc tới chương cuối rồi.
+poem|bài thơ|He wrote a poem for her.|Anh ấy viết thơ tặng cô ấy.
+poetry|thơ ca|She loves Vietnamese poetry.|Cô ấy yêu thơ Việt.
+poet|nhà thơ|Nguyen Du was a great poet.|Nguyễn Du là nhà thơ lớn.
+fiction|truyện hư cấu|I mostly read fiction.|Mình chủ yếu đọc truyện hư cấu.
+mystery|bí ẩn; truyện trinh thám|Her past is a mystery.|Quá khứ của cô ấy là điều bí ẩn.
+legend|huyền thoại|There is a legend about this lake.|Có một truyền thuyết về hồ này.
+tale|câu chuyện kể|Grandma told us old tales.|Bà kể cho bọn mình chuyện xưa.
+fairy|nàng tiên|My daughter dressed up as a fairy.|Con gái tôi hóa trang thành tiên.
+dragon|con rồng|The dragon guards the gold.|Con rồng canh giữ kho vàng.
+kingdom|vương quốc|It was a small, peaceful kingdom.|Đó là một vương quốc nhỏ yên bình.
+crown|vương miện|The queen wore a gold crown.|Nữ hoàng đội vương miện vàng.
+sword|thanh kiếm|The knight drew his sword.|Hiệp sĩ rút kiếm.
+knight|hiệp sĩ|The knight saved the village.|Hiệp sĩ đã cứu ngôi làng.
+treasure|kho báu|They are looking for treasure.|Họ đang đi tìm kho báu.
+pirate|cướp biển|The pirates stole the ship.|Bọn cướp biển cướp con tàu.
+diary|nhật ký|I write in my diary every night.|Tối nào mình cũng viết nhật ký.
+quote|trích dẫn|This is my favorite quote.|Đây là câu trích mình thích nhất.
+theme|chủ đề|The theme of the book is freedom.|Chủ đề cuốn sách là tự do.
+# Âm nhạc và nghệ thuật
+drum|cái trống|My neighbor plays the drums at night.|Hàng xóm chơi trống ban đêm.
+violin|đàn vĩ cầm|She started the violin at five.|Cô ấy học vĩ cầm từ năm tuổi.
+instrument|nhạc cụ|Do you play any instruments?|Bạn chơi nhạc cụ nào không?
+rhythm|nhịp điệu|Listen to the rhythm of the words.|Hãy nghe nhịp điệu của lời.
+melody|giai điệu|The melody is simple but beautiful.|Giai điệu đơn giản mà đẹp.
+tune|điệu nhạc|I know this tune.|Mình biết điệu này.
+lyric|lời bài hát|I don't know the lyrics.|Mình không thuộc lời.
+album|tập nhạc; tập ảnh|Her new album comes out today.|Album mới của cô ấy ra hôm nay.
+recording|bản ghi âm|This is a recording of my voice.|Đây là bản ghi giọng mình.
+record|ghi lại; kỷ lục|He broke the world record.|Anh ấy phá kỷ lục thế giới.
+jazz|nhạc jazz|We went to a small jazz bar.|Bọn mình tới một quán jazz nhỏ.
+pop|nhạc pop|I listen to pop music in the car.|Mình nghe nhạc pop trong xe.
+ballet|múa ba lê|She has studied ballet for ten years.|Cô ấy học ba lê mười năm rồi.
+opera|nhạc kịch opera|I've never been to the opera.|Mình chưa từng đi xem opera.
+gallery|phòng trưng bày|The gallery is free for students.|Phòng tranh miễn phí cho sinh viên.
+exhibition|triển lãm|There's a photo exhibition downtown.|Có triển lãm ảnh trong trung tâm.
+portrait|chân dung|He painted a portrait of his wife.|Ông ấy vẽ chân dung vợ.
+sculpture|tác phẩm điêu khắc|The garden is full of sculptures.|Khu vườn đầy tượng điêu khắc.
+design|thiết kế|I like the design of this chair.|Mình thích thiết kế của cái ghế này.
+craft|đồ thủ công|She sells her crafts at the market.|Cô ấy bán đồ thủ công ở chợ.
+# Các môn thể thao
+soccer|bóng đá (Mỹ)|Americans call football soccer.|Người Mỹ gọi bóng đá là soccer.
+tennis|quần vợt|Tennis is a fast game.|Quần vợt là môn chơi nhanh.
+volleyball|bóng chuyền|We play volleyball on the beach.|Bọn mình chơi bóng chuyền bãi biển.
+golf|đánh gôn|My boss plays golf every weekend.|Cuối tuần nào sếp mình cũng chơi gôn.
+badminton|cầu lông|Let's play badminton in the park.|Mình ra công viên đánh cầu lông đi.
+boxing|quyền anh|He has done boxing since he was ten.|Cậu ấy tập quyền anh từ năm mười tuổi.
+skate|trượt băng, trượt patin|Can you skate?|Bạn biết trượt patin không?
+ski|trượt tuyết|We want to learn to ski.|Bọn mình muốn học trượt tuyết.
+surf|lướt sóng|People come here to surf.|Người ta tới đây để lướt sóng.
+dive|lặn; nhảy cắm|We dived to see the fish.|Bọn mình lặn xuống ngắm cá.
+fishing|câu cá|My dad loves fishing.|Bố mình mê câu cá.
+swimming|bơi lội|Swimming is good for your back.|Bơi tốt cho lưng.
+athlete|vận động viên|She is a professional athlete.|Cô ấy là vận động viên chuyên nghiệp.
+swimmer|người bơi|He is a strong swimmer.|Anh ấy bơi rất khỏe.
+runner|người chạy|The first runner has arrived.|Người chạy đầu tiên đã về đích.
+winner|người thắng|And the winner is Linh!|Và người thắng cuộc là Linh!
+loser|người thua|Don't be a bad loser.|Đừng thua mà cay cú.
+champion|nhà vô địch|She is the world champion.|Cô ấy là nhà vô địch thế giới.
+competition|cuộc thi|I entered a singing competition.|Mình đăng ký một cuộc thi hát.
+medal|huy chương|Vietnam won a gold medal.|Việt Nam giành huy chương vàng.
+# Trong trận đấu
+compete|thi đấu|Ten teams will compete this year.|Năm nay có mười đội thi đấu.
+competitor|đối thủ|He is my toughest competitor.|Anh ấy là đối thủ khó nhất của mình.
+opponent|đối thủ (trong trận)|She beat her opponent easily.|Cô ấy thắng đối thủ dễ dàng.
+beat|đánh bại|We beat them three to one.|Bọn mình thắng họ ba một.
+defeat|thất bại; đánh bại|It was a painful defeat.|Đó là trận thua đau.
+victory|chiến thắng|The fans celebrated the victory.|Người hâm mộ ăn mừng chiến thắng.
+league|giải đấu|They play in the top league.|Họ chơi ở giải cao nhất.
+tournament|giải đấu loại|The tournament starts next week.|Tuần sau giải bắt đầu.
+final|trận chung kết; cuối cùng|We're in the final!|Bọn mình vào chung kết rồi!
+captain|đội trưởng|He is the captain of the team.|Anh ấy là đội trưởng.
+referee|trọng tài|The referee gave him a red card.|Trọng tài rút thẻ đỏ với anh ấy.
+penalty|phạt đền; hình phạt|He missed the penalty.|Anh ấy đá hỏng quả phạt đền.
+foul|lỗi (thể thao)|That was a clear foul.|Đó là lỗi rõ ràng.
+teammate|đồng đội|My teammates are like family.|Đồng đội như gia đình của mình.
+supporter|người ủng hộ, cổ động viên|Supporters filled the stadium.|Cổ động viên chật kín sân.
+cheer|cổ vũ|We cheered for our team.|Bọn mình cổ vũ đội nhà.
+bounce|nảy|The ball bounced over the wall.|Quả bóng nảy qua tường.
+halftime|giờ nghỉ giữa trận|We were losing at halftime.|Hết hiệp một bọn mình đang thua.
+challenge|thử thách|I like a challenge.|Mình thích thử thách.
+effort|nỗ lực|Thank you for your effort.|Cảm ơn nỗ lực của bạn.
+# Sở thích và lúc rảnh
+hobby|sở thích|What are your hobbies?|Sở thích của bạn là gì?
+leisure|lúc rảnh rỗi|I have no leisure time this month.|Tháng này mình chẳng có lúc nào rảnh.
+photography|nhiếp ảnh|Photography is an expensive hobby.|Chụp ảnh là thú chơi tốn tiền.
+gardening|làm vườn|Gardening helps her relax.|Làm vườn giúp bà thư giãn.
+puzzle|câu đố, xếp hình|The kids are doing a puzzle.|Bọn trẻ đang chơi xếp hình.
+chess|cờ vua|My grandfather taught me chess.|Ông dạy mình chơi cờ vua.
+doll|búp bê|She has a doll with red hair.|Cô bé có búp bê tóc đỏ.
+kite|con diều|We flew a kite on the beach.|Bọn mình thả diều ngoài bãi biển.
+collection|bộ sưu tập|He has a big stamp collection.|Ông ấy có bộ sưu tập tem lớn.
+collector|người sưu tầm|A collector bought the old coin.|Một nhà sưu tầm mua đồng xu cổ.
+picnic|chuyến dã ngoại|Let's have a picnic on Sunday.|Chủ nhật đi dã ngoại nhé.
+camping|cắm trại|Camping in the rain is no fun.|Cắm trại dưới mưa chẳng vui gì.
+entertainment|giải trí|There's live entertainment tonight.|Tối nay có biểu diễn trực tiếp.
+entertain|làm vui, tiếp đãi|The clown entertained the children.|Chú hề làm bọn trẻ vui.
+circus|rạp xiếc|We took the kids to the circus.|Nhà mình đưa bọn trẻ đi xem xiếc.
+clown|chú hề|My son is afraid of clowns.|Con trai tôi sợ chú hề.
+carnival|lễ hội hóa trang|The carnival lasts three days.|Lễ hội hóa trang kéo dài ba ngày.
+balloon|bóng bay|She let go of the red balloon.|Cô bé buông quả bóng bay đỏ.
+costume|trang phục hóa trang|Everyone wore a funny costume.|Ai cũng mặc đồ hóa trang vui nhộn.
+mask|mặt nạ, khẩu trang|Wear a mask on the bus.|Đeo khẩu trang trên xe buýt nhé.
+# Dịp lễ và phong tục
+celebration|lễ kỷ niệm|There was a big celebration in town.|Thị trấn có lễ lớn.
+anniversary|ngày kỷ niệm|Today is our wedding anniversary.|Hôm nay là kỷ niệm ngày cưới của bọn mình.
+ceremony|nghi lễ|The ceremony was short.|Buổi lễ diễn ra ngắn gọn.
+tradition|truyền thống|It's a family tradition.|Đó là truyền thống gia đình.
+traditional|truyền thống (tính từ)|She wore a traditional dress.|Cô ấy mặc trang phục truyền thống.
+custom|phong tục|This custom is very old.|Phong tục này lâu đời lắm.
+firework|pháo hoa|We watched the fireworks from the roof.|Bọn mình xem pháo hoa từ mái nhà.
+parade|cuộc diễu hành|The parade goes past our house.|Đoàn diễu hành đi qua nhà mình.
+invitation|lời mời|Thank you for the invitation.|Cảm ơn lời mời của bạn.
+host|chủ nhà, người dẫn|Our host made us feel at home.|Chủ nhà khiến bọn mình thấy như ở nhà.
+greeting|lời chào|She sent her greetings.|Cô ấy gửi lời chào.
+greet|chào đón|He greeted us with a smile.|Anh ấy mỉm cười chào bọn mình.
+congratulations|chúc mừng|Congratulations on your new job!|Chúc mừng bạn có việc mới!
+wrap|gói lại|Can you wrap this gift?|Bạn gói món quà này giúp mình nhé?
+ribbon|dải ruy băng|She tied a ribbon around the box.|Cô ấy buộc ruy băng quanh hộp.
+candle|cây nến|Blow out the candles!|Thổi nến đi!
+toast|bánh mì nướng; nâng ly|I had toast and eggs.|Mình ăn bánh mì nướng với trứng.
+Christmas|Giáng sinh|We put up a tree at Christmas.|Giáng sinh nhà mình dựng cây thông.
+Halloween|lễ hội Halloween|What will you wear for Halloween?|Halloween bạn mặc gì?
+pumpkin|bí đỏ|We made soup from a pumpkin.|Nhà mình nấu canh bí đỏ.
+# Niềm tin và tôn giáo
+religion|tôn giáo|People here have different religions.|Người ở đây theo nhiều tôn giáo.
+religious|thuộc tôn giáo|My grandmother is very religious.|Bà mình rất sùng đạo.
+god|thần, Chúa|Thank God you're safe!|Ơn trời bạn an toàn!
+goddess|nữ thần|She was the goddess of love.|Bà là nữ thần tình yêu.
+angel|thiên thần|You're an angel, thank you!|Bạn đúng là thiên thần, cảm ơn nhé!
+devil|ác quỷ|The devil in the story wears red.|Con quỷ trong truyện mặc đồ đỏ.
+heaven|thiên đường|This beach is heaven.|Bãi biển này đúng là thiên đường.
+pray|cầu nguyện|I pray for my family.|Mình cầu nguyện cho gia đình.
+prayer|lời cầu nguyện|She said a short prayer.|Cô ấy đọc lời cầu nguyện ngắn.
+faith|niềm tin|I have faith in you.|Mình có niềm tin ở bạn.
+belief|tín ngưỡng, niềm tin|I respect your beliefs.|Mình tôn trọng niềm tin của bạn.
+spirit|tinh thần, linh hồn|You have a strong spirit.|Bạn có tinh thần mạnh mẽ.
+soul|tâm hồn|This song is good for the soul.|Bài hát này tốt cho tâm hồn.
+holy|thiêng liêng|This is a holy place.|Đây là nơi linh thiêng.
+priest|linh mục|The priest married them.|Linh mục làm lễ cưới cho họ.
+monk|nhà sư|The monks get up at four.|Các nhà sư dậy lúc bốn giờ.
+bless|ban phước|Bless you!|Chúc sức khỏe (khi ai hắt hơi)!
+funeral|đám tang|The whole village came to the funeral.|Cả làng tới dự đám tang.
+grave|ngôi mộ|They put flowers on the grave.|Họ đặt hoa lên mộ.
+death|cái chết|His death was a shock to us.|Cái chết của ông làm bọn mình bàng hoàng.

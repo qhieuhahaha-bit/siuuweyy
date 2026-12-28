@@ -1,0 +1,210 @@
+# Đi làm
+employee|nhân viên|The company has fifty employees.|Công ty có năm mươi nhân viên.
+employer|chủ lao động|My employer pays for lunch.|Chủ của mình lo bữa trưa.
+employ|thuê (người làm)|The hotel employs sixty people.|Khách sạn thuê sáu mươi người.
+hire|tuyển, thuê|They hired two new cooks.|Họ tuyển hai đầu bếp mới.
+fired|bị sa thải|He was fired last week.|Tuần trước anh ấy bị đuổi việc.
+career|sự nghiệp|She wants a career in music.|Cô ấy muốn theo sự nghiệp âm nhạc.
+salary|lương|The salary is good.|Lương khá tốt.
+wage|tiền công|Wages here are quite low.|Tiền công ở đây khá thấp.
+earn|kiếm tiền|How much do you earn a month?|Một tháng bạn kiếm được bao nhiêu?
+bonus|tiền thưởng|We got a bonus at Tet.|Tết bọn mình được thưởng.
+colleague|đồng nghiệp|My colleagues are easy to work with.|Đồng nghiệp của mình dễ làm việc cùng.
+department|phòng ban|Which department do you work in?|Bạn làm ở phòng nào?
+experience|kinh nghiệm|Do you have any experience?|Bạn có kinh nghiệm không?
+shift|ca làm|I'm on the night shift this week.|Tuần này mình làm ca đêm.
+schedule|lịch trình|My schedule is full today.|Hôm nay lịch mình kín.
+deadline|hạn chót|The deadline is Friday.|Hạn chót là thứ Sáu.
+retire|nghỉ hưu|My father will retire next year.|Sang năm bố mình nghỉ hưu.
+retirement|sự nghỉ hưu|He is enjoying his retirement.|Ông ấy đang tận hưởng tuổi hưu.
+unemployed|thất nghiệp|She was unemployed for a year.|Cô ấy thất nghiệp một năm.
+professional|chuyên nghiệp|He plays professional football.|Anh ấy đá bóng chuyên nghiệp.
+# Xin việc
+apply|nộp đơn; áp dụng|I applied for the job online.|Mình nộp đơn xin việc trên mạng.
+application|đơn xin; ứng dụng|Send your application by email.|Gửi đơn xin việc qua email.
+applicant|người nộp đơn|There were thirty applicants.|Có ba mươi người nộp đơn.
+candidate|ứng viên|She is the best candidate.|Cô ấy là ứng viên tốt nhất.
+position|vị trí|The position is still open.|Vị trí này vẫn đang tuyển.
+qualify|đủ điều kiện|Do I qualify for this job?|Mình có đủ điều kiện làm việc này không?
+training|sự đào tạo|New staff get two weeks of training.|Nhân viên mới được đào tạo hai tuần.
+ability|khả năng|He has the ability to learn fast.|Anh ấy có khả năng học nhanh.
+talent|tài năng|You have a real talent for cooking.|Bạn có tài nấu ăn thật.
+strength|sức mạnh, điểm mạnh|What are your strengths?|Điểm mạnh của bạn là gì?
+weakness|điểm yếu|Math is my weakness.|Toán là điểm yếu của mình.
+achieve|đạt được|She achieved her goal.|Cô ấy đã đạt mục tiêu.
+achievement|thành tựu|Finishing the race was a big achievement.|Chạy hết cuộc đua là một thành tựu lớn.
+opportunity|cơ hội|This is a great opportunity.|Đây là cơ hội tuyệt vời.
+chance|cơ hội, khả năng|Give me one more chance.|Cho mình thêm một cơ hội.
+accept|chấp nhận|I accepted the offer.|Mình đã nhận lời.
+reject|từ chối, loại bỏ|They rejected my idea.|Họ bác ý tưởng của mình.
+contract|hợp đồng|Read the contract before you sign.|Đọc hợp đồng trước khi ký.
+signature|chữ ký|We need your signature here.|Chúng tôi cần chữ ký của bạn ở đây.
+reference|thư giới thiệu; tham khảo|My old boss wrote me a reference.|Sếp cũ viết thư giới thiệu cho mình.
+# Trong văn phòng
+document|tài liệu|Please print this document.|In tài liệu này giúp mình.
+print|in|I need to print two pages.|Mình cần in hai trang.
+printer|máy in|The printer is out of paper.|Máy in hết giấy rồi.
+envelope|phong bì|Put the letter in an envelope.|Cho thư vào phong bì.
+folder|thư mục, bìa hồ sơ|The photos are in this folder.|Ảnh ở trong thư mục này.
+form|mẫu đơn|Please fill in this form.|Vui lòng điền vào mẫu này.
+secretary|thư ký|Leave a message with my secretary.|Để lại lời nhắn cho thư ký của tôi.
+assistant|trợ lý|Her assistant answered the phone.|Trợ lý của cô ấy nghe máy.
+director|giám đốc; đạo diễn|The director wants to see you.|Giám đốc muốn gặp bạn.
+agent|đại lý, người đại diện|The travel agent booked our tickets.|Đại lý du lịch đặt vé cho bọn mình.
+agency|công ty đại diện|She works for a travel agency.|Cô ấy làm ở công ty du lịch.
+organize|tổ chức, sắp xếp|I'm organizing a small party.|Mình đang tổ chức một bữa tiệc nhỏ.
+handle|xử lý; tay cầm|I can handle it.|Mình lo được.
+arrangement|sự sắp xếp|We made arrangements for the trip.|Bọn mình đã thu xếp cho chuyến đi.
+conference|hội nghị|The conference lasts three days.|Hội nghị kéo dài ba ngày.
+presentation|bài thuyết trình|I have a presentation tomorrow.|Mai mình có bài thuyết trình.
+chart|biểu đồ|Look at the chart on page two.|Nhìn biểu đồ ở trang hai.
+detail|chi tiết|Tell me all the details.|Kể mình nghe mọi chi tiết đi.
+copyright|bản quyền|Who owns the copyright?|Ai giữ bản quyền?
+task|nhiệm vụ|I have three tasks today.|Hôm nay mình có ba việc.
+# Nghề nghiệp khác
+lawyer|luật sư|You need a good lawyer.|Bạn cần một luật sư giỏi.
+accountant|kế toán|Her mother is an accountant.|Mẹ cô ấy là kế toán.
+architect|kiến trúc sư|The architect designed this house.|Kiến trúc sư thiết kế ngôi nhà này.
+designer|nhà thiết kế|She is a fashion designer.|Cô ấy là nhà thiết kế thời trang.
+photographer|nhiếp ảnh gia|We hired a wedding photographer.|Bọn mình thuê thợ chụp ảnh cưới.
+journalist|nhà báo|The journalist asked good questions.|Nhà báo đặt câu hỏi hay.
+reporter|phóng viên|Reporters waited outside the court.|Phóng viên đợi bên ngoài tòa.
+musician|nhạc sĩ, nhạc công|He is a street musician.|Anh ấy là nhạc công đường phố.
+dancer|vũ công|She trained as a dancer.|Cô ấy được đào tạo làm vũ công.
+actress|nữ diễn viên|The actress won an award.|Nữ diễn viên giành giải thưởng.
+painter|họa sĩ, thợ sơn|Van Gogh was a great painter.|Van Gogh là họa sĩ vĩ đại.
+builder|thợ xây|The builders start at seven.|Thợ xây bắt đầu làm lúc bảy giờ.
+mechanic|thợ máy|The mechanic fixed my car.|Thợ máy đã sửa xe cho mình.
+cleaner|người dọn dẹp|The cleaner comes twice a week.|Người dọn dẹp tới tuần hai lần.
+clerk|nhân viên bán hàng, thư lại|The clerk gave me my change.|Nhân viên đưa tiền thừa cho mình.
+guard|bảo vệ|The guard opened the gate.|Bác bảo vệ mở cổng.
+firefighter|lính cứu hỏa|My cousin is a firefighter.|Anh họ mình là lính cứu hỏa.
+policeman|cảnh sát|Ask that policeman for help.|Nhờ chú cảnh sát kia giúp đi.
+tailor|thợ may|A tailor in Hoi An made this suit.|Thợ may ở Hội An may bộ này.
+fisherman|ngư dân|The fishermen go out before dawn.|Ngư dân ra khơi trước bình minh.
+# Học hành
+education|giáo dục|Education changes lives.|Giáo dục thay đổi cuộc đời.
+classroom|phòng học|The classroom is on the third floor.|Phòng học ở tầng ba.
+classmate|bạn cùng lớp|He was my classmate in high school.|Anh ấy là bạn cùng lớp cấp ba của mình.
+pupil|học sinh nhỏ|The pupils stood up.|Các em học sinh đứng dậy.
+professor|giáo sư|The professor speaks very fast.|Giáo sư nói rất nhanh.
+exam|kỳ thi|I have an exam on Monday.|Thứ Hai mình thi.
+quiz|câu đố, bài kiểm tra ngắn|The teacher gave us a quiz.|Cô giáo cho làm bài kiểm tra ngắn.
+mark|điểm; dấu|She got the best mark in class.|Bạn ấy được điểm cao nhất lớp.
+mistake|lỗi|Don't be afraid of mistakes.|Đừng sợ mắc lỗi.
+essay|bài luận|I'm writing an essay about my town.|Mình đang viết bài luận về quê mình.
+paragraph|đoạn văn|Read the first paragraph aloud.|Đọc to đoạn đầu tiên.
+textbook|sách giáo khoa|Textbooks are expensive.|Sách giáo khoa đắt lắm.
+notebook|quyển vở|Write it in your notebook.|Ghi vào vở đi.
+knowledge|kiến thức|His knowledge of history is great.|Kiến thức lịch sử của anh ấy rất rộng.
+improve|cải thiện|I want to improve my English.|Mình muốn cải thiện tiếng Anh.
+progress|tiến bộ|You're making good progress.|Bạn đang tiến bộ tốt.
+graduate|tốt nghiệp|I graduated in 2022.|Mình tốt nghiệp năm 2022.
+graduation|lễ tốt nghiệp|My parents came to my graduation.|Bố mẹ tới dự lễ tốt nghiệp của mình.
+scholarship|học bổng|She won a scholarship to Japan.|Cô ấy giành học bổng đi Nhật.
+absent|vắng mặt|Two students are absent today.|Hôm nay có hai bạn vắng.
+# Môn học và khoa học
+biology|sinh học|We study plants in biology.|Môn sinh học bọn mình học về cây cối.
+chemistry|hóa học|Chemistry was my worst subject.|Hóa là môn mình dở nhất.
+physics|vật lý|Physics explains how things move.|Vật lý giải thích sự chuyển động.
+geography|địa lý|I love geography and maps.|Mình thích địa lý và bản đồ.
+literature|văn học|She teaches English literature.|Cô ấy dạy văn học Anh.
+experiment|thí nghiệm|We did an experiment with water.|Bọn mình làm thí nghiệm với nước.
+laboratory|phòng thí nghiệm|Don't eat in the laboratory.|Không ăn trong phòng thí nghiệm.
+discovery|khám phá, phát hiện|It was an exciting discovery.|Đó là phát hiện thú vị.
+invent|phát minh|Who invented the telephone?|Ai phát minh ra điện thoại?
+invention|phát minh (danh từ)|The wheel was a great invention.|Bánh xe là một phát minh vĩ đại.
+scientific|thuộc khoa học|There is no scientific proof.|Không có bằng chứng khoa học.
+research|nghiên cứu|He does research on sleep.|Anh ấy nghiên cứu về giấc ngủ.
+method|phương pháp|This method works for me.|Phương pháp này hợp với mình.
+theory|lý thuyết|It works in theory.|Về lý thuyết thì được.
+fact|sự thật|That's a fact.|Đó là sự thật.
+result|kết quả|When will we get the results?|Khi nào có kết quả?
+figure|con số; hình|Check these figures again.|Kiểm tra lại các con số này.
+measure|đo|Measure the window first.|Đo cửa sổ trước đã.
+calculate|tính toán|Calculate the total cost.|Tính tổng chi phí đi.
+calculator|máy tính bỏ túi|You can use a calculator.|Bạn được dùng máy tính.
+# Đo đếm
+amount|lượng, số tiền|A small amount of sugar is fine.|Một lượng đường nhỏ thì không sao.
+average|trung bình|The average age is twenty.|Tuổi trung bình là hai mươi.
+total|tổng cộng|The total is forty dollars.|Tổng cộng bốn mươi đô.
+sum|tổng số; số tiền|He paid a large sum for the car.|Anh ấy trả một khoản lớn mua xe.
+percent|phần trăm|Prices went up ten percent.|Giá tăng mười phần trăm.
+inch|inch (2,54 cm)|The screen is thirty inches wide.|Màn hình rộng ba mươi inch.
+meter|mét|The pool is two meters deep.|Bể bơi sâu hai mét.
+kilometer|ki-lô-mét|It's five kilometers from here.|Cách đây năm cây số.
+mile|dặm (1,6 km)|We walked for three miles.|Bọn mình đi bộ ba dặm.
+gram|gam|Add fifty grams of butter.|Thêm năm mươi gam bơ.
+pound|pao; bảng Anh|The baby weighs eight pounds.|Em bé nặng tám pao.
+ton|tấn|This truck can carry five tons.|Xe này chở được năm tấn.
+gallon|ga-lông (3,8 lít)|We bought a gallon of milk.|Nhà mình mua một ga-lông sữa.
+length|chiều dài|Measure the length of the table.|Đo chiều dài cái bàn.
+width|chiều rộng|The width of the door is one meter.|Cửa rộng một mét.
+depth|độ sâu|What is the depth of the lake?|Hồ sâu bao nhiêu?
+dozen|một tá (12)|I bought a dozen eggs.|Mình mua một tá trứng.
+billion|tỷ|The company is worth a billion dollars.|Công ty trị giá một tỷ đô.
+level|mức, cấp độ|My English is at a basic level.|Tiếng Anh của mình ở mức cơ bản.
+scale|cái cân; quy mô|Stand on the scale, please.|Mời bạn đứng lên cân.
+# Số thứ tự và chữ số
+eleven|mười một|I go to bed at eleven.|Mình đi ngủ lúc mười một giờ.
+twelve|mười hai|There are twelve months in a year.|Một năm có mười hai tháng.
+thirteen|mười ba|Some people fear the number thirteen.|Có người sợ số mười ba.
+fourteen|mười bốn|She is fourteen years old.|Cô bé mười bốn tuổi.
+fifteen|mười lăm|The bus comes every fifteen minutes.|Cứ mười lăm phút có một chuyến xe.
+sixteen|mười sáu|You can work at sixteen here.|Ở đây mười sáu tuổi được đi làm.
+seventeen|mười bảy|He left home at seventeen.|Anh ấy xa nhà năm mười bảy tuổi.
+eighteen|mười tám|You must be eighteen to vote.|Phải đủ mười tám tuổi mới được bầu cử.
+nineteen|mười chín|My sister is nineteen.|Em gái mình mười chín tuổi.
+thirty|ba mươi|I'll be there in thirty minutes.|Ba mươi phút nữa mình tới.
+forty|bốn mươi|My mother is over forty.|Mẹ mình ngoài bốn mươi.
+fifty|năm mươi|He runs fifty kilometers a week.|Anh ấy chạy năm mươi cây một tuần.
+sixty|sáu mươi|There are sixty seconds in a minute.|Một phút có sáu mươi giây.
+seventy|bảy mươi|The speed limit is seventy.|Giới hạn tốc độ là bảy mươi.
+eighty|tám mươi|My grandfather turned eighty.|Ông mình tròn tám mươi.
+ninety|chín mươi|The film is ninety minutes long.|Phim dài chín mươi phút.
+fourth|thứ tư|This is my fourth cup of coffee.|Đây là ly cà phê thứ tư của mình.
+fifth|thứ năm|We live on the fifth floor.|Nhà mình ở tầng năm.
+tenth|thứ mười|It's their tenth anniversary.|Đó là kỷ niệm mười năm của họ.
+zero|số không|The temperature is zero today.|Hôm nay không độ.
+# Tiền nong
+cash|tiền mặt|I don't have any cash.|Mình không có tiền mặt.
+coin|đồng xu|The machine only takes coins.|Máy này chỉ nhận tiền xu.
+cent|xu|It costs fifty cents.|Giá năm mươi xu.
+credit|tín dụng|Do you take credit cards?|Ở đây nhận thẻ tín dụng không?
+debt|nợ|He is in debt.|Anh ấy đang mắc nợ.
+loan|khoản vay|They got a loan to buy a house.|Họ vay tiền mua nhà.
+lend|cho mượn|Can you lend me ten dollars?|Cho mình mượn mười đô được không?
+owe|nợ (ai)|I owe you a coffee.|Mình nợ bạn một ly cà phê.
+tax|thuế|The price includes tax.|Giá đã gồm thuế.
+budget|ngân sách|We have a small budget.|Bọn mình có ngân sách nhỏ.
+account|tài khoản|I opened a bank account.|Mình đã mở tài khoản ngân hàng.
+receipt|biên lai|Keep the receipt.|Giữ biên lai nhé.
+discount|giảm giá|Do students get a discount?|Sinh viên có được giảm giá không?
+bargain|món hời; mặc cả|These shoes were a real bargain.|Đôi giày này hời thật.
+refund|hoàn tiền|I'd like a refund, please.|Tôi muốn được hoàn tiền.
+exchange|đổi|Can I exchange this for a bigger size?|Tôi đổi cỡ lớn hơn được không?
+value|giá trị|This ring has great value to me.|Chiếc nhẫn này rất có giá trị với mình.
+worth|đáng giá|The trip was worth the money.|Chuyến đi đáng đồng tiền.
+afford|đủ tiền mua|I can't afford a new car.|Mình không đủ tiền mua xe mới.
+wealthy|giàu có|He comes from a wealthy family.|Anh ấy xuất thân gia đình giàu có.
+# Mua bán
+product|sản phẩm|This product is made in Vietnam.|Sản phẩm này làm tại Việt Nam.
+brand|thương hiệu|What brand is your phone?|Điện thoại bạn hãng gì?
+quality|chất lượng|The quality is really good.|Chất lượng tốt thật.
+sample|mẫu thử|They gave us free samples.|Họ cho dùng thử miễn phí.
+label|nhãn|Read the label first.|Đọc nhãn trước đã.
+package|gói hàng|A package came for you.|Có gói hàng gửi cho bạn.
+delivery|sự giao hàng|Delivery is free this week.|Tuần này giao hàng miễn phí.
+deliver|giao|They deliver pizza until midnight.|Họ giao pizza tới nửa đêm.
+stock|hàng trong kho|This color is out of stock.|Màu này hết hàng.
+seller|người bán|The seller gave me a good price.|Người bán để giá tốt cho mình.
+buyer|người mua|We found a buyer for the house.|Nhà mình tìm được người mua nhà rồi.
+consumer|người tiêu dùng|Consumers want lower prices.|Người tiêu dùng muốn giá thấp hơn.
+purchase|mua; món mua|You can return your purchase.|Bạn có thể trả lại món đã mua.
+advertisement|quảng cáo|I saw the advertisement on TV.|Mình thấy quảng cáo trên TV.
+advertise|quảng cáo (động từ)|They advertise on the radio.|Họ quảng cáo trên đài.
+various|nhiều loại|The shirt comes in various colors.|Áo này có nhiều màu.
+variety|sự đa dạng|There is a wide variety of cheese.|Có rất nhiều loại phô mai.
+queue|hàng người đợi (Anh)|There was a long queue outside.|Bên ngoài có hàng dài người đợi.
+basket|cái giỏ|Put the apples in the basket.|Bỏ táo vào giỏ.
+option|lựa chọn|We have two options.|Mình có hai lựa chọn.

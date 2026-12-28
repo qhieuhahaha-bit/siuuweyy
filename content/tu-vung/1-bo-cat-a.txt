@@ -1,0 +1,462 @@
+# Người và đại từ
+i|tôi, mình|I am a student.|Mình là sinh viên.
+you|bạn, các bạn|You are very kind.|Bạn tốt bụng quá.
+he|anh ấy, ông ấy|He lives next door.|Anh ấy sống ở nhà bên.
+she|cô ấy, bà ấy|She speaks English well.|Cô ấy nói tiếng Anh giỏi.
+it|nó|It is on the table.|Nó ở trên bàn.
+we|chúng tôi, chúng ta|We are good friends.|Chúng mình là bạn tốt.
+they|họ, chúng nó|They live in Hanoi.|Họ sống ở Hà Nội.
+my|của tôi|This is my phone.|Đây là điện thoại của mình.
+your|của bạn|What is your name?|Tên của bạn là gì?
+his|của anh ấy|His car is new.|Xe của anh ấy mới.
+her|của cô ấy, cô ấy|I like her voice.|Mình thích giọng của cô ấy.
+its|của nó|The dog is in its bed.|Con chó đang nằm trong ổ của nó.
+our|của chúng tôi|Our house is small.|Nhà chúng mình nhỏ.
+their|của họ|Their children are at school.|Các con của họ đang ở trường.
+person|người|He is a friendly person.|Anh ấy là người thân thiện.
+people|mọi người, người ta|Many people love music.|Nhiều người yêu âm nhạc.
+man|người đàn ông|That man is my teacher.|Người đàn ông đó là thầy giáo của mình.
+woman|người phụ nữ|The woman is reading a book.|Người phụ nữ đang đọc sách.
+yourself|chính bạn|Tell me about yourself.|Hãy kể cho tôi nghe về bạn.
+everyone|mọi người, ai cũng|Everyone is here now.|Mọi người có mặt đủ rồi.
+# Động từ hay dùng nhất
+be|là, thì, ở|I want to be a doctor.|Mình muốn trở thành bác sĩ.
+have|có|I have two brothers.|Mình có hai anh trai.
+do|làm|What do you do?|Bạn làm nghề gì?
+get|nhận được, lấy|I get many emails every day.|Mỗi ngày mình nhận nhiều email.
+make|làm ra, tạo ra|She makes good coffee.|Cô ấy pha cà phê ngon.
+go|đi|I go to work by bus.|Mình đi làm bằng xe buýt.
+come|đến, tới|Please come to my party.|Tới dự tiệc của mình nhé.
+take|cầm, lấy, mang theo|Take your umbrella with you.|Mang ô theo nhé.
+give|cho, đưa|Can you give me a pen?|Bạn đưa mình cây bút được không?
+put|đặt, để|Put your bag on the chair.|Để túi của bạn lên ghế đi.
+use|dùng, sử dụng|Can I use your phone?|Mình dùng điện thoại của bạn được không?
+want|muốn|I want a glass of water.|Mình muốn một ly nước.
+need|cần|I need more time.|Mình cần thêm thời gian.
+like|thích|I like this song.|Mình thích bài hát này.
+love|yêu, rất thích|I love my family.|Mình yêu gia đình mình.
+find|tìm thấy|I can't find my keys.|Mình không tìm thấy chìa khóa.
+keep|giữ|You can keep the change.|Bạn giữ tiền thừa nhé.
+let|để cho, cho phép|Let me help you.|Để mình giúp bạn.
+try|thử, cố gắng|Try this cake.|Thử bánh này đi.
+start|bắt đầu|The film starts at eight.|Phim bắt đầu lúc tám giờ.
+# Từ nối và từ hỏi
+and|và|I like tea and coffee.|Mình thích trà và cà phê.
+or|hoặc, hay|Do you want rice or noodles?|Bạn muốn ăn cơm hay mì?
+but|nhưng|It is small but nice.|Nó nhỏ nhưng đẹp.
+because|bởi vì|I stayed home because I was sick.|Mình ở nhà vì bị ốm.
+so|vì vậy, nên|I was tired, so I went to bed.|Mình mệt nên đi ngủ.
+if|nếu|Call me if you need help.|Gọi mình nếu bạn cần giúp nhé.
+when|khi nào, khi|When is your birthday?|Sinh nhật bạn khi nào?
+what|cái gì|What is this?|Đây là cái gì?
+who|ai|Who is that girl?|Cô gái đó là ai?
+where|ở đâu|Where do you live?|Bạn sống ở đâu?
+why|tại sao|Why are you sad?|Sao bạn buồn?
+how|như thế nào|How are you today?|Hôm nay bạn thế nào?
+which|cái nào|Which color do you like?|Bạn thích màu nào?
+whose|của ai|Whose bag is this?|Túi này của ai?
+than|hơn (so sánh)|She is taller than me.|Cô ấy cao hơn mình.
+until|cho đến khi|Wait here until I come back.|Đợi ở đây cho đến khi mình quay lại.
+before|trước khi, trước|Wash your hands before dinner.|Rửa tay trước bữa tối nhé.
+after|sau khi, sau|I play football after school.|Mình chơi bóng đá sau giờ học.
+while|trong khi|I listen to music while I cook.|Mình nghe nhạc trong khi nấu ăn.
+although|mặc dù|Although it was late, we kept talking.|Mặc dù đã muộn, bọn mình vẫn nói chuyện.
+# Giới từ và vị trí
+in|trong, ở trong|The milk is in the fridge.|Sữa ở trong tủ lạnh.
+on|trên|Your book is on the desk.|Sách của bạn ở trên bàn.
+at|ở, tại, vào lúc|I am at the bus stop.|Mình đang ở trạm xe buýt.
+to|đến, tới|We are going to the beach.|Bọn mình đang đi ra biển.
+from|từ|I am from Vietnam.|Mình đến từ Việt Nam.
+with|với, cùng|Come with me.|Đi cùng mình nào.
+for|cho, dành cho|This gift is for you.|Món quà này dành cho bạn.
+of|của|He is a friend of mine.|Anh ấy là một người bạn của mình.
+by|bởi, bằng (phương tiện)|I came here by train.|Mình tới đây bằng tàu.
+about|về|This book is about animals.|Cuốn sách này nói về động vật.
+under|dưới|The cat is under the bed.|Con mèo ở dưới gầm giường.
+behind|phía sau|The park is behind the school.|Công viên ở phía sau trường.
+between|ở giữa (hai thứ)|I sat between my two sisters.|Mình ngồi giữa hai chị.
+near|gần|Is there a bank near here?|Gần đây có ngân hàng không?
+into|vào trong|She walked into the room.|Cô ấy bước vào phòng.
+over|phía trên, qua|The plane flew over the city.|Máy bay bay qua thành phố.
+above|bên trên|There is a clock above the door.|Có một cái đồng hồ phía trên cửa.
+around|xung quanh|We walked around the lake.|Bọn mình đi dạo quanh hồ.
+along|dọc theo|They ran along the river.|Họ chạy dọc bờ sông.
+across|băng qua, bên kia|The shop is across the street.|Cửa hàng ở bên kia đường.
+# Số đếm
+one|một|I have one question.|Mình có một câu hỏi.
+two|hai|She has two cats.|Cô ấy có hai con mèo.
+three|ba|We need three tickets.|Bọn mình cần ba vé.
+four|bốn|There are four chairs here.|Ở đây có bốn cái ghế.
+five|năm|The shop closes at five.|Cửa hàng đóng cửa lúc năm giờ.
+six|sáu|I wake up at six.|Mình thức dậy lúc sáu giờ.
+seven|bảy|There are seven days in a week.|Một tuần có bảy ngày.
+eight|tám|My son is eight years old.|Con trai tôi tám tuổi.
+nine|chín|The class has nine students.|Lớp có chín học sinh.
+ten|mười|It takes ten minutes.|Mất mười phút.
+twenty|hai mươi|My brother is twenty.|Anh mình hai mươi tuổi.
+hundred|một trăm|This costs a hundred dollars.|Cái này giá một trăm đô.
+thousand|một nghìn|A thousand people came to the show.|Một nghìn người đã tới xem buổi diễn.
+million|một triệu|The city has two million people.|Thành phố có hai triệu dân.
+first|đầu tiên, thứ nhất|This is my first job.|Đây là công việc đầu tiên của mình.
+second|thứ hai; giây|My room is on the second floor.|Phòng mình ở tầng hai.
+third|thứ ba|He finished in third place.|Anh ấy về đích thứ ba.
+half|một nửa|I ate half of the cake.|Mình đã ăn nửa cái bánh.
+number|số|What is your phone number?|Số điện thoại của bạn là gì?
+count|đếm|My daughter can count to fifty.|Con gái tôi đếm được đến năm mươi.
+# Thời gian trong ngày
+time|thời gian, giờ|What time is it?|Mấy giờ rồi?
+day|ngày|Have a nice day!|Chúc một ngày tốt lành!
+night|đêm|I slept well last night.|Đêm qua mình ngủ ngon.
+morning|buổi sáng|I run every morning.|Sáng nào mình cũng chạy bộ.
+afternoon|buổi chiều|See you this afternoon.|Chiều nay gặp nhé.
+evening|buổi tối|We watch TV in the evening.|Buổi tối nhà mình xem TV.
+hour|giờ, tiếng đồng hồ|The trip takes one hour.|Chuyến đi mất một tiếng.
+minute|phút|Wait a minute, please.|Đợi một phút nhé.
+moment|khoảnh khắc, lát|One moment, please.|Xin chờ một lát.
+clock|đồng hồ treo, để bàn|The clock on the wall is slow.|Đồng hồ trên tường chạy chậm.
+now|bây giờ|I am busy now.|Bây giờ mình bận.
+today|hôm nay|Today is my birthday.|Hôm nay là sinh nhật mình.
+tonight|tối nay|What are you doing tonight?|Tối nay bạn làm gì?
+tomorrow|ngày mai|I will call you tomorrow.|Mai mình gọi bạn nhé.
+yesterday|hôm qua|I met her yesterday.|Hôm qua mình gặp cô ấy.
+early|sớm|I get up early.|Mình dậy sớm.
+late|muộn, trễ|Sorry I'm late.|Xin lỗi, mình tới trễ.
+soon|sớm, chẳng bao lâu|See you soon.|Hẹn sớm gặp lại.
+again|lại, lần nữa|Please say that again.|Bạn nói lại lần nữa đi.
+already|đã, rồi|I have already eaten.|Mình ăn rồi.
+# Ngày, tháng và mùa
+monday|thứ Hai|The meeting is on Monday.|Cuộc họp vào thứ Hai.
+tuesday|thứ Ba|I have English on Tuesday.|Thứ Ba mình học tiếng Anh.
+wednesday|thứ Tư|The museum is closed on Wednesday.|Bảo tàng đóng cửa thứ Tư.
+thursday|thứ Năm|Let's meet on Thursday.|Mình gặp nhau thứ Năm nhé.
+friday|thứ Sáu|We go out every Friday.|Thứ Sáu nào bọn mình cũng đi chơi.
+saturday|thứ Bảy|I sleep late on Saturday.|Thứ Bảy mình ngủ dậy muộn.
+sunday|Chủ nhật|The family has lunch together on Sunday.|Chủ nhật cả nhà ăn trưa cùng nhau.
+week|tuần|I work five days a week.|Mình làm việc năm ngày một tuần.
+weekend|cuối tuần|What did you do last weekend?|Cuối tuần trước bạn làm gì?
+month|tháng|My rent is due every month.|Mình phải trả tiền nhà mỗi tháng.
+year|năm|Happy New Year!|Chúc mừng năm mới!
+date|ngày tháng; buổi hẹn|What is the date today?|Hôm nay là ngày bao nhiêu?
+january|tháng Một|It is cold in January.|Tháng Một trời lạnh.
+june|tháng Sáu|School ends in June.|Tháng Sáu trường nghỉ.
+october|tháng Mười|Her birthday is in October.|Sinh nhật cô ấy vào tháng Mười.
+spring|mùa xuân|Flowers open in spring.|Hoa nở vào mùa xuân.
+summer|mùa hè|We swim a lot in summer.|Mùa hè bọn mình đi bơi nhiều.
+autumn|mùa thu|The leaves are yellow in autumn.|Lá vàng vào mùa thu.
+winter|mùa đông|I wear a coat in winter.|Mùa đông mình mặc áo khoác.
+holiday|ngày lễ, kỳ nghỉ|Where are you going for the holiday?|Kỳ nghỉ này bạn đi đâu?
+# Mức độ và tần suất
+always|luôn luôn|She always smiles.|Cô ấy lúc nào cũng cười.
+usually|thường thường|I usually walk to school.|Mình thường đi bộ tới trường.
+often|thường, hay|We often eat out.|Nhà mình hay đi ăn ngoài.
+sometimes|thỉnh thoảng|Sometimes I cook dinner.|Thỉnh thoảng mình nấu bữa tối.
+never|không bao giờ|I never drink coffee at night.|Mình không bao giờ uống cà phê buổi tối.
+ever|từng, bao giờ|Have you ever been to Japan?|Bạn từng tới Nhật bao giờ chưa?
+very|rất|This soup is very hot.|Món súp này rất nóng.
+really|thật sự, rất|I really like your shirt.|Mình thật sự thích áo của bạn.
+too|quá; cũng|This bag is too heavy.|Cái túi này nặng quá.
+also|cũng|He also speaks French.|Anh ấy cũng nói tiếng Pháp.
+only|chỉ|I only have five dollars.|Mình chỉ có năm đô.
+just|chỉ, vừa mới|I just got home.|Mình vừa về tới nhà.
+still|vẫn, vẫn còn|Are you still at work?|Bạn vẫn đang ở chỗ làm à?
+yet|chưa (câu hỏi, phủ định)|I haven't finished yet.|Mình chưa làm xong.
+almost|gần như, suýt|Dinner is almost ready.|Bữa tối gần xong rồi.
+enough|đủ|Do you have enough money?|Bạn có đủ tiền không?
+quite|khá|The test was quite easy.|Bài kiểm tra khá dễ.
+pretty|khá; xinh đẹp|It's pretty cold today.|Hôm nay khá lạnh.
+maybe|có lẽ|Maybe he is at home.|Có lẽ anh ấy ở nhà.
+perhaps|có lẽ (trang trọng hơn)|Perhaps we should wait.|Có lẽ chúng ta nên đợi.
+# Lượng ít, lượng nhiều
+all|tất cả|All my friends are here.|Tất cả bạn bè mình ở đây.
+some|một vài, một ít|I need some help.|Mình cần chút giúp đỡ.
+any|bất kỳ, nào|Do you have any questions?|Bạn có câu hỏi nào không?
+many|nhiều (đếm được)|She has many books.|Cô ấy có nhiều sách.
+much|nhiều (không đếm được)|We don't have much time.|Chúng ta không có nhiều thời gian.
+more|nhiều hơn, thêm|Can I have more rice?|Cho mình thêm cơm được không?
+most|hầu hết, nhất|Most students like this class.|Hầu hết học sinh thích lớp này.
+few|ít, một vài|I know a few people here.|Mình quen vài người ở đây.
+little|ít; nhỏ|I speak a little English.|Mình nói được một ít tiếng Anh.
+less|ít hơn|I eat less sugar now.|Giờ mình ăn ít đường hơn.
+least|ít nhất|It takes at least an hour.|Mất ít nhất một tiếng.
+each|mỗi|Each child gets a gift.|Mỗi em nhận một món quà.
+every|mọi, mỗi|I study English every day.|Ngày nào mình cũng học tiếng Anh.
+both|cả hai|Both answers are right.|Cả hai câu trả lời đều đúng.
+other|khác|Where is the other shoe?|Chiếc giày kia đâu rồi?
+another|một cái khác, thêm một|Would you like another drink?|Bạn uống thêm ly nữa không?
+several|một vài, nhiều|I called you several times.|Mình đã gọi bạn mấy lần.
+part|phần|This is the best part of the film.|Đây là phần hay nhất của phim.
+whole|toàn bộ|We ate the whole pizza.|Bọn mình ăn hết cả cái pizza.
+lot|rất nhiều|Thanks a lot!|Cảm ơn nhiều nhé!
+# Trợ động từ và từ nhỏ
+a|một (trước danh từ)|I see a bird.|Mình thấy một con chim.
+the|(từ chỉ vật đã xác định)|Close the door, please.|Đóng cửa lại giúp mình.
+can|có thể|I can swim.|Mình biết bơi.
+could|có thể (lịch sự, quá khứ)|Could you help me?|Bạn giúp mình được không?
+will|sẽ|It will rain tonight.|Tối nay trời sẽ mưa.
+would|sẽ (lịch sự, giả định)|I would like some tea.|Cho mình xin chút trà.
+should|nên|You should see a doctor.|Bạn nên đi khám.
+must|phải|You must stop at the red light.|Bạn phải dừng khi đèn đỏ.
+may|có thể, có lẽ|May I come in?|Tôi vào được không?
+might|có thể (không chắc)|I might be late.|Có thể mình sẽ tới trễ.
+not|không|I am not hungry.|Mình không đói.
+no|không|No, thank you.|Không, cảm ơn.
+yes|vâng, có|Yes, I know him.|Có, mình biết anh ấy.
+okay|được, ổn|Okay, let's go.|Được, mình đi thôi.
+please|làm ơn, vui lòng|Please sit down.|Mời ngồi.
+this|này, cái này|This is my room.|Đây là phòng mình.
+that|đó, cái đó|That is a good idea.|Đó là ý hay.
+here|ở đây|Come here, please.|Lại đây nhé.
+there|ở đó, kia|Put it over there.|Để nó ở đằng kia.
+then|sau đó, lúc đó|We ate, then we went home.|Bọn mình ăn, sau đó về nhà.
+# Gia đình
+family|gia đình|My family is very big.|Gia đình mình rất đông.
+mother|mẹ|My mother is a nurse.|Mẹ mình là y tá.
+father|bố|His father drives a taxi.|Bố bạn ấy lái taxi.
+mom|mẹ (thân mật)|Mom, I'm home!|Mẹ ơi, con về rồi!
+dad|bố (thân mật)|My dad loves football.|Bố mình mê bóng đá.
+parent|bố hoặc mẹ|My parents live in the countryside.|Bố mẹ mình sống ở quê.
+son|con trai|Their son is three years old.|Con trai họ ba tuổi.
+daughter|con gái|She has one daughter.|Chị ấy có một cô con gái.
+brother|anh, em trai|My brother plays the guitar.|Anh mình chơi ghi-ta.
+sister|chị, em gái|Her sister is a teacher.|Chị cô ấy là giáo viên.
+baby|em bé|The baby is sleeping.|Em bé đang ngủ.
+child|đứa trẻ, con|Every child needs love.|Đứa trẻ nào cũng cần yêu thương.
+kid|đứa trẻ (thân mật)|The kids are playing outside.|Bọn trẻ đang chơi ngoài trời.
+boy|con trai, cậu bé|The boy is eating an apple.|Cậu bé đang ăn táo.
+girl|con gái, cô bé|That girl can sing well.|Cô bé đó hát hay.
+husband|chồng|Her husband is a cook.|Chồng cô ấy là đầu bếp.
+wife|vợ|His wife works in a bank.|Vợ anh ấy làm ở ngân hàng.
+grandmother|bà|My grandmother tells great stories.|Bà mình kể chuyện rất hay.
+grandfather|ông|My grandfather is seventy.|Ông mình bảy mươi tuổi.
+uncle|chú, bác, cậu|My uncle has a farm.|Chú mình có một nông trại.
+# Bạn bè và mối quan hệ
+friend|bạn|She is my best friend.|Cô ấy là bạn thân nhất của mình.
+boyfriend|bạn trai|Her boyfriend is from Canada.|Bạn trai cô ấy đến từ Canada.
+girlfriend|bạn gái|He bought flowers for his girlfriend.|Anh ấy mua hoa cho bạn gái.
+couple|cặp đôi; một vài|The couple has two children.|Cặp vợ chồng có hai con.
+neighbor|hàng xóm|Our neighbor is very quiet.|Hàng xóm nhà mình rất yên lặng.
+guest|khách|We have guests tonight.|Tối nay nhà mình có khách.
+partner|đối tác, bạn cùng cặp|Practice with your partner.|Hãy luyện tập với bạn cùng cặp.
+group|nhóm|Our group has five people.|Nhóm mình có năm người.
+team|đội|Which team do you like?|Bạn thích đội nào?
+member|thành viên|She is a member of our club.|Cô ấy là thành viên câu lạc bộ mình.
+club|câu lạc bộ|I joined the music club.|Mình đã tham gia câu lạc bộ âm nhạc.
+guy|anh chàng, gã|He is a nice guy.|Anh ấy là người dễ mến.
+name|tên|Write your name here.|Viết tên bạn vào đây.
+age|tuổi|We are the same age.|Bọn mình bằng tuổi nhau.
+adult|người lớn|Tickets for adults cost ten dollars.|Vé người lớn giá mười đô.
+young|trẻ|He is too young to drive.|Cậu ấy còn quá trẻ để lái xe.
+old|già, cũ|This is an old photo.|Đây là một tấm ảnh cũ.
+marry|kết hôn, cưới|They want to marry next year.|Họ muốn cưới vào năm sau.
+single|độc thân; đơn|My brother is still single.|Anh mình vẫn độc thân.
+together|cùng nhau|Let's eat together.|Mình ăn cùng nhau đi.
+# Cơ thể
+body|cơ thể|Water is good for your body.|Nước tốt cho cơ thể bạn.
+head|đầu|My head hurts.|Mình đau đầu.
+face|khuôn mặt|Wash your face first.|Rửa mặt trước đi.
+hair|tóc|She has long hair.|Cô ấy có mái tóc dài.
+eye|mắt|He has brown eyes.|Anh ấy có đôi mắt nâu.
+ear|tai|The dog has big ears.|Con chó có đôi tai to.
+nose|mũi|My nose is cold.|Mũi mình lạnh.
+mouth|miệng|Open your mouth, please.|Há miệng ra giúp tôi.
+tooth|răng|My tooth hurts.|Mình đau răng.
+neck|cổ|She has a gold chain around her neck.|Cô ấy đeo dây chuyền vàng ở cổ.
+shoulder|vai|He put his hand on my shoulder.|Anh ấy đặt tay lên vai mình.
+arm|cánh tay|She broke her arm.|Cô ấy bị gãy tay.
+hand|bàn tay|Raise your hand.|Giơ tay lên.
+finger|ngón tay|I cut my finger.|Mình bị đứt ngón tay.
+leg|chân|My legs are tired.|Chân mình mỏi rồi.
+knee|đầu gối|He fell and hurt his knee.|Anh ấy ngã và bị đau đầu gối.
+foot|bàn chân|My left foot is bigger.|Bàn chân trái của mình to hơn.
+heart|trái tim|My heart is beating fast.|Tim mình đang đập nhanh.
+skin|da|Her skin is very soft.|Da cô ấy rất mềm.
+bone|xương|Dogs love bones.|Chó rất thích xương.
+# Sức khỏe
+health|sức khỏe|Good health is important.|Sức khỏe tốt rất quan trọng.
+healthy|khỏe mạnh|Fruit is a healthy snack.|Trái cây là món ăn vặt tốt cho sức khỏe.
+sick|ốm|I feel sick today.|Hôm nay mình thấy ốm.
+hurt|đau, làm đau|Does your back hurt?|Lưng bạn có đau không?
+pain|cơn đau|I have a pain in my leg.|Mình bị đau ở chân.
+doctor|bác sĩ|The doctor is very kind.|Bác sĩ rất tử tế.
+nurse|y tá|The nurse gave me some water.|Y tá đưa mình chút nước.
+hospital|bệnh viện|He is in the hospital.|Anh ấy đang nằm viện.
+medicine|thuốc|Take this medicine after lunch.|Uống thuốc này sau bữa trưa.
+patient|bệnh nhân; kiên nhẫn|The patient is feeling better.|Bệnh nhân đang thấy đỡ hơn.
+tired|mệt|I'm too tired to cook.|Mình mệt quá, không nấu ăn nổi.
+rest|nghỉ ngơi; phần còn lại|You need to rest.|Bạn cần nghỉ ngơi.
+sleep|ngủ|I sleep eight hours a night.|Mình ngủ tám tiếng mỗi đêm.
+wake|thức dậy|I wake up at seven.|Mình thức dậy lúc bảy giờ.
+exercise|tập thể dục; bài tập|She exercises every morning.|Sáng nào cô ấy cũng tập thể dục.
+strong|khỏe, mạnh|You are very strong.|Bạn khỏe thật.
+weak|yếu|He is still weak after the illness.|Sau trận ốm anh ấy vẫn yếu.
+blood|máu|There is blood on your shirt.|Có máu trên áo bạn.
+safe|an toàn|This street is safe at night.|Con phố này an toàn vào ban đêm.
+die|chết, qua đời|The plant will die without water.|Cây sẽ chết nếu không có nước.
+# Đồ ăn
+food|đồ ăn|The food here is great.|Đồ ăn ở đây rất ngon.
+rice|cơm, gạo|We eat rice every day.|Nhà mình ăn cơm mỗi ngày.
+bread|bánh mì|I had bread for breakfast.|Mình ăn sáng bằng bánh mì.
+meat|thịt|She doesn't eat meat.|Cô ấy không ăn thịt.
+chicken|gà, thịt gà|I like fried chicken.|Mình thích gà rán.
+beef|thịt bò|The beef is very soft.|Thịt bò mềm lắm.
+fish|cá|We caught three fish.|Bọn mình bắt được ba con cá.
+egg|trứng|I want two eggs, please.|Cho mình hai quả trứng.
+cheese|phô mai|There is cheese on the pizza.|Trên pizza có phô mai.
+soup|súp, canh|This soup needs salt.|Món canh này thiếu muối.
+cake|bánh ngọt|She made a chocolate cake.|Cô ấy làm một chiếc bánh sô-cô-la.
+sugar|đường|No sugar in my tea, please.|Trà của mình đừng cho đường nhé.
+salt|muối|Pass me the salt, please.|Đưa mình lọ muối với.
+chocolate|sô-cô-la|Do you like dark chocolate?|Bạn có thích sô-cô-la đen không?
+cream|kem|I take cream in my coffee.|Mình uống cà phê có kem.
+breakfast|bữa sáng|Breakfast is at seven.|Bữa sáng lúc bảy giờ.
+lunch|bữa trưa|Let's have lunch together.|Mình ăn trưa cùng nhau đi.
+dinner|bữa tối|Dinner is ready!|Bữa tối xong rồi!
+meal|bữa ăn|It was a wonderful meal.|Đó là một bữa ăn tuyệt vời.
+hungry|đói|Are you hungry?|Bạn có đói không?
+# Trái cây, rau và đồ uống
+fruit|trái cây|Eat more fruit.|Ăn nhiều trái cây vào.
+vegetable|rau củ|Children should eat vegetables.|Trẻ em nên ăn rau.
+apple|táo|An apple a day is good for you.|Mỗi ngày một quả táo thì tốt cho bạn.
+orange|cam; màu cam|I drank a glass of orange juice.|Mình uống một ly nước cam.
+banana|chuối|Monkeys love bananas.|Khỉ rất thích chuối.
+potato|khoai tây|She is cutting potatoes.|Cô ấy đang cắt khoai tây.
+tomato|cà chua|These tomatoes are fresh.|Cà chua này tươi.
+carrot|cà rốt|Rabbits eat carrots.|Thỏ ăn cà rốt.
+drink|uống; đồ uống|Drink more water.|Uống nhiều nước vào.
+water|nước|Can I have some water?|Cho mình xin chút nước được không?
+milk|sữa|The baby wants milk.|Em bé muốn uống sữa.
+tea|trà|Would you like some tea?|Bạn uống trà không?
+coffee|cà phê|I drink coffee in the morning.|Mình uống cà phê buổi sáng.
+juice|nước ép|This juice is too sweet.|Nước ép này ngọt quá.
+beer|bia|He doesn't drink beer.|Anh ấy không uống bia.
+ice|đá, nước đá|No ice, please.|Không đá nhé.
+sweet|ngọt|This mango is very sweet.|Quả xoài này ngọt lắm.
+fresh|tươi|I bought some fresh fish.|Mình mua ít cá tươi.
+taste|có vị; nếm|It tastes like lemon.|Nó có vị như chanh.
+delicious|ngon|The noodles are delicious.|Món mì ngon tuyệt.
+# Nấu ăn và nhà bếp
+kitchen|nhà bếp|Mom is in the kitchen.|Mẹ đang ở trong bếp.
+cook|nấu ăn; đầu bếp|Can you cook?|Bạn biết nấu ăn không?
+cut|cắt|Cut the apple in half.|Cắt đôi quả táo ra.
+knife|con dao|Be careful with that knife.|Cẩn thận với con dao đó.
+spoon|cái thìa|I need a spoon for my soup.|Mình cần một cái thìa để ăn súp.
+bowl|cái bát, tô|She ate a bowl of rice.|Cô ấy ăn một bát cơm.
+plate|cái đĩa|Put the cake on a plate.|Đặt bánh lên đĩa đi.
+cup|cái cốc, tách|Would you like a cup of tea?|Bạn muốn một tách trà không?
+glass|cái ly; thủy tinh|The glass is empty.|Cái ly trống rồi.
+bottle|cái chai|I bought a bottle of water.|Mình mua một chai nước.
+wash|rửa, giặt|I wash the dishes after dinner.|Mình rửa bát sau bữa tối.
+dish|món ăn; bát đĩa|This dish is from Hue.|Món này là của Huế.
+hot|nóng|Careful, the pan is hot.|Cẩn thận, chảo nóng đấy.
+cold|lạnh|My tea is cold.|Trà của mình nguội rồi.
+warm|ấm|The bread is still warm.|Bánh mì vẫn còn ấm.
+fire|lửa, đám cháy|We cooked fish over the fire.|Bọn mình nướng cá trên lửa.
+restaurant|nhà hàng|This restaurant is always busy.|Nhà hàng này lúc nào cũng đông.
+menu|thực đơn|Can we see the menu?|Cho chúng tôi xem thực đơn nhé?
+eat|ăn|We eat at seven.|Nhà mình ăn lúc bảy giờ.
+smell|có mùi; ngửi|The soup smells good.|Món canh thơm quá.
+# Nhà cửa
+house|ngôi nhà|They bought a new house.|Họ mua một ngôi nhà mới.
+home|nhà, tổ ấm|I want to go home.|Mình muốn về nhà.
+room|căn phòng|My room has one window.|Phòng mình có một cửa sổ.
+bedroom|phòng ngủ|The bedroom is upstairs.|Phòng ngủ ở tầng trên.
+bathroom|phòng tắm|Where is the bathroom?|Phòng tắm ở đâu?
+hall|hành lang, hội trường|The hall is full of students.|Hội trường đầy học sinh.
+door|cửa ra vào|Please close the door.|Đóng cửa giúp mình.
+window|cửa sổ|Open the window, please.|Mở cửa sổ giúp mình.
+wall|bức tường|There is a map on the wall.|Có một tấm bản đồ trên tường.
+floor|sàn nhà; tầng|The floor is wet.|Sàn nhà ướt.
+garden|khu vườn|My mother grows roses in the garden.|Mẹ mình trồng hoa hồng trong vườn.
+yard|sân|The kids are in the yard.|Bọn trẻ ở ngoài sân.
+key|chìa khóa|I lost my key.|Mình làm mất chìa khóa.
+gate|cổng|Wait for me at the gate.|Đợi mình ở cổng nhé.
+stairs|cầu thang|Take the stairs to the second floor.|Đi cầu thang lên tầng hai.
+roof|mái nhà|The cat is on the roof.|Con mèo ở trên mái nhà.
+build|xây|They are building a school.|Họ đang xây một ngôi trường.
+clean|sạch; dọn dẹp|I clean my room on Sunday.|Chủ nhật mình dọn phòng.
+dirty|bẩn|Your shoes are dirty.|Giày của bạn bẩn rồi.
+live|sống|I live near the station.|Mình sống gần ga.
+# Đồ đạc trong nhà
+table|cái bàn|Dinner is on the table.|Bữa tối ở trên bàn.
+chair|cái ghế|Take a chair and sit down.|Lấy ghế ngồi đi.
+desk|bàn học, bàn làm việc|My desk is next to the window.|Bàn của mình cạnh cửa sổ.
+bed|cái giường|Go to bed early tonight.|Tối nay đi ngủ sớm nhé.
+lamp|cái đèn|Turn on the lamp, please.|Bật đèn giúp mình.
+light|ánh sáng, đèn; nhẹ|There isn't much light here.|Ở đây không có nhiều ánh sáng.
+mirror|cái gương|She is looking in the mirror.|Cô ấy đang soi gương.
+box|cái hộp|What is in the box?|Trong hộp có gì vậy?
+bag|cái túi|My bag is very heavy.|Túi của mình nặng lắm.
+shower|vòi sen; tắm|I take a shower every night.|Tối nào mình cũng tắm.
+bath|bồn tắm; tắm bồn|He is having a bath.|Anh ấy đang tắm bồn.
+toy|đồ chơi|The baby loves this toy.|Em bé rất thích món đồ chơi này.
+picture|bức tranh, ảnh|Look at this picture.|Nhìn bức tranh này đi.
+radio|đài ra-đi-ô|My dad listens to the radio.|Bố mình nghe đài.
+television|ti vi|We bought a new television.|Nhà mình mua ti vi mới.
+machine|máy móc|The coffee machine is broken.|Máy pha cà phê bị hỏng.
+tool|dụng cụ|I need a tool to open this.|Mình cần dụng cụ để mở cái này.
+thing|đồ vật, điều|I have many things to do.|Mình có nhiều việc phải làm.
+break|làm vỡ; giờ nghỉ|Don't break the glass.|Đừng làm vỡ ly.
+fix|sửa|Can you fix my bike?|Bạn sửa xe đạp cho mình được không?
+# Quần áo
+clothes|quần áo|I need new clothes.|Mình cần quần áo mới.
+shirt|áo sơ mi|He is wearing a white shirt.|Anh ấy mặc áo sơ mi trắng.
+dress|váy liền; mặc đồ|She bought a red dress.|Cô ấy mua một chiếc váy đỏ.
+skirt|chân váy|This skirt is too short.|Chân váy này ngắn quá.
+coat|áo khoác dài|Put on your coat.|Mặc áo khoác vào.
+jacket|áo khoác|I like your jacket.|Mình thích áo khoác của bạn.
+hat|mũ|He always wears a hat.|Anh ấy luôn đội mũ.
+shoe|giày|These shoes are comfortable.|Đôi giày này thoải mái.
+sock|tất, vớ|I can't find my other sock.|Mình không tìm thấy chiếc tất kia.
+ring|nhẫn; reo|She has a gold ring.|Cô ấy có chiếc nhẫn vàng.
+glasses|kính mắt|I need glasses to read.|Mình cần đeo kính để đọc.
+pocket|túi áo, túi quần|The key is in my pocket.|Chìa khóa ở trong túi áo mình.
+wear|mặc, đeo, đội|What will you wear tonight?|Tối nay bạn mặc gì?
+size|cỡ|What size do you need?|Bạn cần cỡ nào?
+fit|vừa vặn|These jeans don't fit me.|Quần jeans này không vừa với mình.
+tight|chật|My shoes are too tight.|Giày của mình chật quá.
+pair|đôi, cặp|I need a pair of socks.|Mình cần một đôi tất.
+beautiful|đẹp|What a beautiful dress!|Váy đẹp quá!
+style|phong cách, kiểu|I love her style.|Mình rất thích phong cách của cô ấy.
+fashion|thời trang|She works in fashion.|Cô ấy làm trong ngành thời trang.
+# Màu sắc và hình dáng
+color|màu sắc|What color is your car?|Xe của bạn màu gì?
+red|đỏ|I have a red bike.|Mình có chiếc xe đạp đỏ.
+blue|xanh dương|The sky is blue.|Bầu trời xanh.
+green|xanh lá|The trees are green.|Cây cối xanh tươi.
+yellow|vàng|She wore a yellow hat.|Cô ấy đội mũ vàng.
+black|đen|My cat is black.|Con mèo của mình màu đen.
+white|trắng|The wall is white.|Bức tường màu trắng.
+brown|nâu|He has brown shoes.|Anh ấy có đôi giày nâu.
+pink|hồng|She likes pink flowers.|Cô ấy thích hoa màu hồng.
+gray|xám|The sky is gray today.|Hôm nay trời xám xịt.
+gold|vàng (kim loại)|This ring is made of gold.|Chiếc nhẫn này làm bằng vàng.
+bright|sáng, tươi sáng|The sun is very bright.|Mặt trời rất chói.
+dark|tối|It gets dark at six.|Sáu giờ thì trời tối.
+big|to, lớn|They have a big house.|Họ có một ngôi nhà to.
+small|nhỏ|My phone is small.|Điện thoại của mình nhỏ.
+large|lớn, rộng|I want a large coffee.|Cho mình cà phê cỡ lớn.
+long|dài|It was a long day.|Đó là một ngày dài.
+short|ngắn, thấp|He is short but strong.|Anh ấy thấp nhưng khỏe.
+round|tròn|We have a round table.|Nhà mình có cái bàn tròn.
+circle|hình tròn, vòng tròn|Draw a circle on the paper.|Vẽ một hình tròn lên giấy.
+# Mô tả đồ vật
+new|mới|I have a new job.|Mình có công việc mới.
+good|tốt, hay|That was a good movie.|Đó là một bộ phim hay.
+bad|xấu, tệ|I had a bad dream.|Mình gặp ác mộng.
+best|tốt nhất|This is the best soup in town.|Đây là món súp ngon nhất thị trấn.
+better|tốt hơn|I feel better today.|Hôm nay mình thấy đỡ hơn.
+nice|đẹp, dễ thương|What a nice garden!|Khu vườn đẹp quá!
+great|tuyệt vời|You did a great job.|Bạn làm tốt lắm.
+heavy|nặng|This box is heavy.|Cái hộp này nặng.
+easy|dễ|The first question is easy.|Câu đầu tiên dễ.
+hard|khó; cứng|Chinese is hard to write.|Tiếng Trung khó viết.
+soft|mềm|This bed is so soft.|Cái giường này mềm quá.
+fast|nhanh|He runs very fast.|Anh ấy chạy rất nhanh.
+slow|chậm|The internet is slow today.|Hôm nay mạng chậm.
+high|cao|That wall is too high.|Bức tường đó cao quá.
+low|thấp|The price is very low.|Giá rất thấp.
+full|đầy, no|I'm full, thank you.|Mình no rồi, cảm ơn.
+empty|trống, rỗng|The fridge is empty.|Tủ lạnh trống rỗng.
+dry|khô|My hair is dry now.|Tóc mình khô rồi.
+wet|ướt|My shoes are wet.|Giày mình ướt rồi.
+important|quan trọng|This meeting is important.|Cuộc họp này quan trọng.

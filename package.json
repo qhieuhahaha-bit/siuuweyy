@@ -10,6 +10,7 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
+    "tu-vung": "node scripts/tao-tu-vung.mjs",
     "bai-hoc": "node --experimental-strip-types --no-warnings scripts/tao-bai-hoc.mjs"
   },
   "dependencies": {

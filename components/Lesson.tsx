@@ -36,7 +36,7 @@ export function Lesson({ slug, content, next, preview }: { slug: string; content
         )}
         {step === 1 && <Cards words={content.words} />}
         {step === 2 && <Speaking lines={content.speak} />}
-        {step === 3 && <Quiz onDone={() => preview || markDone(slug)} questions={content.quiz} next={next} />}
+        {step === 3 && <Quiz onDone={() => preview || markDone(slug)} questions={content.quiz} next={next && { href: `/bai-hoc/${next.slug}`, label: `Học bài tiếp: ${next.title}` }} back={{ href: "/lo-trinh", label: "Về lộ trình" }} perfect="Bạn đã nắm chắc bài này." again="Nghe lại hội thoại một lần nữa sẽ giúp bạn nhớ những câu vừa sai." />}
         {step < 3 && <button className="btn step-next" onClick={() => go(step + 1)}>Sang phần {steps[step + 1].toLowerCase()}</button>}
       </section>
     </>
@@ -173,7 +173,9 @@ function Speaking({ lines }: { lines: LessonContent["speak"] }) {
   );
 }
 
-function Quiz({ onDone, questions, next }: { onDone: () => void; questions: Question[]; next?: { slug: string; title: string } }) {
+type Go = { href: string; label: string };
+export function Quiz({ onDone, onAnswer, questions, next, back, perfect, again }: { onDone?: () => void; onAnswer?: (i: number, right: boolean) => void; questions: Question[]; next?: Go; back: Go; perfect: string; again: string }) {
+  const go = next ?? back;
   const [i, setI] = useState(0);
   const [pick, setPick] = useState<number | null>(null);
   const [score, setScore] = useState(0);
@@ -184,16 +186,16 @@ function Quiz({ onDone, questions, next }: { onDone: () => void; questions: Ques
     return (
       <div className="quiz">
         <h3 ref={title} tabIndex={-1}>Đúng {score} trên {questions.length} câu</h3>
-        <p className="lead">{score === questions.length ? "Bạn đã nắm chắc bài này." : "Nghe lại hội thoại một lần nữa sẽ giúp bạn nhớ những câu vừa sai."}</p>
+        <p className="lead">{score === questions.length ? perfect : again}</p>
         <div className="controls">
-          {next ? <Link className="btn" href={`/bai-hoc/${next.slug}`}>Học bài tiếp: {next.title}</Link> : <Link className="btn" href="/lo-trinh">Về lộ trình</Link>}
+          <Link className="btn" href={go.href}>{go.label}</Link>
           <button className="toggle" onClick={() => { setI(0); setPick(null); setScore(0); }}>Làm lại</button>
         </div>
       </div>
     );
 
   const forward = () => {
-    if (i + 1 === questions.length) onDone();
+    if (i + 1 === questions.length) onDone?.();
     setI(i + 1);
     setPick(null);
     requestAnimationFrame(() => title.current?.focus());
@@ -209,6 +211,7 @@ function Quiz({ onDone, questions, next }: { onDone: () => void; questions: Ques
             <button key={o} data-state={state} aria-disabled={pick !== null} onClick={() => {
               if (pick !== null) return;
               setPick(n);
+              onAnswer?.(i, n === q.answer);
               if (n === q.answer) setScore(score + 1);
             }}>
               {o}
