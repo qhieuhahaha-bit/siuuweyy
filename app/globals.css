@@ -50,7 +50,9 @@ a { color: var(--deep); }
 
 .site-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; padding-block: 2rem; color: var(--muted); }
 
-.water { display: block; width: 100%; height: 100%; }
+/* Luôn nằm ngoài dòng chảy: nếu không, canvas tự kéo cao khung chứa nó mãi */
+.water { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+:is(.lesson-water, .auth-water, .sample-water, .closing) { position: relative; }
 .water-shore { background: linear-gradient(115deg, #f1ece7 38%, #fff 42%, var(--sky) 52%, var(--teal)); }
 .water-pool { background: linear-gradient(35deg, var(--teal), var(--sky) 45%, #eef4f1); }
 .disc { display: grid; place-content: center; justify-items: center; gap: 0.35rem; aspect-ratio: 1; border-radius: 50%; border: 0; background: var(--teal); color: #fff; text-align: center; text-decoration: none; box-shadow: 0 0 0 var(--ring, 10px) var(--paper); transition: background-color 0.2s, transform 0.3s var(--ease); }
@@ -125,7 +127,6 @@ a { color: var(--deep); }
 .tick { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.9375rem; }
 
 .closing { position: relative; height: clamp(26rem, 56cqw, 46rem); display: grid; place-items: center; }
-.closing .water { position: absolute; inset: 0; }
 .closing .disc { position: relative; width: clamp(15rem, 25cqw, 22rem); padding: 1.5rem; }
 .closing .disc span { font: 400 clamp(2rem, 3.4cqw, 3rem) / 1.2 var(--display); }
 
@@ -365,6 +366,7 @@ dialog::backdrop { background: rgb(11 54 64 / 0.6); }
 .simple > * { min-width: 0; }
 
 /* Góc bo theo khung chính */
+.options button { border-radius: 1rem; }
 .scene, .object, .next-up .scene { border-radius: 1.75rem; }
 .object, .lesson-water, .auth-water, .sample-water { overflow: hidden; }
 .topics img { border-radius: 1.25rem; }
@@ -470,3 +472,15 @@ dialog::backdrop { background: rgb(11 54 64 / 0.6); }
 .plain { background: none; border: 0; padding: 0; gap: 0.4rem; color: var(--deep); text-decoration: underline; }
 .card-vi { font-size: clamp(1.75rem, 1.4rem + 1.5cqw, 2.5rem); }
 .lesson-words { width: auto; margin-inline: var(--edge); }
+/* Điện thoại rất hẹp: bỏ mũi tên trong nút để chữ không tràn */
+@media (max-width: 359px) {
+  .site-head { padding-inline: 0.9rem; gap: 0.5rem; }
+  .site-head .pill { padding-inline: 1rem; }
+  .site-head .pill-end { display: none; }
+  .brand { gap: 0.5rem; font-size: 1rem; }
+  .side li a { font-size: 0.75rem; }
+  .side ul { padding-inline: 0; }
+  .side li a span { white-space: nowrap; }
+  .featured { grid-template-columns: 1fr; }
+  .featured img { min-height: 0; aspect-ratio: 16 / 9; }
+}
