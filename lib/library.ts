@@ -70,8 +70,8 @@ export const library = { h: build("h"), c: build("c") };
 
 /** p: phiên âm từng chữ, cách nhau bằng khoảng trắng. t: đầu và cuối của từng chữ, tính bằng phần trăm giây, -1 là không có. */
 export type Mark = { p: string; t?: number[] };
-/** Bài dài: s là [giây bắt đầu, giây kết thúc, câu, nghĩa, mốc từng chữ, phiên âm]. link rỗng: bài tự soạn, giọng máy. */
-export type LongLesson = { title: string; link: string; s: [number, number, string, string, number[], string][]; w: (Vocab & { level: string })[] };
+/** Bài dài: s là [giây bắt đầu, giây kết thúc, câu, nghĩa, mốc từng chữ, phiên âm]. link rỗng: bài tự soạn, giọng máy. m: nghĩa do máy dịch. */
+export type LongLesson = { title: string; link: string; m?: 1; s: [number, number, string, string, number[], string][]; w: (Vocab & { level: string })[] };
 export const audioOf = (id: string) => `/bai-nghe/${id}.mp3`;
 const kept = new Map<string, Promise<unknown>>();
 function load<T>(url: string): Promise<T> {

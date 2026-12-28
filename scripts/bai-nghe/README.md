@@ -10,6 +10,6 @@ Các lệnh chạy trong một thư mục làm việc riêng, ngoài kho mã, c�
 
 Trình độ của bài ước tính từ tỉ lệ từ B1 trở lên (dữ liệu cefrpy) và độ dài câu. Từ mới chọn tự động từ kho từ của website nên nghĩa ghi ở đó là nghĩa hay gặp, có thể khác nghĩa trong bài.
 
-6. `chu.py`: chạy sau cùng, và sau `bai-de.py`. Thêm nghĩa từng câu (lấy ở `content/thu-vien/dich/<id>.json`), mốc từng chữ và phiên âm từng chữ, để bấm vào chữ nào nghe đúng chữ đó. Bài ngắn ghi vào `public/chu`.
+6. `chu.py`: chạy sau cùng, và sau `bai-de.py`. Thêm nghĩa từng câu (lấy ở `content/thu-vien/dich/<id>.json`; chưa có thì lấy bản máy dịch ở `dich-may`, dịch bằng mô hình Anh–Việt của Mozilla, MPL 2.0, và website có ghi rõ), mốc từng chữ và phiên âm từng chữ, để bấm vào chữ nào nghe đúng chữ đó. Bài ngắn ghi vào `public/chu`.
 
 Bài dài A1 (`content/bai-de/a1.txt`) do website tự soạn, thu bằng giọng máy với `bai-de.py`, mã bài bắt đầu bằng `de-`.

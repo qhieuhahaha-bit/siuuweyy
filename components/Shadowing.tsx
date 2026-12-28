@@ -23,7 +23,7 @@ import { WordItem } from "./WordSet";
 const steps = ["Nghe hiểu", "Từ mới", "Nói theo từng câu", "Nói cùng lúc"];
 /** Một câu mẫu: câu trong bài ngắn có người nói và nghĩa, câu trong bài dài có mốc thời gian. */
 type Say = Line & { src: string; at?: [number, number]; as?: Role; mark?: Mark };
-type Lesson = { id: string; title: string; lines: Say[]; source?: { title: string; link: string }; long?: boolean };
+type Lesson = { id: string; title: string; lines: Say[]; source?: { title: string; link: string }; long?: boolean; auto?: boolean };
 
 function short(id: string): Lesson {
   const s = shortShadow(id)!;
@@ -35,7 +35,7 @@ export function Shadowing({ ai }: { ai: boolean }) {
   return (
     <Library kind="h" path="/shadowing">
       {(e, next) => e.seconds ? (
-        <Long id={e.id}>{(d) => <Practice ai={false} words={d.w} next={next.open} nextTitle={next.title} lesson={{ id: e.id, title: e.title, long: true, source: d.link ? { title: d.title, link: d.link } : undefined, lines: d.s.map(([from, to, en, vi, t, p]) => ({ who: "", en, vi, src: audioOf(e.id), at: [from, to], mark: { p, t } })) }} />}</Long>
+        <Long id={e.id}>{(d) => <Practice ai={false} words={d.w} next={next.open} nextTitle={next.title} lesson={{ id: e.id, title: e.title, long: true, auto: !!d.m, source: d.link ? { title: d.title, link: d.link } : undefined, lines: d.s.map(([from, to, en, vi, t, p]) => ({ who: "", en, vi, src: audioOf(e.id), at: [from, to], mark: { p, t } })) }} />}</Long>
       ) : <Practice lesson={short(e.id)} words={shadowWords[e.id]} ai={ai} next={next.open} nextTitle={next.title} />}
     </Library>
   );
@@ -60,6 +60,7 @@ function Practice({ lesson: given, words, ai, next, nextTitle }: { lesson: Lesso
       </nav>
       <h2 id="buoc" ref={heading} tabIndex={-1}>{lesson.title}</h2>
       {lesson.source && <p className="small">Giọng thật, cắt từ bài <a className="link" href={lesson.source.link} target="_blank" rel="noreferrer" lang="en">{lesson.source.title}</a> của VOA Learning English (learningenglish.voanews.com).</p>}
+      {lesson.auto && <p className="small">Nghĩa tiếng Việt của bài này do máy dịch, có chỗ chưa sát. Phần tiếng Anh đúng theo bài gốc.</p>}
       {lesson.long && !lesson.source && <p className="small">Bài do RonalHieu English soạn, giọng đọc máy.</p>}
       {name === steps[0] && <><p>Nghe cả {lesson.long ? "bài" : "đoạn"} một lần và đọc nghĩa. Chưa cần nói theo. Bấm vào chữ nào thì nghe riêng chữ đó.</p>{lesson.long ? <Whole lesson={lesson} /> : <Dialogue lines={lesson.lines} id={lesson.id} mark={marks} />}</>}
       {name === steps[1] && <><p>Các từ dưới đây có trong bài. Nghe trước để lát nữa không bị vấp.{lesson.long && " Nghĩa ghi ở đây là nghĩa hay gặp, trong bài có thể hơi khác."}</p><ul className="words">{words?.map((w) => <WordItem key={w.en} w={w} tag={w.level || "Cụm từ"} />)}</ul></>}

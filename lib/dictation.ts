@@ -6,6 +6,8 @@ export type Dictation = {
   id: string; band: Band; title: string; about: string; voice: "f" | "m";
   segments: Segment[];
   source?: { title: string; link: string };
+  /** Nghĩa do máy dịch. */
+  auto?: boolean;
 };
 const own = (id: string, band: Band, voice: "f" | "m", title: string, about: string, text: string): Dictation => ({
   id, band, voice, title, about,

@@ -133,6 +133,13 @@ def long(i):
     d = json.load(open(f, encoding="utf8"))
     g = f"{R}content/thu-vien/dich/{i}.json"
     vi = json.load(open(g, encoding="utf8")) if os.path.exists(g) else {}
+    # bài chưa có người soạn nghĩa thì dùng bản máy dịch, và ghi m để website báo cho người học
+    g = g.replace("/dich/", "/dich-may/")
+    auto = json.load(open(g, encoding="utf8")) if not vi and os.path.exists(g) else {}
+    vi = vi or auto
+    d.pop("m", None)
+    if auto:
+        d["m"] = 1
     x = pcm(f"/bai-nghe/{i}.mp3")
     d["s"] = [[s[0], s[1], s[2], vi.get(s[2]) or (s[3] if len(s) > 3 else ""), *align(x, s[0], s[1], s[2])] for s in d["s"]]
     json.dump(d, open(f, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))

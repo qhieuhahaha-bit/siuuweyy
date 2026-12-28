@@ -20,7 +20,7 @@ export function Dictate() {
   return (
     <Library kind="c" path="/nghe-chep">
       {(e, next) => e.seconds ? (
-        <Long id={e.id}>{(d) => <Practice next={next.open} nextTitle={next.title} words={d.w} d={{ id: e.id, band: e.band, title: e.title, about: "", voice: "f", source: d.link ? { title: d.title, link: d.link } : undefined, segments: d.s.map(([from, to, en, vi, t, p]) => ({ en, vi, src: audioOf(e.id), at: [from, to], mark: { p, t } })) }} />}</Long>
+        <Long id={e.id}>{(d) => <Practice next={next.open} nextTitle={next.title} words={d.w} d={{ id: e.id, band: e.band, title: e.title, about: "", voice: "f", auto: !!d.m, source: d.link ? { title: d.title, link: d.link } : undefined, segments: d.s.map(([from, to, en, vi, t, p]) => ({ en, vi, src: audioOf(e.id), at: [from, to], mark: { p, t } })) }} />}</Long>
       ) : <Practice d={shortDictation(e.id)} words={dictationWords[e.id] ?? shadowWords[e.id]} next={next.open} nextTitle={next.title} />}
     </Library>
   );
@@ -83,6 +83,7 @@ function Practice({ d, words, next, nextTitle }: { d: Dictation; words?: (Vocab 
       </nav>
       <h2 id="bai-chep" ref={heading} tabIndex={-1}>{d.title}</h2>
       {d.source && <p className="small">Giọng thật, cắt từ bài <a className="link" href={d.source.link} target="_blank" rel="noreferrer" lang="en">{d.source.title}</a> của VOA Learning English (learningenglish.voanews.com).</p>}
+      {d.auto && <p className="small">Nghĩa tiếng Việt của bài này do máy dịch, có chỗ chưa sát. Phần tiếng Anh đúng theo bài gốc.</p>}
       {!d.source && d.segments[0].at && <p className="small">Bài do RonalHieu English soạn, giọng đọc máy.</p>}
       {step === 0 && (
         <>
