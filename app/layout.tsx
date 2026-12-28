@@ -7,9 +7,9 @@ import { StudyClock } from "@/components/StudyClock";
 import localFont from "next/font/local";
 import Link from "next/link";
 
-// Phông gốc từ Google Fonts (giấy phép OFL), giữ đủ dấu tiếng Việt trong một tệp.
+// Phông gốc từ Google Fonts (giấy phép OFL), phông chữ Việt giữ đủ dấu trong một tệp.
 const display = localFont({ src: "./fonts/viaoda-libre.woff2", variable: "--font-display", weight: "400" });
-const script = localFont({ src: "./fonts/send-flowers.woff2", variable: "--font-script", weight: "400" });
+const phrase = localFont({ src: "./fonts/lora-italic.woff2", variable: "--font-phrase", weight: "400 700", style: "italic" }); // chỉ dùng cho câu tiếng Anh
 const body = localFont({ src: "./fonts/arima.woff2", variable: "--font-body", weight: "100 700" });
 
 const name = "RonalHieu English";
@@ -21,7 +21,7 @@ export const viewport: Viewport = { themeColor: "#fefefe" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="vi" className={`${display.variable} ${script.variable} ${body.variable}`}>
+    <html lang="vi" className={`${display.variable} ${phrase.variable} ${body.variable}`}>
       <body>
         <a className="skip" href="#noi-dung">Đến nội dung chính</a>
         <div className="shell">
