@@ -10,6 +10,7 @@ words = {
     "headphone": "hˈɛdfˌOn", "headphones": "hˈɛdfˌOnz", "café": "kæfˈA", "café's": "kæfˈAz", "testified": "tˈɛstəfˌId", "denied": "dənˈId",
     "defied": "dəfˈId", "enquiry": "ˈɪnkwəɹi", "hometown": "hˈOmtˌWn", "blonde": "blˈɑnd", "bowed": "bˈWd",
     "transform": "tɹænsfˈɔɹm", "confine": "kənfˈIn", "consist": "kənsˈɪst", "invite": "ɪnvˈIt", "impress": "ɪmpɹˈɛs", "discard": "dɪskˈɑɹd",
+    "Mai": "mˈI", "Emily": "ˈɛməli", "Ryan": "ɹˈIən", "Touché": "tuʃˈA", "verified": "vˈɛɹəfˌId", "whistleblowers": "wˈɪsᵊlblˌOəɹz",
     "refresh": "ɹəfɹˈɛʃ", "rewrite": "ɹiɹˈIt", "restart": "ɹistˈɑɹt", "athletic": "æθlˈɛTɪk", "athletics": "æθlˈɛTɪks",
 }
 phrases = [

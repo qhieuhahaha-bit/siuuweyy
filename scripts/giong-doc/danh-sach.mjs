@@ -7,7 +7,8 @@ const { lessons } = await import("../../lib/lessons.ts");
 const { moreLessons } = await import("../../lib/lessons-more.ts");
 const { greeting } = await import("../../lib/greeting.ts");
 const { scenes } = await import("../../lib/chat.ts");
-const { linking, melody, ruleText, soundText, sounds } = await import("../../lib/ipa.ts");
+const { ruleText, soundText, sounds } = await import("../../lib/ipa.ts");
+const { allLinking, allMelody, pairsOf, wordsOf } = await import("../../lib/ipa-drill.ts");
 const { bands, shadows } = await import("../../lib/shadowing.ts");
 const { shadowWords } = await import("../../lib/shadow-words.ts");
 const { placement } = await import("../../lib/plan.ts");
@@ -37,8 +38,8 @@ for (const [slug, c] of Object.entries({ ...lessons, ...moreLessons })) {
   const pic = pictureOf(slug);
   if (pic) add(pic.en, roleFor(pic.en), 0.88);
 }
-for (const w of sounds.flatMap((x) => [...x.words, ...(x.pair ?? [])])) add(soundText(w), softRole, 0.85);
-for (const r of [...linking, ...melody]) for (const e of r.examples) add(ruleText(e.show), roleFor(ruleText(e.show)), 0.9, e.show.includes("↗"));
+for (const w of sounds.flatMap((x) => [...wordsOf(x).map((v) => v.show), ...pairsOf(x).flat()])) add(soundText(w), softRole, 0.85);
+for (const r of [...allLinking, ...allMelody]) for (const e of r.examples) add(ruleText(e.show), roleFor(ruleText(e.show)), 0.9, e.show.includes("↗"));
 for (const x of shadows) {
   const speed = bands.find((b) => b.id === x.band).speed;
   for (const swap of [0, 1]) {

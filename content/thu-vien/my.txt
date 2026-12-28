@@ -1,0 +1,122 @@
+# mt-thanh-pho|Địa danh và công trình nước Mỹ
+7974034|Yellowstone, công viên quốc gia đầu tiên
+7995847|Cầu Cổng Vàng ở San Francisco
+7988815|Nhà chọc trời ra đời ở Mỹ
+7982556|Tòa nhà Empire State
+7979834|Tượng Nữ thần Tự do
+7983180|Philadelphia, thành phố của lịch sử
+7965779|Gettysburg ở Pennsylvania
+7393798|Boston Common, công viên công cộng đầu tiên
+7263653|Nghệ thuật trong nhà ga cổ New York
+7990415|Ngôi nhà nghỉ của Lincoln
+7402850|Khu vườn Nhà Trắng
+6873010|Bảo tàng bí mật không ai được xem
+6802851|Bảo tàng Hàng không và Không gian mở lại
+7574055|Bảo tàng kể chuyện người Mỹ gốc Ả Rập
+7897363|Nghĩa trang thú cưng lâu đời nhất
+7270437|Nghệ thuật trong tòa nhà liên bang
+# mt-nhan-vat|Những con người nổi tiếng
+7998765|Anh em nhà Wright và chiếc máy bay đầu tiên
+7974949|Thomas Edison, nhà phát minh
+7979682|Robert Goddard và tên lửa
+7980858|Pearl S. Buck, nữ nhà văn đoạt giải Nobel
+7972740|Mary Kay và ngành mỹ phẩm
+7986616|James Madison, cha đẻ Hiến pháp Mỹ
+7972056|George Washington, tổng thống đầu tiên
+7987894|Virginia Hall, nữ điệp viên Mỹ
+7377239|Một người tị nạn đoạt giải thưởng
+6844404|“Nữ vương” của Benin trên phim và ngoài đời
+5183408|George Washington và Lễ Tạ ơn
+# mt-le-hoi|Lễ hội ở Mỹ
+4174019|Lịch sử Giáng sinh ở Mỹ
+4117570|Lễ Tạ ơn, một truyền thống Mỹ
+7852306|Ngày Cựu chiến binh là gì?
+7837907|Halloween ở Mỹ
+7680621|Ngày Độc lập
+7659251|Juneteenth là ngày gì?
+7107476|Ngày Tưởng niệm
+7985877|Mardi Gras, bữa tiệc lớn nhất New Orleans
+7532255|Xuân phân, ngày đón mùa xuân
+4174093|Bài thơ về đêm Giáng sinh
+7388292|Chuyện về ông già Noel
+4128657|Vì sao gà tây tên là “turkey”?
+6945203|Ngày Chuột chũi dự báo thời tiết
+6923382|Năm con mèo hay năm con thỏ?
+6635366|Người Mỹ mừng ngày Độc lập
+# mt-van-hoa|Văn hóa và nghệ thuật
+7436473|Sách nấu ăn kể chuyện văn hóa Mỹ
+7402747|Văn hóa Creole ở Louisiana
+7148741|Dàn nhạc Mỹ chơi nhạc Ả Rập
+7148538|Người Mỹ ngày càng thích vị đậm
+6998098|Vở kịch về việc học tiếng Anh
+6935756|Phim quốc tế được đề cử Oscar
+6914204|Một phần năm gia đình Mỹ nói ngôn ngữ thứ hai
+6560639|Quần áo cũ lại thành mốt
+6555160|Người trẻ Hàn Quốc và tiệc sau giờ làm
+6536495|Hollywood ít nói về khí hậu
+6477297|Giải bóng rổ châu Phi mùa thứ hai
+6874620|Nghề làm gậy cricket ở Ấn Độ
+7837531|Trận chung kết bóng chày
+6744697|Tàn tích cổ ở Iraq mở cửa lại
+7496623|Ngôn ngữ và bản sắc dân tộc
+7405930|Niềm tin về một thế giới gắn kết
+# mt-doi-song|Đời sống và công việc
+7642462|Vừa nghỉ mát vừa lén làm việc
+7466813|Chịu giảm lương để sống tốt hơn
+7274676|Văn phòng tương lai sẽ thế nào?
+7556528|Chiếc xe bán chạy nhất nước Mỹ
+7207442|Vì sao xe hơi bỏ đài AM?
+7202657|Người trẻ Bhutan sang Úc
+7239420|Giun đất làm thuốc ở Việt Nam
+7434825|Lừa đảo “bắt cóc qua mạng”
+7111121|Bớt cỏ trong sân nhà
+7148920|Khu vườn ít người biết
+6894375|Cách nuôi cá xiêm
+6539184|Trồng cây bản địa giúp môi trường
+6519237|Một kiểu làm vườn khác
+7433886|Tìm thấy hóa thạch voi ma mút
+# kh-khong-gian|Khám phá không gian
+7990107|Vì sao Sao Hỏa có màu đỏ?
+7922471|Năm 2024 của ngành không gian
+7905637|Trực thăng Sao Hỏa rơi vì sao?
+7872624|NASA nối lại liên lạc với Voyager
+7854402|Lớp băng trên mặt trăng Titan
+7846588|Thiết bị tìm nước trên Mặt Trăng
+7800840|Nước trên Mặt Trăng nhiều hơn ta nghĩ
+7782117|Điện trường ẩn của Trái Đất
+7726382|Tảng đá có thể từng có sự sống
+7713189|Một hành tinh giống Trái Đất
+7624454|Động cơ tên lửa mới tới Sao Hỏa
+7605113|Đường sắt trên Mặt Trăng
+7596239|Liên lạc bằng laser trong không gian
+7585439|Khí mê-tan trên Sao Hỏa
+7555600|Robot thăm dò tới vùng đất mới
+7509401|Cú va chạm làm đổi dạng tiểu hành tinh
+7458018|Nước đá gần xích đạo Sao Hỏa
+7414703|Năm 2023 của ngành không gian
+7407145|Vật chất trên mặt trăng của Sao Thổ
+7379281|Thử thiết kế trực thăng Sao Hỏa mới
+7366203|Tín hiệu laser từ 16 triệu cây số
+# kh-cong-nghe|Khoa học và công nghệ
+7966519|Chuyện về chiếc ti vi
+7861654|Ong và chó phát hiện ung thư?
+7907257|Công nghệ nổi bật năm 2024
+7413386|Công nghệ nổi bật năm 2023
+7904410|Đưa cây dẻ Mỹ trở lại
+7827536|San hô chịu được biển ấm
+7742571|Giấy tờ số trong ví điện thoại
+7622698|Máy lấy nước từ không khí
+7545989|Robot viết thư thay người
+7511350|Hàng rào ảo cho đàn bò
+7446472|Máy bay siêu thanh mới của NASA
+7358138|Robot tạo oxy từ nước trên Sao Hỏa
+7582182|Viên thuốc robot khám cơ thể
+7345630|Người bệnh Parkinson đi lại được
+# kh-suc-khoe|Sức khỏe
+8001173|Đổi giờ mùa hè ảnh hưởng sức khỏe
+6563851|Chia sẻ nỗi cô đơn để bớt cô đơn
+6307164|Ngủ quá nhiều có tốt không?
+6930755|Vì sao nên bỏ chất béo chuyển hóa?
+7532146|Thuốc giảm cân và bệnh tim
+6080812|Có nên quản lý món người Mỹ ăn?
+7444163|Ngôn ngữ và sức khỏe tinh thần

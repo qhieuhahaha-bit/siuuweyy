@@ -44,10 +44,13 @@ export const useDeviceVoice = () => useSyncExternalStore(subscribe, () => device
 
 let player: HTMLAudioElement | null = null; // dùng một thẻ cho mọi câu, vì iPhone chỉ cho phát tiếp trên thẻ đã được người dùng bấm
 let wait: ReturnType<typeof setTimeout> | undefined;
+let file = ""; // tệp đang nằm trong thẻ
+let tick: ReturnType<typeof setInterval> | undefined;
 let current: SpeechSynthesisUtterance | null = null; // giữ tham chiếu, nếu không Chrome có thể bỏ mất sự kiện kết thúc
 function quiet() {
   current = null;
   clearTimeout(wait);
+  clearInterval(tick);
   if (player) {
     player.onended = player.onerror = player.onplaying = null;
     player.pause();
@@ -69,8 +72,10 @@ const voicesReady = (s: SpeechSynthesis) =>
   });
 
 export const clipUrl = (text: string, role: Role) => `/giong/${clipName(text, studioVoice(role))}.mp3`;
-/** live: câu mới sinh ra, chắc chắn chưa có bản thu. */
-export type Spoken = { id: string; text: string; as?: Role; live?: boolean; src?: string };
+/** live: câu mới sinh ra, chắc chắn chưa có bản thu. at: chỉ phát từ giây này đến giây kia của tệp src. */
+export type Spoken = { id: string; text: string; as?: Role; live?: boolean; src?: string; at?: [number, number] };
+/** Hai đoạn nằm liền nhau trong cùng một tệp thì phát tiếp luôn, giữ nguyên nhịp nghỉ của người đọc. */
+const flows = (a?: Spoken, b?: Spoken) => Boolean(a?.at && b?.at && a.src === b.src && b.at[0] >= a.at[1] - 0.05 && b.at[0] - a.at[1] < 2.5);
 /**
  * Đọc lần lượt các câu. id cho biết câu nào đang được đọc. Không nêu vai thì chọn nam hoặc nữ theo câu đầu.
  * Ưu tiên bản thu có ngữ điệu trong /giong; câu chưa có bản thu thì dùng giọng của máy.
@@ -93,6 +98,20 @@ export function speak(items: Spoken[], rate = 0.95, done?: () => void) {
     set(items[i].id);
     if (items[i].live) return void machine(i, 0);
     const p = (player ??= new Audio());
+    const { at } = items[i];
+    const ended = () => {
+      if (me !== run) return;
+      clearInterval(tick);
+      if (at && flows(items[i], items[i + 1])) return next(i + 1);
+      if (at) p.pause();
+      wait = setTimeout(() => next(i + 1), 260); // nghỉ một nhịp giữa hai câu
+    };
+    const watch = () => {
+      clearInterval(tick);
+      if (at) tick = setInterval(() => p.currentTime >= at[1] && ended(), 20);
+    };
+    p.onended = ended;
+    if (flows(items[i - 1], items[i]) && !p.paused) return watch();
     const instead = () => {
       if (me !== run) return;
       quiet();
@@ -104,12 +123,14 @@ export function speak(items: Spoken[], rate = 0.95, done?: () => void) {
     };
     p.onplaying = () => {
       clearTimeout(wait);
+      watch();
       ripple();
     };
-    p.onended = () => (wait = setTimeout(() => next(i + 1), 260)); // nghỉ một nhịp giữa hai câu
     p.onerror = instead;
-    wait = setTimeout(instead, 6000); // mạng quá chậm
-    p.src = clip(i);
+    wait = setTimeout(instead, at ? 15000 : 6000); // mạng quá chậm
+    if (at && file === clip(i) && p.readyState > 0) p.currentTime = at[0];
+    else p.src = at ? `${clip(i)}#t=${at[0]}` : clip(i);
+    file = clip(i);
     p.playbackRate = p.defaultPlaybackRate = rate < 0.8 ? 0.74 : 1;
     p.play().catch((e: DOMException) => {
       if (me === run && e.name === "NotAllowedError") {
@@ -117,7 +138,7 @@ export function speak(items: Spoken[], rate = 0.95, done?: () => void) {
         set(null, true);
       }
     });
-    if (items[i + 1] && !items[i + 1].live) fetch(clip(i + 1)).catch(() => {}); // tải trước câu sau
+    if (items[i + 1] && !items[i + 1].live && !items[i + 1].at) fetch(clip(i + 1)).catch(() => {}); // tải trước câu sau
   };
 
   const machine = async (i: number, part: number, offline = false): Promise<void> => {

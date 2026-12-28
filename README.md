@@ -30,6 +30,9 @@ Cách chính là dùng trang quản trị, xem `docs/TRANG-QUAN-TRI.md`. Khi ch�
 - `scripts/tranh`: tranh minh họa vẽ bằng mã. Sửa xong chạy `npm run tranh` để tạo lại `public/tranh`.
 - `public/giong`: giọng đọc thu sẵn bằng Kokoro-82M (Apache 2.0). Tên tệp tính từ câu và giọng, nên sửa hay thêm câu thì cần thu bổ sung (từ đơn của trang phát âm có cách đọc riêng trong `tu-don.json`): `npm run -s giong-doc > cau.jsonl`, rồi chạy `scripts/giong-doc/doc.py` (cách dùng ở đầu tệp). Câu chưa thu vẫn nghe được bằng giọng của máy.
 - `lib/ipa.ts`, `lib/shadowing.ts`, `lib/dictation.ts`, `lib/grammar.ts`: bài phát âm, shadowing, nghe chép và ngữ pháp. Thêm hay đổi tên bài xong chạy `npm run muc-luc` để lộ trình thấy bài mới.
+- `lib/ipa-words.ts`, `lib/ipa-rules.ts`: từ và câu ví dụ thêm cho trang phát âm. `lib/ipa-drill.ts` ra đề các bài luyện tự chấm và giữ link video YouTube của từng âm.
+- `content/thu-vien`: danh sách bài nghe dài lấy từ VOA Learning English, xếp theo thư mục. `lib/library-index.ts` và `public/bai-nghe` được tạo từ danh sách này, xem `scripts/bai-nghe/README.md`.
+- `lib/scores.ts`: điểm từng bài shadowing, nghe chép và phát âm. Điểm lưu trên trình duyệt của người học.
 - `public/giong-that`: đoạn cắt từ VOA Learning English (phạm vi công cộng, phải ghi nguồn), dùng cho bài nghe chép B1 và B2.
 - `components/Logo.tsx` và `public/logo`: logo chính thức.
 - `app/globals.css`: màu và kiểu chữ, khai báo ở đầu file.

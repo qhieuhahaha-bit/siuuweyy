@@ -1,4 +1,5 @@
 import type { Line } from "./lessons";
+import { moreShadows } from "./shadowing-more";
 
 export const bands = [
   { id: "A1", name: "Mới bắt đầu", note: "Câu rất ngắn, đọc chậm.", speed: 0.82 },
@@ -8,13 +9,13 @@ export const bands = [
   { id: "C1", name: "Nâng cao", note: "Lập luận dài, từ vựng học thuật và công việc.", speed: 1 },
 ] as const;
 export type Band = (typeof bands)[number]["id"];
-export type Shadow = { id: string; band: Band; title: string; scene: string; lines: Line[] };
+export type Shadow = { id: string; band: Band; title: string; scene: string; lines: Line[]; theme?: string };
 
 const lines = (text: string): Line[] => text.trim().split("\n").map((l) => {
   const [who, en, vi] = l.split("|");
   return { who, en, vi };
 });
-export const shadows: Shadow[] = [
+const first: Shadow[] = [
   { id: "sh-gioi-thieu", band: "A1", title: "Giới thiệu bản thân", scene: "Nam giới thiệu mình trong buổi học đầu tiên.", lines: lines(`
 Nam|Hello! My name is Nam.|Xin chào! Mình tên là Nam.
 Nam|I'm twenty years old.|Mình hai mươi tuổi.
@@ -148,3 +149,9 @@ Alex|Admitting that was painful, yet it turned out to be liberating.|Thừa nh�
 Alex|Resilience isn't about avoiding failure; it's about recovering from it.|Kiên cường không phải là tránh thất bại, mà là đứng dậy sau thất bại.
 Alex|If I hadn't gone through that, I would never have built what I have today.|Nếu không trải qua chuyện đó, mình đã không bao giờ xây dựng được những gì có hôm nay.`) },
 ];
+const more: Shadow[] = moreShadows.trim().split(/\n(?=# )/).map((block) => {
+  const [head, ...rest] = block.split("\n");
+  const [id, band, theme, title, scene] = head.slice(2).split("|").map((x) => x.trim());
+  return { id, band: band as Band, theme, title, scene, lines: lines(rest.join("\n")) };
+});
+export const shadows: Shadow[] = [...first, ...more];

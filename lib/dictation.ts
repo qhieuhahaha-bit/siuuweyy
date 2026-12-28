@@ -1,7 +1,7 @@
 import type { Band } from "./shadowing";
 
 /** src: đoạn cắt từ bản tin thật. Không có src thì nghe bản thu của trang. */
-export type Segment = { en: string; vi: string; src?: string };
+export type Segment = { en: string; vi: string; src?: string; at?: [number, number] };
 export type Dictation = {
   id: string; band: Band; title: string; about: string; voice: "f" | "m";
   segments: Segment[];

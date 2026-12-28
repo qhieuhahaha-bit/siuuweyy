@@ -71,7 +71,8 @@ export const plain = (w: string) => w.replaceAll("*", "");
 export const soundText = (w: string) => `${plain(w)[0].toUpperCase()}${plain(w).slice(1)}.`;
 
 /** Quy tắc khi nói cả câu. Dấu ‿ là chỗ nối, chữ giữa hai dấu * là chỗ nhấn, ↗ ↘ là hướng giọng ở cuối câu. */
-export type Rule = { id: string; title: string; how: string; examples: { show: string; vi: string }[] };
+export type Example = { show: string; vi: string };
+export type Rule = { id: string; title: string; how: string; examples: Example[] };
 export const linking: Rule[] = [
   { id: "phu-nguyen", title: "Phụ âm nối sang nguyên âm", how: "Từ trước kết thúc bằng phụ âm, từ sau bắt đầu bằng nguyên âm: đọc liền như một từ.", examples: [{ show: "Pick‿it‿up, please.", vi: "Nhặt nó lên giúp mình." }, { show: "Can‿I have‿an‿apple?", vi: "Cho mình một quả táo được không?" }, { show: "Turn‿off the light.", vi: "Tắt đèn đi." }] },
   { id: "phu-phu", title: "Hai phụ âm giống nhau", how: "Chỉ đọc một lần nhưng giữ âm lâu hơn một chút, không dừng ở giữa.", examples: [{ show: "I need‿demo photos.", vi: "Mình cần ảnh mẫu." }, { show: "This is a big‿game.", vi: "Đây là một trận lớn." }, { show: "She has a red‿dress.", vi: "Cô ấy có một chiếc váy đỏ." }] },

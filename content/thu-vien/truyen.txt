@@ -1,0 +1,99 @@
+# tr-ohenry|Truyện ngắn O. Henry
+4656574|Món quà của các đạo sĩ
+4656560|Hai quý ông trong ngày Lễ Tạ ơn
+4480405|Thần tiền và cung thủ
+4480427|Khách trọ ở Arcadia
+2760076|Báo cáo của thành phố
+4480407|Quốc vương, thần tình yêu và chiếc đồng hồ
+4656557|Tiền chuộc “Tù trưởng Đỏ”
+3919545|Bá tước và vị khách dự cưới
+3919548|Chuyện tình của người môi giới bận rộn
+4773650|Trái tim và thập giá, phần 1
+4773651|Trái tim và thập giá, phần 2
+4075910|Khoa học chính xác về hôn nhân
+4656570|Hai mươi năm sau
+4480429|Sự hoàn lương
+4190849|Một nghìn đô la
+4480411|Chiếc lá cuối cùng
+4656566|Căn phòng có đồ đạc
+4480423|Viên cảnh sát và bài thánh ca
+3919550|Từ ghế của người đánh xe
+# tr-poe|Truyện của Edgar Allan Poe
+3726233|Sự sụp đổ của nhà Usher, phần 1
+3738372|Sự sụp đổ của nhà Usher, phần 2
+3748407|Sự sụp đổ của nhà Usher, phần 3
+3249195|Thùng rượu Amontillado
+3307412|Lá thư bị đánh cắp
+3538402|Trái tim mách bảo
+4015874|Vụ án đường Morgue, phần 1
+4015911|Vụ án đường Morgue, phần 2
+4017514|Vụ án đường Morgue, phần 3
+4017535|Vụ án đường Morgue, phần 4
+4024330|Vụ án đường Morgue, phần 5
+3714772|Con mèo đen
+3757653|William Wilson, phần 1
+4550846|William Wilson, phần 2
+4550847|William Wilson, phần 3
+3789905|William Wilson, phần 4
+3702277|Mặt nạ của Tử thần Đỏ
+# tr-london|Truyện của Jack London
+4773627|Nhóm lửa
+4656684|Tình yêu cuộc sống, phần 1
+4656690|Tình yêu cuộc sống, phần 2
+4656697|Tình yêu cuộc sống, phần 3
+4656702|Tình yêu cuộc sống, phần 4
+4656578|Luật đời, phần 1
+4656580|Luật đời, phần 2
+4307326|Lời kể của một nhân chứng
+3280241|Cậu bé Keesh
+# tr-crane|Truyện của Stephen Crane
+2572601|Chiếc thuyền nhỏ, phần 1
+7504521|Chiếc thuyền nhỏ, phần 2
+4773641|Khách sạn xanh, phần 1
+4773654|Khách sạn xanh, phần 2
+4773659|Khách sạn xanh, phần 3
+4773665|Khách sạn xanh, phần 4
+4773705|Cô dâu đến Yellow Sky, phần 1
+4773706|Cô dâu đến Yellow Sky, phần 2
+# tr-hawthorne|Truyện kỳ bí nước Mỹ
+2615957|Con gái ông Rappaccini, phần 2
+4550858|Feathertop, người bù nhìn
+117091|Vết bớt
+4307319|Thí nghiệm của bác sĩ Heidegger
+2807887|Vị khách nhiều tham vọng
+3579369|Truyền thuyết Sleepy Hollow
+4550729|Quỷ dữ và Tom Walker
+4307313|Ô cửa sổ bị bịt kín
+3467333|Kỵ sĩ trên bầu trời
+3446101|Chuyện ở cầu Owl Creek
+4190866|Thấu kính kim cương, phần 1
+4190874|Thấu kính kim cương, phần 2
+4190859|Thiếu nữ hay con hổ?
+# tr-doi-thuong|Truyện đời thường nước Mỹ
+3160704|Con ếch nhảy nổi tiếng
+3226113|Câu chuyện của người California
+4656564|Vận may
+4190877|Lợn là lợn
+4307349|Nàng Athenaise
+4190862|Đôi tất lụa
+4550854|Con diệc trắng
+2770828|Người phụ nữ áo đen
+2483782|Con đường ít trở ngại nhất
+4307341|Ngày người lính trở về
+4307287|Chuyện của Paul, phần 1
+4307298|Chuyện của Paul, phần 2
+3261888|Những kẻ bị đuổi khỏi Poker Flat
+2467444|Một mảnh vải đỏ
+# tr-dan-gian|Truyện dân gian và phiêu lưu
+6947104|Chú gà con hốt hoảng
+4773695|Pecos Bill, chàng cao bồi huyền thoại
+4307240|Paul Bunyan, người khổng lồ đốn gỗ
+4773681|Công chúa Sao Hỏa, phần 1
+4190829|Công chúa Sao Hỏa, phần 2
+4773684|Công chúa Sao Hỏa, phần 3
+4773687|Công chúa Sao Hỏa, phần 4
+6999318|Hai câu chuyện về chữ X
+3568894|Cậu bé ở đường Graves-End
+4550830|Benito Cereno, phần 1
+4550833|Benito Cereno, phần 2
+4550838|Benito Cereno, phần 3

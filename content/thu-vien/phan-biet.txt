@@ -1,0 +1,155 @@
+# pb-dong-tu|Phân biệt động từ
+7980779|Extend, expand và các từ gần nghĩa
+7932638|Apply và application
+7742616|Combine và integrate
+7477957|Surge và soar
+7416509|Change và vary
+7210303|Hear và listen
+7078729|Spin và rotate
+7016804|Begin, start, commence
+7148510|Finish hay complete?
+6956353|Reserve, preserve, conserve
+6932414|Avoid và prevent
+6925428|Release và relief
+6916169|To do hay create?
+5851869|Make hay create?
+5871446|Fix hay repair?
+5989343|Remind hay remember?
+6757290|Remember và recall
+# pb-dong-tu-2|Phân biệt động từ, phần 2
+6855359|Decrease hay reduce?
+6844375|Restrain, refrain, restrict
+6696541|Refuse và reject
+6405298|Restore và recover
+6413977|Stand và stay
+6444619|Turn hay make a turn?
+6332535|Pretend và imitation
+6333897|Register, sign in, log in
+6247826|Drop by và drop in
+5845605|Buy và pay
+5963160|Take note hay make note?
+7346715|Nhiều cách dùng của “get”
+7496596|“Do” để nhấn mạnh
+7601370|Từ “call”
+7646528|Feel và feel like
+6275377|Will và want
+7920108|Các cách gọi người khác tới
+# pb-danh-tu|Phân biệt danh từ
+7995839|Sew và knit
+7955472|Accountability, responsibility, liability
+7710978|Methodology, strategy, plan
+7445880|University và college
+7377589|Price và rate
+7366221|Danger và hazard
+7356369|Source và resource
+7289151|Teacher, lecturer hay tutor?
+7247995|Cheer và applause
+7238198|Persons và people
+7174983|Teen và tween
+7138597|Award và reward
+7128615|Wood, timber hay lumber?
+7117115|Help hay aid?
+7095543|Woods, forests, jungles
+7054234|Football hay soccer?
+# pb-danh-tu-2|Phân biệt danh từ, phần 2
+6896623|Nation hay country?
+6827131|Haven và sanctuary
+6748994|Energy và power
+6687062|Mine và quarry
+6676326|Heritage và inheritance
+6610706|Mission và assignment
+6338360|Goal và aim
+5893801|City, district, county, town
+5879596|Magazine hay journal?
+5791194|Security và safety
+6943454|Prediction và projection
+7405163|Assessment và evaluation
+7388307|Ability hay capability?
+7268223|Awareness và consciousness
+7229681|Descent và ancestry
+7200372|Climate và environment
+7068757|Swine, pigs, hogs
+7089555|Nơi thờ cúng của các tôn giáo
+# pb-tinh-tu|Phân biệt tính từ
+7308189|Historic và historical
+7426807|“Slender” nghĩa là gì?
+7583650|Young hay younger?
+7255593|Mandatory, compulsory, obligatory
+7189414|Snug, cozy, comfortable
+7169825|Worth, worthy, worthwhile
+7008116|Irregular và abnormal
+6975996|Disturbing và irritating
+6885842|Đuôi -able hay -ible?
+6796805|Pointless hay futile?
+6668310|Famous và popular
+6514528|Crazy và insane
+6004907|True hay real?
+7823002|Legal và law
+6705910|Tính từ riêng, phần 1
+6713211|Tính từ riêng, phần 2
+# pb-trang-tu|Phân biệt trạng từ và từ nối
+7862372|Most và almost
+7842145|Near và nearby
+7805936|Obviously và apparently
+7771274|Perhaps và maybe
+7652826|Though và however, phần 1
+7660705|Though và however, phần 2
+7676031|Only had hay had only?
+7527550|Just và only
+7514665|Dùng “yet”
+6818661|Still và yet
+6480844|Dùng “even”
+6385964|Even though và even if
+6380341|Rather, quite, so
+6315945|Anymore, any longer, no longer
+6281698|Sometimes, sometime, some time
+6251896|Anyway và các từ tương tự
+5982118|As, while hay meanwhile?
+5922408|Finally, eventually, ultimately
+5888101|When và while
+5806055|Then và than
+# pb-nho|Những từ nhỏ hay nhầm
+7876003|It và that
+7328363|This và that
+7693007|Who's và whose
+7572215|When hay that?
+7553685|Different from hay different than?
+7456985|Các nghĩa của “as”
+7276995|On time hay in time?
+7337731|In which và to which
+7027174|As well as
+6639621|To me và for me
+6628384|Other và another
+6620353|What và which
+6537538|With và within
+6528201|Oneself và by oneself
+6488460|Everyday và every day
+6475573|A lot và lot
+6468366|All right và alright
+6251898|Each other và one another
+6235444|Everyone và every one
+6221417|By train hay with train?
+5800533|It's và its
+6657587|A.m. hay p.m.?
+6291478|Tất cả về “about”
+6434530|Outside hay outside of?
+# pb-tu-vung|Mở rộng vốn từ
+7613240|Tăng vốn từ, phần 1
+7619424|Tăng vốn từ, phần 2
+7631919|Tăng vốn từ, phần 3
+7759223|Học thành ngữ thế nào?
+7813583|Viết đúng chính tả
+7897823|Bảng chữ cái ngữ âm
+7938144|Cặp từ dễ nhầm khi phát âm
+7908917|Người ta còn nói vậy không?
+7902900|Kinds và types
+7207331|Từ ghép trộn
+6838872|Biến danh từ thành động từ
+6549060|Học từ mới qua hậu tố, phần 1
+6556783|Học từ mới qua hậu tố, phần 2
+6837100|Các kiểu viết tắt
+6325202|Dùng dấu câu
+6590685|Dùng dấu gạch nối
+6868141|Tất cả về quần áo
+5938879|“Party” có những nghĩa nào?
+6211479|Bắt đầu câu bằng “because” được không?
