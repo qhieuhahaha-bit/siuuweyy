@@ -1,20 +1,34 @@
 "use client";
 import { ArrowLeftIcon, ArrowRightIcon, PlayIcon, StopIcon } from "@phosphor-icons/react";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { greeting } from "@/lib/greeting";
 import { pictureOf } from "@/lib/pictures";
 import { speak, stopSpeaking, useSpeakingId, useSpeechFailed } from "@/lib/speech";
+import { softRole } from "@/lib/voices";
 
-export function Listen({ text }: { text: string }) {
-  const on = useSpeakingId() === "hero";
+/** Lời chào của trang: khi đang đọc, phụ đề tiếng Anh thay chỗ câu giới thiệu. */
+export function HeroIntro({ start }: { start: string }) {
+  const id = useSpeakingId();
+  const at = id?.startsWith("hero:") ? Number(id.slice(5)) : -1;
   const failed = useSpeechFailed();
+  useEffect(() => stopSpeaking, []);
   return (
     <>
-      <button className="listen" onClick={() => (on ? stopSpeaking() : speak([{ id: "hero", text }]))}>
-        <span>{on ? <StopIcon weight="fill" aria-hidden /> : <PlayIcon weight="fill" aria-hidden />}</span>
-        {on ? "Dừng" : "Nghe thử một câu"}
-      </button>
-      {failed && <p className="notice" role="status">Trình duyệt này không phát được giọng đọc tiếng Anh.</p>}
+      {at < 0 ? (
+        <p className="lead">Học tiếng Anh giao tiếp miễn phí, từ câu chào đầu tiên đến buổi phỏng vấn thực tập.</p>
+      ) : (
+        // Các câu xếp chồng một chỗ để chiều cao không đổi, nút Dừng đứng yên
+        <p className="lead caption" lang="en">{greeting.map((g, i) => <span key={i} data-on={i === at || undefined}>{g}</span>)}</p>
+      )}
+      <div className="controls">
+        <Link className="pill" href={start}>Học bài đầu tiên <span className="pill-end"><ArrowRightIcon aria-hidden /></span></Link>
+        <button className="listen" onClick={() => (at >= 0 ? stopSpeaking() : speak(greeting.map((text, i) => ({ id: `hero:${i}`, text, as: softRole })), 0.92))}>
+          <span>{at >= 0 ? <StopIcon weight="fill" aria-hidden /> : <PlayIcon weight="fill" aria-hidden />}</span>
+          {at >= 0 ? "Dừng" : "Nghe lời chào"}
+        </button>
+        {failed && <p className="notice" role="status">Trình duyệt này không phát được giọng đọc tiếng Anh.</p>}
+      </div>
     </>
   );
 }

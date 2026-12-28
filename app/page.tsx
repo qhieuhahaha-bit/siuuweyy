@@ -1,7 +1,7 @@
-import { ArrowRightIcon, BooksIcon, ChatsCircleIcon, MicrophoneIcon, StairsIcon } from "@phosphor-icons/react/dist/ssr";
+import { BooksIcon, ChatsCircleIcon, MicrophoneIcon, StairsIcon } from "@phosphor-icons/react/dist/ssr";
 import Link from "next/link";
 import { Dialogue } from "@/components/Dialogue";
-import { Featured, Listen } from "@/components/HeroTools";
+import { Featured, HeroIntro } from "@/components/HeroTools";
 import { Roadmap } from "@/components/Roadmap";
 import { Water } from "@/components/Water";
 import { Topics } from "@/components/Topics";
@@ -26,11 +26,7 @@ export default async function Home() {
           <img className="hero-view" src="/tranh/bien.svg" alt="" width={1600} height={900} fetchPriority="high" />
           <div className="hero-text">
             <h1><span>Mỗi ngày một</span> <span>cuộc trò chuyện</span></h1>
-            <p className="lead">Học tiếng Anh giao tiếp miễn phí, từ câu chào đầu tiên đến buổi phỏng vấn thực tập.</p>
-            <div className="controls">
-              <Link className="pill" href={start}>Học bài đầu tiên <span className="pill-end"><ArrowRightIcon aria-hidden /></span></Link>
-              <Listen text={sample.dialogue[0].en} />
-            </div>
+            <HeroIntro start={start} />
           </div>
         </section>
         <div className="dock">

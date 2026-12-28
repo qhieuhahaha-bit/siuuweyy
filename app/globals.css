@@ -310,6 +310,9 @@ dialog::backdrop { background: rgb(11 54 64 / 0.6); }
 .listen { display: inline-flex; align-items: center; gap: 0.75rem; min-height: 48px; padding: 0; background: none; border: 0; text-align: left; line-height: 1.3; }
 .listen span { display: grid; place-items: center; flex: none; width: 48px; height: 48px; border-radius: 50%; border: 1.5px solid var(--ink); font-size: 1.2rem; }
 .listen:hover span { background: #fff; }
+.caption { display: grid; max-width: none; }
+.caption span { grid-area: 1 / 1; visibility: hidden; }
+.caption [data-on] { visibility: visible; animation: float 0.4s var(--ease); }
 .dock { position: relative; z-index: 2; display: grid; gap: 0.75rem; margin: -3.5rem 0.75rem 0; }
 .featured { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; padding: 0.75rem; border-radius: 1.75rem; background: rgb(250 247 245 / 0.96); }
 .featured img { width: 100%; height: 100%; min-height: 9rem; object-fit: cover; border-radius: 1.25rem; }
