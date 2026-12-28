@@ -126,7 +126,7 @@ function RuleBlock({ r, drill, name }: { r: Rule; drill: (rules: Rule[], mic: bo
   const [n, setN] = useState(6);
   return (
     <section>
-      <div><h2>{r.title}</h2><p>{r.how}</p><Video id={r.id}>{r.id === "bien-am" ? "Xem video về nối âm nói chung" : "Xem video giải thích"}</Video><Drill id={`${name}:${r.id}`} title="Luyện quy tắc này" make={(mic) => drill([r], mic)} /></div>
+      <div><h2>{r.title}</h2><p>{r.how}</p><Video id={r.id}>Xem video giải thích</Video><Drill id={`${name}:${r.id}`} title="Luyện quy tắc này" make={(mic) => drill([r], mic)} /></div>
       <div>
         <ul>
           {r.examples.slice(0, n).map((e) => (

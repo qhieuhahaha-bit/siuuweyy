@@ -18,7 +18,7 @@ const clips: Record<string, string> = {
   ei: "0RXzfRcjk-s", ai: "8uD-GuuSgyk", oi: "ZfjPBN22mK8", au: "-V690OA75bA", ou: "4kPJLHiiGdU",
   p: "V_n_rUKQSew", b: "LbCOXRz7Uf8", t: "mLlotV_0dRI", d: "N73xPe0x79g", k: "zxrveu6yu6E", g: "vP5XKYvxe0Q", f: "05f62-73nrY", v: "U5Oro6v0klg", "th-nhe": "qC0l6GQZtM4", "th-rung": "EZb_EWVCUoE", s: "6hWPXaPXrnQ", z: "ky7Jh9Bbjts", sh: "wINb4HFguck", zh: "k8ImSmVOSVA", ch: "WoyI_omRpcw", j: "zJJ3hhHtjtI",
   m: "tkiN8BsBEfA", n: "1eyr7O4TFmI", ng: "5xVq8T88oJw", h: "dV6At0g4n78", l: "JamM8TgB_AA", r: "q5a2-KuHkBU", w: "nMB5mX_PGHQ", y: "1G8SCotE2yg",
-  "phu-nguyen": "7tsljuK4f2E", "phu-phu": "6ziKkSig0jM", "nguyen-nguyen": "cgbKlupt7l8", "t-mem": "mUupfHhOnHg", "bien-am": "EvhZPWJSub4", "nhan-tu": "2mS7w_np2Nw", "cau-ke": "p8DJFNjZiIM", "cau-hoi-co-khong": "Aoj4HZlLQBY", "cau-hoi-wh": "Aoj4HZlLQBY",
+  "phu-nguyen": "7tsljuK4f2E", "phu-phu": "6ziKkSig0jM", "nguyen-nguyen": "cgbKlupt7l8", "t-mem": "mUupfHhOnHg", "bien-am": "hr2BePfVll8", "nhan-tu": "2mS7w_np2Nw", "cau-ke": "p8DJFNjZiIM", "cau-hoi-co-khong": "Aoj4HZlLQBY", "cau-hoi-wh": "Aoj4HZlLQBY",
 };
 export const videoOf = (id: string) => (clips[id] ? `https://www.youtube.com/watch?v=${clips[id]}` : undefined);
 

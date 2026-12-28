@@ -79,7 +79,7 @@ export function Library({ kind, path, children }: { kind: Kind; path: string; ch
           <ul className="score-grid">{g.folders.map(card)}</ul>
         </section>
       ))}
-      <p className="small">Điểm của bài tính trên mọi câu, câu chưa làm tính 0. Điểm thư mục là trung bình các bài. Từ 40% được một sao, từ 70% hai sao, từ 90% ba sao. Điểm lưu trên trình duyệt này.</p>
+      <p className="small">Điểm của bài tính trên mọi câu, câu chưa làm tính 0. Điểm thư mục là trung bình các bài. Từ 40% được một sao, từ 70% hai sao, từ 90% ba sao. Chưa đăng nhập thì điểm chỉ lưu trên trình duyệt này.</p>
       <Credit />
     </div>
   );
