@@ -1,12 +1,12 @@
-// Đọc content/bai-nhap/*.txt, kiểm tra, rồi tạo file SQL nạp bản nháp và bản đọc duyệt.
-// Chạy: npm run bai-nhap
+// Đọc content/bai-hoc/*.txt, kiểm tra, rồi tạo lib/lessons-more.ts, file SQL nạp bài và bản đọc.
+// Chạy: npm run bai-hoc
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { stages } from "../lib/curriculum.ts";
 import { findProblems } from "../lib/lesson-schema.ts";
 import { lessons as builtIn } from "../lib/lessons.ts";
 
 const root = new URL("..", import.meta.url);
-const dir = new URL("content/bai-nhap/", root);
+const dir = new URL("content/bai-hoc/", root);
 const problems = [];
 const drafts = new Map();
 const columns = { D: 3, T: 1, W: 5, S: 2, Q: 5 };
@@ -41,12 +41,13 @@ for (const file of readdirSync(dir).sort()) {
 }
 
 const sql = [];
+const code = {};
 const used = new Set();
 const names = ["1-bo-cat", "2-nuoc-nong", "3-nuoc-sau"];
 mkdirSync(new URL("docs/duyet-bai/", root), { recursive: true });
 
 stages.forEach((stage, n) => {
-  const doc = [`# Duyệt bài: ${stage.name}`, "", "Đáp án đúng được in đậm. Ghi lại tên bài và chỗ cần sửa.", ""];
+  const doc = [`# Bài học: ${stage.name}`, "", "Đáp án đúng được in đậm. Ghi lại tên bài và chỗ cần sửa.", ""];
   for (const unit of stage.units) {
     for (const { slug, title } of unit.lessons) {
       if (builtIn[slug]) continue;
@@ -57,9 +58,10 @@ stages.forEach((stage, n) => {
       }
       used.add(slug);
       for (const p of findProblems(title, c)) problems.push(`${slug}: ${p.message}`);
+      code[slug] = c;
       const json = JSON.stringify(c);
       if (json.includes("$bai$")) problems.push(`${slug}: có chuỗi không dùng được trong SQL`);
-      sql.push(`  ('${slug}', '${unit.slug}', '${title}', 'draft', $bai$${json}$bai$)`);
+      sql.push(`  ('${slug}', '${unit.slug}', '${title}', 'published', $bai$${json}$bai$)`);
 
       doc.push(`## ${title}`, "", `Chủ đề: ${unit.title}`, "", `**Mục tiêu:** ${c.goal}`, "", `**Bối cảnh:** ${c.scene}`, "");
       doc.push("### Hội thoại", "", ...c.dialogue.map((l) => `- **${l.who}:** ${l.en}<br>${l.vi}`), "", `**Ghi chú:** ${c.tip}`, "");
@@ -84,12 +86,20 @@ if (problems.length) {
 }
 
 writeFileSync(
-  new URL("supabase/migrations/0003_bai_nhap.sql", root),
-  `-- Tạo tự động từ content/bai-nhap bằng "npm run bai-nhap". Đừng sửa tay.
--- Nạp ${sql.length} bài dạng bản nháp. Bài nào đã có trong cơ sở dữ liệu thì giữ nguyên.
+  new URL("supabase/migrations/0003_bai_hoc.sql", root),
+  `-- Tạo tự động từ content/bai-hoc bằng "npm run bai-hoc". Đừng sửa tay.
+-- Nạp ${sql.length} bài đã duyệt. Bài nào đã có trong cơ sở dữ liệu thì giữ nguyên.
 insert into public.lessons (slug, unit_slug, title, status, content) values
 ${sql.join(",\n")}
 on conflict (slug) do nothing;
 `,
 );
-console.log(`${sql.length} bài nháp, không có lỗi.`);
+writeFileSync(
+  new URL("lib/lessons-more.ts", root),
+  `// Tạo tự động từ content/bai-hoc bằng "npm run bai-hoc". Đừng sửa tay.
+import type { LessonContent } from "./lessons";
+
+export const moreLessons: Record<string, LessonContent> = ${JSON.stringify(code, null, 1)};
+`,
+);
+console.log(`${sql.length} bài, không có lỗi.`);

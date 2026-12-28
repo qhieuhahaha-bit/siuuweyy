@@ -1,4 +1,4 @@
-# Duyệt bài: Bờ cát
+# Bài học: Bờ cát
 
 Đáp án đúng được in đậm. Ghi lại tên bài và chỗ cần sửa.
 

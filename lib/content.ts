@@ -2,7 +2,8 @@ import "server-only";
 import { createClient } from "@supabase/supabase-js";
 import { stages as baseStages, type Stage } from "./curriculum";
 import { cleanContent, findProblems } from "./lesson-schema";
-import { lessons as builtIn, type LessonContent } from "./lessons";
+import { lessons as firstLessons, type LessonContent } from "./lessons";
+import { moreLessons } from "./lessons-more";
 import { authReady, supabaseKey, supabaseUrl } from "./supabase/config";
 
 export const LESSONS_TAG = "lessons";
@@ -25,6 +26,7 @@ export function mergeStages(rows: Row[]): Stage[] {
 }
 
 export type Content = { stages: Stage[]; lessons: Record<string, LessonContent>; ready: string[] };
+const builtIn: Record<string, LessonContent> = { ...firstLessons, ...moreLessons };
 const fallback: Content = { stages: baseStages, lessons: builtIn, ready: Object.keys(builtIn) };
 
 let lastGood: Content | null = null;

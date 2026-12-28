@@ -23,18 +23,16 @@ delete from public.admins
 where user_id = (select id from auth.users where email = 'email-can-thu@gmail.com');
 ```
 
-## Nạp 44 bài nháp
-Trong **SQL Editor**, dán toàn bộ file `supabase/migrations/0003_bai_nhap.sql` và bấm **Run**. Các bài vào dạng bản nháp, học viên chưa thấy. Chạy lại file này không ghi đè bài bạn đã sửa.
+## Nạp 44 bài đã duyệt
+Chạy ngay sau file `0002_admin.sql`: trong **SQL Editor**, dán toàn bộ file `supabase/migrations/0003_bai_hoc.sql` và bấm **Run**. Nếu bỏ qua bước này, website chỉ hiện 4 bài đầu, vì khi đã có bảng bài học thì website đọc bài từ cơ sở dữ liệu.
 
-Muốn đọc duyệt trước khi cài Supabase, mở thư mục `docs/duyet-bai`.
-
-Duyệt xong cả một chủ đề thì có thể đăng cùng lúc. Thay `so-va-thoi-gian` bằng mã chủ đề trong `lib/curriculum.ts`:
+Chạy lại file này không ghi đè bài bạn đã sửa. Nếu trước đó bạn đã nạp 44 bài ở dạng bản nháp (file `0003_bai_nhap.sql`), hãy đăng tất cả bằng lệnh:
 
 ```sql
-update public.lessons set status = 'published' where unit_slug = 'so-va-thoi-gian';
+update public.lessons set status = 'published' where status = 'draft';
 ```
 
-Các bài đăng bằng SQL có thể mất khoảng 10 phút mới hiện. Muốn hiện ngay, mở một bài đã đăng trong trang quản trị và bấm **Đăng bản mới**.
+Lệnh này đăng mọi bản nháp, kể cả bài bạn đang soạn dở. Bài đăng bằng SQL có thể mất khoảng 10 phút mới hiện. Muốn hiện ngay, mở một bài đã đăng trong trang quản trị và bấm **Đăng bản mới**.
 
 ## Soạn và duyệt bài
 - **Lưu bản nháp:** chỉ quản trị viên thấy. Được phép lưu khi chưa điền đủ.
@@ -43,4 +41,4 @@ Các bài đăng bằng SQL có thể mất khoảng 10 phút mới hiện. Mu�
 - **Gỡ xuống thành bản nháp:** ẩn khỏi học viên nhưng giữ nội dung.
 - **Xóa bài này:** mất hẳn nội dung bài.
 
-Sau khi cài xong, nội dung trong cơ sở dữ liệu là bản chính; `lib/lessons.ts` chỉ còn là bản dự phòng.
+Sau khi cài xong, nội dung trong cơ sở dữ liệu là bản chính; `lib/lessons.ts` và `lib/lessons-more.ts` chỉ còn là bản dự phòng.

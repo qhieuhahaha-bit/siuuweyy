@@ -10,7 +10,7 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "bai-nhap": "node --experimental-strip-types --no-warnings scripts/tao-bai-nhap.mjs"
+    "bai-hoc": "node --experimental-strip-types --no-warnings scripts/tao-bai-hoc.mjs"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",
