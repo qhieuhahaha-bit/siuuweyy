@@ -38,7 +38,7 @@ export default async function Page({ params }: Props) {
         </div>
       </header>
       <div className="lesson lesson-words">
-        <WordSetView key={bo} words={rows.map(([en, ipa, vi, ex, exVi]) => ({ en, ipa, vi, ex, exVi }))} next={wordSets[at + 1]} />
+        <WordSetView key={bo} slug={bo} words={rows.map(([en, ipa, vi, ex, exVi]) => ({ en, ipa, vi, ex, exVi }))} next={wordSets[at + 1]} />
       </div>
     </>
   );

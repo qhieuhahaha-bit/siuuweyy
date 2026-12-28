@@ -6,7 +6,7 @@ import { Glider } from "./Glider";
 
 const items = [
   { href: "/", label: "Trang chủ", icon: HouseIcon, on: (p: string) => p === "/" },
-  { href: "/lo-trinh", label: "Lộ trình", icon: PathIcon, on: (p: string) => p === "/lo-trinh" || p.startsWith("/bai-hoc") },
+  { href: "/lo-trinh", label: "Lộ trình", icon: PathIcon, on: (p: string) => p.startsWith("/lo-trinh") || p.startsWith("/bai-hoc") },
   { href: "/tu-vung", label: "Từ vựng", icon: BooksIcon, on: (p: string) => p.startsWith("/tu-vung") },
   { href: "/on-tap", label: "Ôn tập", icon: ArrowsClockwiseIcon, on: (p: string) => p === "/on-tap" },
   { href: "/giao-tiep-ai", label: "Nói với AI", full: "Giao tiếp với AI", icon: ChatsCircleIcon, on: (p: string) => p === "/giao-tiep-ai" },

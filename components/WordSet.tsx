@@ -3,6 +3,7 @@ import { CheckIcon, SpeakerHighIcon } from "@phosphor-icons/react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { Question } from "@/lib/lessons";
+import { finishTask } from "@/lib/plan-store";
 import { speak, stopSpeaking, useSpeechFailed } from "@/lib/speech";
 import { grade, isKnown, shuffle, useMemory, type Vocab } from "@/lib/words";
 import { Flashcards } from "./Flashcards";
@@ -43,7 +44,7 @@ export function WordItem({ w, known }: { w: Vocab; known?: boolean }) {
   );
 }
 
-export function WordSetView({ words, next }: { words: Vocab[]; next?: { slug: string; title: string } }) {
+export function WordSetView({ slug, words, next }: { slug: string; words: Vocab[]; next?: { slug: string; title: string } }) {
   const [step, setStep] = useState(0);
   const [round, setRound] = useState(0);
   const [quiz, setQuiz] = useState<ReturnType<typeof makeQuiz>>([]);
@@ -51,6 +52,11 @@ export function WordSetView({ words, next }: { words: Vocab[]; next?: { slug: st
   const failed = useSpeechFailed();
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => stopSpeaking, []);
+  useEffect(() => {
+    if (location.hash !== "#kiem-tra") return;
+    setQuiz(makeQuiz(words));
+    setStep(2);
+  }, [words]);
   const go = (i: number) => {
     stopSpeaking();
     if (i === 2) setQuiz(makeQuiz(words));
@@ -73,7 +79,7 @@ export function WordSetView({ words, next }: { words: Vocab[]; next?: { slug: st
           </>
         )}
         {step === 1 && (
-          <Flashcards key={round} words={words}>
+          <Flashcards key={round} words={words} onDone={() => finishTask(`b:${slug}`)}>
             <button className="btn" onClick={() => go(2)}>Làm bài kiểm tra</button>
             <button className="toggle" onClick={() => go(1)}>Học lại từ đầu</button>
           </Flashcards>
@@ -82,6 +88,7 @@ export function WordSetView({ words, next }: { words: Vocab[]; next?: { slug: st
           <Quiz
             key={round}
             questions={quiz}
+            onDone={() => finishTask(`x:${slug}`)}
             onAnswer={(i, right) => right || grade(quiz[i].en, false)}
             next={next && { href: `/tu-vung/${next.slug}`, label: `Học bộ tiếp: ${next.title}` }}
             back={{ href: "/tu-vung", label: "Về kho từ vựng" }}

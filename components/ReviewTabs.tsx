@@ -1,11 +1,12 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Exam } from "./Exam";
 import { Review } from "./Review";
 
 const tabs = ["Thẻ ghi nhớ", "Câu hỏi kiểm tra"];
 export function ReviewTabs() {
   const [tab, setTab] = useState(0);
+  useEffect(() => { if (location.hash === "#kiem-tra") setTab(1); }, []);
   return (
     <>
       <nav className="steps" aria-label="Cách ôn tập">

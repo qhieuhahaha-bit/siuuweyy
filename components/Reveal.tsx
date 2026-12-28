@@ -2,7 +2,7 @@
 import { useEffect } from "react";
 
 // Mỗi loại phần tử hiện ra theo một cách, xem [data-show] trong globals.css
-const targets = [".sample-water", ".sample-body > :is(h2, p)", ".sample .scene", ".sample .controls", ".sample .line", ".pick > :is(h2, a)", ".pick .topics li", ".roadmap > h2", ".roadmap .wave", ".roadmap .stage-head", ".roadmap .unit", ".closing .disc"].join();
+const targets = [".home-today .today-card", ".sample-water", ".sample-body > :is(h2, p)", ".sample .scene", ".sample .controls", ".sample .line", ".pick > :is(h2, a)", ".pick .topics li", ".roadmap > h2", ".roadmap .wave", ".roadmap .stage-head", ".roadmap .unit", ".closing .disc"].join();
 
 /** Trang chủ: phần nằm dưới màn hình hiện dần khi người xem lướt tới. Không có JavaScript thì mọi thứ hiện sẵn. */
 export function Reveal() {

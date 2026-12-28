@@ -5,7 +5,7 @@ import { speak, stopSpeaking } from "@/lib/speech";
 import { grade, type Vocab } from "@/lib/words";
 
 /** Lật từng thẻ rồi tự đánh giá. Từ chưa nhớ quay lại ở cuối lượt. */
-export function Flashcards({ words, children }: { words: Vocab[]; children: React.ReactNode }) {
+export function Flashcards({ words, children, onDone }: { words: Vocab[]; children: React.ReactNode; onDone?: () => void }) {
   const [queue, setQueue] = useState(words);
   const [open, setOpen] = useState(false);
   const [missed, setMissed] = useState<string[]>([]);
@@ -30,6 +30,7 @@ export function Flashcards({ words, children }: { words: Vocab[]; children: Reac
     const rest = queue.slice(1);
     stopSpeaking();
     setQueue(ok ? rest : [...rest, w]);
+    if (ok && !rest.length) onDone?.();
     setOpen(false);
     requestAnimationFrame(() => (rest.length || !ok ? card : end).current?.focus());
   };

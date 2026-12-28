@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
+import { finishTask } from "@/lib/plan-store";
 import { loadAll, shuffle, today, toVocab, useMemory, type Vocab } from "@/lib/words";
 import { Flashcards } from "./Flashcards";
 
@@ -38,7 +39,7 @@ export function Review() {
     return (
       <>
         <h2 ref={heading} tabIndex={-1}>Lượt ôn {deck.length} từ</h2>
-        <Flashcards key={round} words={deck}>
+        <Flashcards key={round} words={deck} onDone={() => finishTask("o")}>
           {due.length > 0 && <button className="btn" onClick={start}>Ôn tiếp</button>}
           <button className="toggle" onClick={() => setDeck(null)}>Kết thúc lượt ôn</button>
         </Flashcards>

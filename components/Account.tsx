@@ -9,6 +9,7 @@ import { useDone } from "@/lib/progress";
 import { supabase } from "@/lib/supabase/client";
 import { authReady } from "@/lib/supabase/config";
 import { today, useMemory } from "@/lib/words";
+import { TodayCard } from "./MyPlan";
 
 /** Trang cá nhân. Khách cũng xem được tiến độ đang lưu trên trình duyệt. */
 export function Account({ stages, saved }: { stages: Stage[]; saved: boolean }) {
@@ -43,6 +44,8 @@ export function Account({ stages, saved }: { stages: Stage[]; saved: boolean }) 
     <>
       <p className="lead">{user ? user.email : "Tiến độ đang được lưu trên trình duyệt này."}</p>
       {saved && <p className="notice" role="status">Đã lưu mật khẩu mới.</p>}
+
+      <TodayCard stages={stages} />
 
       <section className="next-up" aria-labelledby="bai-tiep">
         {pic && <img className="scene" src={pic.src} alt={pic.alt} width={1200} height={675} />}

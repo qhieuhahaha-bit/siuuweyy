@@ -116,3 +116,6 @@ export function findLesson(stages: Stage[], slug: string) {
       if (index >= 0) return { stage, unit: u, lesson: u.lessons[index], next: u.lessons[index + 1] };
     }
 }
+
+/** Chỉ giữ những bài đã có nội dung. */
+export const onlyReady = (list: Stage[], ready: string[]): Stage[] => list.map((s) => ({ ...s, units: s.units.map((u) => ({ ...u, lessons: u.lessons.filter((l) => ready.includes(l.slug)) })).filter((u) => u.lessons.length) }));

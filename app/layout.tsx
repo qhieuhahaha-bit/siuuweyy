@@ -1,6 +1,7 @@
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
 import { Header } from "@/components/Header";
+import { BackToPlan } from "@/components/MyPlan";
 import { Sidebar } from "@/components/Sidebar";
 import localFont from "next/font/local";
 import Link from "next/link";
@@ -25,7 +26,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <div className="shell">
           <Header name={name} />
           <Sidebar />
-          <main id="noi-dung" tabIndex={-1}>{children}</main>
+          <main id="noi-dung" tabIndex={-1}><BackToPlan />{children}</main>
           <footer className="site-foot wrap">
             <p>{name}</p>
             <p>Miễn phí cho mọi người học. <Link href="/tu-vung#nguon">Nguồn từ vựng</Link></p>

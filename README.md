@@ -34,3 +34,7 @@ Cách chính là dùng trang quản trị, xem `docs/TRANG-QUAN-TRI.md`. Khi ch�
 ## Chưa làm
 
 - Logo chính thức
+
+## Lộ trình cá nhân
+
+Trang `/lo-trinh/cua-toi` hỏi người học về mục tiêu, trình độ, chủ đề, điểm yếu và thời gian, rồi xếp việc cho từng buổi. Cách xếp nằm trong `lib/plan.ts`, không dùng AI. Khách lưu trên trình duyệt; người đã đăng nhập lưu trong bảng `study_plan` (migration `0005`).

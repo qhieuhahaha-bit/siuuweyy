@@ -24,7 +24,7 @@ export function Header({ name }: { name: string }) {
       <Link href="/" className="brand"><Logo />{name}</Link>
       <nav className="top-nav" aria-label="Các trang học">
         <Glider target="[aria-current]" at={path} />
-        {links.map((l) => <Link key={l.href} href={l.href} aria-current={path === l.href ? "page" : undefined}>{l.label}</Link>)}
+        {links.map((l) => <Link key={l.href} href={l.href} aria-current={path === l.href || (l.href === "/lo-trinh" && path.startsWith("/lo-trinh/")) ? "page" : undefined}>{l.label}</Link>)}
       </nav>
       <div className="head-tools">
         <Link className="round" href="/tu-vung#tim-tu" aria-label="Tìm từ vựng"><MagnifyingGlassIcon aria-hidden /></Link>

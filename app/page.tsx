@@ -2,11 +2,12 @@ import { BooksIcon, ChatsCircleIcon, MicrophoneIcon, StairsIcon } from "@phospho
 import Link from "next/link";
 import { Dialogue } from "@/components/Dialogue";
 import { Featured, HeroIntro } from "@/components/HeroTools";
+import { TodayCard } from "@/components/MyPlan";
 import { Reveal } from "@/components/Reveal";
 import { Roadmap } from "@/components/Roadmap";
 import { Water } from "@/components/Water";
 import { Topics } from "@/components/Topics";
-import { findLesson } from "@/lib/curriculum";
+import { findLesson, onlyReady } from "@/lib/curriculum";
 import { getContent } from "@/lib/content";
 import { lessons as builtIn } from "@/lib/lessons";
 import { wordTotal } from "@/lib/vocabulary-index";
@@ -27,7 +28,7 @@ export default async function Home() {
         <section className="hero">
           <img className="hero-view" src="/tranh/bien.svg" alt="" width={1600} height={900} fetchPriority="high" />
           <div className="hero-text">
-            <h1><span>Mỗi ngày một</span> <span>cuộc trò chuyện</span></h1>
+            <h1 lang="en">Build your confidence in English, one conversation at a time.</h1>
             <HeroIntro start={start} />
           </div>
         </section>
@@ -45,6 +46,8 @@ export default async function Home() {
           </Link>
         </div>
       </div>
+
+      <div className="wrap home-today"><TodayCard stages={onlyReady(stages, ready)} /></div>
 
       <section className="sample">
         <div className="sample-water"><Water mode="pool" /></div>

@@ -1,18 +1,25 @@
 "use client";
 import { ArrowsClockwiseIcon, CheckCircleIcon, SpeakerHighIcon, XCircleIcon } from "@phosphor-icons/react";
 import Link from "next/link";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { LessonContent, Question, Word } from "@/lib/lessons";
+import { finishTask } from "@/lib/plan-store";
 import { markDone } from "@/lib/progress";
 import { speak, stopSpeaking } from "@/lib/speech";
 import { Dialogue } from "./Dialogue";
 import { Speaking } from "./Speaking";
 
 const steps = ["Hội thoại", "Từ vựng", "Luyện nói", "Kiểm tra"];
+/** Lộ trình cá nhân mở thẳng một phần của bài bằng #luyen-noi, #kiem-tra... */
+const anchors = ["#hoi-thoai", "#tu-vung", "#luyen-noi", "#kiem-tra"];
 
 export function Lesson({ slug, content, next, preview }: { slug: string; content: LessonContent; next?: { slug: string; title: string }; preview?: boolean }) {
   const [step, setStep] = useState(0);
   const heading = useRef<HTMLHeadingElement>(null);
+  useEffect(() => {
+    const i = anchors.indexOf(location.hash);
+    if (i > 0) setStep(i);
+  }, []);
   const go = (i: number) => {
     stopSpeaking();
     setStep(i);
@@ -37,7 +44,7 @@ export function Lesson({ slug, content, next, preview }: { slug: string; content
         )}
         {step === 1 && <Cards words={content.words} />}
         {step === 2 && <Speaking lines={content.speak} />}
-        {step === 3 && <Quiz onDone={() => preview || markDone(slug)} questions={content.quiz} next={next && { href: `/bai-hoc/${next.slug}`, label: `Học bài tiếp: ${next.title}` }} back={{ href: "/lo-trinh", label: "Về lộ trình" }} perfect="Bạn đã nắm chắc bài này." again="Nghe lại hội thoại một lần nữa sẽ giúp bạn nhớ những câu vừa sai." />}
+        {step === 3 && <Quiz onDone={() => { if (!preview) { markDone(slug); finishTask(`k:${slug}`); } }} questions={content.quiz} next={next && { href: `/bai-hoc/${next.slug}`, label: `Học bài tiếp: ${next.title}` }} back={{ href: "/lo-trinh", label: "Về lộ trình" }} perfect="Bạn đã nắm chắc bài này." again="Nghe lại hội thoại một lần nữa sẽ giúp bạn nhớ những câu vừa sai." />}
         {step < 3 && <button className="btn step-next" onClick={() => go(step + 1)}>Sang phần {steps[step + 1].toLowerCase()}</button>}
       </section>
     </>

@@ -2,6 +2,7 @@
 import { useRef, useState } from "react";
 import { stages } from "@/lib/curriculum";
 import type { Question } from "@/lib/lessons";
+import { finishTask } from "@/lib/plan-store";
 import { useDone } from "@/lib/progress";
 import { shuffle } from "@/lib/words";
 import { Quiz } from "./Lesson";
@@ -43,7 +44,7 @@ export function Exam() {
     return (
       <>
         <h3 className="sr" ref={heading} tabIndex={-1}>Bài kiểm tra {quiz.length} câu</h3>
-        <Quiz key={round} questions={quiz} back={{ href: "/lo-trinh", label: "Về lộ trình" }} perfect="Bạn trả lời đúng tất cả." again="Đọc lại lời giải thích của những câu vừa sai, rồi thử một lượt mới." />
+        <Quiz key={round} questions={quiz} onDone={() => finishTask("t")} back={{ href: "/lo-trinh", label: "Về lộ trình" }} perfect="Bạn trả lời đúng tất cả." again="Đọc lại lời giải thích của những câu vừa sai, rồi thử một lượt mới." />
         <button className="toggle" onClick={() => setQuiz(null)}>Chọn phần khác</button>
       </>
     );
