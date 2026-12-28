@@ -20,6 +20,7 @@ const subscribe = (l: () => void) => {
 };
 
 export const useSpeakingId = () => useSyncExternalStore(subscribe, () => speakingId, () => null);
+export const isSpeaking = () => speakingId !== null;
 export const useSpeechFailed = () => useSyncExternalStore(subscribe, () => failed, () => false);
 
 const synth = () => (typeof window !== "undefined" && "speechSynthesis" in window ? window.speechSynthesis : null);

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { MyPlan } from "@/components/MyPlan";
+import { PlanTabs } from "@/components/PlanTabs";
 import { getContent } from "@/lib/content";
 import { onlyReady } from "@/lib/curriculum";
 
@@ -10,6 +11,7 @@ export default async function Page() {
   const { stages, ready } = await getContent();
   return (
     <div className="wrap simple my-plan">
+      <PlanTabs />
       <MyPlan stages={onlyReady(stages, ready)} />
     </div>
   );

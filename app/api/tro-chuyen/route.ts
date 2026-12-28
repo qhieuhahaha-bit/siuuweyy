@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { maxLength, scenes, type Turn } from "@/lib/chat";
+import { levels, maxLength, scenes, type Turn } from "@/lib/chat";
 import { authReady } from "@/lib/supabase/config";
 import { serverClient } from "@/lib/supabase/server";
 
@@ -8,8 +8,9 @@ const say = (error: string, status: number) => NextResponse.json({ error }, { st
 
 const rules = `You are helping a Vietnamese beginner practise spoken English through role play.
 - Stay in the role. Reply in 1 to 3 short, simple sentences, then ask one easy question.
-- Use everyday American English at A2 level. Do not use markdown, lists or emoji.
+- Use everyday American English. Do not use markdown, lists or emoji.
 - If the learner's last message has a clear English mistake, add a new line starting with "Sửa câu:" that gives the corrected sentence and a very short reason in Vietnamese. If there is no mistake, do not add that line.
+- Always end with a new line starting with "Gợi ý:" that gives one short English sentence the learner could say next to answer your question. Write only that sentence, with no quotes and no translation.
 - If the learner writes Vietnamese, show how to say it in English, then continue.
 - Keep the talk suitable for a classroom. Politely return to the topic if asked for anything else.
 - Never ask for personal details such as full name, address, phone number, school or passwords.`;
@@ -29,6 +30,7 @@ export async function POST(request: Request) {
   const body = await request.json().catch(() => null);
   const turns = readTurns(body?.turns);
   const scene = scenes.find((s) => s.id === body?.scene);
+  const level = levels.find((l) => l.id === body?.level) ?? levels[1];
   if (!turns || !scene) return say("Tin nhắn chưa hợp lệ. Hãy viết lại ngắn hơn.", 400);
 
   const db = await serverClient();
@@ -45,7 +47,7 @@ export async function POST(request: Request) {
       headers: { "content-type": "application/json", "x-goog-api-key": key },
       signal: AbortSignal.timeout(25000),
       body: JSON.stringify({
-        systemInstruction: { parts: [{ text: `${rules}\n\nRole: ${scene.en} You already said: "${scene.open}"` }] },
+        systemInstruction: { parts: [{ text: `${rules}\n- ${level.en}\n\nRole: ${scene.en} You already said: "${scene.open}"` }] },
         contents: turns.map((t) => ({ role: t.role, parts: [{ text: t.text }] })),
         generationConfig: { maxOutputTokens: 2048 },
       }),

@@ -7,9 +7,9 @@ export const metadata: Metadata = { title: "Giao tiếp với AI" };
 export default async function Page() {
   await connection(); // đọc biến môi trường lúc mở trang, không phải lúc build
   return (
-    <div className="wrap simple">
+    <div className="wrap simple talk-page">
       <h1>Giao tiếp với AI</h1>
-      <p className="lead">Chọn một tình huống rồi nói chuyện bằng tiếng Anh. AI trả lời ngắn, dễ hiểu và sửa giúp câu chưa đúng.</p>
+      <p className="lead">Chọn tình huống rồi trò chuyện bằng giọng nói hoặc gõ chữ. AI trả lời ngắn và sửa giúp câu chưa đúng.</p>
       <Chat ready={authReady && Boolean(process.env.GEMINI_API_KEY)} />
     </div>
   );

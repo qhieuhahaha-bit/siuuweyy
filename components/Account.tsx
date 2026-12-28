@@ -58,6 +58,7 @@ export function Account({ stages, saved }: { stages: Stage[]; saved: boolean }) 
 
       <section className="my-progress" aria-labelledby="tien-do">
         <h2 id="tien-do">Tiến độ</h2>
+        <Link className="link" href="/lo-trinh/tien-do">Xem chuỗi ngày học và thời gian học</Link>
         <ul>
           {stages.map((s) => {
             const list = s.units.flatMap((u) => u.lessons);

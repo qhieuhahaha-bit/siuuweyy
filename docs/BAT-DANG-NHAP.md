@@ -5,7 +5,7 @@ Tên menu trên Supabase, Google và Vercel có thể thay đổi đôi chút.
 
 ## 1. Tạo dự án và bảng dữ liệu
 1. Vào https://supabase.com, tạo tài khoản rồi tạo một dự án mới. Chọn khu vực gần Việt Nam, ví dụ Singapore.
-2. Mở **SQL Editor**. Dán toàn bộ nội dung từng file trong `supabase/migrations`, bấm **Run**, theo đúng thứ tự `0001`, `0002`, `0003`, `0004`, `0005`. Mỗi file chỉ chạy một lần.
+2. Mở **SQL Editor**. Dán toàn bộ nội dung từng file trong `supabase/migrations`, bấm **Run**, theo đúng thứ tự `0001`, `0002`, `0003`, `0004`, `0005`, `0006`. Mỗi file chỉ chạy một lần.
 
 ## 2. Đưa website lên Vercel
 1. Vào Vercel, chọn **Add New > Project**, chọn repo này. Đặt tên dự án `ronalhieuvagiaotiep`.
