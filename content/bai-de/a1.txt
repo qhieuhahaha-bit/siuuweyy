@@ -1,0 +1,466 @@
+# de-ngay|Một ngày của Lan
+f|Hi, my name is Lan.|Chào bạn, mình tên là Lan.
+f|I am twenty years old, and I am a student.|Mình hai mươi tuổi và là sinh viên.
+f|Today I want to tell you about my day.|Hôm nay mình muốn kể bạn nghe về một ngày của mình.
+f|I get up at six o'clock.|Mình dậy lúc sáu giờ.
+f|I wash my face and brush my teeth.|Mình rửa mặt và đánh răng.
+f|Then I open the window and look at the street.|Rồi mình mở cửa sổ và nhìn ra đường.
+f|The street is quiet in the morning.|Buổi sáng đường phố yên tĩnh.
+f|My mother makes breakfast for us.|Mẹ mình làm bữa sáng cho cả nhà.
+f|I like eggs and bread, and I drink a glass of milk.|Mình thích trứng với bánh mì, và uống một ly sữa.
+f|My brother likes noodles.|Em trai mình thích mì.
+f|He eats very fast because he is always late.|Em ăn rất nhanh vì lúc nào cũng muộn.
+f|At seven o'clock, I go to school by bus.|Bảy giờ, mình đi học bằng xe buýt.
+f|The bus is full, so I often stand.|Xe đông nên mình hay phải đứng.
+f|I listen to music or read a book on my phone.|Mình nghe nhạc hoặc đọc sách trên điện thoại.
+f|My first class starts at eight.|Tiết đầu tiên của mình bắt đầu lúc tám giờ.
+f|I study English, history, and math.|Mình học tiếng Anh, lịch sử và toán.
+f|English is my favorite class.|Tiếng Anh là môn mình thích nhất.
+f|The teacher is funny, and we talk a lot.|Cô giáo vui tính, và cả lớp nói chuyện nhiều.
+f|At twelve o'clock, I have lunch with my friends.|Mười hai giờ, mình ăn trưa với các bạn.
+f|We sit under a big tree and eat rice.|Tụi mình ngồi dưới một cái cây to và ăn cơm.
+f|After lunch, I go to the library.|Ăn trưa xong, mình tới thư viện.
+f|It is cool and quiet there.|Ở đó mát và yên tĩnh.
+f|I do my homework for two hours.|Mình làm bài tập trong hai tiếng.
+f|I go home at five o'clock.|Năm giờ mình về nhà.
+f|I am tired, but I am happy.|Mình mệt nhưng vui.
+f|In the evening, I help my father cook dinner.|Buổi tối, mình giúp bố nấu cơm.
+f|He cooks the fish, and I wash the vegetables.|Bố nấu cá, còn mình rửa rau.
+f|We eat at seven, and we talk about our day.|Cả nhà ăn lúc bảy giờ và kể nhau nghe chuyện trong ngày.
+f|After dinner, my brother washes the dishes.|Ăn xong, em trai mình rửa bát.
+f|I call my friend Mai, and we laugh a lot.|Mình gọi cho bạn Mai, và hai đứa cười rất nhiều.
+f|Then I write three new English words in my notebook.|Sau đó mình viết ba từ tiếng Anh mới vào vở.
+f|Three words are not many, but I do it every day.|Ba từ không nhiều, nhưng ngày nào mình cũng làm.
+f|At ten thirty, I turn off the light.|Mười giờ rưỡi, mình tắt đèn.
+f|I close my eyes and think about tomorrow.|Mình nhắm mắt và nghĩ về ngày mai.
+f|That is my day.|Đó là một ngày của mình.
+f|What time do you get up?|Bạn dậy lúc mấy giờ?
+f|What do you eat for breakfast?|Bạn ăn gì vào bữa sáng?
+f|Try to tell a friend about your day in English.|Hãy thử kể cho một người bạn về ngày của bạn bằng tiếng Anh.
+# de-gia-dinh|Gia đình của Nam
+m|Hello, I am Nam, and this is a photo of my family.|Xin chào, mình là Nam, và đây là ảnh gia đình mình.
+m|There are six people in the photo.|Trong ảnh có sáu người.
+m|This man is my father.|Người đàn ông này là bố mình.
+m|He is tall, and he has short black hair.|Bố cao, tóc đen ngắn.
+m|He is fifty years old.|Bố năm mươi tuổi.
+m|He drives a taxi in the city.|Bố lái taxi trong thành phố.
+m|He knows every street, and he tells good stories.|Bố biết mọi con đường và kể chuyện rất hay.
+m|This woman is my mother.|Người phụ nữ này là mẹ mình.
+m|She works in a small shop near our house.|Mẹ làm ở một cửa hàng nhỏ gần nhà.
+m|She sells fruit and flowers.|Mẹ bán trái cây và hoa.
+m|My mother has a beautiful smile.|Mẹ mình có nụ cười rất đẹp.
+m|These two people are my grandparents.|Hai người này là ông bà mình.
+m|They live with us, and I love that.|Ông bà sống cùng nhà mình, và mình thích điều đó.
+m|My grandfather is seventy-eight.|Ông mình bảy mươi tám tuổi.
+m|He gets up early and walks in the park.|Ông dậy sớm và đi bộ trong công viên.
+m|My grandmother is a very good cook.|Bà mình nấu ăn rất ngon.
+m|Her chicken soup is the best in the world.|Món súp gà của bà ngon nhất thế giới.
+m|When I am sick, she makes it for me.|Khi mình ốm, bà nấu cho mình ăn.
+m|This girl is my little sister, Hoa.|Cô bé này là em gái mình, Hoa.
+m|She is nine years old, and she likes to dance.|Em chín tuổi và thích nhảy múa.
+m|She dances in the kitchen, in the garden, and on the stairs.|Em nhảy trong bếp, ngoài vườn và cả trên cầu thang.
+m|She asks me many questions every day.|Ngày nào em cũng hỏi mình nhiều câu.
+m|Why is the sky blue?|Sao trời lại màu xanh?
+m|Where do birds sleep?|Chim ngủ ở đâu?
+m|Sometimes I don't know the answer.|Đôi khi mình không biết câu trả lời.
+m|And this is me, with my dog, Lucky.|Còn đây là mình, với chú chó Lucky.
+m|Lucky is brown and white.|Lucky màu nâu trắng.
+m|He is not in the family photo, but he is in our family.|Nó không ở trong ảnh gia đình, nhưng nó là một phần của gia đình.
+m|Our house is not big.|Nhà mình không to.
+m|It has three bedrooms and a small garden.|Nhà có ba phòng ngủ và một khu vườn nhỏ.
+m|On Sundays, we all eat lunch together.|Chủ nhật, cả nhà ăn trưa cùng nhau.
+m|My father turns off the TV, and we put our phones away.|Bố tắt tivi, và mọi người cất điện thoại đi.
+m|We eat slowly and talk for a long time.|Cả nhà ăn chậm rãi và nói chuyện thật lâu.
+m|My grandfather always sits next to my sister.|Ông luôn ngồi cạnh em gái mình.
+m|He gives her the biggest piece of cake.|Ông cho em miếng bánh to nhất.
+m|I am not angry, because he did the same for me.|Mình không giận, vì ngày trước ông cũng làm vậy với mình.
+m|That is my family, and I am proud of them.|Đó là gia đình mình, và mình tự hào về mọi người.
+m|How many people are there in your family?|Gia đình bạn có bao nhiêu người?
+# de-quan-ca-phe|Ở quán cà phê
+f|Good morning, and welcome to our coffee shop.|Chào buổi sáng, mời bạn vào quán cà phê của chúng tôi.
+m|Good morning. It's cold today, isn't it?|Chào buổi sáng. Hôm nay lạnh nhỉ?
+f|Yes, it is. Please come in and sit down.|Vâng, lạnh thật. Mời bạn vào ngồi.
+m|Thank you. Can I sit near the window?|Cảm ơn. Mình ngồi gần cửa sổ được không?
+f|Of course. That table is free.|Được chứ. Bàn đó đang trống.
+m|Great. Can I see the menu, please?|Tuyệt. Cho mình xem thực đơn nhé?
+f|Here you are. Take your time.|Của bạn đây. Bạn cứ từ từ xem.
+m|You have many kinds of coffee.|Quán có nhiều loại cà phê quá.
+f|Yes, we do. Do you like strong coffee?|Vâng. Bạn có thích cà phê đậm không?
+m|No, not really. I like sweet coffee with milk.|Không thích lắm. Mình thích cà phê sữa ngọt.
+f|Then try our coffee with warm milk and honey.|Vậy bạn thử cà phê với sữa ấm và mật ong đi.
+m|Honey? That sounds good. How much is it?|Mật ong à? Nghe ngon đấy. Bao nhiêu tiền vậy?
+f|It's three dollars for a small cup and four dollars for a large cup.|Ly nhỏ ba đô, ly lớn bốn đô.
+m|A large cup, please.|Cho mình một ly lớn.
+f|Would you like something to eat?|Bạn có muốn ăn gì không?
+m|What do you have?|Quán có món gì?
+f|We have bread, apple cake, and chocolate cake.|Quán có bánh mì, bánh táo và bánh sô-cô-la.
+m|Is the apple cake fresh?|Bánh táo có mới không?
+f|Yes. I made it this morning at six.|Có. Tôi làm lúc sáu giờ sáng nay.
+m|Wow, you get up early!|Ôi, bạn dậy sớm thật!
+f|I do, but I love my job.|Đúng vậy, nhưng tôi yêu công việc của mình.
+m|Then I want one piece of apple cake, please.|Vậy cho mình một miếng bánh táo nhé.
+f|One large coffee with honey and one piece of apple cake. Is that all?|Một cà phê mật ong ly lớn và một miếng bánh táo. Vậy thôi phải không?
+m|Yes, that's all, thank you.|Vâng, vậy thôi, cảm ơn.
+f|That's seven dollars.|Của bạn bảy đô.
+m|Here is ten.|Mình gửi mười đô.
+f|Thank you. Here is your change, three dollars.|Cảm ơn. Gửi lại bạn ba đô.
+m|Thanks. What's the Wi-Fi password?|Cảm ơn. Mật khẩu Wi-Fi là gì vậy?
+f|It's on the wall, next to the clock.|Nó ở trên tường, cạnh đồng hồ.
+m|Oh, I see it now.|À, mình thấy rồi.
+f|Here is your coffee. Be careful, it's very hot.|Cà phê của bạn đây. Cẩn thận, nóng lắm.
+m|It smells wonderful.|Thơm quá.
+f|And here is your cake. Do you need a fork?|Còn đây là bánh của bạn. Bạn cần nĩa không?
+m|Yes, please, and some water.|Có, và cho mình xin ít nước.
+f|No problem. Do you live near here?|Không vấn đề gì. Bạn sống gần đây à?
+m|Yes, I'm new. My house is on the next street.|Vâng, mình mới tới. Nhà mình ở phố bên cạnh.
+f|Then I will see you again soon!|Vậy thì mình sẽ sớm gặp lại nhau!
+m|Yes, you will. This cake is delicious.|Chắc chắn rồi. Bánh này ngon tuyệt.
+f|Thank you. Have a nice day!|Cảm ơn bạn. Chúc một ngày tốt lành!
+m|You too. See you tomorrow!|Bạn cũng vậy. Hẹn ngày mai!
+# de-di-cho|Buổi sáng ở chợ
+f|It is Saturday morning, and Mrs. Hoa is at the market.|Sáng thứ Bảy, cô Hoa đang ở chợ.
+f|She comes here every week.|Tuần nào cô cũng tới đây.
+f|The market is big, old, and noisy.|Chợ to, cũ và ồn ào.
+f|People buy, sell, talk, and laugh.|Người ta mua, bán, nói chuyện và cười.
+f|Mrs. Hoa has a long list and a blue bag.|Cô Hoa có một danh sách dài và một cái túi xanh.
+f|First, she goes to the fruit shop.|Đầu tiên, cô tới hàng trái cây.
+f|She looks at the oranges, the bananas, and the apples.|Cô nhìn cam, chuối và táo.
+f|The oranges are small, but they are very sweet.|Cam nhỏ nhưng rất ngọt.
+f|She buys one kilo of oranges and six bananas.|Cô mua một ký cam và sáu quả chuối.
+f|Next, she needs vegetables.|Tiếp theo, cô cần rau.
+f|She wants to make soup tonight.|Tối nay cô muốn nấu súp.
+f|She buys two carrots, three potatoes, and some onions.|Cô mua hai củ cà rốt, ba củ khoai tây và mấy củ hành.
+f|The young man at the shop knows her well.|Cậu thanh niên bán hàng biết rõ cô.
+f|He gives her some green onions for free.|Cậu cho cô ít hành lá miễn phí.
+f|She smiles and says thank you.|Cô mỉm cười và nói cảm ơn.
+f|Then she walks to the fish shop.|Rồi cô đi tới hàng cá.
+f|The floor is wet there, so she walks slowly.|Sàn ở đó ướt nên cô đi chậm.
+f|The fish are fresh, but they are expensive today.|Cá tươi, nhưng hôm nay đắt.
+f|She asks for a lower price.|Cô hỏi giá thấp hơn.
+f|The seller thinks for a moment and says yes.|Người bán nghĩ một lát rồi đồng ý.
+f|Now her bag is heavy.|Giờ cái túi đã nặng.
+f|She looks at her list again.|Cô nhìn lại danh sách.
+f|Rice, eggs, and tea.|Gạo, trứng và trà.
+f|She doesn't need rice, because she has a lot at home.|Cô không cần gạo, vì ở nhà còn nhiều.
+f|She buys ten eggs and a small box of tea.|Cô mua mười quả trứng và một hộp trà nhỏ.
+f|At nine o'clock, she is hungry.|Chín giờ, cô đói bụng.
+f|She sits down and eats a bowl of hot noodles.|Cô ngồi xuống và ăn một bát mì nóng.
+f|An old friend sits next to her.|Một người bạn cũ ngồi cạnh cô.
+f|They talk about their children and the weather.|Hai người nói chuyện về con cái và thời tiết.
+f|Suddenly, it starts to rain.|Bỗng trời bắt đầu mưa.
+f|Mrs. Hoa does not have an umbrella.|Cô Hoa không mang ô.
+f|Her friend has a big red one.|Bạn cô có một cái màu đỏ to.
+f|They walk home together under the red umbrella.|Hai người cùng đi bộ về dưới chiếc ô đỏ.
+f|At home, she puts everything on the table.|Về nhà, cô đặt mọi thứ lên bàn.
+f|Fruit, vegetables, fish, eggs, and tea.|Trái cây, rau, cá, trứng và trà.
+f|But where is the blue bag?|Nhưng cái túi xanh đâu rồi?
+f|It is on her arm.|Nó ở trên tay cô.
+f|She laughs, and she starts to cook.|Cô bật cười, rồi bắt đầu nấu ăn.
+# de-hoi-duong|Hỏi đường tới bảo tàng
+m|Excuse me, can you help me?|Xin lỗi, bạn giúp mình được không?
+f|Sure. What do you need?|Được chứ. Bạn cần gì?
+m|I am looking for the city museum.|Mình đang tìm bảo tàng thành phố.
+f|Oh, the museum. It's not far from here.|À, bảo tàng. Không xa đây đâu.
+m|Good! My phone is dead, so I don't have a map.|May quá! Điện thoại mình hết pin nên không có bản đồ.
+f|No problem. Are you walking?|Không sao. Bạn đi bộ à?
+m|Yes, I am. I like to walk in a new city.|Vâng. Mình thích đi bộ ở thành phố mới.
+f|Great. First, go straight down this street.|Tuyệt. Đầu tiên, bạn đi thẳng đường này.
+m|Go straight. Okay.|Đi thẳng. Được rồi.
+f|You will see a big bank on your left.|Bạn sẽ thấy một ngân hàng lớn bên trái.
+m|A bank on the left.|Ngân hàng bên trái.
+f|Turn right at the bank.|Tới ngân hàng thì rẽ phải.
+m|So I turn right, not left?|Vậy là rẽ phải, không phải rẽ trái?
+f|Yes, turn right. Then walk for five minutes.|Đúng, rẽ phải. Rồi đi bộ năm phút.
+m|Five minutes. What will I see?|Năm phút. Mình sẽ thấy gì?
+f|You will see a park with many trees.|Bạn sẽ thấy một công viên nhiều cây.
+m|Do I go into the park?|Mình có đi vào công viên không?
+f|Yes. Walk through the park and cross the small bridge.|Có. Đi xuyên qua công viên và qua cây cầu nhỏ.
+m|A bridge? Is there a river?|Cầu à? Có sông sao?
+f|Yes, a very small river. It's beautiful.|Có, một con sông rất nhỏ. Đẹp lắm.
+m|I want to take a photo there, but my phone is dead!|Mình muốn chụp ảnh ở đó, mà điện thoại lại hết pin!
+f|That's too bad! After the bridge, you will see a yellow building.|Tiếc quá! Qua cầu, bạn sẽ thấy một tòa nhà màu vàng.
+m|Is that the museum?|Đó là bảo tàng à?
+f|No, that's the post office. The museum is behind it.|Không, đó là bưu điện. Bảo tàng ở phía sau.
+m|Behind the post office. I understand.|Phía sau bưu điện. Mình hiểu rồi.
+f|Can you say it again for me?|Bạn nói lại cho mình nghe được không?
+m|Go straight, and turn right at the bank.|Đi thẳng, rồi rẽ phải ở ngân hàng.
+f|Good.|Đúng rồi.
+m|Then I walk for five minutes to the park.|Rồi đi bộ năm phút tới công viên.
+f|Yes, and then?|Đúng, rồi sao nữa?
+m|I cross the bridge, and the museum is behind the yellow post office.|Mình qua cầu, và bảo tàng ở sau bưu điện màu vàng.
+f|Perfect! You have a good memory.|Hoàn hảo! Bạn nhớ tốt lắm.
+m|Thank you. What time does the museum open?|Cảm ơn bạn. Bảo tàng mở cửa lúc mấy giờ?
+f|It opens at nine, and it closes at five.|Mở lúc chín giờ và đóng lúc năm giờ.
+m|And how much is a ticket?|Còn vé bao nhiêu tiền?
+f|I think it's free on Wednesdays.|Mình nghĩ thứ Tư miễn phí.
+m|Today is Wednesday! I am very lucky.|Hôm nay là thứ Tư! Mình may thật.
+f|Yes, you are. Enjoy the museum!|Đúng vậy. Đi bảo tàng vui nhé!
+m|Thank you for your help. Have a good day!|Cảm ơn bạn đã giúp. Chúc bạn một ngày tốt lành!
+f|You're welcome. Goodbye!|Không có gì. Tạm biệt!
+# de-can-ho|Căn hộ mới của Minh
+m|I have good news.|Mình có tin vui.
+m|I have a new apartment.|Mình có một căn hộ mới.
+m|It is small, but it is mine.|Nó nhỏ, nhưng là của mình.
+m|Come in, and I will show you around.|Vào đi, mình dẫn bạn xem một vòng.
+m|Please take off your shoes at the door.|Bạn bỏ giày ở cửa giúp mình nhé.
+m|This is the living room.|Đây là phòng khách.
+m|There is a gray sofa and a low table.|Có một cái ghế sofa xám và một cái bàn thấp.
+m|There is no TV, because I don't watch TV.|Không có tivi, vì mình không xem tivi.
+m|But I have many books.|Nhưng mình có nhiều sách.
+m|They are on the shelf, on the table, and on the floor.|Sách trên kệ, trên bàn và cả trên sàn.
+m|I need another shelf!|Mình cần thêm một cái kệ nữa!
+m|The kitchen is next to the living room.|Bếp ở cạnh phòng khách.
+m|It is very small, so only one person can cook.|Bếp rất nhỏ nên chỉ một người nấu được.
+m|I have a fridge, two pans, and four plates.|Mình có một tủ lạnh, hai cái chảo và bốn cái đĩa.
+m|I am not a good cook, but I can make eggs and rice.|Mình nấu ăn không giỏi, nhưng biết làm trứng và nấu cơm.
+m|This door is the bathroom.|Cửa này là phòng tắm.
+m|The water is hot, and that is important in winter.|Có nước nóng, và mùa đông thì điều đó quan trọng.
+m|And this is my bedroom.|Còn đây là phòng ngủ của mình.
+m|My bed is under the window.|Giường mình ở dưới cửa sổ.
+m|In the morning, the sun wakes me up.|Buổi sáng, mặt trời đánh thức mình.
+m|I don't need a clock.|Mình không cần đồng hồ.
+m|My desk is in the corner.|Bàn làm việc của mình ở góc phòng.
+m|I study there every night.|Tối nào mình cũng học ở đó.
+m|There is a photo of my parents on the desk.|Trên bàn có ảnh bố mẹ mình.
+m|They live in another city, and I miss them.|Bố mẹ sống ở thành phố khác, và mình nhớ họ.
+m|Now come and see my favorite place.|Giờ tới xem chỗ mình thích nhất nào.
+m|It is the balcony.|Đó là ban công.
+m|I have three plants here, and one of them has a flower.|Mình có ba chậu cây ở đây, và một cây có hoa.
+m|You can see the river and the old bridge.|Bạn có thể thấy con sông và cây cầu cũ.
+m|At night, there are many lights on the water.|Ban đêm có nhiều ánh đèn trên mặt nước.
+m|I drink tea here and listen to the city.|Mình uống trà ở đây và nghe tiếng thành phố.
+m|My neighbors are friendly, too.|Hàng xóm của mình cũng thân thiện.
+m|The old woman next door has two cats.|Bà cụ nhà bên có hai con mèo.
+m|Yesterday, she gave me some soup.|Hôm qua bà cho mình ít súp.
+m|I don't know many people in this city, but I feel at home.|Mình chưa quen nhiều người ở thành phố này, nhưng mình thấy như ở nhà.
+m|So, what do you think of my apartment?|Vậy bạn thấy căn hộ của mình thế nào?
+m|Sit down, and I will make some tea.|Ngồi đi, mình pha trà.
+# de-thoi-tiet|Bốn mùa ở quê mình
+f|I live in a small town in the north.|Mình sống ở một thị trấn nhỏ miền bắc.
+f|We have four seasons here.|Ở đây có bốn mùa.
+f|Spring, summer, fall, and winter.|Xuân, hạ, thu, đông.
+f|Every season is different, and I like them all.|Mỗi mùa một khác, và mùa nào mình cũng thích.
+f|Spring starts in February.|Mùa xuân bắt đầu vào tháng Hai.
+f|The weather is warm, but it often rains.|Trời ấm, nhưng hay mưa.
+f|The rain is very light, and the trees are green again.|Mưa rất nhẹ, và cây lại xanh.
+f|There are pink flowers in front of my house.|Trước nhà mình có những bông hoa màu hồng.
+f|People visit their families and eat special food.|Mọi người về thăm gia đình và ăn những món đặc biệt.
+f|Children wear new clothes, and everyone is happy.|Trẻ con mặc quần áo mới, và ai cũng vui.
+f|Then comes summer.|Rồi tới mùa hè.
+f|Summer is long and hot.|Mùa hè dài và nóng.
+f|The sun is strong, so I always wear a hat.|Nắng gắt nên mình luôn đội mũ.
+f|There is no school in June and July.|Tháng Sáu và tháng Bảy không phải đi học.
+f|My friends and I swim in the river.|Mình và các bạn bơi ở sông.
+f|We eat ice cream and watermelon.|Tụi mình ăn kem và dưa hấu.
+f|Sometimes there is a big storm.|Đôi khi có bão lớn.
+f|The wind is loud, and we stay inside.|Gió ào ào, và cả nhà ở trong nhà.
+f|My little brother is afraid of the storm.|Em trai mình sợ bão.
+f|I hold his hand and tell him a story.|Mình nắm tay em và kể chuyện cho em nghe.
+f|Fall is my favorite season.|Mùa thu là mùa mình thích nhất.
+f|The sky is high and blue.|Trời cao và xanh.
+f|It is not hot, and it is not cold.|Không nóng cũng không lạnh.
+f|The leaves turn yellow and fall on the street.|Lá chuyển vàng và rơi xuống đường.
+f|I ride my bike after school and take many photos.|Tan học mình đạp xe và chụp nhiều ảnh.
+f|In the evening, the air smells sweet.|Buổi tối, không khí thơm ngọt.
+f|Winter comes in December.|Mùa đông tới vào tháng Mười hai.
+f|It is cold and gray, and the days are short.|Trời lạnh và xám, ngày thì ngắn.
+f|We don't have snow, but the wind is very cold.|Ở đây không có tuyết, nhưng gió rất lạnh.
+f|I wear a thick coat, a scarf, and gloves.|Mình mặc áo khoác dày, quàng khăn và đeo găng.
+f|I don't want to get out of bed in the morning!|Buổi sáng mình không muốn ra khỏi giường chút nào!
+f|But my grandmother makes hot sweet potatoes.|Nhưng bà mình làm khoai lang nóng.
+f|We sit around the table, and our hands get warm.|Cả nhà ngồi quanh bàn, và tay ấm dần lên.
+f|Then the year ends, and spring comes back.|Rồi năm hết, và mùa xuân quay lại.
+f|What is the weather like today where you live?|Hôm nay thời tiết chỗ bạn sống thế nào?
+f|Is it hot, cold, or just right?|Nóng, lạnh hay vừa phải?
+# de-mua-ao|Mua áo tặng mẹ
+f|Hello! Can I help you?|Xin chào! Tôi giúp gì được cho bạn?
+m|Hi. I want to buy a gift for my mother.|Chào chị. Mình muốn mua quà cho mẹ.
+f|How nice! Is it her birthday?|Dễ thương quá! Sinh nhật mẹ bạn à?
+m|Yes, her birthday is on Sunday.|Vâng, sinh nhật mẹ mình vào Chủ nhật.
+f|What does she like?|Mẹ bạn thích gì?
+m|She likes simple clothes. Maybe a sweater?|Mẹ thích quần áo đơn giản. Hay là áo len nhỉ?
+f|Good idea. It's getting cold now.|Ý hay đấy. Trời đang lạnh dần.
+m|Where are the sweaters?|Áo len ở đâu vậy chị?
+f|They are over there, next to the hats.|Ở đằng kia, cạnh mấy cái mũ.
+m|Oh, there are so many colors!|Ôi, nhiều màu quá!
+f|Yes. We have red, green, blue, and white.|Vâng. Có đỏ, xanh lá, xanh dương và trắng.
+m|I like this red one, but my mother doesn't wear red.|Mình thích cái đỏ này, nhưng mẹ mình không mặc màu đỏ.
+f|What is her favorite color?|Mẹ bạn thích màu nào nhất?
+m|Blue. She has a lot of blue things.|Màu xanh dương. Mẹ có nhiều đồ màu xanh lắm.
+f|Then look at this one. It's light blue.|Vậy xem cái này đi. Màu xanh nhạt.
+m|It's beautiful, and it's very soft.|Đẹp quá, lại rất mềm.
+f|What size does she wear?|Mẹ bạn mặc cỡ nào?
+m|I'm not sure. She is small, like you.|Mình không chắc. Mẹ nhỏ người, như chị.
+f|I wear a small. Let me hold it up for you.|Tôi mặc cỡ nhỏ. Để tôi ướm thử cho bạn xem.
+m|Yes, I think that's right.|Vâng, mình nghĩ vừa đấy.
+f|If it's too big or too small, she can change it.|Nếu rộng quá hoặc chật quá, mẹ bạn có thể đổi.
+m|That's great. How much is it?|Tuyệt. Bao nhiêu tiền vậy chị?
+f|It's forty dollars.|Bốn mươi đô.
+m|Hmm, that's a little expensive for me. I'm a student.|Hmm, hơi đắt với mình. Mình là sinh viên.
+f|Today is your lucky day. All sweaters are half price.|Hôm nay bạn may đấy. Tất cả áo len giảm nửa giá.
+m|Half price? So it's twenty dollars?|Nửa giá? Vậy là hai mươi đô?
+f|That's right.|Đúng vậy.
+m|Wonderful! I'll take it.|Tuyệt vời! Mình lấy cái này.
+f|Would you like a gift box?|Bạn có muốn lấy hộp quà không?
+m|Yes, please. Is the box free?|Có ạ. Hộp có miễn phí không?
+f|Yes, it is. And you can choose a card, too.|Có. Bạn cũng có thể chọn một tấm thiệp nữa.
+m|I like the card with the yellow flowers.|Mình thích tấm có hoa vàng.
+f|Good choice. How do you want to pay?|Chọn khéo đấy. Bạn muốn trả bằng gì?
+m|By card, please.|Bằng thẻ ạ.
+f|Thank you. Here is your bag, and don't lose this paper.|Cảm ơn bạn. Túi của bạn đây, và đừng làm mất tờ giấy này nhé.
+m|Thank you so much. I hope she likes it.|Cảm ơn chị nhiều. Mình mong mẹ thích.
+f|I'm sure she will. You are a good son!|Chắc chắn mẹ bạn sẽ thích. Bạn là người con ngoan!
+m|Thank you! Bye!|Cảm ơn chị! Tạm biệt!
+# de-ban-moi|Người bạn mới trong lớp
+m|It is the first day of English class.|Hôm nay là ngày đầu tiên của lớp tiếng Anh.
+m|Tuan is nervous.|Tuấn hồi hộp.
+m|He does not know anyone in the room.|Cậu không quen ai trong phòng.
+m|He sits at a table near the back.|Cậu ngồi ở một bàn gần cuối lớp.
+m|A girl with short hair comes in.|Một cô gái tóc ngắn bước vào.
+m|She looks at the chairs and smiles at him.|Cô nhìn mấy cái ghế rồi mỉm cười với cậu.
+m|Is this seat free, she asks.|Chỗ này có ai ngồi chưa, cô hỏi.
+m|Yes, please sit down, he says.|Chưa, mời bạn ngồi, cậu nói.
+m|Her name is Anna, and she is from Brazil.|Cô tên là Anna, tới từ Brazil.
+m|She works for a small company in the city.|Cô làm cho một công ty nhỏ trong thành phố.
+m|She speaks Portuguese and a little Vietnamese.|Cô nói tiếng Bồ Đào Nha và một chút tiếng Việt.
+m|Tuan tells her his name.|Tuấn nói tên mình cho cô nghe.
+m|He says it slowly, two times.|Cậu nói chậm, hai lần.
+m|She tries to say it, and they both laugh.|Cô thử nói theo, và cả hai cùng cười.
+m|Now he is not nervous anymore.|Giờ cậu không còn hồi hộp nữa.
+m|The teacher comes in and says hello.|Thầy giáo bước vào và chào cả lớp.
+m|He asks everyone to work with a partner.|Thầy bảo mọi người làm việc theo cặp.
+m|Tuan and Anna ask each other questions.|Tuấn và Anna hỏi nhau.
+m|What do you do in your free time?|Bạn làm gì lúc rảnh?
+m|Anna likes to swim and cook.|Anna thích bơi và nấu ăn.
+m|Tuan plays the guitar and watches football.|Tuấn chơi ghi-ta và xem bóng đá.
+m|Anna loves football, too.|Anna cũng mê bóng đá.
+m|They talk about their favorite teams.|Hai người nói về những đội mình thích.
+m|Tuan does not know every word.|Tuấn không biết hết mọi từ.
+m|When he forgets a word, he uses his hands.|Khi quên một từ, cậu dùng tay để diễn tả.
+m|Anna understands him, and that is a good feeling.|Anna hiểu cậu, và cảm giác đó thật vui.
+m|After class, it is almost nine o'clock.|Tan lớp thì đã gần chín giờ.
+m|They are both hungry.|Cả hai đều đói.
+m|There is a noodle shop across the street.|Bên kia đường có một quán mì.
+m|Tuan orders two bowls of beef noodles.|Tuấn gọi hai bát phở bò.
+m|Anna puts a lot of chili in her bowl.|Anna cho rất nhiều ớt vào bát.
+m|Her face turns red, and she drinks three glasses of water.|Mặt cô đỏ lên, và cô uống ba ly nước.
+m|Tuan gives her some lime and smiles.|Tuấn đưa cô ít chanh và mỉm cười.
+m|They write down their phone numbers.|Hai người ghi số điện thoại cho nhau.
+m|See you on Thursday, Anna says.|Hẹn thứ Năm nhé, Anna nói.
+m|On the way home, Tuan thinks about the evening.|Trên đường về, Tuấn nghĩ về buổi tối đó.
+m|His English is not perfect, but he has a new friend.|Tiếng Anh của cậu chưa hoàn hảo, nhưng cậu có một người bạn mới.
+# de-o-bien|Một ngày ở biển
+f|It is Sunday, and my family is going to the beach.|Hôm nay Chủ nhật, và nhà mình đi biển.
+f|We leave home at six in the morning.|Cả nhà đi lúc sáu giờ sáng.
+f|My father drives, and my mother sits next to him.|Bố lái xe, còn mẹ ngồi cạnh bố.
+f|My sister and I sit in the back and sing.|Chị em mình ngồi sau và hát.
+f|After two hours, I can see the sea.|Sau hai tiếng, mình thấy biển.
+f|It is big and blue, and the sun is on the water.|Biển rộng và xanh, nắng trải trên mặt nước.
+f|We find a good place under a palm tree.|Cả nhà tìm được một chỗ đẹp dưới cây dừa.
+f|My mother puts a blanket on the sand.|Mẹ trải một tấm chăn lên cát.
+f|The sand is warm under my feet.|Cát ấm dưới chân mình.
+f|First, I put on sunscreen and a hat.|Đầu tiên, mình bôi kem chống nắng và đội mũ.
+f|Then I run into the water.|Rồi mình chạy xuống nước.
+f|It is cold, but it feels great.|Nước lạnh, nhưng thích lắm.
+f|My father teaches my sister to swim.|Bố dạy em gái mình bơi.
+f|She holds his hand and moves her legs.|Em nắm tay bố và đạp chân.
+f|She drinks some sea water and makes a funny face.|Em uống phải chút nước biển và nhăn mặt trông rất buồn cười.
+f|I walk along the beach and look for shells.|Mình đi dọc bãi biển và tìm vỏ ốc.
+f|I find a white shell, a pink shell, and a small green stone.|Mình tìm được một vỏ trắng, một vỏ hồng và một viên đá nhỏ màu xanh.
+f|I put the white shell to my ear.|Mình áp vỏ trắng vào tai.
+f|I can hear the sea inside.|Mình nghe thấy tiếng biển ở bên trong.
+f|At noon, we are very hungry.|Buổi trưa, cả nhà đói lắm.
+f|We have chicken, bread, and a lot of fruit.|Cả nhà có gà, bánh mì và rất nhiều trái cây.
+f|A small bird comes and looks at my bread.|Một chú chim nhỏ tới nhìn bánh mì của mình.
+f|I give it a little piece, and then five more birds come!|Mình cho nó một mẩu nhỏ, thế là năm con nữa kéo tới!
+f|After lunch, my father sleeps under the tree.|Ăn trưa xong, bố ngủ dưới gốc cây.
+f|My sister and I make a house in the sand.|Chị em mình xây một ngôi nhà cát.
+f|It has two doors, four windows, and a garden of shells.|Nhà có hai cửa ra vào, bốn cửa sổ và một khu vườn vỏ ốc.
+f|A big wave comes and takes the house away.|Một con sóng lớn ập tới và cuốn ngôi nhà đi.
+f|We are sad for one minute.|Hai chị em buồn một phút.
+f|Then we make a bigger house.|Rồi xây một ngôi nhà to hơn.
+f|At five o'clock, the sky is orange.|Năm giờ, trời chuyển màu cam.
+f|We sit together and watch the sun go down.|Cả nhà ngồi cùng nhau ngắm mặt trời lặn.
+f|Nobody talks, and nobody looks at a phone.|Không ai nói gì, cũng không ai nhìn điện thoại.
+f|We pick up all our trash and go back to the car.|Cả nhà nhặt hết rác rồi quay lại xe.
+f|My sister sleeps on my shoulder.|Em gái ngủ trên vai mình.
+f|There is sand in my shoes, in my bag, and in my hair.|Có cát trong giày, trong túi và cả trên tóc mình.
+f|But I have a white shell in my hand, and I am happy.|Nhưng trong tay mình có vỏ ốc trắng, và mình thấy vui.
+# de-goi-dien|Gọi điện hẹn đi xem phim
+f|Hello?|A lô?
+m|Hi, Mai. It's Peter. How are you?|Chào Mai. Peter đây. Bạn khỏe không?
+f|Hi, Peter! I'm fine, thanks. And you?|Chào Peter! Mình khỏe, cảm ơn. Còn bạn?
+m|I'm good. Are you busy right now?|Mình khỏe. Giờ bạn có bận không?
+f|No, I'm just cleaning my room. What's up?|Không, mình đang dọn phòng thôi. Có gì thế?
+m|Do you want to see a movie this weekend?|Cuối tuần này bạn muốn đi xem phim không?
+f|Yes, I love movies! What day?|Có, mình mê phim lắm! Hôm nào?
+m|How about Saturday afternoon?|Chiều thứ Bảy nhé?
+f|Sorry, I can't. I have a piano class on Saturday.|Xin lỗi, mình không đi được. Thứ Bảy mình có lớp piano.
+m|That's okay. Are you free on Sunday?|Không sao. Chủ nhật bạn rảnh không?
+f|Yes, I am free all day on Sunday.|Có, Chủ nhật mình rảnh cả ngày.
+m|Great! What kind of movies do you like?|Tuyệt! Bạn thích thể loại phim nào?
+f|I like funny movies. I don't like scary ones.|Mình thích phim hài. Mình không thích phim kinh dị.
+m|Me too. Last year I watched a scary movie, and I couldn't sleep.|Mình cũng vậy. Năm ngoái mình xem một phim kinh dị rồi không ngủ được.
+f|Really? You are so tall and strong!|Thật à? Bạn cao to thế cơ mà!
+m|Yes, but I am afraid of ghosts!|Ừ, nhưng mình sợ ma!
+f|That's funny. So, a funny movie is good for us.|Buồn cười thật. Vậy phim hài hợp với tụi mình.
+m|There is a new one about a dog and an old man.|Có một phim mới về một chú chó và một ông lão.
+f|Oh, I love dogs. What time does it start?|Ôi, mình mê chó lắm. Phim bắt đầu lúc mấy giờ?
+m|It starts at three and at seven thirty.|Có suất ba giờ và suất bảy rưỡi.
+f|Three is better. I have to work on Monday morning.|Ba giờ tốt hơn. Sáng thứ Hai mình phải đi làm.
+m|Okay, three o'clock. Where do we meet?|Được, ba giờ. Mình gặp nhau ở đâu?
+f|Let's meet in front of the cinema.|Gặp trước rạp chiếu phim nhé.
+m|Is two thirty okay for you?|Hai rưỡi được không?
+f|Can we meet at two? We can have ice cream first.|Hai giờ được không? Mình ăn kem trước đã.
+m|That's a great idea. I will buy the tickets.|Ý hay đấy. Mình sẽ mua vé.
+f|Thank you! Then I will buy the ice cream and the popcorn.|Cảm ơn bạn! Vậy mình sẽ mua kem và bắp rang.
+m|Deal! How do you go there?|Chốt nhé! Bạn đi bằng gì?
+f|I usually take the number eight bus. And you?|Mình thường đi xe buýt số tám. Còn bạn?
+m|I ride my bike. It takes about fifteen minutes.|Mình đi xe đạp. Mất khoảng mười lăm phút.
+f|Bring a raincoat. I think it will rain on Sunday.|Mang theo áo mưa nhé. Mình nghĩ Chủ nhật sẽ mưa.
+m|Okay, I will. So, Sunday at two, in front of the cinema.|Được. Vậy là Chủ nhật, hai giờ, trước rạp.
+f|Yes! Don't be late, Peter.|Đúng rồi! Đừng tới muộn nhé Peter.
+m|I'm never late.|Mình không bao giờ muộn.
+f|You were late last week!|Tuần trước bạn tới muộn đấy!
+m|Oh, yes. Sorry about that. This time I will be early.|À, ừ. Xin lỗi nhé. Lần này mình sẽ tới sớm.
+f|Good. See you on Sunday!|Tốt. Hẹn gặp Chủ nhật!
+m|See you, Mai. Bye!|Hẹn gặp nhé Mai. Tạm biệt!
+# de-di-kham|Đi khám bệnh
+m|Good afternoon. Please sit down.|Chào bạn. Mời bạn ngồi.
+f|Good afternoon, doctor.|Chào bác sĩ.
+m|What's the matter today?|Hôm nay bạn bị sao?
+f|I don't feel well. I have a headache and a sore throat.|Em thấy không khỏe. Em bị đau đầu và đau họng.
+m|I'm sorry to hear that. When did it start?|Rất tiếc khi nghe vậy. Bị từ khi nào?
+f|It started two days ago, on Monday night.|Từ hai ngày trước, tối thứ Hai ạ.
+m|Do you have a cough?|Bạn có ho không?
+f|Yes, a little. It's worse at night.|Có, một chút ạ. Ban đêm nặng hơn.
+m|I see. Let me check your temperature.|Tôi hiểu rồi. Để tôi đo nhiệt độ cho bạn.
+f|Is it high?|Có cao không ạ?
+m|Yes, it's a little high, but don't worry.|Có, hơi cao, nhưng đừng lo.
+f|Okay.|Vâng.
+m|Now open your mouth and say, ah.|Giờ há miệng ra và nói a.
+f|Ah.|A.
+m|Thank you. Your throat is very red.|Cảm ơn bạn. Họng bạn đỏ lắm.
+f|Yes, it hurts when I eat.|Vâng, ăn thì đau ạ.
+m|What did you eat today?|Hôm nay bạn ăn gì rồi?
+f|Only some soup and a banana.|Chỉ ít súp và một quả chuối ạ.
+m|Soup is good. Do you sleep well?|Súp thì tốt. Bạn ngủ có ngon không?
+f|Not really. I have exams this week, so I study late.|Không hẳn ạ. Tuần này em thi nên học khuya.
+m|How many hours do you sleep?|Bạn ngủ mấy tiếng?
+f|About four hours a night.|Khoảng bốn tiếng một đêm ạ.
+m|That is not enough. Your body needs rest.|Vậy là không đủ. Cơ thể bạn cần nghỉ ngơi.
+f|I know, but I have a big exam on Friday.|Em biết, nhưng thứ Sáu em có bài thi quan trọng.
+m|Today is Wednesday. If you sleep well, you will feel better on Friday.|Hôm nay thứ Tư. Nếu bạn ngủ đủ, thứ Sáu bạn sẽ thấy khá hơn.
+f|Is it serious, doctor?|Có nặng không bác sĩ?
+m|No, I think it's only a bad cold.|Không, tôi nghĩ chỉ là cảm lạnh nặng thôi.
+f|Oh, good. I was worried.|May quá. Em đã lo lắm.
+m|Drink a lot of warm water, and stay at home today.|Uống nhiều nước ấm, và hôm nay ở nhà nhé.
+f|Can I drink coffee?|Em uống cà phê được không ạ?
+m|No coffee for a few days, please. Try tea with honey.|Vài ngày tới đừng uống cà phê. Thử trà mật ong nhé.
+f|Okay. Do I need any medicine?|Vâng. Em có cần thuốc không ạ?
+m|Yes. Here is a paper for the pharmacy next door. They will tell you how to take it.|Có. Đây là giấy cho hiệu thuốc bên cạnh. Họ sẽ hướng dẫn bạn cách uống.
+f|Thank you. When do I come back?|Cảm ơn bác sĩ. Khi nào em quay lại ạ?
+m|If you don't feel better in three days, come and see me again.|Nếu ba ngày nữa chưa khá hơn, quay lại gặp tôi nhé.
+f|I will. Thank you very much, doctor.|Vâng ạ. Em cảm ơn bác sĩ nhiều.
+m|You're welcome. Go home, sleep, and good luck on Friday!|Không có gì. Về nhà ngủ đi, và chúc bạn thi tốt thứ Sáu!
+f|Thank you. Goodbye!|Cảm ơn bác sĩ. Tạm biệt ạ!

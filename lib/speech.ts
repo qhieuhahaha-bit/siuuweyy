@@ -1,5 +1,6 @@
 "use client";
 import { useSyncExternalStore } from "react";
+import { audio } from "./audio";
 import { castVoice, clipName, genders, phrases, roleFor, studioVoice, type Role } from "./voices";
 
 /** Mặt nước trên trang lắng nghe sự kiện này để gợn sóng khi có tiếng nói. */
@@ -46,11 +47,17 @@ let player: HTMLAudioElement | null = null; // dùng một thẻ cho mọi câu,
 let wait: ReturnType<typeof setTimeout> | undefined;
 let file = ""; // tệp đang nằm trong thẻ
 let tick: ReturnType<typeof setInterval> | undefined;
+let piece: AudioBufferSourceNode | null = null; // một chữ đang phát
 let current: SpeechSynthesisUtterance | null = null; // giữ tham chiếu, nếu không Chrome có thể bỏ mất sự kiện kết thúc
 function quiet() {
   current = null;
   clearTimeout(wait);
   clearInterval(tick);
+  if (piece) {
+    piece.onended = null;
+    piece.stop();
+    piece = null;
+  }
   if (player) {
     player.onended = player.onerror = player.onplaying = null;
     player.pause();
@@ -170,6 +177,41 @@ export function speak(items: Spoken[], rate = 0.95, done?: () => void) {
   next(0);
 }
 
+let sound: { src: string; x: Promise<AudioBuffer> } | null = null; // giữ tệp vừa giải mã, vì các chữ trong một câu nằm cùng tệp
+/** Phát đúng một chữ cắt từ bản thu gốc. Không có mốc hoặc không tải được thì đọc bằng giọng của máy. */
+export async function playWord(id: string, word: string, src: string, from: number, to: number) {
+  stopSpeaking();
+  const me = run;
+  const machine = () => me === run && speak([{ id, text: word, live: true }]);
+  if (from < 0 || to <= from) return machine();
+  const ctx = audio();
+  void ctx.resume(); // phải gọi ngay trong lúc bấm, nếu không iPhone chặn tiếng
+  set(id);
+  try {
+    if (sound?.src !== src) sound = { src, x: fetch(src).then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(new Error(String(r.status))))).then((d) => new OfflineAudioContext(1, 1, 24000).decodeAudioData(d)) };
+    const buffer = await sound.x;
+    if (me !== run) return;
+    const start = Math.max(0, from - 0.02), long = Math.min(buffer.duration, to + 0.04) - start;
+    const node = ctx.createBufferSource(), gain = ctx.createGain(), at = ctx.currentTime + 0.02;
+    node.buffer = buffer;
+    gain.gain.setValueAtTime(0, at);
+    gain.gain.linearRampToValueAtTime(1, at + 0.015);
+    gain.gain.setValueAtTime(1, at + long - 0.03);
+    gain.gain.linearRampToValueAtTime(0, at + long);
+    node.connect(gain).connect(ctx.destination);
+    node.onended = () => {
+      piece = null;
+      if (me === run) set(null);
+    };
+    piece = node;
+    node.start(at, start, long);
+    ripple();
+  } catch {
+    sound = null;
+    machine();
+  }
+}
+
 const contractions: [RegExp, string][] = [
   [/\bi'm\b/g, "i am"],
   [/\b(what|how|it|that|where|who)'s\b/g, "$1 is"],
@@ -181,6 +223,16 @@ export function toWords(s: string) {
   let t = s.toLowerCase().replace(/[’‘]/g, "'");
   for (const [re, to] of contractions) t = t.replace(re, to);
   return t.replace(/[^a-z0-9' ]/g, " ").split(/\s+/).filter(Boolean);
+}
+
+/** Gộp kết quả của compare về đúng các chữ viết trong câu: "That's" gồm hai từ "that" và "is". */
+export function perWord(target: string, words: { ok: boolean }[]) {
+  let k = 0;
+  return target.split(/\s+/).filter(Boolean).map((w) => {
+    const n = toWords(w).length;
+    const part = words.slice(k, (k += n));
+    return { w, counts: n > 0, ok: part.every((x) => x.ok) };
+  });
 }
 
 /** So câu mẫu với câu trình duyệt nghe được, giữ đúng thứ tự từ (dãy con chung dài nhất). */

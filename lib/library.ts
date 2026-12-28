@@ -1,12 +1,13 @@
 import { dictations, type Dictation } from "./dictation";
 import { groups as longGroups, folders as longFolders } from "./library-index";
+import { easy } from "./library-easy";
 import { personGender } from "./pictures";
 import { shadows, type Band, type Shadow } from "./shadowing";
 import { clipUrl } from "./speech";
 import { castDialogue, hash } from "./voices";
 import type { Vocab } from "./words";
 
-/** seconds chỉ có ở bài dài cắt từ VOA; bài đó nằm trong /bai-nghe và chỉ tải khi mở. */
+/** seconds chỉ có ở bài dài; bài đó nằm trong /bai-nghe và chỉ tải khi mở. */
 export type Entry = { id: string; band: Band; title: string; note: string; seconds?: number };
 export type Folder = { id: string; title: string; entries: Entry[] };
 export type Group = { id: string; title: string; note: string; folders: Folder[] };
@@ -36,11 +37,23 @@ const asDictation = (s: Shadow): Dictation => {
 export const shortDictation = (id: string) => dictations.find((d) => d.id === id) ?? shadows.filter((s) => s.id === id).map(asDictation)[0];
 export const shortShadow = (id: string) => shadows.find((s) => s.id === id);
 
+type Row = [string, string, string, number, number];
+const longEntry = ([i, band, t, seconds, n]: Row): Entry => ({ id: i, band: band as Band, title: t, seconds, note: `${Math.floor(seconds / 60)} phút ${seconds % 60} giây, ${n} đoạn` });
+const easyThemes: [id: string, title: string, ids: string][] = [
+  ["nha", "Nhà cửa và gia đình", "de-ngay de-gia-dinh de-can-ho"],
+  ["ngoai", "Ra ngoài mỗi ngày", "de-quan-ca-phe de-di-cho de-hoi-duong de-mua-ao"],
+  ["vui", "Bạn bè và cuối tuần", "de-ban-moi de-goi-dien de-o-bien"],
+  ["khac", "Thời tiết và sức khỏe", "de-thoi-tiet de-di-kham"],
+];
+const easyLong: Group = {
+  id: "de", title: "Bài dài cho người mới", note: "Trình độ A1, câu ngắn, đọc chậm, mỗi bài từ 2 phút. Bài do RonalHieu English soạn, giọng đọc máy.",
+  folders: easyThemes.map(([id, title, ids]) => ({ id: `de-${id}`, title, entries: easy.filter((e) => ids.split(" ").includes(e[0])).map(longEntry) })),
+};
 const long: Group[] = longGroups.map(([id, title, note]) => ({
   id, title, note,
   folders: longFolders.filter((f) => f[0].startsWith(`${id}-`)).map(([fid, name, list]) => ({
     id: fid, title: name,
-    entries: list.map(([i, band, t, seconds, n]) => ({ id: i, band: band as Band, title: t, seconds, note: `${Math.floor(seconds / 60)} phút ${seconds % 60} giây, ${n} đoạn` })),
+    entries: list.map(longEntry),
   })),
 }));
 function build(kind: "h" | "c"): Group[] {
@@ -51,20 +64,25 @@ function build(kind: "h" | "c"): Group[] {
     const list = ids.split(" ");
     return { id: `ngan-${id}`, title, entries: all.filter((e) => ("theme" in e && e.theme === id) || list.includes(e.id)).sort(byBand) };
   });
-  return [{ id: "ngan", title: "Hội thoại ngắn", note: "Mỗi bài dưới một phút, có nghĩa tiếng Việt từng câu, đủ từ A1 đến C1.", folders }, ...long];
+  return [{ id: "ngan", title: "Hội thoại ngắn", note: "Mỗi bài dưới một phút, có nghĩa tiếng Việt từng câu, đủ từ A1 đến C1.", folders }, easyLong, ...long];
 }
 export const library = { h: build("h"), c: build("c") };
 
-/** Bài dài: s là [giây bắt đầu, giây kết thúc, câu]. */
-export type LongLesson = { title: string; link: string; s: [number, number, string][]; w: (Vocab & { level: string })[] };
+/** p: phiên âm từng chữ, cách nhau bằng khoảng trắng. t: đầu và cuối của từng chữ, tính bằng phần trăm giây, -1 là không có. */
+export type Mark = { p: string; t?: number[] };
+/** Bài dài: s là [giây bắt đầu, giây kết thúc, câu, nghĩa, mốc từng chữ, phiên âm]. link rỗng: bài tự soạn, giọng máy. */
+export type LongLesson = { title: string; link: string; s: [number, number, string, string, number[], string][]; w: (Vocab & { level: string })[] };
 export const audioOf = (id: string) => `/bai-nghe/${id}.mp3`;
-const kept = new Map<string, Promise<LongLesson>>();
-export function loadLong(id: string): Promise<LongLesson> {
-  let p = kept.get(id);
+const kept = new Map<string, Promise<unknown>>();
+function load<T>(url: string): Promise<T> {
+  let p = kept.get(url);
   if (!p) {
-    p = fetch(`/bai-nghe/${id}.json`).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))));
-    p.catch(() => kept.delete(id));
-    kept.set(id, p);
+    p = fetch(url).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))));
+    p.catch(() => kept.delete(url));
+    kept.set(url, p);
   }
-  return p;
+  return p as Promise<T>;
 }
+export const loadLong = (id: string) => load<LongLesson>(`/bai-nghe/${id}.json`);
+/** Bài ngắn: mỗi câu có phiên âm và mốc từng chữ theo tên tệp thu. */
+export const loadMarks = (id: string) => load<Record<string, { p: string; t: Record<string, number[]> }>>(`/chu/${id}.json`);

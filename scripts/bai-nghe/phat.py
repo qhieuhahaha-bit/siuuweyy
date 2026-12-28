@@ -1,39 +1,11 @@
 # xuất bài đã nghiệm: mp3 cắt sẵn, JSON từng bài, mục lục
-import json,os,glob,re,subprocess,sys,statistics
+import json,os,re,subprocess,sys
 from concurrent.futures import ThreadPoolExecutor as Pool
-import cefrpy
-R=os.path.abspath(os.path.dirname(__file__)+'/../..')+'/';O=R+'public/bai-nghe/';os.makedirs(O,exist_ok=True);A=cefrpy.CEFRAnalyzer()
+from tu import R,LV,level,bases,words
+O=R+'public/bai-nghe/';os.makedirs(O,exist_ok=True)
 test='--thu' in sys.argv
-bank={w[0].lower():w for f in('sand','shallow','deep') for g in json.load(open(R+f'public/tu-vung/{f}.json')) for w in g['words'] if ' ' not in w[0]}
 wait=set(open('chot.txt').read().split())
-LV=['A1','A2','B1','B2','C1','C2']
-def level(w):
-  try:x=A.get_average_word_level_CEFR(w)
-  except Exception:return ''
-  return str(x) if x else ''
-def bases(w):
-  o=[w]
-  if w.endswith('ies'):o.append(w[:-3]+'y')
-  if w.endswith('es'):o.append(w[:-2])
-  if w.endswith('s') and not w.endswith('ss'):o.append(w[:-1])
-  for e in('ed','ing'):
-    if w.endswith(e) and len(w)>len(e)+2:
-      b=w[:-len(e)];o+=[b,b+'e']+([b[:-1]] if b[-1]==b[-2] else [])
-      if e=='ed' and b.endswith('i'):o.append(b[:-1]+'y')
-  return o
 stat={}
-def words(text):
-  toks=re.findall(r"[A-Za-z][a-z'’-]+",text);low={t for t in toks if t[0].islower()};seen={}
-  for t in toks:
-    if t not in low and t.lower() not in low:continue
-    for b in bases(t.lower()):
-      if b in bank:
-        l=level(b)
-        if l in('A2','B1','B2','C1'):seen.setdefault(b,(l,text.lower().find(t.lower())))
-        break
-  pick=sorted(seen,key=lambda b:(-LV.index(seen[b][0]),seen[b][1]))
-  hard=[b for b in pick if seen[b][0]!='A2'] or pick
-  return [dict(zip(('en','ipa','vi','ex','exVi'),bank[b]),level=seen[b][0]) for b in sorted(hard[:12],key=lambda b:seen[b][1])]
 def hardness(text):
   toks=[t.lower() for t in re.findall(r"[A-Za-z]+",text)];sents=[x for x in re.split(r'[.?!]+["”’]?\s',text) if len(x)>2]
   v=[]
@@ -51,7 +23,7 @@ marks=json.load(open('marks.json')) if os.path.exists('marks.json') else {}
 folders=[];jobs=[];out=0
 files=['cong-so','noi-chuyen','them','thanh-ngu','phan-biet','hoc','truyen','my']
 have=set(files)|{'x'}
-assert set(f[:-4] for f in os.listdir(R+'content/thu-vien'))<=have,os.listdir(R+'content/thu-vien')
+assert set(f[:-4] for f in os.listdir(R+'content/thu-vien') if f.endswith('.txt'))<=have,os.listdir(R+'content/thu-vien')
 for f in files:
   for l in open(R+f'content/thu-vien/{f}.txt',encoding='utf8'):
     l=l.strip()
@@ -79,6 +51,6 @@ js='// Tạo tự động từ content/thu-vien. Không sửa tay.\nexport const
 open(R+'lib/library-index.ts','w',encoding='utf8').write(js)
 ids={x[0] for x in jobs}
 for f in os.listdir(O):
-  if f.rsplit('.',1)[0] not in ids:os.remove(O+f)
+  if f.rsplit('.',1)[0] not in ids and not f.startswith('de-'):os.remove(O+f)
 v=sorted(stat.values());import collections
 print('bài',len(jobs),'loại',out,'thư mục',len(folders),'giây',min(e[3] for f in folders for e in f[2]),max(e[3] for f in folders for e in f[2]));print([v[len(v)*q//10] for q in range(10)],collections.Counter(e[1] for f in folders for e in f[2]))

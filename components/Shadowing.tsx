@@ -5,24 +5,25 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useUser } from "@/lib/auth";
 import { likeness, RATE, remarks, shape, tune, type Tune } from "@/lib/intonation";
 import type { Line } from "@/lib/lessons";
-import { audioOf, shortShadow } from "@/lib/library";
+import { audioOf, shortShadow, type Mark } from "@/lib/library";
 import { listen, micErrors, useCanListen, type Recognition } from "@/lib/listen";
 import { personGender } from "@/lib/pictures";
 import { finishTask } from "@/lib/plan-store";
 import { samples, take, toWav, type Taking } from "@/lib/record";
 import { shadowWords } from "@/lib/shadow-words";
 import { setScore, useScores } from "@/lib/scores";
-import { clipUrl, compare, ripple, speak, stopSpeaking, useSpeakingId } from "@/lib/speech";
+import { clipUrl, compare, perWord, ripple, speak, stopSpeaking, useSpeakingId } from "@/lib/speech";
 import { castDialogue, hash, type Role } from "@/lib/voices";
 import type { Vocab } from "@/lib/words";
 import { Dialogue } from "./Dialogue";
 import { Library, Long } from "./Library";
+import { useMarks, Words } from "./Words";
 import { WordItem } from "./WordSet";
 
 const steps = ["Nghe hiểu", "Từ mới", "Nói theo từng câu", "Nói cùng lúc"];
 /** Một câu mẫu: câu trong bài ngắn có người nói và nghĩa, câu trong bài dài có mốc thời gian. */
-type Say = Line & { src: string; at?: [number, number]; as?: Role };
-type Lesson = { id: string; title: string; lines: Say[]; source?: { title: string; link: string } };
+type Say = Line & { src: string; at?: [number, number]; as?: Role; mark?: Mark };
+type Lesson = { id: string; title: string; lines: Say[]; source?: { title: string; link: string }; long?: boolean };
 
 function short(id: string): Lesson {
   const s = shortShadow(id)!;
@@ -34,7 +35,7 @@ export function Shadowing({ ai }: { ai: boolean }) {
   return (
     <Library kind="h" path="/shadowing">
       {(e, next) => e.seconds ? (
-        <Long id={e.id}>{(d) => <Practice ai={false} words={d.w} next={next.open} nextTitle={next.title} lesson={{ id: e.id, title: e.title, source: { title: d.title, link: d.link }, lines: d.s.map(([from, to, en]) => ({ who: "", en, vi: "", src: audioOf(e.id), at: [from, to] })) }} />}</Long>
+        <Long id={e.id}>{(d) => <Practice ai={false} words={d.w} next={next.open} nextTitle={next.title} lesson={{ id: e.id, title: e.title, long: true, source: d.link ? { title: d.title, link: d.link } : undefined, lines: d.s.map(([from, to, en, vi, t, p]) => ({ who: "", en, vi, src: audioOf(e.id), at: [from, to], mark: { p, t } })) }} />}</Long>
       ) : <Practice lesson={short(e.id)} words={shadowWords[e.id]} ai={ai} next={next.open} nextTitle={next.title} />}
     </Library>
   );
@@ -42,6 +43,7 @@ export function Shadowing({ ai }: { ai: boolean }) {
 
 function Practice({ lesson: given, words, ai, next, nextTitle }: { lesson: Lesson; words?: (Vocab & { level: string })[]; ai: boolean; next: () => void; nextTitle: string }) {
   const [lesson] = useState(given); // giữ nguyên một bản, để lưu điểm không làm vẽ lại từ đầu
+  const marks = useMarks(lesson.long ? "" : lesson.id);
   const [step, setStep] = useState(0);
   const shown = steps.filter((_, i) => i !== 1 || words?.length);
   const name = shown[step];
@@ -58,10 +60,11 @@ function Practice({ lesson: given, words, ai, next, nextTitle }: { lesson: Lesso
       </nav>
       <h2 id="buoc" ref={heading} tabIndex={-1}>{lesson.title}</h2>
       {lesson.source && <p className="small">Giọng thật, cắt từ bài <a className="link" href={lesson.source.link} target="_blank" rel="noreferrer" lang="en">{lesson.source.title}</a> của VOA Learning English (learningenglish.voanews.com).</p>}
-      {name === steps[0] && <>{lesson.source ? <p>Nghe cả bài một lần. Bài này chưa có bản dịch từng câu, nghĩa của các từ khó nằm ở bước sau.</p> : <p>Nghe cả đoạn một lần và đọc nghĩa. Chưa cần nói theo.</p>}{lesson.source ? <Whole lesson={lesson} /> : <Dialogue lines={lesson.lines} id={lesson.id} />}</>}
-      {name === steps[1] && <><p>Các từ dưới đây có trong bài. Nghe trước để lát nữa không bị vấp.{lesson.source && " Nghĩa ghi ở đây là nghĩa hay gặp, trong bài có thể hơi khác."}</p><ul className="words">{words?.map((w) => <WordItem key={w.en} w={w} tag={w.level || "Cụm từ"} />)}</ul></>}
-      {name === steps[2] && <Lines lesson={lesson} ai={ai} />}
-      {name === steps[3] && <><p>Bấm nghe cả đoạn và nói cùng lúc với bản mẫu, trễ khoảng nửa giây. Nên đeo tai nghe để không bị vọng tiếng. Bước này không chấm điểm, chỉ cần bắt được nhịp.</p>{lesson.source ? <Whole lesson={lesson} /> : <Dialogue lines={lesson.lines} id={lesson.id} />}</>}
+      {lesson.long && !lesson.source && <p className="small">Bài do RonalHieu English soạn, giọng đọc máy.</p>}
+      {name === steps[0] && <><p>Nghe cả {lesson.long ? "bài" : "đoạn"} một lần và đọc nghĩa. Chưa cần nói theo. Bấm vào chữ nào thì nghe riêng chữ đó.</p>{lesson.long ? <Whole lesson={lesson} /> : <Dialogue lines={lesson.lines} id={lesson.id} mark={marks} />}</>}
+      {name === steps[1] && <><p>Các từ dưới đây có trong bài. Nghe trước để lát nữa không bị vấp.{lesson.long && " Nghĩa ghi ở đây là nghĩa hay gặp, trong bài có thể hơi khác."}</p><ul className="words">{words?.map((w) => <WordItem key={w.en} w={w} tag={w.level || "Cụm từ"} />)}</ul></>}
+      {name === steps[2] && <Lines lesson={lesson} ai={ai} marks={marks} />}
+      {name === steps[3] && <><p>Bấm nghe cả đoạn và nói cùng lúc với bản mẫu, trễ khoảng nửa giây. Nên đeo tai nghe để không bị vọng tiếng. Bước này không chấm điểm, chỉ cần bắt được nhịp.</p>{lesson.long ? <Whole lesson={lesson} /> : <Dialogue lines={lesson.lines} id={lesson.id} mark={marks} />}</>}
       <div className="controls">
         {step + 1 < shown.length ? <button className="btn" onClick={() => go(step + 1)}>Tiếp: {shown[step + 1]} <ArrowRightIcon aria-hidden /></button> : <button className="btn" onClick={next}>Bài tiếp: {nextTitle} <ArrowRightIcon aria-hidden /></button>}
       </div>
@@ -69,9 +72,11 @@ function Practice({ lesson: given, words, ai, next, nextTitle }: { lesson: Lesso
   );
 }
 
-/** Cả bài dài: nghe liền một mạch, câu đang đọc được tô đậm. */
+/** Cả bài dài: nghe liền một mạch, câu đang đọc được tô đậm, bấm vào chữ nào nghe chữ đó. */
 function Whole({ lesson }: { lesson: Lesson }) {
   const [slow, setSlow] = useState(false);
+  const [vi, setVi] = useState(true);
+  const [ipa, setIpa] = useState(false);
   const now = useSpeakingId();
   const items = lesson.lines.map((l, n) => ({ id: `ca${n}`, text: l.en, src: l.src, at: l.at }));
   return (
@@ -79,8 +84,15 @@ function Whole({ lesson }: { lesson: Lesson }) {
       <div className="controls">
         <button className="btn" onClick={() => (now ? stopSpeaking() : speak(items, slow ? 0.65 : 0.95))}>{now ? <StopIcon weight="fill" aria-hidden /> : <PlayIcon weight="fill" aria-hidden />} {now ? "Dừng" : "Nghe cả bài"}</button>
         <button className="toggle" aria-pressed={slow} onClick={() => setSlow(!slow)}>Đọc chậm</button>
+        <button className="toggle" aria-pressed={vi} onClick={() => setVi(!vi)}>Hiện tiếng Việt</button>
+        <button className="toggle" aria-pressed={ipa} onClick={() => setIpa(!ipa)}>Hiện cách đọc</button>
       </div>
-      <ol className="whole passage">{lesson.lines.map((l, n) => <li key={n} data-on={now === `ca${n}`}><button lang="en" aria-label={`Nghe từ câu: ${l.en}`} onClick={() => speak(items.slice(n), slow ? 0.65 : 0.95)}><span className="rule-en">{l.en}</span></button></li>)}</ol>
+      <ol className="whole passage">{lesson.lines.map((l, n) => (
+        <li key={n} data-on={now === `ca${n}`}>
+          <button className="mini-disc" aria-label={`Nghe từ câu: ${l.en}`} onClick={() => speak(items.slice(n), slow ? 0.65 : 0.95)}><SpeakerHighIcon aria-hidden /></button>
+          <div><span className="rule-en"><Words en={l.en} src={l.src} mark={l.mark} ipa={ipa} /></span>{vi && l.vi && <span className="vi">{l.vi}</span>}</div>
+        </li>
+      ))}</ol>
     </>
   );
 }
@@ -100,11 +112,12 @@ const wave = (src: string) => {
 const canRecord = () => typeof window !== "undefined" && Boolean(navigator.mediaDevices?.getUserMedia) && typeof MediaRecorder !== "undefined";
 
 /** Nghe một câu, nói lại, xem nhận xét, rồi mới sang câu sau. */
-function Lines({ lesson, ai }: { lesson: Lesson; ai: boolean }) {
+function Lines({ lesson, ai, marks }: { lesson: Lesson; ai: boolean; marks: ReturnType<typeof useMarks> }) {
   const old = useScores()[`h:${lesson.id}`];
   const [i, setI] = useState(0);
   const [phase, setPhase] = useState<Phase>("idle");
   const [hide, setHide] = useState(false);
+  const [ipa, setIpa] = useState(true);
   const [slow, setSlow] = useState(false);
   const [error, setError] = useState("");
   const [results, setResults] = useState<Record<number, Result>>({});
@@ -116,6 +129,7 @@ function Lines({ lesson, ai }: { lesson: Lesson; ai: boolean }) {
   const urls = useRef<string[]>([]);
   const line = lesson.lines[i];
   const r = results[i];
+  const mark = line.mark ?? marks(line.en, line.src);
 
   const reset = () => {
     turn.current++;
@@ -209,12 +223,13 @@ function Lines({ lesson, ai }: { lesson: Lesson; ai: boolean }) {
       <div className="shadow-main">
         <div className="shadow-text">
           {line.who && <p className="who">{line.who}</p>}
-          {hide && !r ? <p className="lead">Chữ đang ẩn. Nghe kỹ rồi nói lại.</p> : <p className="say" lang="en">{line.en}</p>}
+          {hide && !r ? <p className="lead">Chữ đang ẩn. Nghe kỹ rồi nói lại.</p> : <p className="say"><Words en={line.en} src={line.src} mark={mark} ipa={ipa} /></p>}
           {!(hide && !r) && line.vi && <p className="vi">{line.vi}</p>}
           <div className="controls">
             <button className="toggle" disabled={busy} onClick={hear}><SpeakerHighIcon aria-hidden /> Nghe mẫu</button>
             <button className="toggle" aria-pressed={slow} onClick={() => setSlow(!slow)}>Đọc chậm</button>
             <button className="toggle" aria-pressed={hide} onClick={() => setHide(!hide)}>Ẩn chữ</button>
+            <button className="toggle" aria-pressed={ipa} onClick={() => setIpa(!ipa)}>Hiện cách đọc</button>
           </div>
         </div>
         <button className="disc" data-on={phase === "record"} disabled={phase === "ready" || phase === "check"} onClick={press}>
@@ -226,7 +241,7 @@ function Lines({ lesson, ai }: { lesson: Lesson; ai: boolean }) {
       <p className="sr" role="status">{busy ? label : ""}</p>
       {error && <p className="notice" role="alert">{error}</p>}
       {!canRecord() && <p className="notice">Trình duyệt này không ghi âm được. Hãy mở bằng Chrome, Edge hoặc Safari mới.</p>}
-      {r && phase !== "record" && phase !== "check" && <Feedback key={r.url} r={r} model={model} text={line.en} id={lesson.id} line={i} ai={ai} />}
+      {r && phase !== "record" && phase !== "check" && <Feedback key={r.url} r={r} model={model} text={line.en} src={line.src} mark={mark} id={lesson.id} line={i} ai={ai} />}
       <div className="controls">
         {i > 0 && <button className="toggle" onClick={() => move(i - 1)}>Câu trước</button>}
         {i + 1 < lesson.lines.length && <button className={r ? "btn" : "toggle"} onClick={() => move(i + 1)}>Câu tiếp <ArrowRightIcon aria-hidden /></button>}
@@ -237,9 +252,10 @@ function Lines({ lesson, ai }: { lesson: Lesson; ai: boolean }) {
 }
 
 const verdict = (like: number) => (like >= 0.8 ? "Ngữ điệu rất gần bản mẫu" : like >= 0.6 ? "Ngữ điệu khá giống bản mẫu" : "Ngữ điệu còn khác bản mẫu");
-function Feedback({ r, model, text, id, line, ai }: { r: Result; model: Tune | null; text: string; id: string; line: number; ai: boolean }) {
-  const shown = text.split(/\s+/); // hiện chữ như trong câu gốc nếu số từ khớp nhau
-  const ok = r.words?.filter((w) => w.ok).length ?? 0;
+function Feedback({ r, model, text, src, mark, id, line, ai }: { r: Result; model: Tune | null; text: string; src: string; mark?: Mark; id: string; line: number; ai: boolean }) {
+  const each = r.words && perWord(text, r.words);
+  const all = each?.filter((w) => w.counts) ?? [];
+  const ok = all.filter((w) => w.ok).length;
   const said = useMemo(() => (model && r.mine ? remarks(text, model, r.mine) : null), [text, model, r.mine]);
   const mine = useRef<HTMLAudioElement>(null);
   const [on, setOn] = useState(false);
@@ -247,10 +263,10 @@ function Feedback({ r, model, text, id, line, ai }: { r: Result; model: Tune | n
     <div className="shadow-result" aria-live="polite">
       <div>
         <h3>Từ</h3>
-        {r.words ? (
+        {each ? (
           <>
-            <p className="heard" lang="en">{r.words.map((w, n) => { const x = shown.length === r.words!.length ? shown[n] : w.w; return <span key={n}>{w.ok ? x : <u>{x}</u>} </span>; })}</p>
-            <p>{ok === r.words.length ? "Máy nghe đúng cả câu." : `Máy nghe đúng ${ok} trên ${r.words.length} từ. Nói rõ lại các từ gạch chân.`}</p>
+            <p className="heard"><Words en={text} src={src} mark={mark} ipa bad={each.map((w) => !w.ok)} /></p>
+            <p>{ok === all.length ? "Máy nghe đúng cả câu." : `Máy nghe đúng ${ok} trên ${all.length} từ. Nói rõ lại các từ gạch chân.`} Bấm vào chữ để nghe lại cách đọc trong bản mẫu.</p>
           </>
         ) : <p>Trình duyệt này chưa nhận được chữ khi đang ghi âm, nên lần này chỉ chấm ngữ điệu.</p>}
         {r.url && (

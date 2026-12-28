@@ -1,16 +1,17 @@
 "use client";
 import { ArrowRightIcon, SpeakerHighIcon, StopIcon } from "@phosphor-icons/react";
 import { useEffect, useRef, useState } from "react";
-import type { Dictation } from "@/lib/dictation";
+import type { Dictation, Segment } from "@/lib/dictation";
 import { dictationWords } from "@/lib/dictation-words";
 import { audioOf, shortDictation } from "@/lib/library";
 import { finishTask } from "@/lib/plan-store";
 import { setScore, useScores } from "@/lib/scores";
 import { shadowWords } from "@/lib/shadow-words";
-import { compare, speak, stopSpeaking, useSpeakingId } from "@/lib/speech";
+import { clipUrl, compare, speak, stopSpeaking, useSpeakingId } from "@/lib/speech";
 import { dictationRole } from "@/lib/voices";
 import type { Vocab } from "@/lib/words";
 import { Library, Long } from "./Library";
+import { useMarks, Words } from "./Words";
 import { WordItem } from "./WordSet";
 
 const steps = ["Nghe và chép", "Cả bài", "Từ mới"];
@@ -19,7 +20,7 @@ export function Dictate() {
   return (
     <Library kind="c" path="/nghe-chep">
       {(e, next) => e.seconds ? (
-        <Long id={e.id}>{(d) => <Practice next={next.open} nextTitle={next.title} words={d.w} d={{ id: e.id, band: e.band, title: e.title, about: "", voice: "f", source: { title: d.title, link: d.link }, segments: d.s.map(([from, to, en]) => ({ en, vi: "", src: audioOf(e.id), at: [from, to] })) }} />}</Long>
+        <Long id={e.id}>{(d) => <Practice next={next.open} nextTitle={next.title} words={d.w} d={{ id: e.id, band: e.band, title: e.title, about: "", voice: "f", source: d.link ? { title: d.title, link: d.link } : undefined, segments: d.s.map(([from, to, en, vi, t, p]) => ({ en, vi, src: audioOf(e.id), at: [from, to], mark: { p, t } })) }} />}</Long>
       ) : <Practice d={shortDictation(e.id)} words={dictationWords[e.id] ?? shadowWords[e.id]} next={next.open} nextTitle={next.title} />}
     </Library>
   );
@@ -40,6 +41,10 @@ function Practice({ d, words, next, nextTitle }: { d: Dictation; words?: (Vocab 
   useEffect(() => stopSpeaking, []);
   const s = d.segments[i];
   const role = dictationRole(d.voice, d.id);
+  const marks = useMarks(d.segments[0].mark ? "" : d.id);
+  const written = (x: Segment) => { const src = x.src ?? clipUrl(x.en, role); return <Words en={x.en} src={src} mark={x.mark ?? marks(x.en, src)} ipa={ipa} />; };
+  const [ipa, setIpa] = useState(true);
+  const ipaButton = <button type="button" className="toggle" aria-pressed={ipa} onClick={() => setIpa(!ipa)}>Hiện cách đọc</button>;
   const checked = done[i];
   const result = checked && compare(s.en, checked.text);
   const right = result?.every((w) => w.ok);
@@ -77,7 +82,8 @@ function Practice({ d, words, next, nextTitle }: { d: Dictation; words?: (Vocab 
         {shown.map((x, n) => <button key={x} aria-current={n === step ? "step" : undefined} onClick={() => go(n)}>{x}</button>)}
       </nav>
       <h2 id="bai-chep" ref={heading} tabIndex={-1}>{d.title}</h2>
-      {d.source && <p className="small">Giọng thật, cắt từ bài <a className="link" href={d.source.link} target="_blank" rel="noreferrer" lang="en">{d.source.title}</a> của VOA Learning English (learningenglish.voanews.com).{d.segments[0].at && " Bài này chưa có bản dịch từng câu, xem nghĩa ở phần Từ mới."}</p>}
+      {d.source && <p className="small">Giọng thật, cắt từ bài <a className="link" href={d.source.link} target="_blank" rel="noreferrer" lang="en">{d.source.title}</a> của VOA Learning English (learningenglish.voanews.com).</p>}
+      {!d.source && d.segments[0].at && <p className="small">Bài do RonalHieu English soạn, giọng đọc máy.</p>}
       {step === 0 && (
         <>
           <ol className="shadow-dots" aria-label="Các đoạn trong bài">
@@ -102,7 +108,7 @@ function Practice({ d, words, next, nextTitle }: { d: Dictation; words?: (Vocab 
               <div className="shadow-result one">
                 <div>
                   <h3>{right ? "Đúng cả câu" : checked.seen ? "Đáp án" : `Đúng ${result!.filter((w) => w.ok).length} trên ${result!.length} từ`}</h3>
-                  {right || checked.seen ? <><p className="heard" lang="en">{s.en}</p>{s.vi && <p className="vi">{s.vi}</p>}</> : (
+                  {right || checked.seen ? <><p className="heard">{written(s)}</p>{s.vi && <p className="vi">{s.vi}</p>}<p className="small">Bấm vào từng chữ để nghe riêng chữ đó.</p></> : (
                     <>
                       <p className="heard" lang="en">{result!.map((w, n) => <span key={n}>{w.ok ? w.w : <u aria-label={`Từ còn thiếu, ${w.w.length} chữ`}>{"\u2007".repeat(Math.max(3, w.w.length))}</u>} </span>)}</p>
                       <p>Chỗ gạch chân là từ thiếu hoặc sai. Nghe lại rồi sửa trong ô trên.</p>
@@ -120,8 +126,8 @@ function Practice({ d, words, next, nextTitle }: { d: Dictation; words?: (Vocab 
       )}
       {step === 1 && (
         <>
-          <div className="controls"><button className="btn" onClick={() => (speaking ? stopSpeaking() : speak(d.segments.map((x, n) => ({ id: `nc${n}`, text: x.en, as: role, src: x.src, at: x.at })), slow ? 0.65 : 0.95))}>{speaking ? <><StopIcon weight="fill" aria-hidden /> Dừng</> : <><SpeakerHighIcon weight="fill" aria-hidden /> Nghe cả bài</>}</button></div>
-          <ol className="whole">{d.segments.map((x, n) => <li key={n} data-on={speaking === `nc${n}`}><span className="rule-en" lang="en">{x.en}</span>{x.vi && <span className="vi">{x.vi}</span>}</li>)}</ol>
+          <div className="controls"><button className="btn" onClick={() => (speaking ? stopSpeaking() : speak(d.segments.map((x, n) => ({ id: `nc${n}`, text: x.en, as: role, src: x.src, at: x.at })), slow ? 0.65 : 0.95))}>{speaking ? <><StopIcon weight="fill" aria-hidden /> Dừng</> : <><SpeakerHighIcon weight="fill" aria-hidden /> Nghe cả bài</>}</button>{ipaButton}</div>
+          <ol className="whole">{d.segments.map((x, n) => <li key={n} data-on={speaking === `nc${n}`}><span className="rule-en">{written(x)}</span>{x.vi && <span className="vi">{x.vi}</span>}</li>)}</ol>
           <div className="controls">{words?.length ? <button className="btn" onClick={() => go(2)}>Học từ mới <ArrowRightIcon aria-hidden /></button> : <button className="btn" onClick={next}>Bài tiếp: {nextTitle} <ArrowRightIcon aria-hidden /></button>}</div>
         </>
       )}

@@ -1,8 +1,6 @@
 "use client";
+import { audio } from "./audio";
 import { RATE } from "./intonation";
-
-let ctx: AudioContext | null = null;
-export const audio = () => (ctx ??= new AudioContext());
 
 /** Đổi bản ghi hoặc tệp âm thanh thành mẫu mono 12 kHz. */
 export async function samples(data: ArrayBuffer): Promise<Float32Array> {

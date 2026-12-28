@@ -10,6 +10,8 @@ import { ScoreCard, Stars } from "./ScoreCard";
 
 type Kind = "h" | "c";
 const says = { good: "Bài đạt từ 70%", low: "Bài chưa đạt 70%", none: "Bạn chưa làm bài này" };
+/** Hình đứng cạnh tên mỗi nhóm thư mục, lấy từ tranh đồ vật của các bài học. */
+const pictures: Record<string, string> = { ngan: "goi-ca-phe", de: "noi-ve-tinh-cach", ch: "o-san-bay", tn: "hoi-tham-ban-be", pb: "ta-ngoai-hinh", ht: "nganh-hoc", np: "trong-lop-hoc", tr: "chao-nguoi-moi-gap", mt: "hoi-duong", kh: "ta-trieu-chung" };
 const span = (list: Entry[]) => { const b = bands.filter((x) => list.some((e) => e.band === x.id)); return b.length > 1 ? `${b[0].id} đến ${b.at(-1)!.id}` : b[0]?.id; };
 
 /** Kho bài xếp theo thư mục, dùng chung cho Shadowing và Nghe chép. */
@@ -54,7 +56,7 @@ export function Library({ kind, path, children }: { kind: Kind; path: string; ch
         <div className="controls"><button className="toggle" onClick={() => go("")}><ArrowLeftIcon aria-hidden /> Tất cả thư mục</button></div>
         <div className="library-head"><h2>{folder.title}</h2><p className="controls"><Stars value={value} /><span>{value === null ? "Bạn chưa làm bài nào ở đây." : `Cả thư mục đạt ${value}%.`}</span></p></div>
         <ul className="score-grid">{folder.entries.map((e) => <ScoreCard key={e.id} title={e.title} tag={e.band} note={e.note} value={of(e)} status={says[stateOf(of(e))]} open={() => go(`bai=${e.id}`)} />)}</ul>
-        {folder.entries[0].seconds && <Credit />}
+        {folder.entries[0].seconds && !folder.id.startsWith("de-") && <Credit />}
       </div>
     );
   }
@@ -62,7 +64,7 @@ export function Library({ kind, path, children }: { kind: Kind; path: string; ch
   const total = groups.flatMap((g) => g.folders.flatMap((f) => f.entries));
   return (
     <div className="library" ref={top}>
-      <p className="lead">{total.filter((e) => e.seconds).length} bài nói dài từ 2 phút trở lên với giọng thật, thêm {total.filter((e) => !e.seconds).length} bài ngắn, xếp trong {folders.length} thư mục. Chọn chủ đề bạn thích.</p>
+      <p className="lead">{total.filter((e) => e.seconds).length} bài nói dài từ 2 phút trở lên, thêm {total.filter((e) => !e.seconds).length} bài ngắn, xếp trong {folders.length} thư mục. Chọn chủ đề bạn thích.</p>
       <div className="controls" role="group" aria-label="Nhóm thư mục">
         <button className="toggle" aria-pressed={!group} onClick={() => setGroup("")}>Tất cả</button>
         {groups.map((g) => <button key={g.id} className="toggle" aria-pressed={group === g.id} onClick={() => setGroup(g.id)}>{g.title}</button>)}
@@ -74,8 +76,13 @@ export function Library({ kind, path, children }: { kind: Kind; path: string; ch
       <p className="legend"><span data-state="good">Đạt từ 70%</span><span data-state="low">Dưới 70%</span><span data-state="none">Chưa làm</span></p>
       {shown.map((g) => (
         <section key={g.id} aria-labelledby={`nhom-${g.id}`}>
-          <h2 id={`nhom-${g.id}`}>{g.title}</h2>
-          <p>{g.note}</p>
+          <div className="group-head">
+            <img src={`/tranh/vat/${pictures[g.id] ?? pictures.ngan}.svg`} alt="" width={640} height={360} loading="lazy" />
+            <div>
+              <h2 id={`nhom-${g.id}`}>{g.title}</h2>
+              <p>{g.note}</p>
+            </div>
+          </div>
           <ul className="score-grid">{g.folders.map(card)}</ul>
         </section>
       ))}
@@ -85,7 +92,7 @@ export function Library({ kind, path, children }: { kind: Kind; path: string; ch
   );
 }
 
-const Credit = () => <p className="small">Bài dài dùng chữ và giọng đọc của VOA Learning English, nội dung thuộc phạm vi công cộng: <a className="link" href="https://learningenglish.voanews.com" target="_blank" rel="noreferrer">learningenglish.voanews.com</a>.</p>;
+const Credit = () => <p className="small">Bài dài từ A2 trở lên dùng chữ và giọng đọc của VOA Learning English, nội dung thuộc phạm vi công cộng: <a className="link" href="https://learningenglish.voanews.com" target="_blank" rel="noreferrer">learningenglish.voanews.com</a>. Bản dịch tiếng Việt do website thực hiện.</p>;
 
 /** Tải chữ và mốc thời gian của một bài dài. */
 export function Long({ id, children }: { id: string; children: (d: LongLesson) => React.ReactNode }) {

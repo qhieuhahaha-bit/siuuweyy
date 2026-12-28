@@ -6,7 +6,7 @@ words = {
     "Nguyen": "nwˈɪn", "Quoc": "kwˈɑk", "Hieu": "hjˈu", "Linh": "lˈɪn", "Ms": "mˌɪz", "Sara": "sˈɛɹə", "Anna": "ˈænə",
     "Hoa": "hwˈɑ", "Nhi": "njˈi", "Ngọc": "nˈɑk", "Bình": "bˈɪn", "Binh": "bˈɪn", "Minh": "mˈɪn", "Thu": "tˈu", "Lâm": "lˈʌm",
     "Giang": "zˈɑŋ", "Quỳnh": "kwˈɪn", "Hải": "hˈI", "Huy": "hwˈi", "Hue": "hwˈA", "Lan": "lˈɑn", "Trang": "ʧˈɑŋ", "Hoi": "hˈY", "Sapa": "sˈɑpə",
-    "Nang": "nˈɑŋ", "Lat": "lˈɑt", "Chi": "ʧˈi", "Ly": "lˈi", "Tet": "tˈɛt", "Gogh": "ɡˈO", "Darwin": "dˈɑɹwən", "Eww": "ˈiu", "Hmm": "hˈʌm",
+    "Nang": "nˈɑŋ", "Tuan": "twˈɑn", "Nam": "nˈɑm", "Lat": "lˈɑt", "Chi": "ʧˈi", "Ly": "lˈi", "Tet": "tˈɛt", "Gogh": "ɡˈO", "Darwin": "dˈɑɹwən", "Eww": "ˈiu", "Hmm": "hˈʌm",
     "headphone": "hˈɛdfˌOn", "headphones": "hˈɛdfˌOnz", "café": "kæfˈA", "café's": "kæfˈAz", "testified": "tˈɛstəfˌId", "denied": "dənˈId",
     "defied": "dəfˈId", "enquiry": "ˈɪnkwəɹi", "hometown": "hˈOmtˌWn", "blonde": "blˈɑnd", "bowed": "bˈWd",
     "transform": "tɹænsfˈɔɹm", "confine": "kənfˈIn", "consist": "kənsˈɪst", "invite": "ɪnvˈIt", "impress": "ɪmpɹˈɛs", "discard": "dɪskˈɑɹd",

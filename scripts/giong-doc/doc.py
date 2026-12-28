@@ -99,7 +99,7 @@ if __name__ == "__main__":
     for x in todo:
         x["ph"] = phonemes(x["text"])
         if x["voice"] == "af_heart" and x["speed"] == 0.85 and " " not in x["text"]:
-            x["how"] = words.get(x["text"], {"style": 30, "speed": 0.8})
+            x["how"] = words.get(x["text"], {"lead": "ðə wˈɜɹd ɪz: ", "speed": 0.85})
     print(len(todo), "câu cần thu", flush=True)
     total = 0
     with Pool(int(sys.argv[4]) if len(sys.argv) > 4 else 4, start, sys.argv[2:4]) as pool:

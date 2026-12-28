@@ -9,3 +9,7 @@ Các lệnh chạy trong một thư mục làm việc riêng, ngoài kho mã, c�
 5. `phat.py`: cắt mp3 vào `public/bai-nghe`, viết JSON từng bài và `lib/library-index.ts` theo các thư mục trong `content/thu-vien`. Bài chưa đạt bị bỏ.
 
 Trình độ của bài ước tính từ tỉ lệ từ B1 trở lên (dữ liệu cefrpy) và độ dài câu. Từ mới chọn tự động từ kho từ của website nên nghĩa ghi ở đó là nghĩa hay gặp, có thể khác nghĩa trong bài.
+
+6. `chu.py`: chạy sau cùng, và sau `bai-de.py`. Thêm nghĩa từng câu (lấy ở `content/thu-vien/dich/<id>.json`), mốc từng chữ và phiên âm từng chữ, để bấm vào chữ nào nghe đúng chữ đó. Bài ngắn ghi vào `public/chu`.
+
+Bài dài A1 (`content/bai-de/a1.txt`) do website tự soạn, thu bằng giọng máy với `bai-de.py`, mã bài bắt đầu bằng `de-`.

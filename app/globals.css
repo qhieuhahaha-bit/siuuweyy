@@ -835,7 +835,15 @@ dialog::backdrop { background: rgb(11 54 64 / 0.6); }
 .score-card[data-state="good"] .stars svg, .score-card[data-state="low"] .stars svg { color: #b36b00; }
 .legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.5rem; font-size: 1rem; }
 .legend span::before { content: ""; display: inline-block; width: 1rem; height: 1rem; margin-right: 0.5rem; vertical-align: -0.12em; border-radius: 0.3rem; background: var(--card); box-shadow: inset 0 0 0 1px var(--card-ink); }
-.passage button { width: 100%; padding: 0.35rem 0; border: 0; background: none; text-align: left; }
+.passage li { grid-template-columns: 48px minmax(0, 1fr); gap: 1rem; align-items: start; padding-block: 0.5rem; }
+.passage li > div { display: grid; padding-top: 0.45rem; }
+.tap-words button { padding: 0; margin: 0; border: 0; background: none; color: inherit; font: inherit; line-height: inherit; text-align: inherit; text-decoration: inherit; border-radius: 0.3em; box-shadow: 0 0 0 0.14em transparent; transition: background-color 0.15s, box-shadow 0.15s; }
+.tap-words button:hover { background: #d5f1f8; box-shadow: 0 0 0 0.14em #d5f1f8; }
+.tap-words button[data-on="true"] { background: var(--deep); color: #fff; box-shadow: 0 0 0 0.14em var(--deep); }
+.tap-words button[data-on="true"] :is(small, u) { color: #fff; }
+.tap-words[data-ipa="true"] { display: flex; flex-wrap: wrap; gap: 0.35em 0.4em; }
+.tap-words[data-ipa="true"] > span, .tap-words[data-ipa="true"] button { display: inline-grid; justify-items: start; align-content: start; }
+.tap-words small { font: 400 1rem/1.35 var(--body); color: var(--muted); white-space: nowrap; }
 .passage { gap: 0.25rem; }
 
 /* Bài luyện tự chấm ở trang phát âm */
@@ -875,3 +883,42 @@ dialog::backdrop { background: rgb(11 54 64 / 0.6); }
   .library .controls[role="group"] { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -1.25rem; padding: 0.2rem 1.25rem; }
   .library .controls[role="group"] > .toggle { flex: none; }
 }
+
+/* Phần Luyện tập: trang là một vùng biển, đầu trang là mặt nước, cuộn xuống là đáy biển */
+.shell:has(.sea) { background: #ecdad0; }
+.shell:has(.sea) main { background: linear-gradient(#eff9fb, #e3f4f8 45%, #cfecf4); }
+.sea { padding-block: 0 clamp(11rem, 24cqw, 21rem); position: relative; }
+.sea::after { content: ""; position: absolute; z-index: 0; bottom: 0; left: calc(-1 * var(--edge)); width: 100cqw; height: clamp(9rem, 21.3cqw, 18rem); background: url("/tranh/luyen/day-bien.svg") center bottom / cover no-repeat; pointer-events: none; }
+.sea > * { position: relative; z-index: 1; }
+.shell:has(.sea) .site-foot { color: var(--ink); }
+.scene-top { width: 100%; min-height: clamp(19rem, 28cqw, 34rem); padding-block: clamp(0.5rem, 1.4cqw, 2rem) clamp(14rem, 17cqw, 22rem); }
+.scene-top > img { position: absolute; bottom: 0; left: calc(-1 * var(--edge)); width: 100cqw; max-width: none; height: calc(100% + 8rem); object-fit: cover; object-position: 100% 100%; }
+.scene-top > div { position: relative; display: grid; gap: 1rem; justify-items: start; max-width: min(100%, 58rem); }
+.scene-top h1:not(.grammar-title) { font-size: clamp(3rem, 1.4rem + 4.2cqw, 6rem); }
+.scene-top .lead { color: var(--ink); max-width: 38ch; }
+.scene-top[data-small] { min-height: clamp(17rem, 24cqw, 30rem); }
+.sea .steps { background: rgb(255 255 255 / 0.72); border-radius: 1.25rem 1.25rem 0 0; }
+.sea .steps :is(button, a):hover { background: #d9f2f8; }
+.sea .toggle { background: #fff; }
+.sea .toggle:hover { background: #e3f6fa; }
+.sea .toggle[aria-pressed="true"] { background: #bfe9f4; }
+.sea .shadow-result { background: #fff; }
+.sea :is(.lead, .small, .vi, .who, .tap-words small) { color: #3a565d; }
+.group-head { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1.25rem; align-items: center; }
+.group-head img { width: 100%; height: 7.5rem; object-fit: cover; border-radius: 48% 52% 55% 45% / 55% 48% 52% 45%; }
+.group-head > div { display: grid; gap: 0.35rem; }
+.library .group-head h2 { font-size: clamp(1.75rem, 1.4rem + 1.5cqw, 2.75rem); line-height: 1.15; }
+.sea:has(.shadow) .scene-top h1 { font-size: clamp(2.5rem, 1.6rem + 1.6cqw, 3.5rem); }
+@container page (min-width: 40.01rem) { .sea:has(.shadow) .scene-top { min-height: 20cqw; padding-bottom: 11cqw; } }
+@container page (max-width: 40rem) {
+  .scene-top { min-height: 0; padding-block: 0.5rem 14.5rem; }
+  .scene-top::before { content: ""; position: absolute; inset: -6rem calc(-1 * var(--edge)) 18.9rem; background: var(--top, #bfe8f3); } /* nối dài nền trời lên sau tựa đề */
+  .scene-top:has([src*="nghe-chep"]) { --top: #b9d9ea; }
+  .scene-top > img { height: 19rem; object-position: 86% 100%; }
+  .sea:has(.shadow) .scene-top { padding-bottom: 9.4rem; }
+  .sea:has(.shadow) .scene-top > img { height: 13rem; }
+  .sea:has(.shadow) .scene-top::before { bottom: 12.9rem; }
+  .group-head { grid-template-columns: 5rem minmax(0, 1fr); gap: 1rem; }
+  .group-head img { height: 5rem; }
+}
+.sea .disc:not([data-on="true"]):not(:hover) { background: #007a92; }
