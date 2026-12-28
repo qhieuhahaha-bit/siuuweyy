@@ -12,7 +12,7 @@ const notices: Record<string, string> = {
 export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const { tiep, loi } = await searchParams;
   return (
-    <AuthPage title="Đăng nhập" lead="Lưu tiến độ và học tiếp trên mọi thiết bị.">
+    <AuthPage title="Đăng nhập" lead="Lưu tiến độ và học tiếp trên mọi thiết bị." tab="login" next={safeNext(tiep)}>
       <AuthForm mode="login" next={safeNext(tiep)} notice={typeof loi === "string" ? notices[loi] : undefined} />
     </AuthPage>
   );

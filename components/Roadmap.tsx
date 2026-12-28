@@ -1,7 +1,9 @@
 "use client";
 import { CaretDownIcon, CheckIcon } from "@phosphor-icons/react";
 import Link from "next/link";
+import { useState } from "react";
 import type { Stage } from "@/lib/curriculum";
+import { pictureOf } from "@/lib/pictures";
 import { useDone } from "@/lib/progress";
 import { wordSets } from "@/lib/vocabulary-index";
 
@@ -12,12 +14,22 @@ const waves = {
   deep: "M0 121V86C130 60 250 20 430 30S740 104 930 92 1220 26 1440 48V121Z",
 };
 
-export function Roadmap({ stages, ready, level }: { stages: Stage[]; ready: string[]; level: 2 | 3 }) {
+export const levels = { sand: "mất gốc", shallow: "cơ bản", deep: "tự tin hơn" };
+
+export function Roadmap({ stages, ready, level, filter }: { stages: Stage[]; ready: string[]; level: 2 | 3; filter?: boolean }) {
+  const [only, setOnly] = useState<Stage["id"] | null>(null);
   const done = useDone();
   const H = `h${level}` as "h2" | "h3";
   return (
+    <>
+    {filter && (
+      <div className="controls wrap filter" role="group" aria-label="Lọc theo trình độ">
+        <button className="toggle" aria-pressed={!only} onClick={() => setOnly(null)}>Tất cả trình độ</button>
+        {stages.map((s) => <button key={s.id} className="toggle" aria-pressed={only === s.id} onClick={() => setOnly(s.id)}>{s.name}: {levels[s.id]}</button>)}
+      </div>
+    )}
     <ol className="stages">
-      {stages.map((stage) => (
+      {stages.filter((s) => !only || s.id === only).map((stage) => (
         <li key={stage.id} className={`stage stage-${stage.id}`}>
           <svg className="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
             <path d={waves[stage.id]} />
@@ -34,10 +46,12 @@ export function Roadmap({ stages, ready, level }: { stages: Stage[]; ready: stri
           <div className="units">
             {stage.units.map((u) => {
               const open = u.lessons.some((l) => ready.includes(l.slug));
+              const pic = pictureOf(u.lessons[0]?.slug ?? "");
               const finished = u.lessons.filter((l) => done.includes(l.slug)).length;
               return (
-                <details key={u.slug} className="unit" open={open}>
+                <details key={u.slug} className="unit" open={open && !filter}>
                   <summary>
+                    {pic && <img src={pic.src} alt="" width={1200} height={675} loading="lazy" />}
                     <span className="unit-title">{u.title}</span>
                     <span className="unit-phrase" lang="en">{u.phrase}</span>
                     <span className="unit-count">{open ? `${finished}/${u.lessons.length} bài` : "Đang soạn"}</span>
@@ -56,6 +70,7 @@ export function Roadmap({ stages, ready, level }: { stages: Stage[]; ready: stri
                         )}
                       </li>
                     ))}
+                    <li><Link href={`/chu-de?khoa=${u.slug}`}>Xem các tình huống bằng tranh</Link></li>
                   </ul>
                 </details>
               );
@@ -64,5 +79,6 @@ export function Roadmap({ stages, ready, level }: { stages: Stage[]; ready: stri
         </li>
       ))}
     </ol>
+    </>
   );
 }

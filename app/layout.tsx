@@ -1,6 +1,6 @@
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
-import { AuthLink } from "@/components/AuthLink";
+import { Header } from "@/components/Header";
 import { Sidebar } from "@/components/Sidebar";
 import localFont from "next/font/local";
 import Link from "next/link";
@@ -22,12 +22,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="vi" className={`${display.variable} ${script.variable} ${body.variable}`}>
       <body>
         <a className="skip" href="#noi-dung">Đến nội dung chính</a>
-        <Sidebar name={name} />
-        <div className="shell">
-          <header className="site-head wrap">
-            <Link href="/" className="brand">{name}</Link>
-            <AuthLink />
-          </header>
+                <div className="shell">
+          <Header name={name} />
+          <Sidebar />
           <main id="noi-dung" tabIndex={-1}>{children}</main>
           <footer className="site-foot wrap">
             <p>{name}</p>

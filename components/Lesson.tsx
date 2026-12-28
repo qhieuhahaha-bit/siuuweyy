@@ -1,11 +1,12 @@
 "use client";
-import { ArrowsClockwiseIcon, CheckCircleIcon, MicrophoneIcon, SpeakerHighIcon, StopIcon, XCircleIcon } from "@phosphor-icons/react";
+import { ArrowsClockwiseIcon, CheckCircleIcon, SpeakerHighIcon, XCircleIcon } from "@phosphor-icons/react";
 import Link from "next/link";
-import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import { useRef, useState } from "react";
 import type { LessonContent, Question, Word } from "@/lib/lessons";
 import { markDone } from "@/lib/progress";
-import { compare, ripple, speak, stopSpeaking } from "@/lib/speech";
+import { speak, stopSpeaking } from "@/lib/speech";
 import { Dialogue } from "./Dialogue";
+import { Speaking } from "./Speaking";
 
 const steps = ["Hội thoại", "Từ vựng", "Luyện nói", "Kiểm tra"];
 
@@ -30,7 +31,7 @@ export function Lesson({ slug, content, next, preview }: { slug: string; content
         {step === 0 && (
           <>
             <p className="lead">{content.scene}</p>
-            <Dialogue lines={content.dialogue} id={slug} />
+            <Dialogue lines={content.dialogue} id={slug} scene={slug} />
             <p className="tip">{content.tip}</p>
           </>
         )}
@@ -73,102 +74,6 @@ function Cards({ words }: { words: Word[] }) {
         <button className="toggle" onClick={() => move(1)}>Từ tiếp</button>
       </div>
       <p className="count" aria-live="polite">Từ {i + 1} trên {words.length}</p>
-    </div>
-  );
-}
-
-type Recognition = {
-  lang: string; interimResults: boolean; maxAlternatives: number;
-  start(): void; stop(): void; abort(): void;
-  onresult: ((e: { results: ArrayLike<ArrayLike<{ transcript: string }>> }) => void) | null;
-  onerror: ((e: { error: string }) => void) | null;
-  onend: (() => void) | null;
-};
-type RecognitionClass = new () => Recognition;
-const getRecognition = () => {
-  const w = window as unknown as { SpeechRecognition?: RecognitionClass; webkitSpeechRecognition?: RecognitionClass };
-  return w.SpeechRecognition ?? w.webkitSpeechRecognition;
-};
-const micErrors: Record<string, string> = {
-  "not-allowed": "Micro đang bị chặn. Bấm biểu tượng ổ khóa trên thanh địa chỉ, cho phép micro rồi thử lại.",
-  "audio-capture": "Không tìm thấy micro. Hãy cắm hoặc bật micro rồi thử lại.",
-  "no-speech": "Chưa nghe thấy gì. Hãy nói to hơn và gần micro hơn.",
-  network: "Nhận giọng nói cần kết nối mạng. Kiểm tra mạng rồi thử lại.",
-};
-
-function Speaking({ lines }: { lines: LessonContent["speak"] }) {
-  const supported = useSyncExternalStore(() => () => {}, () => Boolean(getRecognition()), () => true);
-  const [i, setI] = useState(0);
-  const [listening, setListening] = useState(false);
-  const [heard, setHeard] = useState("");
-  const [error, setError] = useState("");
-  const rec = useRef<Recognition | null>(null);
-  useEffect(() => () => rec.current?.abort(), []);
-  const line = lines[i];
-  const words = heard ? compare(line.en, heard) : [];
-  const ok = words.filter((w) => w.ok).length;
-
-  const listen = () => {
-    if (listening) return rec.current?.stop();
-    const R = getRecognition();
-    if (!R) return;
-    stopSpeaking();
-    const r = (rec.current = new R());
-    r.lang = "en-US";
-    r.interimResults = false;
-    r.maxAlternatives = 1;
-    r.onresult = (e) => {
-      setHeard(e.results[0][0].transcript);
-      ripple();
-    };
-    r.onerror = (e) => e.error !== "aborted" && setError(micErrors[e.error] ?? "Chưa nhận được giọng nói. Hãy thử lại.");
-    r.onend = () => setListening(false);
-    setHeard("");
-    setError("");
-    try {
-      r.start();
-      setListening(true);
-    } catch {
-      setError("Chưa bật được micro. Hãy thử lại.");
-    }
-  };
-  const pick = (n: number) => {
-    rec.current?.abort();
-    setI(n);
-    setHeard("");
-    setError("");
-  };
-
-  return (
-    <div className="speaking">
-      <p className="say" lang="en">{line.en}</p>
-      <p className="vi">{line.vi}</p>
-      <div className="speak-row">
-        <button className="toggle" onClick={() => speak([{ id: "speak", text: line.en }])}><SpeakerHighIcon aria-hidden /> Nghe mẫu</button>
-        <button className="disc disc-inline" data-on={listening} disabled={!supported} onClick={listen}>
-          {listening ? <StopIcon weight="light" aria-hidden /> : <MicrophoneIcon weight="light" aria-hidden />}
-          <span>{listening ? "Đang nghe" : "Bấm và nói"}</span>
-        </button>
-      </div>
-      {!supported && <p className="notice">Trình duyệt này chưa hỗ trợ nhận giọng nói. Hãy mở bài bằng Chrome hoặc Edge, hoặc bấm “Nghe mẫu” rồi tự nói theo.</p>}
-      <div aria-live="polite">
-        {error && <p className="notice">{error}</p>}
-        {heard && (
-          <div className="result">
-            <p>{ok === words.length ? "Máy nghe đúng cả câu." : `Máy nghe đúng ${ok} trên ${words.length} từ. Thử nói rõ lại các từ gạch chân.`}</p>
-            <p className="heard" lang="en">
-              {words.map((w, n) => (w.ok ? <span key={n}>{w.w} </span> : <span key={n}><u>{w.w}</u> </span>))}
-            </p>
-            <p className="vi">Máy nghe được: <span lang="en">{heard}</span></p>
-          </div>
-        )}
-      </div>
-      <div className="controls">
-        {lines.map((l, n) => (
-          <button key={l.en} className="toggle" aria-pressed={n === i} onClick={() => pick(n)}>Câu {n + 1}</button>
-        ))}
-      </div>
-      <p className="small">Phần này kiểm tra máy có nghe ra đúng từ hay không, chưa chấm phát âm chi tiết. Tùy trình duyệt, giọng nói có thể được gửi tới dịch vụ nhận giọng nói của hãng đó.</p>
     </div>
   );
 }

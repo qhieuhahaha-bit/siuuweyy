@@ -29,7 +29,6 @@ export function AuthForm({ mode, next = "/tai-khoan", notice }: { mode: Mode; ne
   const passwordRef = useRef<HTMLInputElement>(null);
   const needsEmail = mode !== "reset";
   const needsPassword = mode !== "forgot";
-  const suffix = next === "/tai-khoan" ? "" : `?tiep=${encodeURIComponent(next)}`;
 
   // Đã đăng nhập sẵn thì không cần biểu mẫu nữa
   useEffect(() => {
@@ -150,11 +149,9 @@ export function AuthForm({ mode, next = "/tai-khoan", notice }: { mode: Mode; ne
       </form>
       {mode === "login" && (
         <div className="auth-links">
-          <Link className="link" href={`/dang-ky${suffix}`}>Tạo tài khoản mới</Link>
           <Link className="link" href="/quen-mat-khau">Quên mật khẩu</Link>
         </div>
       )}
-      {mode === "signup" && <Link className="link" href={`/dang-nhap${suffix}`}>Đã có tài khoản? Đăng nhập</Link>}
       {mode === "forgot" && <Link className="link" href="/dang-nhap">Về trang đăng nhập</Link>}
     </>
   );

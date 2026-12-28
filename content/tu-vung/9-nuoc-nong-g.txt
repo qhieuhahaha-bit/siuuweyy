@@ -1,0 +1,389 @@
+# An toàn và cứu giúp
+safety|sự an toàn|Safety comes first.|An toàn là trên hết.
+risk|rủi ro|I don't want to take the risk.|Mình không muốn mạo hiểm.
+rescue|giải cứu|They rescued the cat from the tree.|Họ cứu con mèo trên cây xuống.
+survive|sống sót|Everyone survived the crash.|Mọi người đều sống sót sau tai nạn.
+survivor|người sống sót|The survivors were taken to the hospital.|Những người sống sót được đưa tới bệnh viện.
+victim|nạn nhân|They raised money for the flood victims.|Họ quyên tiền cho nạn nhân lũ lụt.
+disaster|thảm họa|The trip was a complete disaster.|Chuyến đi đúng là thảm họa.
+earthquake|động đất|Did you feel the earthquake?|Bạn có thấy động đất không?
+flood|lũ lụt|The flood destroyed the bridge.|Trận lũ phá hủy cây cầu.
+alarm|báo động, chuông báo|My alarm didn't go off.|Báo thức của mình không kêu.
+drown|chết đuối|He almost drowned in the lake.|Cậu ấy suýt chết đuối ở hồ.
+bomb|quả bom|They found an old bomb under the road.|Họ tìm thấy quả bom cũ dưới đường.
+gun|súng|The guard carries a gun.|Người bảo vệ mang súng.
+weapon|vũ khí|No weapons are allowed inside.|Không được mang vũ khí vào.
+threat|mối đe dọa|The storm is a threat to the town.|Cơn bão đe dọa thị trấn.
+panic|hoảng loạn|Don't panic!|Đừng hoảng!
+aid|sự viện trợ|The country needs food aid.|Đất nước cần viện trợ lương thực.
+shelter|chỗ trú|We found shelter from the rain.|Bọn mình tìm được chỗ trú mưa.
+protection|sự bảo vệ|Sun cream gives you protection.|Kem chống nắng bảo vệ bạn.
+# Tội phạm và công lý
+crime|tội phạm|There is little crime in this town.|Thị trấn này ít tội phạm.
+criminal|tên tội phạm|The police caught the criminal.|Cảnh sát bắt được tên tội phạm.
+thief|kẻ trộm|The thief ran away.|Tên trộm bỏ chạy.
+robbery|vụ cướp|There was a robbery at the bank.|Có vụ cướp ở ngân hàng.
+murder|vụ giết người|The film is about a murder.|Phim kể về một vụ án mạng.
+killer|kẻ giết người|Who is the killer?|Ai là hung thủ?
+arrest|bắt giữ|They arrested two men.|Họ bắt hai người đàn ông.
+prison|nhà tù|He spent a year in prison.|Anh ta ngồi tù một năm.
+prisoner|tù nhân|A prisoner escaped last night.|Đêm qua một tù nhân trốn thoát.
+court|tòa án; sân (tennis)|She has to go to court.|Cô ấy phải ra tòa.
+case|vụ án; trường hợp|The police closed the case.|Cảnh sát đã khép lại vụ án.
+trial|phiên tòa; thử|The trial starts on Monday.|Phiên tòa bắt đầu thứ Hai.
+witness|nhân chứng|Were there any witnesses?|Có nhân chứng nào không?
+evidence|bằng chứng|There is no evidence.|Không có bằng chứng.
+guilty|có tội|He says he is not guilty.|Anh ta nói mình vô tội.
+innocent|vô tội|She is innocent.|Cô ấy vô tội.
+punish|trừng phạt|Don't punish the dog for that.|Đừng phạt con chó vì chuyện đó.
+punishment|hình phạt|The punishment was too hard.|Hình phạt quá nặng.
+legal|hợp pháp|Is it legal to park here?|Đỗ xe ở đây có hợp pháp không?
+illegal|bất hợp pháp|It is illegal to drive drunk.|Say rượu lái xe là phạm pháp.
+# Chính quyền và đất nước
+government|chính phủ|The government built new roads.|Chính phủ xây đường mới.
+nation|quốc gia|The whole nation watched the final.|Cả nước xem trận chung kết.
+national|thuộc quốc gia|Today is a national holiday.|Hôm nay là quốc lễ.
+politics|chính trị|We never talk about politics.|Bọn mình không bao giờ nói chuyện chính trị.
+political|thuộc chính trị|He has no political experience.|Ông ấy không có kinh nghiệm chính trị.
+politician|chính trị gia|The politician shook my hand.|Vị chính trị gia bắt tay mình.
+election|cuộc bầu cử|The election is in November.|Cuộc bầu cử diễn ra tháng Mười Một.
+vote|bỏ phiếu|Did you vote?|Bạn đi bầu chưa?
+minister|bộ trưởng|The minister visited our school.|Bộ trưởng tới thăm trường mình.
+mayor|thị trưởng|The mayor opened the new library.|Thị trưởng khánh thành thư viện mới.
+policy|chính sách|The school has a no-phone policy.|Trường có quy định không dùng điện thoại.
+freedom|tự do|People fought for freedom.|Người dân đã đấu tranh vì tự do.
+independence|độc lập|The country won its independence.|Đất nước giành được độc lập.
+independent|độc lập, tự chủ|She is a very independent person.|Cô ấy là người rất tự lập.
+military|quân đội|His father was in the military.|Bố anh ấy từng ở trong quân đội.
+army|bộ binh, quân đội|He joined the army at twenty.|Anh ấy nhập ngũ năm hai mươi tuổi.
+battle|trận chiến|Many soldiers died in the battle.|Nhiều người lính hy sinh trong trận đánh.
+royal|thuộc hoàng gia|The royal family lives there.|Hoàng gia sống ở đó.
+# Môi trường
+environment|môi trường|We must protect the environment.|Chúng ta phải bảo vệ môi trường.
+pollution|ô nhiễm|Air pollution is bad in this city.|Thành phố này ô nhiễm không khí nặng.
+climate|khí hậu|The climate here is hot and wet.|Khí hậu ở đây nóng ẩm.
+planet|hành tinh|There is only one planet like ours.|Chỉ có một hành tinh như của chúng ta.
+globe|quả địa cầu|Find Vietnam on the globe.|Tìm Việt Nam trên quả địa cầu.
+global|toàn cầu|English is a global language.|Tiếng Anh là ngôn ngữ toàn cầu.
+plastic|nhựa|I don't use plastic bags.|Mình không dùng túi nhựa.
+metal|kim loại|The gate is made of metal.|Cánh cổng làm bằng kim loại.
+steel|thép|The bridge is made of steel.|Cây cầu làm bằng thép.
+gasoline|xăng (Mỹ)|Gasoline is expensive now.|Giờ xăng đắt lắm.
+coal|than đá|They burn coal to keep warm.|Họ đốt than để giữ ấm.
+electric|chạy điện|She drives an electric car.|Cô ấy đi ô tô điện.
+electricity|điện|The electricity went off last night.|Tối qua mất điện.
+power|năng lượng, sức mạnh|The storm cut the power.|Cơn bão làm mất điện.
+heat|sức nóng|I can't stand this heat.|Mình không chịu nổi cái nóng này.
+oxygen|ô-xy|Trees give us oxygen.|Cây cho chúng ta ô-xy.
+nuclear|hạt nhân|The country has no nuclear power.|Nước này không có điện hạt nhân.
+natural|tự nhiên|I prefer natural light.|Mình thích ánh sáng tự nhiên hơn.
+resource|tài nguyên|Water is a precious resource.|Nước là tài nguyên quý giá.
+space|không gian; vũ trụ|He wants to travel to space.|Cậu ấy muốn bay vào vũ trụ.
+# Chất liệu và hình khối
+cotton|vải bông|I prefer cotton shirts.|Mình thích áo vải bông hơn.
+silk|lụa|Ha Dong is famous for silk.|Hà Đông nổi tiếng về lụa.
+wool|len|This blanket is made of wool.|Cái chăn này làm bằng len.
+leather|da thuộc|He bought a leather jacket.|Anh ấy mua áo khoác da.
+cloth|vải|Clean the glass with a soft cloth.|Lau kính bằng vải mềm.
+rope|dây thừng|Hold on to the rope.|Bám vào dây thừng.
+string|sợi dây|I need some string to tie this.|Mình cần sợi dây để buộc cái này.
+wire|dây kim loại, dây điện|Don't touch that wire.|Đừng chạm vào dây đó.
+pipe|đường ống|The pipe under the sink is broken.|Ống nước dưới bồn rửa bị hỏng.
+brick|viên gạch|The house is made of red brick.|Ngôi nhà xây bằng gạch đỏ.
+tube|ống, tuýp|I bought a tube of toothpaste.|Mình mua một tuýp kem đánh răng.
+container|đồ đựng|Put the rice in a container.|Cho cơm vào hộp đựng.
+barrel|cái thùng|The barrel is full of rainwater.|Cái thùng đầy nước mưa.
+shell|vỏ (sò, trứng)|She collects sea shells.|Cô bé nhặt vỏ sò.
+shape|hình dạng|The cake is in the shape of a heart.|Cái bánh hình trái tim.
+triangle|hình tam giác|A triangle has three sides.|Tam giác có ba cạnh.
+stripe|kẻ sọc|He wore a shirt with blue stripes.|Anh ấy mặc áo kẻ sọc xanh.
+pattern|hoa văn; quy luật|I like the pattern on this plate.|Mình thích hoa văn trên cái đĩa này.
+surface|bề mặt|The surface of the lake is calm.|Mặt hồ phẳng lặng.
+golden|vàng óng|She has golden hair.|Cô ấy có mái tóc vàng óng.
+# Đời sống tình cảm sâu hơn
+desire|khao khát|She has a strong desire to learn.|Cô ấy rất khao khát học hỏi.
+passion|niềm đam mê|Cooking is my passion.|Nấu ăn là đam mê của mình.
+pride|niềm tự hào|He spoke of his son with pride.|Ông ấy nói về con trai đầy tự hào.
+courage|lòng can đảm|It takes courage to speak up.|Dám lên tiếng cần can đảm.
+comfort|sự thoải mái; an ủi|She comforted the crying child.|Cô ấy dỗ dành đứa bé đang khóc.
+pity|đáng tiếc; thương hại|What a pity!|Tiếc quá!
+terrified|khiếp sợ|I'm terrified of flying.|Mình cực kỳ sợ đi máy bay.
+frighten|làm khiếp sợ|The thunder frightened the dog.|Tiếng sấm làm con chó sợ.
+shock|cú sốc|The news was a shock.|Tin đó gây sốc.
+shocked|bị sốc|We were shocked by the price.|Bọn mình sốc vì giá.
+excitement|sự hào hứng|The kids were full of excitement.|Bọn trẻ háo hức vô cùng.
+satisfied|hài lòng|I'm satisfied with my grade.|Mình hài lòng với điểm số.
+unhappy|không vui|He looks unhappy today.|Hôm nay anh ấy trông không vui.
+miserable|khổ sở|I felt miserable with that cold.|Bị cảm lạnh mình khổ sở lắm.
+homesick|nhớ nhà|I get homesick at Tet.|Tết mình hay nhớ nhà.
+sensitive|nhạy cảm|My skin is very sensitive.|Da mình rất nhạy cảm.
+sympathy|sự cảm thông|She gave me a look of sympathy.|Cô ấy nhìn mình đầy cảm thông.
+hopeful|đầy hy vọng|I'm hopeful about the future.|Mình hy vọng vào tương lai.
+attitude|thái độ|I like your positive attitude.|Mình thích thái độ tích cực của bạn.
+# Nói về sự việc
+situation|tình huống|It's a difficult situation.|Đó là tình huống khó.
+condition|điều kiện, tình trạng|The car is in good condition.|Chiếc xe còn tốt.
+issue|vấn đề|We need to talk about this issue.|Mình cần nói về vấn đề này.
+trouble|rắc rối|I'm in trouble.|Mình gặp rắc rối rồi.
+cause|nguyên nhân; gây ra|What caused the fire?|Cái gì gây ra vụ cháy?
+effect|tác dụng|The medicine had no effect.|Thuốc không có tác dụng.
+purpose|mục đích|What is the purpose of your trip?|Mục đích chuyến đi của bạn là gì?
+advantage|lợi thế|Speaking two languages is an advantage.|Nói được hai thứ tiếng là lợi thế.
+disadvantage|bất lợi|The only disadvantage is the price.|Bất lợi duy nhất là giá.
+benefit|lợi ích|Walking has many benefits.|Đi bộ có nhiều lợi ích.
+importance|tầm quan trọng|I understand the importance of sleep.|Mình hiểu tầm quan trọng của giấc ngủ.
+necessary|cần thiết|Is it necessary to book?|Có cần đặt trước không?
+impossible|không thể|Nothing is impossible.|Không gì là không thể.
+possibility|khả năng|There is a possibility of rain.|Có khả năng mưa.
+certain|chắc chắn; nhất định|I'm certain I locked the door.|Mình chắc là đã khóa cửa.
+obvious|hiển nhiên|The answer is obvious.|Câu trả lời quá rõ.
+similar|tương tự|Our stories are very similar.|Chuyện của bọn mình rất giống nhau.
+equal|bằng nhau|Cut it into two equal parts.|Cắt thành hai phần bằng nhau.
+particular|cụ thể, riêng|Are you looking for a particular book?|Bạn tìm cuốn sách cụ thể nào à?
+type|loại; gõ phím|What type of music do you like?|Bạn thích loại nhạc nào?
+# Ý tưởng và thông tin
+topic|chủ đề|Let's change the topic.|Đổi chủ đề đi.
+title|tiêu đề|What is the title of the film?|Tên phim là gì?
+version|phiên bản|The old version was better.|Bản cũ hay hơn.
+data|dữ liệu|The phone uses a lot of data.|Điện thoại tốn nhiều dữ liệu.
+source|nguồn|Where is the source of this river?|Con sông này bắt nguồn từ đâu?
+feature|tính năng, đặc điểm|This phone has many new features.|Điện thoại này có nhiều tính năng mới.
+code|mã|Enter the code to open the door.|Nhập mã để mở cửa.
+symbol|biểu tượng|The dove is a symbol of peace.|Bồ câu là biểu tượng của hòa bình.
+image|hình ảnh|I have a clear image of him in my mind.|Mình nhớ rõ hình ảnh anh ấy trong đầu.
+model|người mẫu; mẫu|She works as a model.|Cô ấy làm người mẫu.
+system|hệ thống|The school has a new computer system.|Trường có hệ thống máy tính mới.
+process|quá trình|Learning a language is a slow process.|Học ngôn ngữ là quá trình chậm.
+structure|cấu trúc|This sentence has a simple structure.|Câu này có cấu trúc đơn giản.
+introduce|giới thiệu|Let me introduce my friend.|Để mình giới thiệu bạn mình.
+introduction|lời giới thiệu|I skipped the introduction.|Mình bỏ qua phần giới thiệu.
+explanation|lời giải thích|Thanks for the clear explanation.|Cảm ơn lời giải thích rõ ràng.
+instruction|chỉ dẫn|Follow the instructions on the box.|Làm theo chỉ dẫn trên hộp.
+announce|thông báo|They announced the winner.|Họ công bố người thắng.
+announcement|thông báo (danh từ)|Listen for the announcement.|Chú ý nghe thông báo.
+# Động từ của việc cố gắng
+attempt|nỗ lực, thử|It was my second attempt.|Đó là lần thử thứ hai của mình.
+succeed|thành công|If you practice, you will succeed.|Nếu luyện tập, bạn sẽ thành công.
+struggle|vật lộn, chật vật|I struggle with spelling.|Mình chật vật với chính tả.
+deserve|xứng đáng|You deserve a holiday.|Bạn xứng đáng được nghỉ ngơi.
+reward|phần thưởng|There is a reward for finding the dog.|Có thưởng cho ai tìm được con chó.
+commit|cam kết; phạm (tội)|I can't commit to that date.|Mình chưa hứa được ngày đó.
+concern|mối lo|My main concern is the cost.|Điều mình lo nhất là chi phí.
+depend|phụ thuộc|It depends on the weather.|Còn tùy thời tiết.
+belong|thuộc về|Does this bag belong to you?|Túi này của bạn à?
+contain|chứa|Does this cake contain nuts?|Bánh này có hạt không?
+exist|tồn tại|Do dragons really exist?|Rồng có thật không?
+appear|xuất hiện|A rainbow appeared after the rain.|Cầu vồng xuất hiện sau mưa.
+seem|dường như|You seem tired.|Trông bạn có vẻ mệt.
+remain|vẫn còn, ở lại|Please remain in your seats.|Vui lòng ngồi yên tại chỗ.
+represent|đại diện|She represents our school.|Cô ấy đại diện trường mình.
+release|phát hành; thả|The song was released yesterday.|Bài hát ra mắt hôm qua.
+launch|ra mắt, phóng|They will launch a new phone.|Họ sắp ra mắt điện thoại mới.
+perform|biểu diễn|The band performs every Friday.|Ban nhạc diễn mỗi thứ Sáu.
+# Dạng khác của từ quen
+performance|màn biểu diễn|It was a wonderful performance.|Màn biểu diễn thật tuyệt.
+movement|sự chuyển động|Don't make any sudden movements.|Đừng cử động đột ngột.
+action|hành động|Actions speak louder than words.|Hành động hơn lời nói.
+activity|hoạt động|What activities do you do at school?|Ở trường bạn tham gia hoạt động gì?
+active|năng động|My grandmother is still very active.|Bà mình vẫn rất năng động.
+beauty|vẻ đẹp|I love the beauty of the sea.|Mình yêu vẻ đẹp của biển.
+pleasure|niềm hân hạnh, vui thích|It's a pleasure to meet you.|Rất hân hạnh được gặp bạn.
+difficulty|sự khó khăn|I had no difficulty finding the house.|Mình tìm nhà không khó.
+measurement|số đo|The tailor took my measurements.|Thợ may lấy số đo của mình.
+combination|sự kết hợp|Fish and lemon are a good combination.|Cá với chanh rất hợp nhau.
+connection|sự kết nối|The internet connection is slow.|Kết nối mạng chậm.
+appreciate|cảm kích|I really appreciate your help.|Mình rất cảm kích bạn đã giúp.
+approve|chấp thuận|My parents don't approve of him.|Bố mẹ mình không ưng anh ấy.
+confirm|xác nhận|Please confirm your booking.|Vui lòng xác nhận đặt chỗ.
+select|chọn|Select your language first.|Chọn ngôn ngữ trước.
+selection|sự lựa chọn|They have a great selection of cheese.|Họ có nhiều loại phô mai để chọn.
+settle|ổn định, giải quyết|They settled in Da Nang.|Họ định cư ở Đà Nẵng.
+register|đăng ký|You need to register online.|Bạn cần đăng ký trên mạng.
+registration|sự đăng ký|Registration is free.|Đăng ký miễn phí.
+# Từ hay gặp 1
+housing|nhà ở|Housing is expensive in the city.|Nhà ở trong thành phố đắt.
+survey|khảo sát|Please fill in this short survey.|Mời bạn điền khảo sát ngắn này.
+base|nền, căn cứ|The base of the lamp is heavy.|Đế đèn nặng.
+interest|sự quan tâm; lãi|He has no interest in sports.|Anh ấy không quan tâm thể thao.
+control|kiểm soát|I can't control the dog.|Mình không kiểm soát nổi con chó.
+deal|thỏa thuận|It's a deal!|Chốt nhé!
+row|hàng, dãy|We sat in the front row.|Bọn mình ngồi hàng đầu.
+rate|tỷ lệ, mức giá|What is the exchange rate today?|Tỷ giá hôm nay bao nhiêu?
+reader|người đọc|She is a fast reader.|Cô ấy đọc nhanh.
+claim|khẳng định|He claims he saw a ghost.|Anh ấy khẳng định đã thấy ma.
+sight|cảnh tượng; thị lực|My grandfather is losing his sight.|Ông mình đang mất dần thị lực.
+attack|tấn công|The dog attacked a stranger.|Con chó tấn công người lạ.
+contest|cuộc thi|She won a cooking contest.|Cô ấy thắng cuộc thi nấu ăn.
+rather|khá; thà|I'd rather stay home.|Mình thà ở nhà còn hơn.
+shot|cú sút; mũi tiêm|What a great shot!|Cú sút đẹp quá!
+major|chính, lớn; chuyên ngành|My major is English.|Chuyên ngành của mình là tiếng Anh.
+range|phạm vi, dãy|Prices range from five to ten dollars.|Giá từ năm tới mười đô.
+trade|buôn bán|The two countries trade in rice.|Hai nước buôn bán gạo với nhau.
+stuff|đồ đạc, thứ|Put your stuff in my room.|Để đồ của bạn trong phòng mình.
+# Từ hay gặp 2
+material|vật liệu|What material is this shirt?|Áo này chất liệu gì?
+original|nguyên bản|This is the original painting.|Đây là bức tranh gốc.
+unit|đơn vị; bài|Open your book at unit three.|Mở sách bài ba.
+towards|về phía (Anh)|She smiled and came towards me.|Cô ấy cười và tiến về phía mình.
+pressure|áp lực|I work well under pressure.|Mình làm việc tốt khi có áp lực.
+target|mục tiêu|Our target is ten words a day.|Mục tiêu là mười từ mỗi ngày.
+committee|ủy ban|The committee meets once a month.|Ủy ban họp mỗi tháng một lần.
+specific|cụ thể|Can you be more specific?|Bạn nói cụ thể hơn được không?
+ideal|lý tưởng|This is an ideal place for a picnic.|Đây là chỗ dã ngoại lý tưởng.
+lack|sự thiếu|I'm tired from lack of sleep.|Mình mệt vì thiếu ngủ.
+strike|đình công; đánh|The bus drivers are on strike.|Tài xế xe buýt đang đình công.
+addition|sự thêm vào|The new baby is an addition to the family.|Em bé là thành viên mới của gia đình.
+additional|thêm|There is an additional charge for bags.|Túi phải trả thêm phí.
+crossword|ô chữ|Dad does the crossword every morning.|Sáng nào bố cũng giải ô chữ.
+senior|cấp cao, lớn tuổi|She is a senior manager.|Cô ấy là quản lý cấp cao.
+junior|cấp dưới, trẻ hơn|He started as a junior cook.|Anh ấy khởi đầu là phụ bếp.
+physical|thể chất|Physical work makes me hungry.|Lao động chân tay làm mình đói.
+communication|sự giao tiếp|Good communication is important.|Giao tiếp tốt rất quan trọng.
+generation|thế hệ|Three generations live in this house.|Ba thế hệ sống trong nhà này.
+telephone|điện thoại bàn|The telephone rang at midnight.|Điện thoại reo lúc nửa đêm.
+# Từ hay gặp 3
+basic|cơ bản|I know some basic French.|Mình biết chút tiếng Pháp cơ bản.
+fully|đầy đủ|I'm fully awake now.|Giờ mình tỉnh hẳn rồi.
+strategy|chiến lược|We need a new strategy.|Mình cần chiến lược mới.
+display|trưng bày|The cakes are on display in the window.|Bánh được bày trong tủ kính.
+honor|vinh dự|It's an honor to meet you.|Được gặp ông là vinh dự của tôi.
+powerful|mạnh mẽ|This car has a powerful engine.|Xe này có động cơ mạnh.
+zone|khu vực|This is a no-smoking zone.|Đây là khu vực cấm hút thuốc.
+poster|áp phích|There's a film poster on my wall.|Trên tường mình có áp phích phim.
+negative|tiêu cực|Don't be so negative.|Đừng tiêu cực thế.
+positive|tích cực|Try to stay positive.|Cố giữ tinh thần tích cực.
+background|bối cảnh, nền|What is that noise in the background?|Tiếng gì phía sau vậy?
+debate|tranh luận|We had a debate about money.|Bọn mình tranh luận về tiền bạc.
+path|lối đi|Follow the path to the river.|Đi theo lối này ra sông.
+classic|kinh điển|It's a classic film.|Đó là phim kinh điển.
+chain|dây xích; chuỗi|The dog is on a chain.|Con chó bị xích.
+frame|khung|I need a frame for this photo.|Mình cần khung cho tấm ảnh này.
+reflect|phản chiếu|The moon is reflected in the lake.|Mặt trăng phản chiếu dưới hồ.
+alive|còn sống|Is the fish still alive?|Con cá còn sống không?
+web|mạng (nhện, internet)|I found it on the web.|Mình tìm thấy trên mạng.
+# Từ hay gặp 4
+behavior|hành vi|His behavior was strange today.|Hôm nay cậu ấy cư xử lạ.
+behave|cư xử|Please behave yourself.|Hãy cư xử cho đàng hoàng.
+somewhere|đâu đó|I left it somewhere in the house.|Mình để nó đâu đó trong nhà.
+nowhere|không đâu cả|There is nowhere to sit.|Chẳng có chỗ nào để ngồi.
+elsewhere|ở nơi khác|Let's look elsewhere.|Mình tìm chỗ khác đi.
+error|lỗi|There is an error in the bill.|Hóa đơn có lỗi.
+term|học kỳ; thuật ngữ|The new term starts in September.|Học kỳ mới bắt đầu tháng Chín.
+purple|tím|She painted the door purple.|Cô ấy sơn cửa màu tím.
+editor|biên tập viên|The editor changed my title.|Biên tập viên đổi tiêu đề của mình.
+plenty|nhiều, dư dả|We have plenty of time.|Mình còn nhiều thời gian.
+proper|đúng cách|You need proper shoes for hiking.|Đi bộ đường dài cần giày đúng loại.
+chemical|hóa chất|Don't touch these chemicals.|Đừng chạm vào hóa chất này.
+able|có thể|I wasn't able to sleep.|Mình không ngủ được.
+unable|không thể|He is unable to walk.|Ông ấy không đi được.
+intelligence|trí thông minh|Dogs have great intelligence.|Chó rất thông minh.
+intelligent|thông minh|She asked an intelligent question.|Cô ấy hỏi một câu thông minh.
+drawing|bức vẽ|This is my daughter's drawing.|Đây là tranh con gái tôi vẽ.
+medium|cỡ vừa|I take a medium.|Mình mặc cỡ vừa.
+speaker|loa; người nói|Turn the speaker down.|Vặn nhỏ loa đi.
+trick|mánh, trò ảo thuật|He showed me a card trick.|Anh ấy diễn cho mình xem trò bài.
+# Từ hay gặp 5
+strict|nghiêm khắc|My parents were very strict.|Bố mẹ mình rất nghiêm.
+rating|xếp hạng|The cafe has a five-star rating.|Quán được đánh giá năm sao.
+involve|liên quan, gồm|The job involves a lot of travel.|Việc này phải đi lại nhiều.
+expression|cách diễn đạt; nét mặt|That's a useful expression.|Cách nói đó hữu ích.
+limit|giới hạn|There is a limit of two per person.|Giới hạn mỗi người hai cái.
+industry|ngành công nghiệp|He works in the food industry.|Anh ấy làm trong ngành thực phẩm.
+security|an ninh|Airport security took an hour.|Kiểm tra an ninh sân bay mất một tiếng.
+property|tài sản, nhà đất|This is private property.|Đây là tài sản tư nhân.
+standard|tiêu chuẩn|The standard of food is high here.|Tiêu chuẩn đồ ăn ở đây cao.
+ourselves|chính chúng tôi|We painted the house ourselves.|Bọn mình tự sơn nhà.
+bother|làm phiền|Sorry to bother you.|Xin lỗi đã làm phiền bạn.
+familiar|quen thuộc|Your face looks familiar.|Trông bạn quen quen.
+perfectly|hoàn hảo|The dress fits perfectly.|Chiếc váy vừa y như in.
+educational|có tính giáo dục|It's a fun, educational game.|Đó là trò chơi vui và bổ ích.
+mainly|chủ yếu là|We mainly eat fish and vegetables.|Nhà mình chủ yếu ăn cá và rau.
+loss|sự mất mát|I'm sorry for your loss.|Xin chia buồn với bạn.
+satisfy|làm hài lòng|Nothing satisfies him.|Chẳng gì làm anh ấy hài lòng.
+pretend|giả vờ|Let's pretend we're sleeping.|Mình giả vờ ngủ đi.
+freeze|đóng băng|The lake freezes in winter.|Mùa đông hồ đóng băng.
+chief|người đứng đầu; chính|He is the chief of police.|Ông ấy là cảnh sát trưởng.
+# Từ hay gặp 6
+fund|quỹ|We started a fund for the school.|Bọn mình lập quỹ cho trường.
+union|công đoàn, liên minh|The workers formed a union.|Công nhân lập công đoàn.
+management|sự quản lý|She studies hotel management.|Cô ấy học quản lý khách sạn.
+weekly|hằng tuần|We have a weekly meeting.|Bọn mình họp hằng tuần.
+yearly|hằng năm|This is our yearly trip.|Đây là chuyến đi hằng năm của nhà mình.
+monthly|hằng tháng|I pay a monthly fee.|Mình trả phí hằng tháng.
+central|trung tâm|The hotel is very central.|Khách sạn nằm ngay trung tâm.
+harm|gây hại|This snake won't harm you.|Con rắn này không hại bạn đâu.
+district|quận, huyện|I live in District One.|Mình sống ở Quận Một.
+cell|tế bào|Your body has millions of cells.|Cơ thể bạn có hàng triệu tế bào.
+organization|tổ chức|She works for a small organization.|Cô ấy làm cho một tổ chức nhỏ.
+council|hội đồng|The city council agreed.|Hội đồng thành phố đã đồng ý.
+sort|loại; phân loại|What sort of person is he?|Anh ấy là người thế nào?
+campus|khuôn viên trường|I live on campus.|Mình ở trong ký túc xá.
+gain|đạt được, tăng|I gained two kilos at Tet.|Tết mình tăng hai ký.
+awake|tỉnh giấc|Are you still awake?|Bạn còn thức không?
+slave|nô lệ|The story is about a slave who became free.|Truyện kể về một nô lệ được tự do.
+entire|toàn bộ|I read the entire book in a day.|Mình đọc hết cả cuốn trong một ngày.
+defense|sự phòng thủ|Our defense was weak tonight.|Tối nay hàng thủ của mình yếu.
+demand|nhu cầu; đòi hỏi|There is a big demand for nurses.|Nhu cầu y tá rất lớn.
+# Từ hay gặp 7
+unknown|không rõ, vô danh|The cause is still unknown.|Nguyên nhân vẫn chưa rõ.
+financial|thuộc tài chính|He has financial problems.|Anh ấy gặp vấn đề tài chính.
+advertising|ngành quảng cáo|She works in advertising.|Cô ấy làm quảng cáo.
+supply|nguồn cung|The village has a clean water supply.|Làng có nguồn nước sạch.
+advance|tiến bộ; trước|Book your ticket in advance.|Đặt vé trước nhé.
+musical|thuộc âm nhạc; nhạc kịch|She comes from a musical family.|Cô ấy xuất thân gia đình có truyền thống âm nhạc.
+treatment|sự điều trị|The treatment takes two weeks.|Điều trị mất hai tuần.
+silence|sự im lặng|We sat in silence.|Bọn mình ngồi im lặng.
+silent|im lặng|The room was completely silent.|Căn phòng im phăng phắc.
+fool|kẻ ngốc|I felt like a fool.|Mình thấy mình như kẻ ngốc.
+permission|sự cho phép|You need permission to take photos.|Muốn chụp ảnh phải xin phép.
+potential|tiềm năng|You have great potential.|Bạn có tiềm năng lớn.
+wealth|sự giàu có|Health is better than wealth.|Sức khỏe quý hơn giàu có.
+suffer|chịu đựng|She suffers from headaches.|Cô ấy hay bị đau đầu.
+predict|dự đoán|Nobody can predict the weather exactly.|Không ai đoán chính xác được thời tiết.
+fairly|khá|The exam was fairly easy.|Bài thi khá dễ.
+fair|công bằng|That's not fair!|Thế là không công bằng!
+unfair|bất công|It's unfair to blame her.|Đổ lỗi cho cô ấy là bất công.
+occur|xảy ra|The accident occurred at night.|Tai nạn xảy ra ban đêm.
+justice|công lý|They are asking for justice.|Họ đòi công lý.
+# Từ hay gặp 8
+income|thu nhập|Her income is higher than mine.|Thu nhập của cô ấy cao hơn mình.
+loose|lỏng, rộng|This button is loose.|Cái cúc này lỏng rồi.
+construction|xây dựng|The road is under construction.|Con đường đang thi công.
+creature|sinh vật|What a strange creature!|Sinh vật lạ quá!
+landscape|phong cảnh|He takes photos of landscapes.|Anh ấy chụp ảnh phong cảnh.
+determine|xác định|Your score determines your level.|Điểm số quyết định trình độ của bạn.
+determined|quyết tâm|She is determined to win.|Cô ấy quyết tâm thắng.
+mission|sứ mệnh|Our mission is to help people.|Sứ mệnh của bọn mình là giúp mọi người.
+agreement|thỏa thuận|We reached an agreement.|Bọn mình đã đạt thỏa thuận.
+cancer|ung thư|She beat cancer.|Cô ấy đã chiến thắng ung thư.
+strongly|mạnh mẽ|I strongly disagree.|Mình rất không đồng ý.
+majority|đa số|The majority of students walk to school.|Đa số học sinh đi bộ tới trường.
+bug|con bọ; lỗi phần mềm|There's a bug in my soup!|Có con bọ trong súp của tôi!
+annual|thường niên|The annual party is in December.|Tiệc thường niên vào tháng Mười Hai.
+insurance|bảo hiểm|Do you have travel insurance?|Bạn có bảo hiểm du lịch không?
+firm|công ty; chắc|She works for a law firm.|Cô ấy làm ở công ty luật.
+violent|bạo lực|The film is too violent for kids.|Phim quá bạo lực với trẻ em.
+none|không cái nào|None of us can swim.|Không ai trong bọn mình biết bơi.
+assume|cho rằng|I assume you're hungry.|Mình đoán là bạn đói.
+estimate|ước tính|I estimate it will take an hour.|Mình ước tính mất một tiếng.
+# Từ hay gặp 9
+bench|ghế dài|We sat on a bench in the park.|Bọn mình ngồi ghế đá trong công viên.
+successfully|một cách thành công|She successfully passed the test.|Cô ấy đã đỗ bài kiểm tra.
+reality|thực tế|The reality is very different.|Thực tế khác lắm.
+economy|nền kinh tế|The economy is growing.|Nền kinh tế đang tăng trưởng.
+economic|thuộc kinh tế|The country has economic problems.|Đất nước gặp vấn đề kinh tế.
+ruler|cây thước|Can I borrow your ruler?|Cho mình mượn thước nhé?
+appeal|hấp dẫn, kêu gọi|This idea appeals to me.|Mình thích ý tưởng này.
+deeply|sâu sắc|He loved her deeply.|Anh ấy yêu cô ấy sâu đậm.
+element|yếu tố|Trust is an important element of friendship.|Lòng tin là yếu tố quan trọng của tình bạn.
+bet|cá cược|I bet you can't eat all that.|Mình cá là bạn không ăn hết đâu.
+effective|hiệu quả|This is an effective way to learn.|Đây là cách học hiệu quả.
+helpful|hay giúp đỡ, hữu ích|The staff were very helpful.|Nhân viên rất nhiệt tình.
+equipment|thiết bị|The gym has new equipment.|Phòng tập có thiết bị mới.
+responsible|có trách nhiệm|Who is responsible for this?|Ai chịu trách nhiệm việc này?
+responsibility|trách nhiệm|A dog is a big responsibility.|Nuôi chó là trách nhiệm lớn.
+setting|bối cảnh, cài đặt|Check the settings on your phone.|Kiểm tra cài đặt trên điện thoại.
+complex|phức tạp|English spelling is complex.|Chính tả tiếng Anh phức tạp.
+stamp|con tem|I need a stamp for this letter.|Mình cần con tem cho lá thư này.
+flow|chảy|The river flows into the sea.|Con sông chảy ra biển.
+alright|ổn, được|Is everything alright?|Mọi chuyện ổn chứ?

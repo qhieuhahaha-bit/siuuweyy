@@ -14,9 +14,9 @@ export default async function Page() {
     <div className="roadmap-page">
       <div className="wrap page-head">
       <h1>Lộ trình</h1>
-      <p className="lead">{units.length} chủ đề, {total} bài. Hiện có {ready.length} bài học được ngay{ready.length < total ? ", các bài khác đang soạn" : ""}.</p>
+      <p className="lead">{units.length} khóa học theo chủ đề, {total} bài, chia theo ba trình độ. Hiện có {ready.length} bài học được ngay{ready.length < total ? ", các bài khác đang soạn" : ""}.</p>
       </div>
-      <Roadmap stages={stages} ready={ready} level={2} />
+      <Roadmap stages={stages} ready={ready} level={2} filter />
     </div>
   );
 }

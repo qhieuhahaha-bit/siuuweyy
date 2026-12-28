@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useDeferredValue, useState } from "react";
+import { useDeferredValue, useEffect, useRef, useState } from "react";
 import { loadAll, toVocab, type FullSet } from "@/lib/words";
 import { WordItem } from "./WordSet";
 
@@ -10,6 +10,14 @@ export function WordSearch() {
   const [text, setText] = useState("");
   const [sets, setSets] = useState<FullSet[] | null>(null);
   const [error, setError] = useState(false);
+  const input = useRef<HTMLInputElement>(null);
+  // Nút tìm trên đầu trang dẫn tới #tim-tu
+  useEffect(() => {
+    const focus = () => location.hash === "#tim-tu" && input.current?.focus();
+    focus();
+    addEventListener("hashchange", focus);
+    return () => removeEventListener("hashchange", focus);
+  }, []);
   const q = plain(useDeferredValue(text));
   const open = () => {
     setError(false);
@@ -24,7 +32,7 @@ export function WordSearch() {
     <>
       <div className="field word-search">
         <label htmlFor="tim-tu">Tìm từ tiếng Anh hoặc nghĩa tiếng Việt</label>
-        <input id="tim-tu" type="search" autoComplete="off" value={text} onFocus={open} onChange={(e) => { setText(e.target.value); if (!sets) open(); }} />
+        <input ref={input} id="tim-tu" type="search" autoComplete="off" value={text} onFocus={open} onChange={(e) => { setText(e.target.value); if (!sets) open(); }} />
       </div>
       <div aria-live="polite">
         {error && <p className="notice">Chưa tải được kho từ. Kiểm tra mạng rồi bấm lại vào ô tìm.</p>}
