@@ -16,6 +16,16 @@ Chủ đề: Gọi món và cà phê
 - **Ngọc:** Can I get an iced coffee, please?<br>Cho mình một cà phê đá nhé.
 - **Barista:** Sure. What size would you like?<br>Vâng. Bạn muốn cỡ nào?
 - **Ngọc:** Medium, please. With less sugar.<br>Cỡ vừa ạ. Ít đường nhé.
+- **Barista:** OK, less sugar. Would you like milk?<br>Vâng, ít đường. Bạn có dùng sữa không?
+- **Ngọc:** Yes, please. Do you have oat milk?<br>Có ạ. Quán có sữa yến mạch không?
+- **Barista:** Yes, we do. It's fifty cents extra.<br>Có ạ. Thêm năm mươi xu nhé.
+- **Ngọc:** That's fine.<br>Vậy cũng được.
+- **Barista:** Anything to eat? The muffins are fresh.<br>Bạn dùng thêm đồ ăn không? Bánh muffin mới ra lò ạ.
+- **Ngọc:** They look good! I'll have one blueberry muffin.<br>Trông ngon quá! Cho mình một bánh muffin việt quất.
+- **Barista:** Would you like it warm?<br>Bạn có muốn hâm nóng không?
+- **Ngọc:** Yes, please.<br>Có ạ.
+- **Barista:** Can I have your name for the order?<br>Cho mình xin tên để gọi món nhé?
+- **Ngọc:** It's Ngọc. N, G, O, C.<br>Mình là Ngọc. N, G, O, C.
 - **Barista:** For here or to go?<br>Uống tại quán hay mang đi ạ?
 - **Ngọc:** To go, please. Thank you!<br>Mang đi ạ. Cảm ơn bạn!
 
@@ -76,8 +86,17 @@ Chủ đề: Gọi món và cà phê
 - **Server:** Are you ready to order?<br>Anh chị gọi món được chưa ạ?
 - **Amy:** What do you recommend?<br>Quán có món nào ngon vậy ạ?
 - **Server:** The grilled chicken is very popular.<br>Món gà nướng được nhiều người gọi lắm ạ.
-- **Bình:** I'll have that, and a glass of water, please.<br>Cho tôi món đó và một ly nước.
+- **Bình:** Does it come with rice?<br>Món đó có kèm cơm không?
+- **Server:** Yes, it comes with rice and vegetables.<br>Có ạ, kèm cơm và rau.
+- **Amy:** Is it a big dish?<br>Phần ăn có lớn không ạ?
+- **Server:** It's good for one person.<br>Vừa cho một người ạ.
+- **Amy:** And what's the soup today?<br>Hôm nay có súp gì vậy ạ?
+- **Server:** It's tomato soup.<br>Súp cà chua ạ.
+- **Amy:** That sounds nice. Let's share one, Bình.<br>Nghe ngon đấy. Mình gọi một phần ăn chung nhé, Bình.
+- **Server:** Sure, one tomato soup. And for the main course?<br>Vâng, một súp cà chua. Còn món chính thì sao ạ?
+- **Bình:** I'll have the grilled chicken and a glass of water, please.<br>Cho tôi món gà nướng và một ly nước.
 - **Amy:** The same for me, please.<br>Cho tôi giống vậy nhé.
+- **Server:** Great. Your food will be ready in fifteen minutes.<br>Vâng ạ. Mười lăm phút nữa sẽ có món.
 
 **Ghi chú:** “I'll have…” là câu gọi món rất phổ biến. Muốn gọi giống người đi cùng, nói “The same for me, please”.
 
@@ -135,9 +154,18 @@ Chủ đề: Gọi món và cà phê
 - **Server:** Let me check. Do you have any allergies?<br>Để tôi kiểm tra. Chị có dị ứng gì không ạ?
 - **Hà:** Yes, I'm allergic to peanuts.<br>Có, tôi dị ứng đậu phộng.
 - **Server:** Then please don't have the noodles. The soup has no peanuts.<br>Vậy chị đừng dùng món mì. Món súp không có đậu phộng ạ.
+- **Hà:** Good. Is there any shrimp in the soup?<br>Tốt quá. Trong súp có tôm không ạ?
+- **Server:** No, it's only vegetables and chicken.<br>Không ạ, chỉ có rau và thịt gà.
+- **Hà:** Great. Do you cook it in the same pan as the noodles?<br>Hay quá. Quán có nấu chung chảo với món mì không ạ?
+- **Server:** No, we use a different pan. I'll tell the chef, too.<br>Không ạ, quán dùng chảo khác. Tôi cũng sẽ báo với đầu bếp.
+- **Hà:** Thank you. It's very important for me.<br>Cảm ơn. Chuyện này rất quan trọng với tôi.
+- **Server:** I understand. We'll be careful.<br>Tôi hiểu ạ. Quán sẽ cẩn thận.
 - **Hà:** Is the soup spicy?<br>Súp có cay không?
 - **Server:** A little. We can make it mild for you.<br>Hơi cay. Quán có thể làm không cay cho chị.
 - **Hà:** That would be great. Thank you.<br>Vậy thì tốt quá. Cảm ơn.
+- **Server:** You're welcome. Anything to drink?<br>Không có gì ạ. Chị dùng đồ uống gì không?
+- **Hà:** Just water, please. No ice.<br>Cho tôi nước lọc thôi. Không đá nhé.
+- **Server:** Of course. I'll be right back.<br>Vâng ạ. Tôi quay lại ngay.
 
 **Ghi chú:** Nếu bạn dị ứng, hãy nói rõ “I'm allergic to…”. “I don't like…” chỉ nghĩa là không thích, người nghe có thể không chú ý.
 
@@ -194,9 +222,19 @@ Chủ đề: Gọi món và cà phê
 - **Dũng:** Excuse me, can we have the check, please?<br>Cho chúng tôi xin hóa đơn với.
 - **Server:** Of course. Together or separate?<br>Vâng ạ. Tính chung hay tính riêng ạ?
 - **Chris:** Separate, please.<br>Tính riêng ạ.
+- **Dũng:** Thanks. Oh, I think there's a mistake here.<br>Cảm ơn. Ồ, hình như chỗ này bị nhầm.
+- **Server:** Oh, I'm sorry. What's wrong?<br>Ôi, xin lỗi anh. Sai chỗ nào ạ?
+- **Dũng:** We had two coffees, not three.<br>Chúng tôi gọi hai cà phê, không phải ba.
+- **Server:** You're right. Let me fix that for you.<br>Đúng rồi ạ. Để tôi sửa lại cho anh.
+- **Chris:** Thank you. Is service included?<br>Cảm ơn. Đã gồm phí phục vụ chưa ạ?
+- **Server:** Yes, it is. Here are your new checks.<br>Rồi ạ. Hóa đơn mới của anh đây.
+- **Chris:** I'll pay in cash. Here's twenty dollars.<br>Tôi trả tiền mặt. Đây là hai mươi đô.
+- **Server:** Thank you. Here's your change.<br>Cảm ơn anh. Tiền thừa của anh đây ạ.
 - **Dũng:** Can I pay by card?<br>Tôi trả bằng thẻ được không?
 - **Server:** Yes, card or cash is fine.<br>Được ạ, thẻ hay tiền mặt đều được.
 - **Dũng:** Great. Could I have a receipt, too?<br>Tốt quá. Cho tôi xin biên lai luôn nhé?
+- **Server:** Sure. Here's your receipt.<br>Vâng, biên lai của anh đây ạ.
+- **Dũng:** Thank you. The food was great!<br>Cảm ơn. Đồ ăn ngon lắm!
 
 **Ghi chú:** Ở Mỹ, hóa đơn trong quán ăn gọi là “check”. Ở Anh, người ta nói “bill”.
 
@@ -254,9 +292,18 @@ Chủ đề: Mua sắm
 - **Clerk:** It's thirty dollars.<br>Ba mươi đô ạ.
 - **Hằng:** Hmm, that's a little expensive for me.<br>Ừm, hơi đắt với mình.
 - **Clerk:** The small one is on sale. It's eighteen dollars.<br>Chiếc nhỏ đang giảm giá. Mười tám đô ạ.
-- **Hằng:** Oh, that's better. How much are these keychains?<br>Ồ, vậy ổn hơn. Mấy móc khóa này bao nhiêu?
+- **Hằng:** Eighteen? Can I have a look at it?<br>Mười tám à? Cho mình xem được không?
+- **Clerk:** Of course. Here you are.<br>Vâng, đây ạ.
+- **Hằng:** It's pretty. Do you have it in other colors?<br>Đẹp quá. Có màu khác không ạ?
+- **Clerk:** Yes, we have black, brown, and green.<br>Có ạ, có màu đen, nâu và xanh lá.
+- **Hằng:** I like the green one. Is it real leather?<br>Mình thích chiếc xanh lá. Là da thật à?
+- **Clerk:** No, it isn't. That's why it's cheaper.<br>Không ạ. Vì vậy nên giá rẻ hơn.
+- **Hằng:** I see. When does the sale end?<br>Ra vậy. Khi nào hết giảm giá ạ?
+- **Clerk:** It ends this Sunday.<br>Chủ nhật này là hết ạ.
+- **Hằng:** Oh, good. How much are these keychains?<br>Ồ, may quá. Mấy móc khóa này bao nhiêu?
 - **Clerk:** They're two dollars each.<br>Hai đô một chiếc ạ.
 - **Hằng:** OK, I'll take the small bag, please.<br>Được, mình lấy chiếc túi nhỏ nhé.
+- **Clerk:** Great choice! You can pay over here.<br>Bạn chọn khéo quá! Mời bạn thanh toán ở đây ạ.
 
 **Ghi chú:** Một món thì hỏi “How much is this?”. Nhiều món thì hỏi “How much are these?”.
 
@@ -316,7 +363,16 @@ Chủ đề: Mua sắm
 - **Clerk:** Sure. The fitting room is over there.<br>Được ạ. Phòng thử đồ ở đằng kia.
 - **Tú:** It's too tight. Do you have a bigger size?<br>Chật quá. Có cỡ lớn hơn không ạ?
 - **Clerk:** Here's a large. How does it fit?<br>Đây là cỡ lớn. Anh mặc có vừa không?
+- **Tú:** Let me see. Is there a mirror here?<br>Để tôi xem. Ở đây có gương không?
+- **Clerk:** Yes, right behind you.<br>Có ạ, ngay sau lưng anh.
+- **Tú:** The sleeves are good. What do you think?<br>Tay áo vừa rồi. Bạn thấy sao?
+- **Clerk:** It looks great on you.<br>Anh mặc trông đẹp lắm ạ.
+- **Tú:** Do you have it in dark blue?<br>Có màu xanh đậm không ạ?
+- **Clerk:** Yes, but only in large.<br>Có ạ, nhưng chỉ còn cỡ lớn.
+- **Tú:** Large is perfect. Can I try the blue one?<br>Cỡ lớn là vừa đẹp. Cho tôi thử chiếc xanh nhé?
+- **Clerk:** Here you go. How is it?<br>Của anh đây. Anh thấy thế nào ạ?
 - **Tú:** It fits well. I like it.<br>Vừa lắm. Tôi thích chiếc này.
+- **Clerk:** Would you like to buy it?<br>Anh lấy chiếc này chứ ạ?
 
 **Ghi chú:** “Fit” nói về kích cỡ có vừa không. “Suit” nói về việc có hợp với bạn không: “Blue suits you”.
 
@@ -375,8 +431,17 @@ Chủ đề: Mua sắm
 - **Oanh:** The left side doesn't work.<br>Bên trái không nghe được.
 - **Clerk:** Do you have the receipt?<br>Bạn có biên lai không?
 - **Oanh:** Yes, here it is. I bought them yesterday.<br>Có, đây ạ. Mình mua hôm qua.
+- **Clerk:** Thank you. Did you drop them or get them wet?<br>Cảm ơn bạn. Bạn có làm rơi hay làm ướt tai nghe không?
+- **Oanh:** No, I only used them one time.<br>Không, mình mới dùng một lần.
+- **Clerk:** OK. Do you have the box, too?<br>Vâng. Bạn có mang hộp theo không?
+- **Oanh:** Yes, it's in this bag.<br>Có, trong túi này ạ.
+- **Clerk:** Great. Let me test them quickly.<br>Tốt quá. Để mình thử nhanh nhé.
+- **Oanh:** Sure. Can you hear anything on the left?<br>Vâng. Bạn có nghe thấy gì ở bên trái không?
+- **Clerk:** No, you're right. They're broken.<br>Không, đúng như bạn nói. Tai nghe bị hỏng rồi.
+- **Oanh:** So, what can I do?<br>Vậy giờ mình làm sao ạ?
 - **Clerk:** Would you like a refund or an exchange?<br>Bạn muốn hoàn tiền hay đổi cái khác?
 - **Oanh:** An exchange, please.<br>Cho mình đổi cái khác.
+- **Clerk:** No problem. I'll get you a new pair.<br>Không vấn đề gì. Mình lấy cho bạn chiếc mới nhé.
 
 **Ghi chú:** “Return” là trả lại, “refund” là tiền được hoàn, “exchange” là đổi lấy món khác.
 
@@ -434,8 +499,18 @@ Chủ đề: Mua sắm
 - **Clerk:** They're in aisle four, next to the milk.<br>Ở lối số bốn, cạnh sữa ạ.
 - **Khánh:** Thanks. Do you have any fresh basil?<br>Cảm ơn. Có húng quế tươi không ạ?
 - **Clerk:** Sorry, we're out of basil today.<br>Xin lỗi, hôm nay hết húng quế rồi ạ.
+- **Khánh:** That's OK. What about tomatoes?<br>Không sao. Còn cà chua thì sao ạ?
+- **Clerk:** They're over there, near the front door.<br>Ở đằng kia, gần cửa trước ạ.
+- **Khánh:** How much are they?<br>Bao nhiêu tiền vậy ạ?
+- **Clerk:** They're two dollars a kilo.<br>Hai đô một ký ạ.
+- **Khánh:** And where do I weigh them?<br>Mình cân ở đâu ạ?
+- **Clerk:** You can weigh them at the checkout.<br>Anh cân ở quầy tính tiền nhé.
+- **Khánh:** Great, thanks for your help.<br>Tuyệt, cảm ơn bạn đã giúp.
+- **Cashier:** Hello! Did you find everything?<br>Xin chào! Anh tìm được đủ đồ chưa ạ?
+- **Khánh:** Almost everything, thank you.<br>Gần đủ rồi, cảm ơn bạn.
 - **Cashier:** Do you need a bag?<br>Anh có cần túi không ạ?
 - **Khánh:** No, thanks. I have my own.<br>Không, cảm ơn. Mình có túi rồi.
+- **Cashier:** Your total is fourteen dollars.<br>Tổng cộng mười bốn đô ạ.
 
 **Ghi chú:** “We're out of basil” nghĩa là đã hết húng quế. Bạn cũng dùng được ở nhà: “We're out of milk”.
 
@@ -495,6 +570,16 @@ Chủ đề: Hỏi đường và đi lại
 - **Man:** It's on your right, across from the bank.<br>Nó ở bên phải, đối diện ngân hàng.
 - **Yến:** Is it far from here?<br>Có xa đây không ạ?
 - **Man:** No, it's about a ten-minute walk.<br>Không, đi bộ khoảng mười phút.
+- **Yến:** Great. Is there a bus, too?<br>Hay quá. Có xe buýt không ạ?
+- **Man:** Yes, but walking is faster.<br>Có, nhưng đi bộ nhanh hơn.
+- **Yến:** OK, I'll walk. Do I cross this street?<br>Vâng, vậy tôi đi bộ. Tôi có phải qua đường này không?
+- **Man:** Yes, cross here and go past the park.<br>Có, qua đường ở đây rồi đi qua công viên.
+- **Yến:** Past the park, then left at the light?<br>Qua công viên, rồi rẽ trái ở đèn đúng không ạ?
+- **Man:** That's right. You'll see a big white building.<br>Đúng rồi. Bạn sẽ thấy một tòa nhà trắng lớn.
+- **Yến:** Is that the museum?<br>Đó là bảo tàng ạ?
+- **Man:** Yes, it is. You can't miss it.<br>Đúng vậy. Dễ thấy lắm.
+- **Yến:** Thank you so much for your help!<br>Cảm ơn anh nhiều lắm!
+- **Man:** You're welcome. Enjoy the museum!<br>Không có gì. Chúc bạn tham quan vui vẻ!
 
 **Ghi chú:** Nhắc lại chỉ dẫn, như Yến làm, để vừa nhớ vừa kiểm tra mình nghe đúng.
 
@@ -553,8 +638,17 @@ Chủ đề: Hỏi đường và đi lại
 - **Driver:** No problem.<br>Được rồi bạn.
 - **Long:** How long will it take?<br>Đi mất bao lâu ạ?
 - **Driver:** About twenty minutes. The traffic is heavy now.<br>Khoảng hai mươi phút. Giờ này đường đông.
-- **Long:** OK. You can drop me off at the main entrance.<br>Vâng. Anh cho mình xuống ở cổng chính nhé.
+- **Long:** Oh no. My train leaves at five.<br>Ôi. Năm giờ tàu của mình chạy rồi.
+- **Driver:** Don't worry. We have enough time.<br>Đừng lo. Mình còn đủ thời gian.
+- **Long:** Is there a faster way?<br>Có đường nào nhanh hơn không ạ?
+- **Driver:** Yes, I can take the river road.<br>Có, tôi đi đường ven sông được.
+- **Long:** Yes, please. Could you turn on the air conditioning?<br>Vâng, anh đi giúp mình. Anh bật điều hòa được không ạ?
+- **Driver:** Sure. Is this OK, or is it too cold?<br>Được chứ. Vầy được chưa, hay lạnh quá?
+- **Long:** It's perfect, thanks.<br>Vừa rồi ạ, cảm ơn anh.
+- **Driver:** We're almost there. Where should I stop?<br>Sắp tới rồi. Tôi dừng ở đâu đây?
+- **Long:** You can drop me off at the main entrance.<br>Anh cho mình xuống ở cổng chính nhé.
 - **Driver:** Here we are. Have a good trip!<br>Tới nơi rồi. Chúc bạn đi vui vẻ!
+- **Long:** Thank you. Have a nice day!<br>Cảm ơn anh. Chúc anh một ngày tốt lành!
 
 **Ghi chú:** Lên xe, chỉ cần nói “To” cộng nơi đến và “please”. Khi muốn xuống, nói “You can drop me off here”.
 
@@ -612,6 +706,16 @@ Chủ đề: Hỏi đường và đi lại
 - **Woman:** No, you need the number eight.<br>Không, bạn phải đi xe số tám.
 - **Diệp:** Where can I catch it?<br>Mình bắt xe đó ở đâu ạ?
 - **Woman:** Right here. It comes every fifteen minutes.<br>Ngay đây. Cứ mười lăm phút có một chuyến.
+- **Diệp:** How much is the ticket?<br>Vé bao nhiêu tiền ạ?
+- **Woman:** It's one dollar for students.<br>Sinh viên thì một đô.
+- **Diệp:** Can I pay the driver?<br>Mình trả cho tài xế được không ạ?
+- **Woman:** No, buy a ticket from that machine.<br>Không, bạn mua vé ở máy kia nhé.
+- **Diệp:** OK, thanks. How long is the ride?<br>Vâng, cảm ơn. Đi mất bao lâu ạ?
+- **Woman:** About half an hour.<br>Khoảng nửa tiếng.
+- **Diệp:** Is the bus usually crowded?<br>Xe có hay đông không ạ?
+- **Woman:** Only in the morning. It's fine now.<br>Chỉ buổi sáng thôi. Giờ này thì ổn.
+- **Diệp:** Good. I want to go to the big market.<br>May quá. Mình muốn tới khu chợ lớn.
+- **Woman:** Oh, I go there every week!<br>Ồ, tuần nào tôi cũng tới đó!
 - **Diệp:** Do I need to change buses?<br>Mình có phải đổi xe không?
 - **Woman:** No. Get off at Central Market.<br>Không. Bạn xuống ở Chợ Trung Tâm nhé.
 
@@ -671,9 +775,18 @@ Chủ đề: Hỏi đường và đi lại
 - **Thư:** Here you are.<br>Đây ạ.
 - **Agent:** Are you checking any bags?<br>Chị có ký gửi hành lý không?
 - **Thư:** Yes, just this one.<br>Có, chỉ chiếc này thôi.
+- **Agent:** Please put it here. Did you pack it yourself?<br>Chị đặt lên đây giúp tôi. Chị tự xếp đồ phải không ạ?
+- **Thư:** Yes, I did.<br>Vâng, đúng vậy.
+- **Agent:** It's twenty-one kilos. The limit is twenty.<br>Hành lý nặng hai mươi mốt ký. Giới hạn là hai mươi ạ.
+- **Thư:** Oh, sorry. Can I take something out?<br>Ôi, xin lỗi. Tôi lấy bớt đồ ra được không?
+- **Agent:** Of course. Take your time.<br>Vâng, chị cứ từ từ.
+- **Thư:** I'll carry this book. Is it OK now?<br>Tôi sẽ cầm cuốn sách này. Giờ được chưa ạ?
+- **Agent:** Yes, it's nineteen and a half now.<br>Được rồi ạ, giờ còn mười chín ký rưỡi.
+- **Thư:** Great. Can I choose my seat?<br>Tốt quá. Tôi chọn chỗ ngồi được không ạ?
 - **Agent:** Would you like a window or an aisle seat?<br>Chị muốn ghế cạnh cửa sổ hay cạnh lối đi?
 - **Thư:** A window seat, please. What gate is it?<br>Cho tôi ghế cửa sổ. Cổng số mấy ạ?
 - **Agent:** Gate twelve. Boarding starts at nine thirty.<br>Cổng mười hai. Chín rưỡi bắt đầu lên máy bay ạ.
+- **Thư:** Thank you very much.<br>Cảm ơn chị nhiều.
 
 **Ghi chú:** Hành lý ký gửi là “checked bag”, hành lý xách tay là “carry-on”. “Boarding” là lúc bắt đầu lên máy bay.
 
@@ -731,9 +844,18 @@ Chủ đề: Thuê trọ và nhà cửa
 - **Mrs. Green:** Yes, it is. It's on the second floor.<br>Còn cháu. Phòng ở tầng hai.
 - **Tâm:** How much is the rent?<br>Tiền thuê bao nhiêu ạ?
 - **Mrs. Green:** Two hundred dollars a month.<br>Hai trăm đô một tháng.
+- **Tâm:** OK. How big is the room?<br>Vâng. Phòng rộng bao nhiêu ạ?
+- **Mrs. Green:** It's about twenty square meters.<br>Khoảng hai mươi mét vuông.
+- **Tâm:** Does it have a bed and a desk?<br>Phòng có giường và bàn học không ạ?
+- **Mrs. Green:** Yes, and a small wardrobe.<br>Có, và một tủ quần áo nhỏ nữa.
+- **Tâm:** Is it near the university?<br>Có gần trường đại học không ạ?
+- **Mrs. Green:** Yes, it's ten minutes by bike.<br>Gần, đi xe đạp mười phút thôi.
+- **Tâm:** Can I cook in the room?<br>Cháu nấu ăn trong phòng được không ạ?
+- **Mrs. Green:** No, but there's a shared kitchen.<br>Không được, nhưng có bếp dùng chung.
 - **Tâm:** Are water and electricity included?<br>Đã gồm điện nước chưa ạ?
 - **Mrs. Green:** Water is, but electricity isn't.<br>Gồm nước rồi, nhưng chưa gồm điện.
 - **Tâm:** Can I come and see it tomorrow?<br>Mai cháu tới xem phòng được không ạ?
+- **Mrs. Green:** Sure. Come at four o'clock.<br>Được. Cháu tới lúc bốn giờ nhé.
 
 **Ghi chú:** Luôn hỏi “Is … included?” để biết tiền thuê đã gồm những gì. Hỏi trước dễ hơn là bất ngờ về sau.
 
@@ -791,9 +913,18 @@ Chủ đề: Thuê trọ và nhà cửa
 - **Uyên:** It's small but bright. There's a big window.<br>Nhỏ nhưng sáng. Có một cửa sổ lớn.
 - **Emily:** Is there a desk?<br>Có bàn học không?
 - **Uyên:** Yes, there's a desk under the window.<br>Có, có một chiếc bàn dưới cửa sổ.
+- **Emily:** Nice! What can you see from the window?<br>Thích thế! Từ cửa sổ bạn nhìn thấy gì?
+- **Uyên:** I can see a small garden and some trees.<br>Mình thấy một khu vườn nhỏ và mấy cái cây.
+- **Emily:** Is it quiet at night?<br>Ban đêm có yên tĩnh không?
+- **Uyên:** Yes, it's very quiet.<br>Có, yên tĩnh lắm.
+- **Emily:** What's on the wall behind you?<br>Trên tường sau lưng bạn là gì vậy?
+- **Uyên:** Those are photos of my family.<br>Đó là ảnh gia đình mình.
+- **Emily:** That's sweet! And where do you put your books?<br>Dễ thương quá! Thế bạn để sách ở đâu?
+- **Uyên:** On the shelf, between the bed and the door.<br>Trên kệ, giữa giường và cửa ra vào.
 - **Emily:** Do you have your own bathroom?<br>Bạn có phòng tắm riêng không?
 - **Uyên:** Yes, but there isn't a kitchen. I share one downstairs.<br>Có, nhưng không có bếp. Mình dùng chung bếp ở tầng dưới.
 - **Emily:** It looks cozy!<br>Trông ấm cúng đấy!
+- **Uyên:** Thanks! Come and visit me soon.<br>Cảm ơn bạn! Sớm tới chơi với mình nhé.
 
 **Ghi chú:** “There is” cho một vật, “there are” cho nhiều vật. Đừng dịch từng chữ thành “My room have…”.
 
@@ -851,7 +982,17 @@ Chủ đề: Thuê trọ và nhà cửa
 - **Mr. Clark:** What's wrong with it?<br>Nó bị sao vậy cháu?
 - **Sơn:** It's leaking. There's water on the floor.<br>Nó bị rò nước. Nước chảy ra sàn ạ.
 - **Mr. Clark:** When did it start?<br>Bị từ lúc nào?
-- **Sơn:** This morning. Could you send someone to fix it?<br>Từ sáng nay ạ. Chú cho người tới sửa giúp cháu được không?
+- **Sơn:** I saw it early this morning.<br>Sáng sớm nay cháu mới thấy ạ.
+- **Mr. Clark:** Is there a lot of water?<br>Nước có nhiều không?
+- **Sơn:** Not much, but it doesn't stop.<br>Không nhiều, nhưng cứ chảy mãi ạ.
+- **Mr. Clark:** Did you turn off the water under the sink?<br>Cháu khóa nước dưới bồn rửa chưa?
+- **Sơn:** Not yet. How do I do that?<br>Dạ chưa. Làm thế nào ạ?
+- **Mr. Clark:** There's a small handle. Turn it to the right.<br>Có một cái van nhỏ. Cháu vặn sang phải nhé.
+- **Sơn:** OK, I'm turning it now. It stopped!<br>Vâng, cháu đang vặn đây. Nước ngừng rồi ạ!
+- **Mr. Clark:** Good job. Is anything else broken?<br>Giỏi lắm. Còn gì hỏng nữa không?
+- **Sơn:** Yes, the light in the bathroom doesn't work.<br>Dạ có, đèn phòng tắm không sáng ạ.
+- **Mr. Clark:** OK, we'll check that, too.<br>Được, chú sẽ cho kiểm tra luôn.
+- **Sơn:** Thank you. Could you send someone to fix them today?<br>Cháu cảm ơn chú. Hôm nay chú cho người tới sửa giúp cháu được không?
 - **Mr. Clark:** Yes, someone will be there this afternoon.<br>Được, chiều nay sẽ có người tới.
 
 **Ghi chú:** Báo hỏng theo ba bước: có vấn đề gì (“There's a problem with…”), bị sao (“It's leaking”), và nhờ sửa (“Could you…?”).
@@ -910,9 +1051,18 @@ Chủ đề: Thuê trọ và nhà cửa
 - **Kelly:** Sure, what is it?<br>Được, việc gì vậy?
 - **Nga:** Would you mind turning the music down? I have an exam tomorrow.<br>Bạn vặn nhỏ nhạc giúp mình được không? Mai mình thi.
 - **Kelly:** Oh, sorry! I didn't know.<br>Ôi, xin lỗi! Mình không biết.
-- **Nga:** No worries. And it's my turn to clean today, right?<br>Không sao đâu. Mà hôm nay tới lượt mình dọn phải không?
+- **Nga:** No worries. It's my chemistry exam, and it's really hard.<br>Không sao đâu. Mình thi môn hóa, khó lắm.
+- **Kelly:** I'll use my headphones, then.<br>Vậy mình dùng tai nghe nhé.
+- **Nga:** Thanks, that really helps.<br>Cảm ơn, vậy thì đỡ quá.
+- **Kelly:** What time do you want to sleep?<br>Mấy giờ bạn muốn đi ngủ?
+- **Nga:** Around eleven. Is that OK?<br>Khoảng mười một giờ. Được không bạn?
+- **Kelly:** Sure. I'll turn off the big light at eleven.<br>Được chứ. Mười một giờ mình tắt đèn lớn.
+- **Nga:** Great. Do you need the desk tonight?<br>Tuyệt. Tối nay bạn có cần dùng bàn không?
+- **Kelly:** No, you can use it. I'll read in bed.<br>Không, bạn cứ dùng đi. Mình đọc sách trên giường.
+- **Nga:** You're the best! And it's my turn to clean today, right?<br>Bạn là nhất! Mà hôm nay tới lượt mình dọn phải không?
 - **Kelly:** Yes, but I can do it. You should study.<br>Ừ, nhưng để mình làm cho. Bạn học đi.
 - **Nga:** Thank you so much! I'll do it next time.<br>Cảm ơn bạn nhiều! Lần sau mình làm.
+- **Kelly:** Deal! Good luck tomorrow.<br>Chốt vậy nhé! Mai thi tốt nha.
 
 **Ghi chú:** “Would you mind” đi với động từ đuôi -ing. Đồng ý thì đáp “Not at all” hoặc “Sure”, vì câu hỏi có nghĩa là “bạn có phiền không”.
 

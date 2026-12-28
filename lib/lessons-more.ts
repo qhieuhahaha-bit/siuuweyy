@@ -33,6 +33,56 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Emma",
+    "en": "Sorry, is that one six nine or one five nine?",
+    "vi": "Xin lỗi, 169 hay 159 vậy bạn?"
+   },
+   {
+    "who": "Nam",
+    "en": "One six nine.",
+    "vi": "169 nhé."
+   },
+   {
+    "who": "Emma",
+    "en": "Thank you. How do you spell your name?",
+    "vi": "Cảm ơn. Tên bạn đánh vần thế nào?"
+   },
+   {
+    "who": "Nam",
+    "en": "It's N, A, M. Nam.",
+    "vi": "N, A, M. Nam."
+   },
+   {
+    "who": "Emma",
+    "en": "That's easy! How many students are in our class?",
+    "vi": "Dễ quá! Lớp mình có bao nhiêu bạn nhỉ?"
+   },
+   {
+    "who": "Nam",
+    "en": "Twenty, I think. Eleven girls and nine boys.",
+    "vi": "Chắc là hai mươi. Mười một nữ và chín nam."
+   },
+   {
+    "who": "Emma",
+    "en": "And what's our room number?",
+    "vi": "Còn phòng học của mình số mấy?"
+   },
+   {
+    "who": "Nam",
+    "en": "It's room three zero four.",
+    "vi": "Phòng 304."
+   },
+   {
+    "who": "Emma",
+    "en": "Great. I always forget that number!",
+    "vi": "Tuyệt. Mình hay quên số đó lắm!"
+   },
+   {
+    "who": "Nam",
+    "en": "No problem. Is my number in your phone now?",
+    "vi": "Không sao. Số mình có trong máy bạn chưa?"
+   },
+   {
+    "who": "Emma",
     "en": "Got it. I'll text you tonight.",
     "vi": "Mình lưu rồi. Tối nay mình nhắn bạn nhé."
    }
@@ -162,6 +212,56 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Ben",
     "en": "Don't worry. You have fifteen minutes.",
     "vi": "Đừng lo. Bạn còn mười lăm phút."
+   },
+   {
+    "who": "Lan",
+    "en": "Oh, good. Is the classroom near here?",
+    "vi": "Ồ, may quá. Phòng học có gần đây không?"
+   },
+   {
+    "who": "Ben",
+    "en": "Yes. It's a five-minute walk.",
+    "vi": "Có. Đi bộ năm phút thôi."
+   },
+   {
+    "who": "Lan",
+    "en": "What time does your class start?",
+    "vi": "Lớp của bạn bắt đầu lúc mấy giờ?"
+   },
+   {
+    "who": "Ben",
+    "en": "It starts at three o'clock.",
+    "vi": "Ba giờ bắt đầu."
+   },
+   {
+    "who": "Lan",
+    "en": "And what time do you have lunch?",
+    "vi": "Vậy mấy giờ bạn ăn trưa?"
+   },
+   {
+    "who": "Ben",
+    "en": "At twelve thirty. And you?",
+    "vi": "Mười hai giờ rưỡi. Còn bạn?"
+   },
+   {
+    "who": "Lan",
+    "en": "At eleven thirty. I get hungry early!",
+    "vi": "Mười một giờ rưỡi. Mình đói sớm lắm!"
+   },
+   {
+    "who": "Ben",
+    "en": "Me too! Is your watch slow?",
+    "vi": "Mình cũng vậy! Đồng hồ của bạn chạy chậm à?"
+   },
+   {
+    "who": "Lan",
+    "en": "Yes, it's ten minutes slow.",
+    "vi": "Ừ, nó chậm mười phút."
+   },
+   {
+    "who": "Ben",
+    "en": "Then use your phone. It's always right.",
+    "vi": "Vậy xem điện thoại đi. Lúc nào cũng đúng."
    },
    {
     "who": "Lan",
@@ -307,6 +407,56 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Mia",
+    "en": "Every day? Even on Saturday?",
+    "vi": "Ngày nào cũng có? Cả thứ Bảy luôn?"
+   },
+   {
+    "who": "Huy",
+    "en": "Yes. I have English on Saturday morning.",
+    "vi": "Ừ. Sáng thứ Bảy mình học tiếng Anh."
+   },
+   {
+    "who": "Mia",
+    "en": "What do you have today?",
+    "vi": "Hôm nay bạn học môn gì?"
+   },
+   {
+    "who": "Huy",
+    "en": "I have math and history today.",
+    "vi": "Hôm nay mình học toán và lịch sử."
+   },
+   {
+    "who": "Mia",
+    "en": "What's your favorite day?",
+    "vi": "Bạn thích ngày nào nhất?"
+   },
+   {
+    "who": "Huy",
+    "en": "Tuesday. I only have one class.",
+    "vi": "Thứ Ba. Mình chỉ có một lớp."
+   },
+   {
+    "who": "Mia",
+    "en": "My favorite day is Friday.",
+    "vi": "Mình thích thứ Sáu nhất."
+   },
+   {
+    "who": "Huy",
+    "en": "What do you do on Friday?",
+    "vi": "Thứ Sáu bạn làm gì?"
+   },
+   {
+    "who": "Mia",
+    "en": "I play badminton with my friends.",
+    "vi": "Mình chơi cầu lông với bạn bè."
+   },
+   {
+    "who": "Huy",
+    "en": "That sounds fun. I need more free time!",
+    "vi": "Nghe vui quá. Mình cần thêm thời gian rảnh!"
+   },
+   {
+    "who": "Mia",
     "en": "At least we can rest on Sunday.",
     "vi": "Ít ra Chủ nhật mình được nghỉ."
    }
@@ -441,6 +591,56 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Trang",
     "en": "Three o'clock, at the library?",
     "vi": "Ba giờ, ở thư viện nhé?"
+   },
+   {
+    "who": "David",
+    "en": "Which library? The big one or the small one?",
+    "vi": "Thư viện nào? Cái lớn hay cái nhỏ?"
+   },
+   {
+    "who": "Trang",
+    "en": "The big one, near the park.",
+    "vi": "Cái lớn, gần công viên."
+   },
+   {
+    "who": "David",
+    "en": "OK. How long do you want to study?",
+    "vi": "Được. Bạn muốn học bao lâu?"
+   },
+   {
+    "who": "Trang",
+    "en": "About two hours. Is that OK?",
+    "vi": "Khoảng hai tiếng. Được không?"
+   },
+   {
+    "who": "David",
+    "en": "Yes. I have to go home at five thirty.",
+    "vi": "Được. Năm rưỡi mình phải về nhà."
+   },
+   {
+    "who": "Trang",
+    "en": "No problem. What do you want to study first?",
+    "vi": "Không sao. Bạn muốn học gì trước?"
+   },
+   {
+    "who": "David",
+    "en": "Can we start with grammar?",
+    "vi": "Mình bắt đầu bằng ngữ pháp được không?"
+   },
+   {
+    "who": "Trang",
+    "en": "Sure. I'll bring my notes.",
+    "vi": "Được. Mình sẽ mang vở ghi."
+   },
+   {
+    "who": "David",
+    "en": "And I'll bring some snacks.",
+    "vi": "Còn mình sẽ mang đồ ăn vặt."
+   },
+   {
+    "who": "Trang",
+    "en": "Great! Let's meet at the front door.",
+    "vi": "Tuyệt! Gặp nhau ở cửa trước nhé."
    },
    {
     "who": "David",
@@ -583,6 +783,56 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Mai",
     "en": "No, I don't. There are four people in my family.",
     "vi": "Không. Nhà mình có bốn người."
+   },
+   {
+    "who": "Jack",
+    "en": "Who is this? Is she your aunt?",
+    "vi": "Đây là ai? Cô của bạn à?"
+   },
+   {
+    "who": "Mai",
+    "en": "No, she's my grandmother! She looks young.",
+    "vi": "Không, bà mình đó! Bà trông trẻ lắm."
+   },
+   {
+    "who": "Jack",
+    "en": "Wow! How old is she?",
+    "vi": "Ồ! Bà bao nhiêu tuổi rồi?"
+   },
+   {
+    "who": "Mai",
+    "en": "She's sixty-five.",
+    "vi": "Bà sáu mươi lăm tuổi."
+   },
+   {
+    "who": "Jack",
+    "en": "Does she live with you?",
+    "vi": "Bà có sống cùng nhà bạn không?"
+   },
+   {
+    "who": "Mai",
+    "en": "No, she lives near our house. How about your family?",
+    "vi": "Không, bà sống gần nhà mình. Còn gia đình bạn?"
+   },
+   {
+    "who": "Jack",
+    "en": "I have two older sisters.",
+    "vi": "Mình có hai chị gái."
+   },
+   {
+    "who": "Mai",
+    "en": "What do they do?",
+    "vi": "Các chị làm nghề gì?"
+   },
+   {
+    "who": "Jack",
+    "en": "One is a nurse, and one is a teacher.",
+    "vi": "Một chị là y tá, một chị là giáo viên."
+   },
+   {
+    "who": "Mai",
+    "en": "That's great! Do you have a photo?",
+    "vi": "Hay quá! Bạn có ảnh không?"
    }
   ],
   "tip": "Tiếng Anh không bắt buộc phân biệt anh hay em. Cần nói rõ thì thêm “older” (lớn hơn) hoặc “younger” (nhỏ hơn).",
@@ -713,8 +963,58 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Phúc",
-    "en": "I think I see her. She's near the door.",
-    "vi": "Hình như mình thấy bạn ấy rồi. Bạn ấy ở gần cửa."
+    "en": "Is she wearing a hat?",
+    "vi": "Bạn ấy có đội mũ không?"
+   },
+   {
+    "who": "Kate",
+    "en": "No, but she has a big yellow bag.",
+    "vi": "Không, nhưng bạn ấy có một chiếc túi vàng to."
+   },
+   {
+    "who": "Phúc",
+    "en": "How old is she?",
+    "vi": "Bạn ấy bao nhiêu tuổi?"
+   },
+   {
+    "who": "Kate",
+    "en": "She's twenty, the same as you.",
+    "vi": "Hai mươi, bằng tuổi bạn."
+   },
+   {
+    "who": "Phúc",
+    "en": "Is her hair straight or curly?",
+    "vi": "Tóc bạn ấy thẳng hay xoăn?"
+   },
+   {
+    "who": "Kate",
+    "en": "It's curly, and very short.",
+    "vi": "Tóc xoăn, và rất ngắn."
+   },
+   {
+    "who": "Phúc",
+    "en": "There are two girls with short hair here.",
+    "vi": "Ở đây có hai bạn nữ tóc ngắn."
+   },
+   {
+    "who": "Kate",
+    "en": "Sara has a nice smile. Is one of them smiling?",
+    "vi": "Sara cười rất tươi. Có ai trong hai người đang cười không?"
+   },
+   {
+    "who": "Phúc",
+    "en": "Yes! The tall girl is smiling at her phone.",
+    "vi": "Có! Bạn cao đang cười với điện thoại."
+   },
+   {
+    "who": "Kate",
+    "en": "Does she have the yellow bag?",
+    "vi": "Bạn ấy có cầm túi vàng không?"
+   },
+   {
+    "who": "Phúc",
+    "en": "Yes, she does! I see her now, near the door.",
+    "vi": "Có! Mình thấy bạn ấy rồi, ở gần cửa."
    },
    {
     "who": "Kate",
@@ -855,6 +1155,56 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Lucy",
+    "en": "Is he? Do you talk much?",
+    "vi": "Vậy à? Hai bạn có hay nói chuyện không?"
+   },
+   {
+    "who": "Quân",
+    "en": "Not much. But he's very kind.",
+    "vi": "Không nhiều. Nhưng bạn ấy rất tốt bụng."
+   },
+   {
+    "who": "Lucy",
+    "en": "How is he kind?",
+    "vi": "Tốt bụng thế nào?"
+   },
+   {
+    "who": "Quân",
+    "en": "He helps me with my homework.",
+    "vi": "Bạn ấy giúp mình làm bài tập."
+   },
+   {
+    "who": "Lucy",
+    "en": "He sounds smart, too.",
+    "vi": "Nghe có vẻ bạn ấy cũng thông minh nữa."
+   },
+   {
+    "who": "Quân",
+    "en": "He is. But he's a little messy.",
+    "vi": "Đúng vậy. Nhưng hơi bừa bộn."
+   },
+   {
+    "who": "Lucy",
+    "en": "Ha ha! My roommate is very tidy.",
+    "vi": "Ha ha! Bạn cùng phòng mình thì rất ngăn nắp."
+   },
+   {
+    "who": "Quân",
+    "en": "Lucky you! And what are you like?",
+    "vi": "Sướng thế! Còn bạn là người thế nào?"
+   },
+   {
+    "who": "Lucy",
+    "en": "I'm talkative. I love meeting people!",
+    "vi": "Mình nói nhiều. Mình thích gặp gỡ mọi người lắm!"
+   },
+   {
+    "who": "Quân",
+    "en": "I can see that! I'm quiet, like my roommate.",
+    "vi": "Nhìn là biết! Mình thì ít nói, giống bạn cùng phòng."
+   },
+   {
+    "who": "Lucy",
     "en": "Quiet is good for studying!",
     "vi": "Ít nói thì học bài dễ mà!"
    }
@@ -984,6 +1334,56 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Thảo",
     "en": "We went to the same high school.",
     "vi": "Bọn mình học cùng trường cấp ba."
+   },
+   {
+    "who": "Alex",
+    "en": "Were you in the same class?",
+    "vi": "Hai bạn học cùng lớp à?"
+   },
+   {
+    "who": "Thảo",
+    "en": "Yes, we sat next to each other for three years.",
+    "vi": "Ừ, bọn mình ngồi cạnh nhau suốt ba năm."
+   },
+   {
+    "who": "Alex",
+    "en": "What is she like?",
+    "vi": "Bạn ấy là người thế nào?"
+   },
+   {
+    "who": "Thảo",
+    "en": "She's funny, and she listens well.",
+    "vi": "Bạn ấy vui tính và rất biết lắng nghe."
+   },
+   {
+    "who": "Alex",
+    "en": "What do you do together?",
+    "vi": "Hai bạn hay làm gì cùng nhau?"
+   },
+   {
+    "who": "Thảo",
+    "en": "We like cooking and watching movies.",
+    "vi": "Bọn mình thích nấu ăn và xem phim."
+   },
+   {
+    "who": "Alex",
+    "en": "Is she a student, too?",
+    "vi": "Bạn ấy cũng là sinh viên à?"
+   },
+   {
+    "who": "Thảo",
+    "en": "Yes, but she studies in another city.",
+    "vi": "Ừ, nhưng bạn ấy học ở thành phố khác."
+   },
+   {
+    "who": "Alex",
+    "en": "Oh, I see. Do you miss her?",
+    "vi": "À, ra vậy. Bạn có nhớ bạn ấy không?"
+   },
+   {
+    "who": "Thảo",
+    "en": "Yes, a lot!",
+    "vi": "Có, nhớ lắm!"
    },
    {
     "who": "Alex",
@@ -1131,6 +1531,56 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "An",
     "en": "Yes, I understand now. Thank you.",
     "vi": "Dạ, giờ em hiểu rồi. Em cảm ơn cô."
+   },
+   {
+    "who": "Ms. Brown",
+    "en": "Good. Now, please read the first sentence, An.",
+    "vi": "Tốt. Giờ An đọc câu đầu tiên nhé."
+   },
+   {
+    "who": "An",
+    "en": "The quick boy runs to school.",
+    "vi": "Cậu bé nhanh nhẹn chạy tới trường."
+   },
+   {
+    "who": "Ms. Brown",
+    "en": "Very good! Can you write it on the board?",
+    "vi": "Giỏi lắm! Em viết lên bảng được không?"
+   },
+   {
+    "who": "An",
+    "en": "Yes. How do you spell “quick”?",
+    "vi": "Dạ được. “Quick” đánh vần thế nào ạ?"
+   },
+   {
+    "who": "Ms. Brown",
+    "en": "Q, U, I, C, K.",
+    "vi": "Q, U, I, C, K."
+   },
+   {
+    "who": "An",
+    "en": "Thank you. Is this right?",
+    "vi": "Em cảm ơn cô. Thế này đúng chưa ạ?"
+   },
+   {
+    "who": "Ms. Brown",
+    "en": "Yes, it's perfect. Any questions, class?",
+    "vi": "Đúng, hoàn hảo rồi. Cả lớp có câu hỏi gì không?"
+   },
+   {
+    "who": "An",
+    "en": "Yes. How do you say this word?",
+    "vi": "Dạ có. Từ này đọc thế nào ạ?"
+   },
+   {
+    "who": "Ms. Brown",
+    "en": "Listen and repeat: “school”.",
+    "vi": "Nghe và đọc lại nhé: “school”."
+   },
+   {
+    "who": "An",
+    "en": "School. Thank you, Ms. Brown.",
+    "vi": "School. Em cảm ơn cô Brown."
    }
   ],
   "tip": "Khi chưa hiểu, đừng chỉ gật đầu. “Can you repeat that, please?” là câu lịch sự và dùng được ở mọi nơi.",
@@ -1268,6 +1718,56 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Khoa",
     "en": "Me too. Economics is hard but interesting.",
     "vi": "Mình cũng vậy. Kinh tế khó nhưng thú vị."
+   },
+   {
+    "who": "Nina",
+    "en": "What do you want to do after university?",
+    "vi": "Học xong đại học bạn muốn làm gì?"
+   },
+   {
+    "who": "Khoa",
+    "en": "I want to work in a bank. And you?",
+    "vi": "Mình muốn làm ở ngân hàng. Còn bạn?"
+   },
+   {
+    "who": "Nina",
+    "en": "I want to design books for children.",
+    "vi": "Mình muốn thiết kế sách cho trẻ em."
+   },
+   {
+    "who": "Khoa",
+    "en": "That's a lovely idea! What year are you in again?",
+    "vi": "Ý tưởng dễ thương quá! Bạn học năm mấy nhỉ?"
+   },
+   {
+    "who": "Nina",
+    "en": "My second year. And you?",
+    "vi": "Năm hai. Còn bạn?"
+   },
+   {
+    "who": "Khoa",
+    "en": "I'm in my first year.",
+    "vi": "Mình năm nhất."
+   },
+   {
+    "who": "Nina",
+    "en": "What's your favorite class?",
+    "vi": "Bạn thích môn nào nhất?"
+   },
+   {
+    "who": "Khoa",
+    "en": "I like English best. It's fun.",
+    "vi": "Mình thích tiếng Anh nhất. Vui lắm."
+   },
+   {
+    "who": "Nina",
+    "en": "Is that why you're here?",
+    "vi": "Vì vậy nên bạn tới đây à?"
+   },
+   {
+    "who": "Khoa",
+    "en": "Yes! I want to speak better English.",
+    "vi": "Đúng rồi! Mình muốn nói tiếng Anh tốt hơn."
    }
   ],
   "tip": "Nói năm học bằng “I'm in my first / second / third / fourth year”, nghĩa là năm nhất, hai, ba, tư.",
@@ -1400,6 +1900,56 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Vy",
     "en": "By Friday, please. I'll write the text.",
     "vi": "Trước hết thứ Sáu nhé. Mình sẽ viết nội dung."
+   },
+   {
+    "who": "Sam",
+    "en": "What's our topic again?",
+    "vi": "Chủ đề của mình là gì nhỉ?"
+   },
+   {
+    "who": "Vy",
+    "en": "It's about healthy food.",
+    "vi": "Về đồ ăn tốt cho sức khỏe."
+   },
+   {
+    "who": "Leo",
+    "en": "How many slides do we need?",
+    "vi": "Mình cần bao nhiêu slide?"
+   },
+   {
+    "who": "Vy",
+    "en": "About ten. Is that too many?",
+    "vi": "Khoảng mười. Có nhiều quá không?"
+   },
+   {
+    "who": "Leo",
+    "en": "No, ten is fine. Who is going to speak?",
+    "vi": "Không, mười là vừa. Ai sẽ thuyết trình?"
+   },
+   {
+    "who": "Sam",
+    "en": "I'm a little shy. Can I speak last?",
+    "vi": "Mình hơi nhát. Mình nói cuối được không?"
+   },
+   {
+    "who": "Vy",
+    "en": "Of course. I'll go first, then Leo, then you.",
+    "vi": "Được chứ. Mình nói đầu, rồi tới Leo, rồi tới bạn."
+   },
+   {
+    "who": "Leo",
+    "en": "Let's practice together on Sunday.",
+    "vi": "Chủ nhật mình tập cùng nhau đi."
+   },
+   {
+    "who": "Sam",
+    "en": "Good idea. I feel better now.",
+    "vi": "Ý hay đó. Giờ mình thấy yên tâm hơn rồi."
+   },
+   {
+    "who": "Vy",
+    "en": "Don't worry, Sam. We're a team!",
+    "vi": "Đừng lo, Sam. Mình là một đội mà!"
    },
    {
     "who": "Leo",
@@ -1540,6 +2090,56 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Prof. Wilson",
+    "en": "I'm free in the morning, from nine to eleven.",
+    "vi": "Buổi sáng thầy rảnh, từ chín giờ tới mười một giờ."
+   },
+   {
+    "who": "Nhi",
+    "en": "I have a class at nine. It finishes at nine fifty.",
+    "vi": "Em có lớp lúc chín giờ. Chín giờ năm mươi thì xong ạ."
+   },
+   {
+    "who": "Prof. Wilson",
+    "en": "Then come after your class.",
+    "vi": "Vậy em học xong thì tới nhé."
+   },
+   {
+    "who": "Nhi",
+    "en": "Thank you. Where is your office?",
+    "vi": "Em cảm ơn thầy. Văn phòng thầy ở đâu ạ?"
+   },
+   {
+    "who": "Prof. Wilson",
+    "en": "It's room twelve, on the second floor.",
+    "vi": "Phòng mười hai, tầng hai."
+   },
+   {
+    "who": "Nhi",
+    "en": "Should I bring anything?",
+    "vi": "Em có cần mang gì không ạ?"
+   },
+   {
+    "who": "Prof. Wilson",
+    "en": "Yes, please bring your homework and your book.",
+    "vi": "Có, em mang bài tập và sách nhé."
+   },
+   {
+    "who": "Nhi",
+    "en": "OK. Can my friend come, too?",
+    "vi": "Dạ vâng. Bạn em tới cùng được không ạ?"
+   },
+   {
+    "who": "Prof. Wilson",
+    "en": "Sure. Does your friend have a question, too?",
+    "vi": "Được chứ. Bạn em cũng có câu hỏi à?"
+   },
+   {
+    "who": "Nhi",
+    "en": "Yes, we have the same question. So, is ten o'clock OK?",
+    "vi": "Dạ, bọn em có cùng một câu hỏi. Vậy mười giờ được không ạ?"
+   },
+   {
+    "who": "Prof. Wilson",
     "en": "Ten o'clock. See you tomorrow.",
     "vi": "Mười giờ nhé. Hẹn mai gặp em."
    }
@@ -1669,6 +2269,56 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Ngọc",
     "en": "Medium, please. With less sugar.",
     "vi": "Cỡ vừa ạ. Ít đường nhé."
+   },
+   {
+    "who": "Barista",
+    "en": "OK, less sugar. Would you like milk?",
+    "vi": "Vâng, ít đường. Bạn có dùng sữa không?"
+   },
+   {
+    "who": "Ngọc",
+    "en": "Yes, please. Do you have oat milk?",
+    "vi": "Có ạ. Quán có sữa yến mạch không?"
+   },
+   {
+    "who": "Barista",
+    "en": "Yes, we do. It's fifty cents extra.",
+    "vi": "Có ạ. Thêm năm mươi xu nhé."
+   },
+   {
+    "who": "Ngọc",
+    "en": "That's fine.",
+    "vi": "Vậy cũng được."
+   },
+   {
+    "who": "Barista",
+    "en": "Anything to eat? The muffins are fresh.",
+    "vi": "Bạn dùng thêm đồ ăn không? Bánh muffin mới ra lò ạ."
+   },
+   {
+    "who": "Ngọc",
+    "en": "They look good! I'll have one blueberry muffin.",
+    "vi": "Trông ngon quá! Cho mình một bánh muffin việt quất."
+   },
+   {
+    "who": "Barista",
+    "en": "Would you like it warm?",
+    "vi": "Bạn có muốn hâm nóng không?"
+   },
+   {
+    "who": "Ngọc",
+    "en": "Yes, please.",
+    "vi": "Có ạ."
+   },
+   {
+    "who": "Barista",
+    "en": "Can I have your name for the order?",
+    "vi": "Cho mình xin tên để gọi món nhé?"
+   },
+   {
+    "who": "Ngọc",
+    "en": "It's Ngọc. N, G, O, C.",
+    "vi": "Mình là Ngọc. N, G, O, C."
    },
    {
     "who": "Barista",
@@ -1814,13 +2464,58 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Bình",
-    "en": "I'll have that, and a glass of water, please.",
-    "vi": "Cho tôi món đó và một ly nước."
+    "en": "Does it come with rice?",
+    "vi": "Món đó có kèm cơm không?"
+   },
+   {
+    "who": "Server",
+    "en": "Yes, it comes with rice and vegetables.",
+    "vi": "Có ạ, kèm cơm và rau."
+   },
+   {
+    "who": "Amy",
+    "en": "Is it a big dish?",
+    "vi": "Phần ăn có lớn không ạ?"
+   },
+   {
+    "who": "Server",
+    "en": "It's good for one person.",
+    "vi": "Vừa cho một người ạ."
+   },
+   {
+    "who": "Amy",
+    "en": "And what's the soup today?",
+    "vi": "Hôm nay có súp gì vậy ạ?"
+   },
+   {
+    "who": "Server",
+    "en": "It's tomato soup.",
+    "vi": "Súp cà chua ạ."
+   },
+   {
+    "who": "Amy",
+    "en": "That sounds nice. Let's share one, Bình.",
+    "vi": "Nghe ngon đấy. Mình gọi một phần ăn chung nhé, Bình."
+   },
+   {
+    "who": "Server",
+    "en": "Sure, one tomato soup. And for the main course?",
+    "vi": "Vâng, một súp cà chua. Còn món chính thì sao ạ?"
+   },
+   {
+    "who": "Bình",
+    "en": "I'll have the grilled chicken and a glass of water, please.",
+    "vi": "Cho tôi món gà nướng và một ly nước."
    },
    {
     "who": "Amy",
     "en": "The same for me, please.",
     "vi": "Cho tôi giống vậy nhé."
+   },
+   {
+    "who": "Server",
+    "en": "Great. Your food will be ready in fifteen minutes.",
+    "vi": "Vâng ạ. Mười lăm phút nữa sẽ có món."
    }
   ],
   "tip": "“I'll have…” là câu gọi món rất phổ biến. Muốn gọi giống người đi cùng, nói “The same for me, please”.",
@@ -1951,6 +2646,36 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Hà",
+    "en": "Good. Is there any shrimp in the soup?",
+    "vi": "Tốt quá. Trong súp có tôm không ạ?"
+   },
+   {
+    "who": "Server",
+    "en": "No, it's only vegetables and chicken.",
+    "vi": "Không ạ, chỉ có rau và thịt gà."
+   },
+   {
+    "who": "Hà",
+    "en": "Great. Do you cook it in the same pan as the noodles?",
+    "vi": "Hay quá. Quán có nấu chung chảo với món mì không ạ?"
+   },
+   {
+    "who": "Server",
+    "en": "No, we use a different pan. I'll tell the chef, too.",
+    "vi": "Không ạ, quán dùng chảo khác. Tôi cũng sẽ báo với đầu bếp."
+   },
+   {
+    "who": "Hà",
+    "en": "Thank you. It's very important for me.",
+    "vi": "Cảm ơn. Chuyện này rất quan trọng với tôi."
+   },
+   {
+    "who": "Server",
+    "en": "I understand. We'll be careful.",
+    "vi": "Tôi hiểu ạ. Quán sẽ cẩn thận."
+   },
+   {
+    "who": "Hà",
     "en": "Is the soup spicy?",
     "vi": "Súp có cay không?"
    },
@@ -1963,6 +2688,21 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Hà",
     "en": "That would be great. Thank you.",
     "vi": "Vậy thì tốt quá. Cảm ơn."
+   },
+   {
+    "who": "Server",
+    "en": "You're welcome. Anything to drink?",
+    "vi": "Không có gì ạ. Chị dùng đồ uống gì không?"
+   },
+   {
+    "who": "Hà",
+    "en": "Just water, please. No ice.",
+    "vi": "Cho tôi nước lọc thôi. Không đá nhé."
+   },
+   {
+    "who": "Server",
+    "en": "Of course. I'll be right back.",
+    "vi": "Vâng ạ. Tôi quay lại ngay."
    }
   ],
   "tip": "Nếu bạn dị ứng, hãy nói rõ “I'm allergic to…”. “I don't like…” chỉ nghĩa là không thích, người nghe có thể không chú ý.",
@@ -2088,6 +2828,46 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Dũng",
+    "en": "Thanks. Oh, I think there's a mistake here.",
+    "vi": "Cảm ơn. Ồ, hình như chỗ này bị nhầm."
+   },
+   {
+    "who": "Server",
+    "en": "Oh, I'm sorry. What's wrong?",
+    "vi": "Ôi, xin lỗi anh. Sai chỗ nào ạ?"
+   },
+   {
+    "who": "Dũng",
+    "en": "We had two coffees, not three.",
+    "vi": "Chúng tôi gọi hai cà phê, không phải ba."
+   },
+   {
+    "who": "Server",
+    "en": "You're right. Let me fix that for you.",
+    "vi": "Đúng rồi ạ. Để tôi sửa lại cho anh."
+   },
+   {
+    "who": "Chris",
+    "en": "Thank you. Is service included?",
+    "vi": "Cảm ơn. Đã gồm phí phục vụ chưa ạ?"
+   },
+   {
+    "who": "Server",
+    "en": "Yes, it is. Here are your new checks.",
+    "vi": "Rồi ạ. Hóa đơn mới của anh đây."
+   },
+   {
+    "who": "Chris",
+    "en": "I'll pay in cash. Here's twenty dollars.",
+    "vi": "Tôi trả tiền mặt. Đây là hai mươi đô."
+   },
+   {
+    "who": "Server",
+    "en": "Thank you. Here's your change.",
+    "vi": "Cảm ơn anh. Tiền thừa của anh đây ạ."
+   },
+   {
+    "who": "Dũng",
     "en": "Can I pay by card?",
     "vi": "Tôi trả bằng thẻ được không?"
    },
@@ -2100,6 +2880,16 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Dũng",
     "en": "Great. Could I have a receipt, too?",
     "vi": "Tốt quá. Cho tôi xin biên lai luôn nhé?"
+   },
+   {
+    "who": "Server",
+    "en": "Sure. Here's your receipt.",
+    "vi": "Vâng, biên lai của anh đây ạ."
+   },
+   {
+    "who": "Dũng",
+    "en": "Thank you. The food was great!",
+    "vi": "Cảm ơn. Đồ ăn ngon lắm!"
    }
   ],
   "tip": "Ở Mỹ, hóa đơn trong quán ăn gọi là “check”. Ở Anh, người ta nói “bill”.",
@@ -2230,8 +3020,48 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Hằng",
-    "en": "Oh, that's better. How much are these keychains?",
-    "vi": "Ồ, vậy ổn hơn. Mấy móc khóa này bao nhiêu?"
+    "en": "Eighteen? Can I have a look at it?",
+    "vi": "Mười tám à? Cho mình xem được không?"
+   },
+   {
+    "who": "Clerk",
+    "en": "Of course. Here you are.",
+    "vi": "Vâng, đây ạ."
+   },
+   {
+    "who": "Hằng",
+    "en": "It's pretty. Do you have it in other colors?",
+    "vi": "Đẹp quá. Có màu khác không ạ?"
+   },
+   {
+    "who": "Clerk",
+    "en": "Yes, we have black, brown, and green.",
+    "vi": "Có ạ, có màu đen, nâu và xanh lá."
+   },
+   {
+    "who": "Hằng",
+    "en": "I like the green one. Is it real leather?",
+    "vi": "Mình thích chiếc xanh lá. Là da thật à?"
+   },
+   {
+    "who": "Clerk",
+    "en": "No, it isn't. That's why it's cheaper.",
+    "vi": "Không ạ. Vì vậy nên giá rẻ hơn."
+   },
+   {
+    "who": "Hằng",
+    "en": "I see. When does the sale end?",
+    "vi": "Ra vậy. Khi nào hết giảm giá ạ?"
+   },
+   {
+    "who": "Clerk",
+    "en": "It ends this Sunday.",
+    "vi": "Chủ nhật này là hết ạ."
+   },
+   {
+    "who": "Hằng",
+    "en": "Oh, good. How much are these keychains?",
+    "vi": "Ồ, may quá. Mấy móc khóa này bao nhiêu?"
    },
    {
     "who": "Clerk",
@@ -2242,6 +3072,11 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Hằng",
     "en": "OK, I'll take the small bag, please.",
     "vi": "Được, mình lấy chiếc túi nhỏ nhé."
+   },
+   {
+    "who": "Clerk",
+    "en": "Great choice! You can pay over here.",
+    "vi": "Bạn chọn khéo quá! Mời bạn thanh toán ở đây ạ."
    }
   ],
   "tip": "Một món thì hỏi “How much is this?”. Nhiều món thì hỏi “How much are these?”.",
@@ -2382,8 +3217,53 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Tú",
+    "en": "Let me see. Is there a mirror here?",
+    "vi": "Để tôi xem. Ở đây có gương không?"
+   },
+   {
+    "who": "Clerk",
+    "en": "Yes, right behind you.",
+    "vi": "Có ạ, ngay sau lưng anh."
+   },
+   {
+    "who": "Tú",
+    "en": "The sleeves are good. What do you think?",
+    "vi": "Tay áo vừa rồi. Bạn thấy sao?"
+   },
+   {
+    "who": "Clerk",
+    "en": "It looks great on you.",
+    "vi": "Anh mặc trông đẹp lắm ạ."
+   },
+   {
+    "who": "Tú",
+    "en": "Do you have it in dark blue?",
+    "vi": "Có màu xanh đậm không ạ?"
+   },
+   {
+    "who": "Clerk",
+    "en": "Yes, but only in large.",
+    "vi": "Có ạ, nhưng chỉ còn cỡ lớn."
+   },
+   {
+    "who": "Tú",
+    "en": "Large is perfect. Can I try the blue one?",
+    "vi": "Cỡ lớn là vừa đẹp. Cho tôi thử chiếc xanh nhé?"
+   },
+   {
+    "who": "Clerk",
+    "en": "Here you go. How is it?",
+    "vi": "Của anh đây. Anh thấy thế nào ạ?"
+   },
+   {
+    "who": "Tú",
     "en": "It fits well. I like it.",
     "vi": "Vừa lắm. Tôi thích chiếc này."
+   },
+   {
+    "who": "Clerk",
+    "en": "Would you like to buy it?",
+    "vi": "Anh lấy chiếc này chứ ạ?"
    }
   ],
   "tip": "“Fit” nói về kích cỡ có vừa không. “Suit” nói về việc có hợp với bạn không: “Blue suits you”.",
@@ -2519,6 +3399,46 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Clerk",
+    "en": "Thank you. Did you drop them or get them wet?",
+    "vi": "Cảm ơn bạn. Bạn có làm rơi hay làm ướt tai nghe không?"
+   },
+   {
+    "who": "Oanh",
+    "en": "No, I only used them one time.",
+    "vi": "Không, mình mới dùng một lần."
+   },
+   {
+    "who": "Clerk",
+    "en": "OK. Do you have the box, too?",
+    "vi": "Vâng. Bạn có mang hộp theo không?"
+   },
+   {
+    "who": "Oanh",
+    "en": "Yes, it's in this bag.",
+    "vi": "Có, trong túi này ạ."
+   },
+   {
+    "who": "Clerk",
+    "en": "Great. Let me test them quickly.",
+    "vi": "Tốt quá. Để mình thử nhanh nhé."
+   },
+   {
+    "who": "Oanh",
+    "en": "Sure. Can you hear anything on the left?",
+    "vi": "Vâng. Bạn có nghe thấy gì ở bên trái không?"
+   },
+   {
+    "who": "Clerk",
+    "en": "No, you're right. They're broken.",
+    "vi": "Không, đúng như bạn nói. Tai nghe bị hỏng rồi."
+   },
+   {
+    "who": "Oanh",
+    "en": "So, what can I do?",
+    "vi": "Vậy giờ mình làm sao ạ?"
+   },
+   {
+    "who": "Clerk",
     "en": "Would you like a refund or an exchange?",
     "vi": "Bạn muốn hoàn tiền hay đổi cái khác?"
    },
@@ -2526,6 +3446,11 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Oanh",
     "en": "An exchange, please.",
     "vi": "Cho mình đổi cái khác."
+   },
+   {
+    "who": "Clerk",
+    "en": "No problem. I'll get you a new pair.",
+    "vi": "Không vấn đề gì. Mình lấy cho bạn chiếc mới nhé."
    }
   ],
   "tip": "“Return” là trả lại, “refund” là tiền được hoàn, “exchange” là đổi lấy món khác.",
@@ -2655,6 +3580,51 @@ export const moreLessons: Record<string, LessonContent> = {
     "vi": "Xin lỗi, hôm nay hết húng quế rồi ạ."
    },
    {
+    "who": "Khánh",
+    "en": "That's OK. What about tomatoes?",
+    "vi": "Không sao. Còn cà chua thì sao ạ?"
+   },
+   {
+    "who": "Clerk",
+    "en": "They're over there, near the front door.",
+    "vi": "Ở đằng kia, gần cửa trước ạ."
+   },
+   {
+    "who": "Khánh",
+    "en": "How much are they?",
+    "vi": "Bao nhiêu tiền vậy ạ?"
+   },
+   {
+    "who": "Clerk",
+    "en": "They're two dollars a kilo.",
+    "vi": "Hai đô một ký ạ."
+   },
+   {
+    "who": "Khánh",
+    "en": "And where do I weigh them?",
+    "vi": "Mình cân ở đâu ạ?"
+   },
+   {
+    "who": "Clerk",
+    "en": "You can weigh them at the checkout.",
+    "vi": "Anh cân ở quầy tính tiền nhé."
+   },
+   {
+    "who": "Khánh",
+    "en": "Great, thanks for your help.",
+    "vi": "Tuyệt, cảm ơn bạn đã giúp."
+   },
+   {
+    "who": "Cashier",
+    "en": "Hello! Did you find everything?",
+    "vi": "Xin chào! Anh tìm được đủ đồ chưa ạ?"
+   },
+   {
+    "who": "Khánh",
+    "en": "Almost everything, thank you.",
+    "vi": "Gần đủ rồi, cảm ơn bạn."
+   },
+   {
     "who": "Cashier",
     "en": "Do you need a bag?",
     "vi": "Anh có cần túi không ạ?"
@@ -2663,6 +3633,11 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Khánh",
     "en": "No, thanks. I have my own.",
     "vi": "Không, cảm ơn. Mình có túi rồi."
+   },
+   {
+    "who": "Cashier",
+    "en": "Your total is fourteen dollars.",
+    "vi": "Tổng cộng mười bốn đô ạ."
    }
   ],
   "tip": "“We're out of basil” nghĩa là đã hết húng quế. Bạn cũng dùng được ở nhà: “We're out of milk”.",
@@ -2800,6 +3775,56 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Man",
     "en": "No, it's about a ten-minute walk.",
     "vi": "Không, đi bộ khoảng mười phút."
+   },
+   {
+    "who": "Yến",
+    "en": "Great. Is there a bus, too?",
+    "vi": "Hay quá. Có xe buýt không ạ?"
+   },
+   {
+    "who": "Man",
+    "en": "Yes, but walking is faster.",
+    "vi": "Có, nhưng đi bộ nhanh hơn."
+   },
+   {
+    "who": "Yến",
+    "en": "OK, I'll walk. Do I cross this street?",
+    "vi": "Vâng, vậy tôi đi bộ. Tôi có phải qua đường này không?"
+   },
+   {
+    "who": "Man",
+    "en": "Yes, cross here and go past the park.",
+    "vi": "Có, qua đường ở đây rồi đi qua công viên."
+   },
+   {
+    "who": "Yến",
+    "en": "Past the park, then left at the light?",
+    "vi": "Qua công viên, rồi rẽ trái ở đèn đúng không ạ?"
+   },
+   {
+    "who": "Man",
+    "en": "That's right. You'll see a big white building.",
+    "vi": "Đúng rồi. Bạn sẽ thấy một tòa nhà trắng lớn."
+   },
+   {
+    "who": "Yến",
+    "en": "Is that the museum?",
+    "vi": "Đó là bảo tàng ạ?"
+   },
+   {
+    "who": "Man",
+    "en": "Yes, it is. You can't miss it.",
+    "vi": "Đúng vậy. Dễ thấy lắm."
+   },
+   {
+    "who": "Yến",
+    "en": "Thank you so much for your help!",
+    "vi": "Cảm ơn anh nhiều lắm!"
+   },
+   {
+    "who": "Man",
+    "en": "You're welcome. Enjoy the museum!",
+    "vi": "Không có gì. Chúc bạn tham quan vui vẻ!"
    }
   ],
   "tip": "Nhắc lại chỉ dẫn, như Yến làm, để vừa nhớ vừa kiểm tra mình nghe đúng.",
@@ -2935,13 +3960,58 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Long",
-    "en": "OK. You can drop me off at the main entrance.",
-    "vi": "Vâng. Anh cho mình xuống ở cổng chính nhé."
+    "en": "Oh no. My train leaves at five.",
+    "vi": "Ôi. Năm giờ tàu của mình chạy rồi."
+   },
+   {
+    "who": "Driver",
+    "en": "Don't worry. We have enough time.",
+    "vi": "Đừng lo. Mình còn đủ thời gian."
+   },
+   {
+    "who": "Long",
+    "en": "Is there a faster way?",
+    "vi": "Có đường nào nhanh hơn không ạ?"
+   },
+   {
+    "who": "Driver",
+    "en": "Yes, I can take the river road.",
+    "vi": "Có, tôi đi đường ven sông được."
+   },
+   {
+    "who": "Long",
+    "en": "Yes, please. Could you turn on the air conditioning?",
+    "vi": "Vâng, anh đi giúp mình. Anh bật điều hòa được không ạ?"
+   },
+   {
+    "who": "Driver",
+    "en": "Sure. Is this OK, or is it too cold?",
+    "vi": "Được chứ. Vầy được chưa, hay lạnh quá?"
+   },
+   {
+    "who": "Long",
+    "en": "It's perfect, thanks.",
+    "vi": "Vừa rồi ạ, cảm ơn anh."
+   },
+   {
+    "who": "Driver",
+    "en": "We're almost there. Where should I stop?",
+    "vi": "Sắp tới rồi. Tôi dừng ở đâu đây?"
+   },
+   {
+    "who": "Long",
+    "en": "You can drop me off at the main entrance.",
+    "vi": "Anh cho mình xuống ở cổng chính nhé."
    },
    {
     "who": "Driver",
     "en": "Here we are. Have a good trip!",
     "vi": "Tới nơi rồi. Chúc bạn đi vui vẻ!"
+   },
+   {
+    "who": "Long",
+    "en": "Thank you. Have a nice day!",
+    "vi": "Cảm ơn anh. Chúc anh một ngày tốt lành!"
    }
   ],
   "tip": "Lên xe, chỉ cần nói “To” cộng nơi đến và “please”. Khi muốn xuống, nói “You can drop me off here”.",
@@ -3069,6 +4139,56 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Woman",
     "en": "Right here. It comes every fifteen minutes.",
     "vi": "Ngay đây. Cứ mười lăm phút có một chuyến."
+   },
+   {
+    "who": "Diệp",
+    "en": "How much is the ticket?",
+    "vi": "Vé bao nhiêu tiền ạ?"
+   },
+   {
+    "who": "Woman",
+    "en": "It's one dollar for students.",
+    "vi": "Sinh viên thì một đô."
+   },
+   {
+    "who": "Diệp",
+    "en": "Can I pay the driver?",
+    "vi": "Mình trả cho tài xế được không ạ?"
+   },
+   {
+    "who": "Woman",
+    "en": "No, buy a ticket from that machine.",
+    "vi": "Không, bạn mua vé ở máy kia nhé."
+   },
+   {
+    "who": "Diệp",
+    "en": "OK, thanks. How long is the ride?",
+    "vi": "Vâng, cảm ơn. Đi mất bao lâu ạ?"
+   },
+   {
+    "who": "Woman",
+    "en": "About half an hour.",
+    "vi": "Khoảng nửa tiếng."
+   },
+   {
+    "who": "Diệp",
+    "en": "Is the bus usually crowded?",
+    "vi": "Xe có hay đông không ạ?"
+   },
+   {
+    "who": "Woman",
+    "en": "Only in the morning. It's fine now.",
+    "vi": "Chỉ buổi sáng thôi. Giờ này thì ổn."
+   },
+   {
+    "who": "Diệp",
+    "en": "Good. I want to go to the big market.",
+    "vi": "May quá. Mình muốn tới khu chợ lớn."
+   },
+   {
+    "who": "Woman",
+    "en": "Oh, I go there every week!",
+    "vi": "Ồ, tuần nào tôi cũng tới đó!"
    },
    {
     "who": "Diệp",
@@ -3209,6 +4329,46 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Agent",
+    "en": "Please put it here. Did you pack it yourself?",
+    "vi": "Chị đặt lên đây giúp tôi. Chị tự xếp đồ phải không ạ?"
+   },
+   {
+    "who": "Thư",
+    "en": "Yes, I did.",
+    "vi": "Vâng, đúng vậy."
+   },
+   {
+    "who": "Agent",
+    "en": "It's twenty-one kilos. The limit is twenty.",
+    "vi": "Hành lý nặng hai mươi mốt ký. Giới hạn là hai mươi ạ."
+   },
+   {
+    "who": "Thư",
+    "en": "Oh, sorry. Can I take something out?",
+    "vi": "Ôi, xin lỗi. Tôi lấy bớt đồ ra được không?"
+   },
+   {
+    "who": "Agent",
+    "en": "Of course. Take your time.",
+    "vi": "Vâng, chị cứ từ từ."
+   },
+   {
+    "who": "Thư",
+    "en": "I'll carry this book. Is it OK now?",
+    "vi": "Tôi sẽ cầm cuốn sách này. Giờ được chưa ạ?"
+   },
+   {
+    "who": "Agent",
+    "en": "Yes, it's nineteen and a half now.",
+    "vi": "Được rồi ạ, giờ còn mười chín ký rưỡi."
+   },
+   {
+    "who": "Thư",
+    "en": "Great. Can I choose my seat?",
+    "vi": "Tốt quá. Tôi chọn chỗ ngồi được không ạ?"
+   },
+   {
+    "who": "Agent",
     "en": "Would you like a window or an aisle seat?",
     "vi": "Chị muốn ghế cạnh cửa sổ hay cạnh lối đi?"
    },
@@ -3221,6 +4381,11 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Agent",
     "en": "Gate twelve. Boarding starts at nine thirty.",
     "vi": "Cổng mười hai. Chín rưỡi bắt đầu lên máy bay ạ."
+   },
+   {
+    "who": "Thư",
+    "en": "Thank you very much.",
+    "vi": "Cảm ơn chị nhiều."
    }
   ],
   "tip": "Hành lý ký gửi là “checked bag”, hành lý xách tay là “carry-on”. “Boarding” là lúc bắt đầu lên máy bay.",
@@ -3351,6 +4516,46 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Tâm",
+    "en": "OK. How big is the room?",
+    "vi": "Vâng. Phòng rộng bao nhiêu ạ?"
+   },
+   {
+    "who": "Mrs. Green",
+    "en": "It's about twenty square meters.",
+    "vi": "Khoảng hai mươi mét vuông."
+   },
+   {
+    "who": "Tâm",
+    "en": "Does it have a bed and a desk?",
+    "vi": "Phòng có giường và bàn học không ạ?"
+   },
+   {
+    "who": "Mrs. Green",
+    "en": "Yes, and a small wardrobe.",
+    "vi": "Có, và một tủ quần áo nhỏ nữa."
+   },
+   {
+    "who": "Tâm",
+    "en": "Is it near the university?",
+    "vi": "Có gần trường đại học không ạ?"
+   },
+   {
+    "who": "Mrs. Green",
+    "en": "Yes, it's ten minutes by bike.",
+    "vi": "Gần, đi xe đạp mười phút thôi."
+   },
+   {
+    "who": "Tâm",
+    "en": "Can I cook in the room?",
+    "vi": "Cháu nấu ăn trong phòng được không ạ?"
+   },
+   {
+    "who": "Mrs. Green",
+    "en": "No, but there's a shared kitchen.",
+    "vi": "Không được, nhưng có bếp dùng chung."
+   },
+   {
+    "who": "Tâm",
     "en": "Are water and electricity included?",
     "vi": "Đã gồm điện nước chưa ạ?"
    },
@@ -3363,6 +4568,11 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Tâm",
     "en": "Can I come and see it tomorrow?",
     "vi": "Mai cháu tới xem phòng được không ạ?"
+   },
+   {
+    "who": "Mrs. Green",
+    "en": "Sure. Come at four o'clock.",
+    "vi": "Được. Cháu tới lúc bốn giờ nhé."
    }
   ],
   "tip": "Luôn hỏi “Is … included?” để biết tiền thuê đã gồm những gì. Hỏi trước dễ hơn là bất ngờ về sau.",
@@ -3493,6 +4703,46 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Emily",
+    "en": "Nice! What can you see from the window?",
+    "vi": "Thích thế! Từ cửa sổ bạn nhìn thấy gì?"
+   },
+   {
+    "who": "Uyên",
+    "en": "I can see a small garden and some trees.",
+    "vi": "Mình thấy một khu vườn nhỏ và mấy cái cây."
+   },
+   {
+    "who": "Emily",
+    "en": "Is it quiet at night?",
+    "vi": "Ban đêm có yên tĩnh không?"
+   },
+   {
+    "who": "Uyên",
+    "en": "Yes, it's very quiet.",
+    "vi": "Có, yên tĩnh lắm."
+   },
+   {
+    "who": "Emily",
+    "en": "What's on the wall behind you?",
+    "vi": "Trên tường sau lưng bạn là gì vậy?"
+   },
+   {
+    "who": "Uyên",
+    "en": "Those are photos of my family.",
+    "vi": "Đó là ảnh gia đình mình."
+   },
+   {
+    "who": "Emily",
+    "en": "That's sweet! And where do you put your books?",
+    "vi": "Dễ thương quá! Thế bạn để sách ở đâu?"
+   },
+   {
+    "who": "Uyên",
+    "en": "On the shelf, between the bed and the door.",
+    "vi": "Trên kệ, giữa giường và cửa ra vào."
+   },
+   {
+    "who": "Emily",
     "en": "Do you have your own bathroom?",
     "vi": "Bạn có phòng tắm riêng không?"
    },
@@ -3505,6 +4755,11 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Emily",
     "en": "It looks cozy!",
     "vi": "Trông ấm cúng đấy!"
+   },
+   {
+    "who": "Uyên",
+    "en": "Thanks! Come and visit me soon.",
+    "vi": "Cảm ơn bạn! Sớm tới chơi với mình nhé."
    }
   ],
   "tip": "“There is” cho một vật, “there are” cho nhiều vật. Đừng dịch từng chữ thành “My room have…”.",
@@ -3635,8 +4890,58 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Sơn",
-    "en": "This morning. Could you send someone to fix it?",
-    "vi": "Từ sáng nay ạ. Chú cho người tới sửa giúp cháu được không?"
+    "en": "I saw it early this morning.",
+    "vi": "Sáng sớm nay cháu mới thấy ạ."
+   },
+   {
+    "who": "Mr. Clark",
+    "en": "Is there a lot of water?",
+    "vi": "Nước có nhiều không?"
+   },
+   {
+    "who": "Sơn",
+    "en": "Not much, but it doesn't stop.",
+    "vi": "Không nhiều, nhưng cứ chảy mãi ạ."
+   },
+   {
+    "who": "Mr. Clark",
+    "en": "Did you turn off the water under the sink?",
+    "vi": "Cháu khóa nước dưới bồn rửa chưa?"
+   },
+   {
+    "who": "Sơn",
+    "en": "Not yet. How do I do that?",
+    "vi": "Dạ chưa. Làm thế nào ạ?"
+   },
+   {
+    "who": "Mr. Clark",
+    "en": "There's a small handle. Turn it to the right.",
+    "vi": "Có một cái van nhỏ. Cháu vặn sang phải nhé."
+   },
+   {
+    "who": "Sơn",
+    "en": "OK, I'm turning it now. It stopped!",
+    "vi": "Vâng, cháu đang vặn đây. Nước ngừng rồi ạ!"
+   },
+   {
+    "who": "Mr. Clark",
+    "en": "Good job. Is anything else broken?",
+    "vi": "Giỏi lắm. Còn gì hỏng nữa không?"
+   },
+   {
+    "who": "Sơn",
+    "en": "Yes, the light in the bathroom doesn't work.",
+    "vi": "Dạ có, đèn phòng tắm không sáng ạ."
+   },
+   {
+    "who": "Mr. Clark",
+    "en": "OK, we'll check that, too.",
+    "vi": "Được, chú sẽ cho kiểm tra luôn."
+   },
+   {
+    "who": "Sơn",
+    "en": "Thank you. Could you send someone to fix them today?",
+    "vi": "Cháu cảm ơn chú. Hôm nay chú cho người tới sửa giúp cháu được không?"
    },
    {
     "who": "Mr. Clark",
@@ -3772,8 +5077,48 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Nga",
-    "en": "No worries. And it's my turn to clean today, right?",
-    "vi": "Không sao đâu. Mà hôm nay tới lượt mình dọn phải không?"
+    "en": "No worries. It's my chemistry exam, and it's really hard.",
+    "vi": "Không sao đâu. Mình thi môn hóa, khó lắm."
+   },
+   {
+    "who": "Kelly",
+    "en": "I'll use my headphones, then.",
+    "vi": "Vậy mình dùng tai nghe nhé."
+   },
+   {
+    "who": "Nga",
+    "en": "Thanks, that really helps.",
+    "vi": "Cảm ơn, vậy thì đỡ quá."
+   },
+   {
+    "who": "Kelly",
+    "en": "What time do you want to sleep?",
+    "vi": "Mấy giờ bạn muốn đi ngủ?"
+   },
+   {
+    "who": "Nga",
+    "en": "Around eleven. Is that OK?",
+    "vi": "Khoảng mười một giờ. Được không bạn?"
+   },
+   {
+    "who": "Kelly",
+    "en": "Sure. I'll turn off the big light at eleven.",
+    "vi": "Được chứ. Mười một giờ mình tắt đèn lớn."
+   },
+   {
+    "who": "Nga",
+    "en": "Great. Do you need the desk tonight?",
+    "vi": "Tuyệt. Tối nay bạn có cần dùng bàn không?"
+   },
+   {
+    "who": "Kelly",
+    "en": "No, you can use it. I'll read in bed.",
+    "vi": "Không, bạn cứ dùng đi. Mình đọc sách trên giường."
+   },
+   {
+    "who": "Nga",
+    "en": "You're the best! And it's my turn to clean today, right?",
+    "vi": "Bạn là nhất! Mà hôm nay tới lượt mình dọn phải không?"
    },
    {
     "who": "Kelly",
@@ -3784,6 +5129,11 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Nga",
     "en": "Thank you so much! I'll do it next time.",
     "vi": "Cảm ơn bạn nhiều! Lần sau mình làm."
+   },
+   {
+    "who": "Kelly",
+    "en": "Deal! Good luck tomorrow.",
+    "vi": "Chốt vậy nhé! Mai thi tốt nha."
    }
   ],
   "tip": "“Would you mind” đi với động từ đuôi -ing. Đồng ý thì đáp “Not at all” hoặc “Sure”, vì câu hỏi có nghĩa là “bạn có phiền không”.",
@@ -3926,6 +5276,51 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Olivia",
     "en": "My grandmother taught me when I was a kid.",
     "vi": "Hồi nhỏ bà mình dạy mình."
+   },
+   {
+    "who": "Đạt",
+    "en": "That's sweet. What do you like to bake most?",
+    "vi": "Dễ thương quá. Bạn thích làm bánh gì nhất?"
+   },
+   {
+    "who": "Olivia",
+    "en": "Probably banana bread. It's easy and it smells amazing.",
+    "vi": "Chắc là bánh mì chuối. Dễ làm mà thơm lắm."
+   },
+   {
+    "who": "Đạt",
+    "en": "I've never baked anything in my life!",
+    "vi": "Cả đời mình chưa làm bánh bao giờ!"
+   },
+   {
+    "who": "Olivia",
+    "en": "Really? You should try it. It's a lot of fun.",
+    "vi": "Thật à? Bạn nên thử đi. Vui lắm."
+   },
+   {
+    "who": "Đạt",
+    "en": "Maybe you could teach me one day.",
+    "vi": "Có khi hôm nào bạn dạy mình nhé."
+   },
+   {
+    "who": "Olivia",
+    "en": "Sure, if you teach me how to take better photos.",
+    "vi": "Được, nếu bạn dạy mình chụp ảnh đẹp hơn."
+   },
+   {
+    "who": "Đạt",
+    "en": "Deal! Do you have a camera?",
+    "vi": "Chốt! Bạn có máy ảnh không?"
+   },
+   {
+    "who": "Olivia",
+    "en": "No, I just use my phone. Is that OK?",
+    "vi": "Không, mình chỉ dùng điện thoại. Được không?"
+   },
+   {
+    "who": "Đạt",
+    "en": "Of course. A good photo starts with a good eye.",
+    "vi": "Được chứ. Ảnh đẹp bắt đầu từ con mắt tinh."
    }
   ],
   "tip": "Muốn nói chuyện lâu hơn, hãy hỏi thêm “What kind of…?” hoặc “How did you get into it?” thay vì chỉ nói “Me too”.",
@@ -4066,8 +5461,53 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Kiên",
+    "en": "No, there's plenty of food there. Do you like seafood?",
+    "vi": "Không cần, ở đó nhiều đồ ăn lắm. Bạn thích hải sản không?"
+   },
+   {
+    "who": "Zoe",
+    "en": "I love it! Is anyone else coming?",
+    "vi": "Mình mê luôn! Có ai đi nữa không?"
+   },
+   {
+    "who": "Kiên",
+    "en": "Yes, my cousin Linh might join us.",
+    "vi": "Có, chị họ mình là Linh có thể sẽ đi cùng."
+   },
+   {
+    "who": "Zoe",
+    "en": "Great, the more the merrier. How are we getting there?",
+    "vi": "Tuyệt, càng đông càng vui. Mình đi bằng gì?"
+   },
+   {
+    "who": "Kiên",
+    "en": "We can walk. It's only ten minutes from the cinema.",
+    "vi": "Đi bộ được. Từ rạp tới đó chỉ mười phút."
+   },
+   {
+    "who": "Zoe",
+    "en": "What if it rains?",
+    "vi": "Lỡ trời mưa thì sao?"
+   },
+   {
+    "who": "Kiên",
+    "en": "Then we can go to the food court instead.",
+    "vi": "Vậy thì mình đổi sang khu ẩm thực trong nhà."
+   },
+   {
+    "who": "Zoe",
+    "en": "Good plan. So I really don't need to bring anything?",
+    "vi": "Kế hoạch ổn đó. Vậy mình không cần mang gì thật à?"
+   },
+   {
+    "who": "Kiên",
     "en": "Just bring your appetite!",
     "vi": "Chỉ cần mang cái bụng đói thôi!"
+   },
+   {
+    "who": "Zoe",
+    "en": "Ha ha, that's easy. See you on Saturday!",
+    "vi": "Ha ha, dễ thôi. Hẹn thứ Bảy gặp!"
    }
   ],
   "tip": "Hỏi “Are you doing anything on Saturday?” trước rồi mới rủ. Cách này tự nhiên và giúp người kia dễ trả lời.",
@@ -4198,6 +5638,46 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Ryan",
+    "en": "That sounds nice. Is it a special day?",
+    "vi": "Hay quá. Có dịp gì đặc biệt à?"
+   },
+   {
+    "who": "My",
+    "en": "Yes, it's my dad's birthday.",
+    "vi": "Ừ, sinh nhật bố mình."
+   },
+   {
+    "who": "Ryan",
+    "en": "Oh, happy birthday to him! Where are you eating?",
+    "vi": "Ồ, chúc mừng sinh nhật bác nhé! Nhà bạn ăn ở đâu?"
+   },
+   {
+    "who": "My",
+    "en": "At his favorite restaurant. I booked a table last week.",
+    "vi": "Ở nhà hàng bố mình thích nhất. Mình đặt bàn từ tuần trước rồi."
+   },
+   {
+    "who": "Ryan",
+    "en": "He's going to love that.",
+    "vi": "Bác sẽ thích lắm đó."
+   },
+   {
+    "who": "My",
+    "en": "I hope so. I feel bad about missing the concert, though.",
+    "vi": "Mong là vậy. Nhưng lỡ buổi ca nhạc mình cũng tiếc."
+   },
+   {
+    "who": "Ryan",
+    "en": "Don't feel bad. There will be other concerts.",
+    "vi": "Đừng áy náy. Còn nhiều buổi khác mà."
+   },
+   {
+    "who": "My",
+    "en": "You're right. I just don't see them very often.",
+    "vi": "Bạn nói đúng. Chỉ là mình không hay được gặp bố mẹ."
+   },
+   {
+    "who": "Ryan",
     "en": "No problem. Family first!",
     "vi": "Không sao. Gia đình là trên hết!"
    },
@@ -4210,6 +5690,11 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Ryan",
     "en": "Of course. Maybe next weekend.",
     "vi": "Tất nhiên rồi. Có thể cuối tuần sau."
+   },
+   {
+    "who": "My",
+    "en": "Perfect. Have fun tonight, and send me some videos!",
+    "vi": "Tuyệt. Tối nay chơi vui nhé, nhớ gửi video cho mình!"
    }
   ],
   "tip": "Công thức dễ nhớ: “I'd love to, but” cộng lý do ngắn, rồi cảm ơn. Không cần giải thích dài.",
@@ -4345,6 +5830,46 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Phương",
+    "en": "He really was. I cried when he said goodbye to his son.",
+    "vi": "Hay thật. Mình đã khóc lúc anh ấy chia tay con trai."
+   },
+   {
+    "who": "Jake",
+    "en": "That was my favorite scene, too.",
+    "vi": "Mình cũng thích cảnh đó nhất."
+   },
+   {
+    "who": "Phương",
+    "en": "What didn't you like about it?",
+    "vi": "Vậy bạn không thích điểm nào?"
+   },
+   {
+    "who": "Jake",
+    "en": "The first half was too long. I almost fell asleep.",
+    "vi": "Nửa đầu dài quá. Mình suýt ngủ gật."
+   },
+   {
+    "who": "Phương",
+    "en": "Fair enough. But it helped me understand the characters.",
+    "vi": "Cũng có lý. Nhưng nhờ vậy mình hiểu các nhân vật hơn."
+   },
+   {
+    "who": "Jake",
+    "en": "Hmm, I didn't think of it that way.",
+    "vi": "Ừm, mình chưa nghĩ theo hướng đó."
+   },
+   {
+    "who": "Phương",
+    "en": "And the music was beautiful, don't you think?",
+    "vi": "Mà nhạc phim cũng hay, bạn thấy không?"
+   },
+   {
+    "who": "Jake",
+    "en": "Definitely. I want to find that last song.",
+    "vi": "Chắc chắn rồi. Mình muốn tìm bài hát cuối phim."
+   },
+   {
+    "who": "Phương",
     "en": "Would you watch it again?",
     "vi": "Bạn có xem lại không?"
    },
@@ -4352,6 +5877,11 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Jake",
     "en": "Probably not, but I'd recommend it to a friend.",
     "vi": "Chắc là không, nhưng mình sẽ giới thiệu cho bạn bè."
+   },
+   {
+    "who": "Phương",
+    "en": "Same here. Next time, you choose the movie.",
+    "vi": "Mình cũng vậy. Lần sau bạn chọn phim nhé."
    }
   ],
   "tip": "Khi không đồng ý, hãy mở đầu bằng “I see your point, but…”. Câu này cho thấy bạn đã lắng nghe.",
@@ -4487,13 +6017,58 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Grace",
-    "en": "Get some rest. I'll tell the others.",
-    "vi": "Bạn nghỉ ngơi đi. Mình sẽ báo mọi người."
+    "en": "When did it start?",
+    "vi": "Bạn bị từ khi nào?"
+   },
+   {
+    "who": "Trung",
+    "en": "Last night. I couldn't sleep at all.",
+    "vi": "Từ tối qua. Mình không ngủ được chút nào."
+   },
+   {
+    "who": "Grace",
+    "en": "That's awful. Is anyone at home with you?",
+    "vi": "Khổ thân. Có ai ở nhà với bạn không?"
+   },
+   {
+    "who": "Trung",
+    "en": "Yes, my brother is here. He's making me some soup.",
+    "vi": "Có, anh mình ở nhà. Anh ấy đang nấu súp cho mình."
+   },
+   {
+    "who": "Grace",
+    "en": "Good. If you don't get better, please see a doctor.",
+    "vi": "Vậy thì tốt. Nếu không đỡ thì bạn đi khám nhé."
+   },
+   {
+    "who": "Trung",
+    "en": "I will. I'm sorry about the group meeting.",
+    "vi": "Mình sẽ đi. Xin lỗi vì buổi họp nhóm nhé."
+   },
+   {
+    "who": "Grace",
+    "en": "Don't be. Your health comes first.",
+    "vi": "Đừng ngại. Sức khỏe là trên hết."
+   },
+   {
+    "who": "Trung",
+    "en": "Could you send me the notes later?",
+    "vi": "Lát nữa bạn gửi mình ghi chú được không?"
+   },
+   {
+    "who": "Grace",
+    "en": "Of course. Get some rest, and I'll tell the others.",
+    "vi": "Được chứ. Bạn nghỉ ngơi đi, mình sẽ báo mọi người."
    },
    {
     "who": "Trung",
     "en": "Thanks. I hope I'll feel better tomorrow.",
     "vi": "Cảm ơn bạn. Hy vọng mai mình đỡ hơn."
+   },
+   {
+    "who": "Grace",
+    "en": "I hope so, too. Get well soon!",
+    "vi": "Mình cũng mong vậy. Mau khỏe nhé!"
    }
   ],
   "tip": "Chúc người ốm mau khỏe bằng “Get well soon!” hoặc “I hope you feel better soon”.",
@@ -4636,6 +6211,51 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Receptionist",
     "en": "All right. Can I have your full name?",
     "vi": "Vâng. Cho tôi xin họ tên đầy đủ ạ."
+   },
+   {
+    "who": "Thu",
+    "en": "Yes, it's Nguyen Minh Thu.",
+    "vi": "Vâng, tôi là Nguyễn Minh Thu."
+   },
+   {
+    "who": "Receptionist",
+    "en": "Is this your first visit here?",
+    "vi": "Đây là lần đầu chị tới khám ạ?"
+   },
+   {
+    "who": "Thu",
+    "en": "Yes, it is. Do I need to bring anything?",
+    "vi": "Vâng. Tôi có cần mang gì không?"
+   },
+   {
+    "who": "Receptionist",
+    "en": "Please bring your ID card and your insurance card.",
+    "vi": "Chị mang căn cước và thẻ bảo hiểm nhé."
+   },
+   {
+    "who": "Thu",
+    "en": "OK. How early should I arrive?",
+    "vi": "Vâng. Tôi nên tới sớm bao lâu?"
+   },
+   {
+    "who": "Receptionist",
+    "en": "About fifteen minutes early. There's a form to fill out.",
+    "vi": "Khoảng mười lăm phút ạ. Chị cần điền một tờ khai."
+   },
+   {
+    "who": "Thu",
+    "en": "What should I do if I can't come?",
+    "vi": "Nếu tôi không tới được thì sao ạ?"
+   },
+   {
+    "who": "Receptionist",
+    "en": "Just call us one day before, and we'll change the time.",
+    "vi": "Chị gọi trước một ngày, chúng tôi sẽ đổi giờ ạ."
+   },
+   {
+    "who": "Thu",
+    "en": "That's great. Thank you for your help.",
+    "vi": "Vậy thì tốt quá. Cảm ơn bạn đã giúp."
    }
   ],
   "tip": "Lịch hẹn với bác sĩ là “appointment”. “Date” cũng là hẹn, nhưng thường là hẹn hò.",
@@ -4776,8 +6396,53 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Doctor",
+    "en": "Do you have a fever?",
+    "vi": "Bạn có sốt không?"
+   },
+   {
+    "who": "Toàn",
+    "en": "I had one yesterday, but not today.",
+    "vi": "Hôm qua tôi có sốt, nhưng hôm nay thì không."
+   },
+   {
+    "who": "Doctor",
+    "en": "Do you feel tired?",
+    "vi": "Bạn có thấy mệt không?"
+   },
+   {
+    "who": "Toàn",
+    "en": "Yes, very tired. And I don't want to eat.",
+    "vi": "Có, mệt lắm. Tôi cũng không muốn ăn."
+   },
+   {
+    "who": "Doctor",
+    "en": "Is anyone else at home sick?",
+    "vi": "Ở nhà có ai khác bị ốm không?"
+   },
+   {
+    "who": "Toàn",
+    "en": "Yes, my sister had the same thing last week.",
+    "vi": "Có, tuần trước chị tôi cũng bị giống vậy."
+   },
+   {
+    "who": "Doctor",
+    "en": "I see. Are you taking any medicine now?",
+    "vi": "Tôi hiểu rồi. Bạn có đang uống thuốc gì không?"
+   },
+   {
+    "who": "Toàn",
+    "en": "No, I only drink warm water.",
+    "vi": "Không ạ, tôi chỉ uống nước ấm."
+   },
+   {
+    "who": "Doctor",
     "en": "OK. Let me take a look at your throat.",
     "vi": "Được rồi. Để tôi xem họng của bạn."
+   },
+   {
+    "who": "Toàn",
+    "en": "OK. Should I open my mouth?",
+    "vi": "Vâng. Tôi há miệng ra ạ?"
    }
   ],
   "tip": "“For” đi với khoảng thời gian (for three days). “Since” đi với mốc bắt đầu (since Monday).",
@@ -4920,6 +6585,51 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Hạnh",
     "en": "No, nothing else. Thank you.",
     "vi": "Không, không uống gì khác. Cảm ơn chị."
+   },
+   {
+    "who": "Pharmacist",
+    "en": "How long have you had the cold?",
+    "vi": "Bạn bị cảm bao lâu rồi?"
+   },
+   {
+    "who": "Hạnh",
+    "en": "Just two days. I have a runny nose.",
+    "vi": "Mới hai ngày. Tôi bị sổ mũi."
+   },
+   {
+    "who": "Pharmacist",
+    "en": "If you don't feel better soon, please see a doctor.",
+    "vi": "Nếu không sớm đỡ, bạn nên đi khám nhé."
+   },
+   {
+    "who": "Hạnh",
+    "en": "I will. Do I need a prescription for this?",
+    "vi": "Vâng. Thuốc này có cần đơn không ạ?"
+   },
+   {
+    "who": "Pharmacist",
+    "en": "No, you don't need one for this.",
+    "vi": "Thuốc này thì không cần."
+   },
+   {
+    "who": "Hạnh",
+    "en": "Good. Do you sell face masks, too?",
+    "vi": "Tốt quá. Ở đây có bán khẩu trang không ạ?"
+   },
+   {
+    "who": "Pharmacist",
+    "en": "Yes, they're next to the door.",
+    "vi": "Có, ở cạnh cửa ra vào."
+   },
+   {
+    "who": "Hạnh",
+    "en": "I'll take one box. How much is it all together?",
+    "vi": "Cho tôi một hộp. Tất cả bao nhiêu tiền ạ?"
+   },
+   {
+    "who": "Pharmacist",
+    "en": "That's nine dollars. Take care!",
+    "vi": "Chín đô ạ. Bạn giữ gìn sức khỏe nhé!"
    }
   ],
   "tip": "Uống thuốc là “take medicine”, không phải “drink medicine”. Bài này chỉ dạy tiếng Anh; khi dùng thuốc, hãy hỏi bác sĩ hoặc dược sĩ.",
@@ -5062,6 +6772,51 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Lâm",
     "en": "I'll put you through now.",
     "vi": "Tôi nối máy cho ông ngay đây ạ."
+   },
+   {
+    "who": "Caller",
+    "en": "Thank you.",
+    "vi": "Cảm ơn bạn."
+   },
+   {
+    "who": "Lâm",
+    "en": "I'm sorry, Mr. Hall. Her line is busy.",
+    "vi": "Xin lỗi ông Hall. Máy cô ấy đang bận ạ."
+   },
+   {
+    "who": "Caller",
+    "en": "Oh, I see. When can I reach her?",
+    "vi": "À, vậy à. Khi nào tôi gọi được cho cô ấy?"
+   },
+   {
+    "who": "Lâm",
+    "en": "She should be free in ten minutes.",
+    "vi": "Khoảng mười phút nữa cô ấy sẽ rảnh ạ."
+   },
+   {
+    "who": "Caller",
+    "en": "All right. I'll call back later.",
+    "vi": "Được. Lát nữa tôi gọi lại."
+   },
+   {
+    "who": "Lâm",
+    "en": "May I tell her what it's about?",
+    "vi": "Tôi báo trước với cô ấy là về việc gì được không ạ?"
+   },
+   {
+    "who": "Caller",
+    "en": "Yes, it's about the group booking for June.",
+    "vi": "Vâng, về đơn đặt phòng theo đoàn cho tháng Sáu."
+   },
+   {
+    "who": "Lâm",
+    "en": "Thank you. I'll let her know.",
+    "vi": "Cảm ơn ông. Tôi sẽ báo cho cô ấy."
+   },
+   {
+    "who": "Caller",
+    "en": "Thanks for your help. Goodbye.",
+    "vi": "Cảm ơn bạn đã giúp. Chào bạn."
    }
   ],
   "tip": "Trên điện thoại, tự giới thiệu bằng “This is…”, không nói “I am…”. Hỏi người kia bằng “Who's calling?”, không hỏi “Who are you?”.",
@@ -5209,6 +6964,46 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Assistant",
     "en": "Got it. I'll give her the message.",
     "vi": "Tôi ghi rồi. Tôi sẽ chuyển lời cho chị ấy."
+   },
+   {
+    "who": "Giang",
+    "en": "Could you also tell her it's about the meeting on Friday?",
+    "vi": "Bạn nhắn giúp là về buổi họp thứ Sáu nữa nhé?"
+   },
+   {
+    "who": "Assistant",
+    "en": "Sure. Is it urgent?",
+    "vi": "Được ạ. Có gấp không bạn?"
+   },
+   {
+    "who": "Giang",
+    "en": "A little. I need an answer before five today.",
+    "vi": "Hơi gấp. Tôi cần câu trả lời trước năm giờ chiều nay."
+   },
+   {
+    "who": "Assistant",
+    "en": "OK, before five o'clock. I'll write that down.",
+    "vi": "Vâng, trước năm giờ. Tôi ghi lại rồi."
+   },
+   {
+    "who": "Giang",
+    "en": "When will she be back at her desk?",
+    "vi": "Khi nào chị ấy quay lại bàn làm việc ạ?"
+   },
+   {
+    "who": "Assistant",
+    "en": "Her meeting ends at three.",
+    "vi": "Ba giờ chị ấy họp xong."
+   },
+   {
+    "who": "Giang",
+    "en": "Perfect. I'll be near my phone all afternoon.",
+    "vi": "Tốt quá. Cả chiều nay tôi luôn để điện thoại bên cạnh."
+   },
+   {
+    "who": "Assistant",
+    "en": "Great. Thank you for calling, Giang.",
+    "vi": "Vâng. Cảm ơn Giang đã gọi."
    }
   ],
   "tip": "“Take a message” là ghi lại lời nhắn. “Leave a message” là để lại lời nhắn. Người nghe máy “take”, người gọi “leave”.",
@@ -5341,6 +7136,46 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Megan",
     "en": "Sure. The event starts at six fifteen.",
     "vi": "Được. Sự kiện bắt đầu lúc sáu giờ mười lăm."
+   },
+   {
+    "who": "Việt",
+    "en": "Thanks, that's much better. Where is it?",
+    "vi": "Cảm ơn, nghe rõ hơn nhiều rồi. Ở đâu vậy bạn?"
+   },
+   {
+    "who": "Megan",
+    "en": "It's at the school hall, on the ground floor.",
+    "vi": "Ở hội trường của trường, tầng trệt."
+   },
+   {
+    "who": "Việt",
+    "en": "Sorry, the school what?",
+    "vi": "Xin lỗi, chỗ nào của trường cơ?"
+   },
+   {
+    "who": "Megan",
+    "en": "The school hall. H, A, L, L.",
+    "vi": "Hội trường. H, A, L, L."
+   },
+   {
+    "who": "Việt",
+    "en": "Oh, the hall! There's a lot of noise here.",
+    "vi": "À, hội trường! Chỗ mình ồn quá."
+   },
+   {
+    "who": "Megan",
+    "en": "No problem. Do you want to call back later?",
+    "vi": "Không sao. Lát nữa bạn gọi lại nhé?"
+   },
+   {
+    "who": "Việt",
+    "en": "No, let me move to a quiet room. OK, go on.",
+    "vi": "Không cần, để mình qua phòng yên tĩnh. Rồi, bạn nói tiếp đi."
+   },
+   {
+    "who": "Megan",
+    "en": "So, it starts at six fifteen, and we need two helpers.",
+    "vi": "Vậy là bắt đầu lúc sáu giờ mười lăm, và mình cần hai người phụ."
    },
    {
     "who": "Việt",
@@ -5493,6 +7328,56 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Bảo",
     "en": "Cool, see you soon.",
     "vi": "Ok, lát gặp nhé."
+   },
+   {
+    "who": "Ella",
+    "en": "Wait, which restaurant is it again?",
+    "vi": "Khoan, quán nào nhỉ?"
+   },
+   {
+    "who": "Bảo",
+    "en": "The noodle place on Green Street. I'll send you the map.",
+    "vi": "Quán mì trên đường Green. Để mình gửi bản đồ cho."
+   },
+   {
+    "who": "Ella",
+    "en": "Got it, thanks! Is it busy?",
+    "vi": "Nhận được rồi, cảm ơn! Quán có đông không?"
+   },
+   {
+    "who": "Bảo",
+    "en": "Pretty busy, but I got a table by the window.",
+    "vi": "Khá đông, nhưng mình có bàn cạnh cửa sổ rồi."
+   },
+   {
+    "who": "Ella",
+    "en": "You're the best! Can you order for me?",
+    "vi": "Bạn là nhất! Gọi món giúp mình được không?"
+   },
+   {
+    "who": "Bảo",
+    "en": "Sure, what do you feel like?",
+    "vi": "Được, bạn thèm món gì?"
+   },
+   {
+    "who": "Ella",
+    "en": "Beef noodles, please. Not too spicy!",
+    "vi": "Mì bò nhé. Đừng cay quá!"
+   },
+   {
+    "who": "Bảo",
+    "en": "Done. Anything to drink?",
+    "vi": "Xong. Uống gì không?"
+   },
+   {
+    "who": "Ella",
+    "en": "Just iced tea. I'm at the corner now!",
+    "vi": "Trà đá thôi. Mình tới góc đường rồi!"
+   },
+   {
+    "who": "Bảo",
+    "en": "I can see you! Come on in.",
+    "vi": "Mình thấy bạn rồi! Vào đi."
    }
   ],
   "tip": "Một số chữ viết tắt hay gặp: “omw” (on my way), “brb” (be right back), “np” (no problem). Đừng dùng chúng trong email công việc.",
@@ -5627,6 +7512,41 @@ export const moreLessons: Record<string, LessonContent> = {
     "vi": "Em thích viết bài và tìm hiểu xem mọi người thích gì."
    },
    {
+    "who": "Quỳnh",
+    "en": "For example, one of our posts brought twenty new members.",
+    "vi": "Ví dụ, một bài viết của bọn em đã thu hút hai mươi thành viên mới."
+   },
+   {
+    "who": "Ms. Adams",
+    "en": "That's impressive. How did you do that?",
+    "vi": "Ấn tượng đấy. Em làm thế nào vậy?"
+   },
+   {
+    "who": "Quỳnh",
+    "en": "I asked members to share their own stories.",
+    "vi": "Em mời các thành viên chia sẻ câu chuyện của chính họ."
+   },
+   {
+    "who": "Ms. Adams",
+    "en": "Smart. Did you work alone or with a team?",
+    "vi": "Thông minh lắm. Em làm một mình hay cùng nhóm?"
+   },
+   {
+    "who": "Quỳnh",
+    "en": "With two friends. I wrote, and they made the pictures.",
+    "vi": "Với hai người bạn. Em viết bài, các bạn làm hình ảnh."
+   },
+   {
+    "who": "Ms. Adams",
+    "en": "And how is your English at work?",
+    "vi": "Còn tiếng Anh khi làm việc thì sao?"
+   },
+   {
+    "who": "Quỳnh",
+    "en": "I can write emails well, and I practice speaking every day.",
+    "vi": "Em viết email tốt, và em luyện nói mỗi ngày."
+   },
+   {
     "who": "Ms. Adams",
     "en": "And why did you apply here?",
     "vi": "Vậy vì sao em ứng tuyển vào đây?"
@@ -5635,6 +7555,16 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Quỳnh",
     "en": "I'd like to learn from a real team and improve my skills.",
     "vi": "Em muốn học hỏi từ một đội ngũ thực tế và nâng cao kỹ năng."
+   },
+   {
+    "who": "Ms. Adams",
+    "en": "Thank you, Quỳnh. That was very clear.",
+    "vi": "Cảm ơn Quỳnh. Em trình bày rất rõ ràng."
+   },
+   {
+    "who": "Quỳnh",
+    "en": "Thank you. I'm happy to be here.",
+    "vi": "Em cảm ơn chị. Em rất vui được tới đây."
    }
   ],
   "tip": "Gói câu trả lời trong ba ý: hiện tại bạn là ai, bạn đã làm gì liên quan, và vì sao bạn muốn vị trí này. Khoảng một phút là đủ.",
@@ -5777,6 +7707,51 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Hải",
     "en": "So I joined a speaking club, and I'm getting better.",
     "vi": "Vì vậy em tham gia câu lạc bộ thuyết trình, và em đang tiến bộ."
+   },
+   {
+    "who": "Mr. Scott",
+    "en": "That's great. What do you do at the club?",
+    "vi": "Tốt quá. Ở câu lạc bộ em làm gì?"
+   },
+   {
+    "who": "Hải",
+    "en": "Every week, I give a short talk in front of ten people.",
+    "vi": "Mỗi tuần em nói một bài ngắn trước mười người."
+   },
+   {
+    "who": "Mr. Scott",
+    "en": "Do you still get nervous?",
+    "vi": "Em còn hồi hộp không?"
+   },
+   {
+    "who": "Hải",
+    "en": "A little, but I prepare well, and that helps.",
+    "vi": "Một chút, nhưng em chuẩn bị kỹ nên đỡ nhiều."
+   },
+   {
+    "who": "Mr. Scott",
+    "en": "How would your friends describe you?",
+    "vi": "Bạn bè sẽ nhận xét em thế nào?"
+   },
+   {
+    "who": "Hải",
+    "en": "They would say I'm calm and reliable.",
+    "vi": "Các bạn sẽ nói em điềm tĩnh và đáng tin cậy."
+   },
+   {
+    "who": "Mr. Scott",
+    "en": "Do you prefer working alone or in a team?",
+    "vi": "Em thích làm một mình hay làm nhóm hơn?"
+   },
+   {
+    "who": "Hải",
+    "en": "I like both, but I learn more in a team.",
+    "vi": "Em thích cả hai, nhưng làm nhóm em học được nhiều hơn."
+   },
+   {
+    "who": "Mr. Scott",
+    "en": "Thank you, Hải. Those are honest answers.",
+    "vi": "Cảm ơn Hải. Em trả lời rất thành thật."
    }
   ],
   "tip": "Nêu điểm yếu có thật nhưng luôn kèm việc bạn đang làm để cải thiện. Tránh câu “I have no weaknesses”.",
@@ -5912,6 +7887,46 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Ms. Baker",
+    "en": "Was the book in the store?",
+    "vi": "Cuốn sách đó có sẵn trong hiệu không?"
+   },
+   {
+    "who": "Tiến",
+    "en": "No, it wasn't, so I called our other store.",
+    "vi": "Dạ không, nên em gọi cho cửa hàng còn lại."
+   },
+   {
+    "who": "Ms. Baker",
+    "en": "And did they have it?",
+    "vi": "Họ có cuốn đó không?"
+   },
+   {
+    "who": "Tiến",
+    "en": "Yes. They sent it to us the same afternoon.",
+    "vi": "Dạ có. Họ gửi sang ngay chiều hôm đó."
+   },
+   {
+    "who": "Ms. Baker",
+    "en": "How did the customer feel while she was waiting?",
+    "vi": "Trong lúc chờ, khách hàng cảm thấy thế nào?"
+   },
+   {
+    "who": "Tiến",
+    "en": "She was still upset, so I called her with updates.",
+    "vi": "Cô ấy vẫn còn bực, nên em gọi điện báo tình hình cho cô ấy."
+   },
+   {
+    "who": "Ms. Baker",
+    "en": "That was thoughtful of you.",
+    "vi": "Em chu đáo đấy."
+   },
+   {
+    "who": "Tiến",
+    "en": "Thank you. I didn't want her to worry.",
+    "vi": "Em cảm ơn chị. Em không muốn cô ấy phải lo."
+   },
+   {
+    "who": "Ms. Baker",
     "en": "How did it turn out?",
     "vi": "Kết quả ra sao?"
    },
@@ -5919,6 +7934,11 @@ export const moreLessons: Record<string, LessonContent> = {
     "who": "Tiến",
     "en": "In the end, she thanked me and came back the next week.",
     "vi": "Cuối cùng cô ấy cảm ơn em và tuần sau quay lại."
+   },
+   {
+    "who": "Ms. Baker",
+    "en": "That's a great example. Thank you.",
+    "vi": "Ví dụ rất hay. Cảm ơn em."
    }
   ],
   "tip": "Dùng các từ nối “First”, “Then”, “In the end” để người nghe theo dõi dễ dàng. Kể việc bạn làm bằng “I”, không chỉ “we”.",
@@ -6054,8 +8074,48 @@ export const moreLessons: Record<string, LessonContent> = {
    },
    {
     "who": "Trinh",
-    "en": "Thank you. What are the next steps?",
-    "vi": "Em cảm ơn. Các bước tiếp theo là gì ạ?"
+    "en": "How big is the design team?",
+    "vi": "Nhóm thiết kế có bao nhiêu người ạ?"
+   },
+   {
+    "who": "Mr. Reed",
+    "en": "There are six people, and they're very friendly.",
+    "vi": "Có sáu người, và họ rất thân thiện."
+   },
+   {
+    "who": "Trinh",
+    "en": "What do new interns usually find difficult?",
+    "vi": "Thực tập sinh mới thường thấy khó ở điểm nào ạ?"
+   },
+   {
+    "who": "Mr. Reed",
+    "en": "Good question. At first, there's a lot to learn quickly.",
+    "vi": "Câu hỏi hay đấy. Lúc đầu có nhiều thứ phải học nhanh."
+   },
+   {
+    "who": "Trinh",
+    "en": "Is there any training in the first week?",
+    "vi": "Tuần đầu có được đào tạo không ạ?"
+   },
+   {
+    "who": "Mr. Reed",
+    "en": "Yes, and you'd have a mentor to help you.",
+    "vi": "Có, và em sẽ có một người hướng dẫn giúp đỡ."
+   },
+   {
+    "who": "Trinh",
+    "en": "That's good to know. I like learning from others.",
+    "vi": "Biết vậy em yên tâm quá. Em thích học hỏi từ người khác."
+   },
+   {
+    "who": "Mr. Reed",
+    "en": "I'm glad to hear that. Anything else?",
+    "vi": "Anh rất vui khi nghe vậy. Em còn hỏi gì nữa không?"
+   },
+   {
+    "who": "Trinh",
+    "en": "Just one more question. What are the next steps?",
+    "vi": "Em hỏi thêm một câu thôi ạ. Các bước tiếp theo là gì ạ?"
    },
    {
     "who": "Mr. Reed",

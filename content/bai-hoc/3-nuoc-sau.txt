@@ -8,6 +8,15 @@ D Đạt|Mostly street photos. What about you?|Chủ yếu là ảnh đường p
 D Olivia|I enjoy baking. It helps me relax after a long week.|Mình thích làm bánh. Nó giúp mình thư giãn sau một tuần dài.
 D Đạt|How did you get into it?|Sao bạn lại thích làm bánh vậy?
 D Olivia|My grandmother taught me when I was a kid.|Hồi nhỏ bà mình dạy mình.
+D Đạt|That's sweet. What do you like to bake most?|Dễ thương quá. Bạn thích làm bánh gì nhất?
+D Olivia|Probably banana bread. It's easy and it smells amazing.|Chắc là bánh mì chuối. Dễ làm mà thơm lắm.
+D Đạt|I've never baked anything in my life!|Cả đời mình chưa làm bánh bao giờ!
+D Olivia|Really? You should try it. It's a lot of fun.|Thật à? Bạn nên thử đi. Vui lắm.
+D Đạt|Maybe you could teach me one day.|Có khi hôm nào bạn dạy mình nhé.
+D Olivia|Sure, if you teach me how to take better photos.|Được, nếu bạn dạy mình chụp ảnh đẹp hơn.
+D Đạt|Deal! Do you have a camera?|Chốt! Bạn có máy ảnh không?
+D Olivia|No, I just use my phone. Is that OK?|Không, mình chỉ dùng điện thoại. Được không?
+D Đạt|Of course. A good photo starts with a good eye.|Được chứ. Ảnh đẹp bắt đầu từ con mắt tinh.
 T Muốn nói chuyện lâu hơn, hãy hỏi thêm “What kind of…?” hoặc “How did you get into it?” thay vì chỉ nói “Me too”.
 W be into|/bi ˈɪntuː/|mê, rất thích|I'm into music.|Mình mê âm nhạc.
 W enjoy|/ɪnˈdʒɔɪ/|thích, tận hưởng|I enjoy cooking.|Mình thích nấu ăn.
@@ -32,7 +41,16 @@ D Kiên|Do you want to check out the night market?|Bạn muốn đi thử chợ 
 D Zoe|I'd love to! What time should we meet?|Thích quá! Mấy giờ mình gặp nhau?
 D Kiên|How about six thirty, in front of the cinema?|Sáu rưỡi, trước rạp chiếu phim nhé?
 D Zoe|Works for me. Should I bring anything?|Được đấy. Mình có cần mang gì không?
+D Kiên|No, there's plenty of food there. Do you like seafood?|Không cần, ở đó nhiều đồ ăn lắm. Bạn thích hải sản không?
+D Zoe|I love it! Is anyone else coming?|Mình mê luôn! Có ai đi nữa không?
+D Kiên|Yes, my cousin Linh might join us.|Có, chị họ mình là Linh có thể sẽ đi cùng.
+D Zoe|Great, the more the merrier. How are we getting there?|Tuyệt, càng đông càng vui. Mình đi bằng gì?
+D Kiên|We can walk. It's only ten minutes from the cinema.|Đi bộ được. Từ rạp tới đó chỉ mười phút.
+D Zoe|What if it rains?|Lỡ trời mưa thì sao?
+D Kiên|Then we can go to the food court instead.|Vậy thì mình đổi sang khu ẩm thực trong nhà.
+D Zoe|Good plan. So I really don't need to bring anything?|Kế hoạch ổn đó. Vậy mình không cần mang gì thật à?
 D Kiên|Just bring your appetite!|Chỉ cần mang cái bụng đói thôi!
+D Zoe|Ha ha, that's easy. See you on Saturday!|Ha ha, dễ thôi. Hẹn thứ Bảy gặp!
 T Hỏi “Are you doing anything on Saturday?” trước rồi mới rủ. Cách này tự nhiên và giúp người kia dễ trả lời.
 W check out|/ˌtʃek ˈaʊt/|đi xem thử, tìm hiểu|Let's check out that cafe.|Mình ghé thử quán đó đi.
 W night market|/ˈnaɪt ˌmɑːrkɪt/|chợ đêm|The night market opens at six.|Chợ đêm mở lúc sáu giờ.
@@ -55,9 +73,18 @@ D Ryan|We're going to a concert tonight. Do you want to come?|Tối nay bọn m�
 D My|I'd love to, but I can't. I already have plans.|Mình muốn đi lắm nhưng không được. Mình có hẹn mất rồi.
 D Ryan|Oh, that's too bad.|Ôi, tiếc quá.
 D My|I'm having dinner with my parents.|Mình ăn tối với bố mẹ.
+D Ryan|That sounds nice. Is it a special day?|Hay quá. Có dịp gì đặc biệt à?
+D My|Yes, it's my dad's birthday.|Ừ, sinh nhật bố mình.
+D Ryan|Oh, happy birthday to him! Where are you eating?|Ồ, chúc mừng sinh nhật bác nhé! Nhà bạn ăn ở đâu?
+D My|At his favorite restaurant. I booked a table last week.|Ở nhà hàng bố mình thích nhất. Mình đặt bàn từ tuần trước rồi.
+D Ryan|He's going to love that.|Bác sẽ thích lắm đó.
+D My|I hope so. I feel bad about missing the concert, though.|Mong là vậy. Nhưng lỡ buổi ca nhạc mình cũng tiếc.
+D Ryan|Don't feel bad. There will be other concerts.|Đừng áy náy. Còn nhiều buổi khác mà.
+D My|You're right. I just don't see them very often.|Bạn nói đúng. Chỉ là mình không hay được gặp bố mẹ.
 D Ryan|No problem. Family first!|Không sao. Gia đình là trên hết!
 D My|Thanks for inviting me, though. Can I take a rain check?|Dù sao cũng cảm ơn bạn đã rủ. Cho mình hẹn dịp khác nhé?
 D Ryan|Of course. Maybe next weekend.|Tất nhiên rồi. Có thể cuối tuần sau.
+D My|Perfect. Have fun tonight, and send me some videos!|Tuyệt. Tối nay chơi vui nhé, nhớ gửi video cho mình!
 T Công thức dễ nhớ: “I'd love to, but” cộng lý do ngắn, rồi cảm ơn. Không cần giải thích dài.
 W already|/ɔːlˈredi/|đã, rồi|I already ate.|Mình ăn rồi.
 W plan|/plæn/|kế hoạch, cuộc hẹn|Do you have plans tonight?|Tối nay bạn có hẹn gì không?
@@ -81,8 +108,17 @@ D Phương|I really liked it. The ending surprised me.|Mình rất thích. Cái 
 D Jake|Really? I thought it was a bit slow.|Thật à? Mình thấy phim hơi chậm.
 D Phương|I see your point, but the acting was amazing.|Mình hiểu ý bạn, nhưng diễn xuất tuyệt vời mà.
 D Jake|I agree with that. The main actor was great.|Cái đó thì mình đồng ý. Nam chính diễn hay thật.
+D Phương|He really was. I cried when he said goodbye to his son.|Hay thật. Mình đã khóc lúc anh ấy chia tay con trai.
+D Jake|That was my favorite scene, too.|Mình cũng thích cảnh đó nhất.
+D Phương|What didn't you like about it?|Vậy bạn không thích điểm nào?
+D Jake|The first half was too long. I almost fell asleep.|Nửa đầu dài quá. Mình suýt ngủ gật.
+D Phương|Fair enough. But it helped me understand the characters.|Cũng có lý. Nhưng nhờ vậy mình hiểu các nhân vật hơn.
+D Jake|Hmm, I didn't think of it that way.|Ừm, mình chưa nghĩ theo hướng đó.
+D Phương|And the music was beautiful, don't you think?|Mà nhạc phim cũng hay, bạn thấy không?
+D Jake|Definitely. I want to find that last song.|Chắc chắn rồi. Mình muốn tìm bài hát cuối phim.
 D Phương|Would you watch it again?|Bạn có xem lại không?
 D Jake|Probably not, but I'd recommend it to a friend.|Chắc là không, nhưng mình sẽ giới thiệu cho bạn bè.
+D Phương|Same here. Next time, you choose the movie.|Mình cũng vậy. Lần sau bạn chọn phim nhé.
 T Khi không đồng ý, hãy mở đầu bằng “I see your point, but…”. Câu này cho thấy bạn đã lắng nghe.
 W ending|/ˈendɪŋ/|cái kết|I love the ending.|Mình thích cái kết.
 W surprise|/sɚˈpraɪz/|làm bất ngờ|The news surprised me.|Tin đó làm mình bất ngờ.
@@ -106,8 +142,17 @@ D Grace|Why? What's the matter?|Sao vậy? Bạn bị sao?
 D Trung|I don't feel well. I think I have a cold.|Mình thấy không khỏe. Chắc mình bị cảm.
 D Grace|Oh no. Do you have a fever?|Ôi. Bạn có sốt không?
 D Trung|I'm not sure. I just feel really weak.|Mình không chắc. Mình chỉ thấy rất yếu.
-D Grace|Get some rest. I'll tell the others.|Bạn nghỉ ngơi đi. Mình sẽ báo mọi người.
+D Grace|When did it start?|Bạn bị từ khi nào?
+D Trung|Last night. I couldn't sleep at all.|Từ tối qua. Mình không ngủ được chút nào.
+D Grace|That's awful. Is anyone at home with you?|Khổ thân. Có ai ở nhà với bạn không?
+D Trung|Yes, my brother is here. He's making me some soup.|Có, anh mình ở nhà. Anh ấy đang nấu súp cho mình.
+D Grace|Good. If you don't get better, please see a doctor.|Vậy thì tốt. Nếu không đỡ thì bạn đi khám nhé.
+D Trung|I will. I'm sorry about the group meeting.|Mình sẽ đi. Xin lỗi vì buổi họp nhóm nhé.
+D Grace|Don't be. Your health comes first.|Đừng ngại. Sức khỏe là trên hết.
+D Trung|Could you send me the notes later?|Lát nữa bạn gửi mình ghi chú được không?
+D Grace|Of course. Get some rest, and I'll tell the others.|Được chứ. Bạn nghỉ ngơi đi, mình sẽ báo mọi người.
 D Trung|Thanks. I hope I'll feel better tomorrow.|Cảm ơn bạn. Hy vọng mai mình đỡ hơn.
+D Grace|I hope so, too. Get well soon!|Mình cũng mong vậy. Mau khỏe nhé!
 T Chúc người ốm mau khỏe bằng “Get well soon!” hoặc “I hope you feel better soon”.
 W feel|/fiːl/|cảm thấy|I feel tired.|Mình thấy mệt.
 W cold|/koʊld/|cảm lạnh|I have a cold.|Mình bị cảm.
@@ -133,6 +178,15 @@ D Thu|No, but I'd like to come this week if possible.|Không, nhưng nếu đư�
 D Receptionist|We have Thursday at nine or Friday at two.|Còn chín giờ thứ Năm hoặc hai giờ chiều thứ Sáu ạ.
 D Thu|Friday at two, please.|Cho tôi hai giờ chiều thứ Sáu.
 D Receptionist|All right. Can I have your full name?|Vâng. Cho tôi xin họ tên đầy đủ ạ.
+D Thu|Yes, it's Nguyen Minh Thu.|Vâng, tôi là Nguyễn Minh Thu.
+D Receptionist|Is this your first visit here?|Đây là lần đầu chị tới khám ạ?
+D Thu|Yes, it is. Do I need to bring anything?|Vâng. Tôi có cần mang gì không?
+D Receptionist|Please bring your ID card and your insurance card.|Chị mang căn cước và thẻ bảo hiểm nhé.
+D Thu|OK. How early should I arrive?|Vâng. Tôi nên tới sớm bao lâu?
+D Receptionist|About fifteen minutes early. There's a form to fill out.|Khoảng mười lăm phút ạ. Chị cần điền một tờ khai.
+D Thu|What should I do if I can't come?|Nếu tôi không tới được thì sao ạ?
+D Receptionist|Just call us one day before, and we'll change the time.|Chị gọi trước một ngày, chúng tôi sẽ đổi giờ ạ.
+D Thu|That's great. Thank you for your help.|Vậy thì tốt quá. Cảm ơn bạn đã giúp.
 T Lịch hẹn với bác sĩ là “appointment”. “Date” cũng là hẹn, nhưng thường là hẹn hò.
 W appointment|/əˈpɔɪntmənt/|lịch hẹn|I have an appointment at ten.|Tôi có lịch hẹn lúc mười giờ.
 W clinic|/ˈklɪnɪk/|phòng khám|The clinic opens at eight.|Phòng khám mở cửa lúc tám giờ.
@@ -157,7 +211,16 @@ D Doctor|How long have you had them?|Bạn bị bao lâu rồi?
 D Toàn|For three days. It hurts when I swallow.|Ba ngày rồi. Nuốt thì đau ạ.
 D Doctor|Do you have a cough?|Bạn có ho không?
 D Toàn|A little, mostly at night.|Hơi ho, chủ yếu vào ban đêm.
+D Doctor|Do you have a fever?|Bạn có sốt không?
+D Toàn|I had one yesterday, but not today.|Hôm qua tôi có sốt, nhưng hôm nay thì không.
+D Doctor|Do you feel tired?|Bạn có thấy mệt không?
+D Toàn|Yes, very tired. And I don't want to eat.|Có, mệt lắm. Tôi cũng không muốn ăn.
+D Doctor|Is anyone else at home sick?|Ở nhà có ai khác bị ốm không?
+D Toàn|Yes, my sister had the same thing last week.|Có, tuần trước chị tôi cũng bị giống vậy.
+D Doctor|I see. Are you taking any medicine now?|Tôi hiểu rồi. Bạn có đang uống thuốc gì không?
+D Toàn|No, I only drink warm water.|Không ạ, tôi chỉ uống nước ấm.
 D Doctor|OK. Let me take a look at your throat.|Được rồi. Để tôi xem họng của bạn.
+D Toàn|OK. Should I open my mouth?|Vâng. Tôi há miệng ra ạ?
 T “For” đi với khoảng thời gian (for three days). “Since” đi với mốc bắt đầu (since Monday).
 W sore throat|/ˌsɔːr ˈθroʊt/|đau họng|I have a sore throat.|Tôi bị đau họng.
 W headache|/ˈhedeɪk/|đau đầu|I have a bad headache.|Tôi đau đầu nhiều.
@@ -183,6 +246,15 @@ D Pharmacist|Yes, it might. Don't drive after you take it.|Có thể có. Uống
 D Hạnh|How often should I take it?|Bao lâu tôi uống một lần?
 D Pharmacist|Follow the instructions on the box. Are you taking anything else?|Bạn làm theo hướng dẫn trên hộp nhé. Bạn có đang uống thuốc nào khác không?
 D Hạnh|No, nothing else. Thank you.|Không, không uống gì khác. Cảm ơn chị.
+D Pharmacist|How long have you had the cold?|Bạn bị cảm bao lâu rồi?
+D Hạnh|Just two days. I have a runny nose.|Mới hai ngày. Tôi bị sổ mũi.
+D Pharmacist|If you don't feel better soon, please see a doctor.|Nếu không sớm đỡ, bạn nên đi khám nhé.
+D Hạnh|I will. Do I need a prescription for this?|Vâng. Thuốc này có cần đơn không ạ?
+D Pharmacist|No, you don't need one for this.|Thuốc này thì không cần.
+D Hạnh|Good. Do you sell face masks, too?|Tốt quá. Ở đây có bán khẩu trang không ạ?
+D Pharmacist|Yes, they're next to the door.|Có, ở cạnh cửa ra vào.
+D Hạnh|I'll take one box. How much is it all together?|Cho tôi một hộp. Tất cả bao nhiêu tiền ạ?
+D Pharmacist|That's nine dollars. Take care!|Chín đô ạ. Bạn giữ gìn sức khỏe nhé!
 T Uống thuốc là “take medicine”, không phải “drink medicine”. Bài này chỉ dạy tiếng Anh; khi dùng thuốc, hãy hỏi bác sĩ hoặc dược sĩ.
 W pharmacy|/ˈfɑːrməsi/|nhà thuốc|Is there a pharmacy near here?|Gần đây có nhà thuốc không?
 W medicine|/ˈmedɪsn/|thuốc|Take your medicine.|Uống thuốc đi nhé.
@@ -208,6 +280,15 @@ D Caller|This is Peter Hall from Sun Hotel.|Tôi là Peter Hall ở khách sạn
 D Lâm|Thank you, Mr. Hall. Please hold on a moment.|Cảm ơn ông Hall. Ông vui lòng giữ máy một chút.
 D Caller|Sure.|Vâng.
 D Lâm|I'll put you through now.|Tôi nối máy cho ông ngay đây ạ.
+D Caller|Thank you.|Cảm ơn bạn.
+D Lâm|I'm sorry, Mr. Hall. Her line is busy.|Xin lỗi ông Hall. Máy cô ấy đang bận ạ.
+D Caller|Oh, I see. When can I reach her?|À, vậy à. Khi nào tôi gọi được cho cô ấy?
+D Lâm|She should be free in ten minutes.|Khoảng mười phút nữa cô ấy sẽ rảnh ạ.
+D Caller|All right. I'll call back later.|Được. Lát nữa tôi gọi lại.
+D Lâm|May I tell her what it's about?|Tôi báo trước với cô ấy là về việc gì được không ạ?
+D Caller|Yes, it's about the group booking for June.|Vâng, về đơn đặt phòng theo đoàn cho tháng Sáu.
+D Lâm|Thank you. I'll let her know.|Cảm ơn ông. Tôi sẽ báo cho cô ấy.
+D Caller|Thanks for your help. Goodbye.|Cảm ơn bạn đã giúp. Chào bạn.
 T Trên điện thoại, tự giới thiệu bằng “This is…”, không nói “I am…”. Hỏi người kia bằng “Who's calling?”, không hỏi “Who are you?”.
 W speak to|/ˈspiːk tə/|nói chuyện với|May I speak to Anna?|Cho tôi gặp Anna được không?
 W hold on|/ˌhoʊld ˈɑːn/|giữ máy, chờ chút|Hold on, please.|Vui lòng giữ máy.
@@ -234,6 +315,14 @@ D Giang|It's five five five, zero one eight three. My name is Giang.|Số tôi l
 D Assistant|Could you spell that, please?|Bạn đánh vần giúp tôi được không?
 D Giang|Sure. G, I, A, N, G.|Vâng. G, I, A, N, G.
 D Assistant|Got it. I'll give her the message.|Tôi ghi rồi. Tôi sẽ chuyển lời cho chị ấy.
+D Giang|Could you also tell her it's about the meeting on Friday?|Bạn nhắn giúp là về buổi họp thứ Sáu nữa nhé?
+D Assistant|Sure. Is it urgent?|Được ạ. Có gấp không bạn?
+D Giang|A little. I need an answer before five today.|Hơi gấp. Tôi cần câu trả lời trước năm giờ chiều nay.
+D Assistant|OK, before five o'clock. I'll write that down.|Vâng, trước năm giờ. Tôi ghi lại rồi.
+D Giang|When will she be back at her desk?|Khi nào chị ấy quay lại bàn làm việc ạ?
+D Assistant|Her meeting ends at three.|Ba giờ chị ấy họp xong.
+D Giang|Perfect. I'll be near my phone all afternoon.|Tốt quá. Cả chiều nay tôi luôn để điện thoại bên cạnh.
+D Assistant|Great. Thank you for calling, Giang.|Vâng. Cảm ơn Giang đã gọi.
 T “Take a message” là ghi lại lời nhắn. “Leave a message” là để lại lời nhắn. Người nghe máy “take”, người gọi “leave”.
 W message|/ˈmesɪdʒ/|lời nhắn, tin nhắn|Can I leave a message?|Tôi để lại lời nhắn được không?
 W leave|/liːv/|để lại, rời đi|Please leave your number.|Vui lòng để lại số của bạn.
@@ -257,6 +346,14 @@ D Việt|Sorry, you're breaking up. I missed that.|Xin lỗi, tiếng bạn bị
 D Megan|Can you hear me now?|Giờ bạn nghe được chưa?
 D Việt|Yes, but could you speak up a little?|Được rồi, nhưng bạn nói to hơn một chút được không?
 D Megan|Sure. The event starts at six fifteen.|Được. Sự kiện bắt đầu lúc sáu giờ mười lăm.
+D Việt|Thanks, that's much better. Where is it?|Cảm ơn, nghe rõ hơn nhiều rồi. Ở đâu vậy bạn?
+D Megan|It's at the school hall, on the ground floor.|Ở hội trường của trường, tầng trệt.
+D Việt|Sorry, the school what?|Xin lỗi, chỗ nào của trường cơ?
+D Megan|The school hall. H, A, L, L.|Hội trường. H, A, L, L.
+D Việt|Oh, the hall! There's a lot of noise here.|À, hội trường! Chỗ mình ồn quá.
+D Megan|No problem. Do you want to call back later?|Không sao. Lát nữa bạn gọi lại nhé?
+D Việt|No, let me move to a quiet room. OK, go on.|Không cần, để mình qua phòng yên tĩnh. Rồi, bạn nói tiếp đi.
+D Megan|So, it starts at six fifteen, and we need two helpers.|Vậy là bắt đầu lúc sáu giờ mười lăm, và mình cần hai người phụ.
 D Việt|Did you say fifteen or fifty?|Bạn nói mười lăm hay năm mươi?
 D Megan|Fifteen. One five.|Mười lăm. Một, năm.
 D Việt|Got it, thanks. I'll text you to confirm.|Hiểu rồi, cảm ơn. Mình sẽ nhắn tin để xác nhận.
@@ -284,6 +381,16 @@ D Ella|Great. I'm running a bit late, sorry!|Tuyệt. Mình tới trễ một ch
 D Bảo|No rush. I'll grab a table.|Cứ từ từ. Mình sẽ giữ bàn trước.
 D Ella|Thanks! Be there in ten.|Cảm ơn! Mười phút nữa mình tới.
 D Bảo|Cool, see you soon.|Ok, lát gặp nhé.
+D Ella|Wait, which restaurant is it again?|Khoan, quán nào nhỉ?
+D Bảo|The noodle place on Green Street. I'll send you the map.|Quán mì trên đường Green. Để mình gửi bản đồ cho.
+D Ella|Got it, thanks! Is it busy?|Nhận được rồi, cảm ơn! Quán có đông không?
+D Bảo|Pretty busy, but I got a table by the window.|Khá đông, nhưng mình có bàn cạnh cửa sổ rồi.
+D Ella|You're the best! Can you order for me?|Bạn là nhất! Gọi món giúp mình được không?
+D Bảo|Sure, what do you feel like?|Được, bạn thèm món gì?
+D Ella|Beef noodles, please. Not too spicy!|Mì bò nhé. Đừng cay quá!
+D Bảo|Done. Anything to drink?|Xong. Uống gì không?
+D Ella|Just iced tea. I'm at the corner now!|Trà đá thôi. Mình tới góc đường rồi!
+D Bảo|I can see you! Come on in.|Mình thấy bạn rồi! Vào đi.
 T Một số chữ viết tắt hay gặp: “omw” (on my way), “brb” (be right back), “np” (no problem). Đừng dùng chúng trong email công việc.
 W on my way|/ɑːn maɪ ˈweɪ/|đang trên đường tới|I'm on my way.|Mình đang trên đường tới.
 W run late|/ˌrʌn ˈleɪt/|bị trễ|I'm running late.|Mình bị trễ rồi.
@@ -307,8 +414,17 @@ D Quỳnh|Sure. I'm a third-year student, and my major is marketing.|Dạ. Em l�
 D Quỳnh|Last year, I managed the social media page for my club.|Năm ngoái em quản lý trang mạng xã hội của câu lạc bộ.
 D Ms. Adams|What did you enjoy about that?|Em thích điều gì ở công việc đó?
 D Quỳnh|I enjoyed writing posts and learning what people like.|Em thích viết bài và tìm hiểu xem mọi người thích gì.
+D Quỳnh|For example, one of our posts brought twenty new members.|Ví dụ, một bài viết của bọn em đã thu hút hai mươi thành viên mới.
+D Ms. Adams|That's impressive. How did you do that?|Ấn tượng đấy. Em làm thế nào vậy?
+D Quỳnh|I asked members to share their own stories.|Em mời các thành viên chia sẻ câu chuyện của chính họ.
+D Ms. Adams|Smart. Did you work alone or with a team?|Thông minh lắm. Em làm một mình hay cùng nhóm?
+D Quỳnh|With two friends. I wrote, and they made the pictures.|Với hai người bạn. Em viết bài, các bạn làm hình ảnh.
+D Ms. Adams|And how is your English at work?|Còn tiếng Anh khi làm việc thì sao?
+D Quỳnh|I can write emails well, and I practice speaking every day.|Em viết email tốt, và em luyện nói mỗi ngày.
 D Ms. Adams|And why did you apply here?|Vậy vì sao em ứng tuyển vào đây?
 D Quỳnh|I'd like to learn from a real team and improve my skills.|Em muốn học hỏi từ một đội ngũ thực tế và nâng cao kỹ năng.
+D Ms. Adams|Thank you, Quỳnh. That was very clear.|Cảm ơn Quỳnh. Em trình bày rất rõ ràng.
+D Quỳnh|Thank you. I'm happy to be here.|Em cảm ơn chị. Em rất vui được tới đây.
 T Gói câu trả lời trong ba ý: hiện tại bạn là ai, bạn đã làm gì liên quan, và vì sao bạn muốn vị trí này. Khoảng một phút là đủ.
 W manage|/ˈmænɪdʒ/|quản lý|I managed a small team.|Em từng quản lý một nhóm nhỏ.
 W apply|/əˈplaɪ/|ứng tuyển|I applied for this job.|Em đã ứng tuyển công việc này.
@@ -334,6 +450,15 @@ D Hải|Yes. I made a schedule for our group project, and we finished early.|Vâ
 D Mr. Scott|And what about a weakness?|Còn điểm yếu thì sao?
 D Hải|I used to be nervous when I spoke in public.|Trước đây em hay hồi hộp khi nói trước đám đông.
 D Hải|So I joined a speaking club, and I'm getting better.|Vì vậy em tham gia câu lạc bộ thuyết trình, và em đang tiến bộ.
+D Mr. Scott|That's great. What do you do at the club?|Tốt quá. Ở câu lạc bộ em làm gì?
+D Hải|Every week, I give a short talk in front of ten people.|Mỗi tuần em nói một bài ngắn trước mười người.
+D Mr. Scott|Do you still get nervous?|Em còn hồi hộp không?
+D Hải|A little, but I prepare well, and that helps.|Một chút, nhưng em chuẩn bị kỹ nên đỡ nhiều.
+D Mr. Scott|How would your friends describe you?|Bạn bè sẽ nhận xét em thế nào?
+D Hải|They would say I'm calm and reliable.|Các bạn sẽ nói em điềm tĩnh và đáng tin cậy.
+D Mr. Scott|Do you prefer working alone or in a team?|Em thích làm một mình hay làm nhóm hơn?
+D Hải|I like both, but I learn more in a team.|Em thích cả hai, nhưng làm nhóm em học được nhiều hơn.
+D Mr. Scott|Thank you, Hải. Those are honest answers.|Cảm ơn Hải. Em trả lời rất thành thật.
 T Nêu điểm yếu có thật nhưng luôn kèm việc bạn đang làm để cải thiện. Tránh câu “I have no weaknesses”.
 W strength|/streŋθ/|điểm mạnh|Patience is my strength.|Kiên nhẫn là điểm mạnh của em.
 W weakness|/ˈwiːknəs/|điểm yếu|Everyone has a weakness.|Ai cũng có điểm yếu.
@@ -357,8 +482,17 @@ D Tiến|Last summer, I worked part-time at a bookstore.|Hè năm ngoái em làm
 D Tiến|One day, a customer got angry because her order was wrong.|Một hôm, một khách hàng bực vì đơn hàng bị sai.
 D Ms. Baker|What did you do?|Em đã làm gì?
 D Tiến|First, I listened and apologized. Then I found the right book for her.|Đầu tiên em lắng nghe và xin lỗi. Sau đó em tìm đúng cuốn sách cho cô ấy.
+D Ms. Baker|Was the book in the store?|Cuốn sách đó có sẵn trong hiệu không?
+D Tiến|No, it wasn't, so I called our other store.|Dạ không, nên em gọi cho cửa hàng còn lại.
+D Ms. Baker|And did they have it?|Họ có cuốn đó không?
+D Tiến|Yes. They sent it to us the same afternoon.|Dạ có. Họ gửi sang ngay chiều hôm đó.
+D Ms. Baker|How did the customer feel while she was waiting?|Trong lúc chờ, khách hàng cảm thấy thế nào?
+D Tiến|She was still upset, so I called her with updates.|Cô ấy vẫn còn bực, nên em gọi điện báo tình hình cho cô ấy.
+D Ms. Baker|That was thoughtful of you.|Em chu đáo đấy.
+D Tiến|Thank you. I didn't want her to worry.|Em cảm ơn chị. Em không muốn cô ấy phải lo.
 D Ms. Baker|How did it turn out?|Kết quả ra sao?
 D Tiến|In the end, she thanked me and came back the next week.|Cuối cùng cô ấy cảm ơn em và tuần sau quay lại.
+D Ms. Baker|That's a great example. Thank you.|Ví dụ rất hay. Cảm ơn em.
 T Dùng các từ nối “First”, “Then”, “In the end” để người nghe theo dõi dễ dàng. Kể việc bạn làm bằng “I”, không chỉ “we”.
 W solve|/sɑːlv/|giải quyết|We solved the problem.|Bọn mình đã giải quyết vấn đề.
 W customer|/ˈkʌstəmɚ/|khách hàng|The customer was happy.|Khách hàng hài lòng.
@@ -382,7 +516,15 @@ D Trinh|Yes, I do. What would a typical day look like?|Dạ có. Một ngày là
 D Mr. Reed|You'd join a short team meeting, then work on small projects.|Em sẽ họp ngắn với nhóm, rồi làm các dự án nhỏ.
 D Trinh|That sounds great. Who would I be working with?|Nghe hay quá. Em sẽ làm việc cùng ai ạ?
 D Mr. Reed|Mainly with our design team.|Chủ yếu với nhóm thiết kế.
-D Trinh|Thank you. What are the next steps?|Em cảm ơn. Các bước tiếp theo là gì ạ?
+D Trinh|How big is the design team?|Nhóm thiết kế có bao nhiêu người ạ?
+D Mr. Reed|There are six people, and they're very friendly.|Có sáu người, và họ rất thân thiện.
+D Trinh|What do new interns usually find difficult?|Thực tập sinh mới thường thấy khó ở điểm nào ạ?
+D Mr. Reed|Good question. At first, there's a lot to learn quickly.|Câu hỏi hay đấy. Lúc đầu có nhiều thứ phải học nhanh.
+D Trinh|Is there any training in the first week?|Tuần đầu có được đào tạo không ạ?
+D Mr. Reed|Yes, and you'd have a mentor to help you.|Có, và em sẽ có một người hướng dẫn giúp đỡ.
+D Trinh|That's good to know. I like learning from others.|Biết vậy em yên tâm quá. Em thích học hỏi từ người khác.
+D Mr. Reed|I'm glad to hear that. Anything else?|Anh rất vui khi nghe vậy. Em còn hỏi gì nữa không?
+D Trinh|Just one more question. What are the next steps?|Em hỏi thêm một câu thôi ạ. Các bước tiếp theo là gì ạ?
 D Mr. Reed|We'll email you by next Wednesday.|Bên anh sẽ gửi email cho em chậm nhất thứ Tư tuần sau.
 D Trinh|Thank you for your time. I look forward to hearing from you.|Cảm ơn anh đã dành thời gian. Em mong sớm nhận được tin.
 T Chuẩn bị sẵn hai hoặc ba câu hỏi. Nói “No, I don't have any questions” dễ khiến bạn có vẻ chưa quan tâm lắm.

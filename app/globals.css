@@ -94,7 +94,7 @@ a { color: var(--deep); }
 /* Hội thoại */
 .dialogue { display: grid; gap: 1.75rem; }
 .lines { display: grid; gap: 1.25rem; }
-.line { display: flex; gap: 1rem; align-items: flex-start; max-width: 36rem; }
+.line { scroll-margin-block: 5rem; display: flex; gap: 1rem; align-items: flex-start; max-width: 36rem; }
 .line-b { margin-left: clamp(0rem, 8vw, 5rem); }
 .mini-disc { flex: none; width: 48px; height: 48px; border-radius: 50%; border: 0; display: grid; place-items: center; background: #c9eef8; color: var(--ink); font-size: 1.3rem; transition: background-color 0.2s, color 0.2s; }
 .line-b .mini-disc { background: #ecdad2; }

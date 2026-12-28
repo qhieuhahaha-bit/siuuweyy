@@ -19,6 +19,15 @@ Chủ đề: Sở thích và rủ đi chơi
 - **Olivia:** I enjoy baking. It helps me relax after a long week.<br>Mình thích làm bánh. Nó giúp mình thư giãn sau một tuần dài.
 - **Đạt:** How did you get into it?<br>Sao bạn lại thích làm bánh vậy?
 - **Olivia:** My grandmother taught me when I was a kid.<br>Hồi nhỏ bà mình dạy mình.
+- **Đạt:** That's sweet. What do you like to bake most?<br>Dễ thương quá. Bạn thích làm bánh gì nhất?
+- **Olivia:** Probably banana bread. It's easy and it smells amazing.<br>Chắc là bánh mì chuối. Dễ làm mà thơm lắm.
+- **Đạt:** I've never baked anything in my life!<br>Cả đời mình chưa làm bánh bao giờ!
+- **Olivia:** Really? You should try it. It's a lot of fun.<br>Thật à? Bạn nên thử đi. Vui lắm.
+- **Đạt:** Maybe you could teach me one day.<br>Có khi hôm nào bạn dạy mình nhé.
+- **Olivia:** Sure, if you teach me how to take better photos.<br>Được, nếu bạn dạy mình chụp ảnh đẹp hơn.
+- **Đạt:** Deal! Do you have a camera?<br>Chốt! Bạn có máy ảnh không?
+- **Olivia:** No, I just use my phone. Is that OK?<br>Không, mình chỉ dùng điện thoại. Được không?
+- **Đạt:** Of course. A good photo starts with a good eye.<br>Được chứ. Ảnh đẹp bắt đầu từ con mắt tinh.
 
 **Ghi chú:** Muốn nói chuyện lâu hơn, hãy hỏi thêm “What kind of…?” hoặc “How did you get into it?” thay vì chỉ nói “Me too”.
 
@@ -78,7 +87,16 @@ Chủ đề: Sở thích và rủ đi chơi
 - **Zoe:** I'd love to! What time should we meet?<br>Thích quá! Mấy giờ mình gặp nhau?
 - **Kiên:** How about six thirty, in front of the cinema?<br>Sáu rưỡi, trước rạp chiếu phim nhé?
 - **Zoe:** Works for me. Should I bring anything?<br>Được đấy. Mình có cần mang gì không?
+- **Kiên:** No, there's plenty of food there. Do you like seafood?<br>Không cần, ở đó nhiều đồ ăn lắm. Bạn thích hải sản không?
+- **Zoe:** I love it! Is anyone else coming?<br>Mình mê luôn! Có ai đi nữa không?
+- **Kiên:** Yes, my cousin Linh might join us.<br>Có, chị họ mình là Linh có thể sẽ đi cùng.
+- **Zoe:** Great, the more the merrier. How are we getting there?<br>Tuyệt, càng đông càng vui. Mình đi bằng gì?
+- **Kiên:** We can walk. It's only ten minutes from the cinema.<br>Đi bộ được. Từ rạp tới đó chỉ mười phút.
+- **Zoe:** What if it rains?<br>Lỡ trời mưa thì sao?
+- **Kiên:** Then we can go to the food court instead.<br>Vậy thì mình đổi sang khu ẩm thực trong nhà.
+- **Zoe:** Good plan. So I really don't need to bring anything?<br>Kế hoạch ổn đó. Vậy mình không cần mang gì thật à?
 - **Kiên:** Just bring your appetite!<br>Chỉ cần mang cái bụng đói thôi!
+- **Zoe:** Ha ha, that's easy. See you on Saturday!<br>Ha ha, dễ thôi. Hẹn thứ Bảy gặp!
 
 **Ghi chú:** Hỏi “Are you doing anything on Saturday?” trước rồi mới rủ. Cách này tự nhiên và giúp người kia dễ trả lời.
 
@@ -136,9 +154,18 @@ Chủ đề: Sở thích và rủ đi chơi
 - **My:** I'd love to, but I can't. I already have plans.<br>Mình muốn đi lắm nhưng không được. Mình có hẹn mất rồi.
 - **Ryan:** Oh, that's too bad.<br>Ôi, tiếc quá.
 - **My:** I'm having dinner with my parents.<br>Mình ăn tối với bố mẹ.
+- **Ryan:** That sounds nice. Is it a special day?<br>Hay quá. Có dịp gì đặc biệt à?
+- **My:** Yes, it's my dad's birthday.<br>Ừ, sinh nhật bố mình.
+- **Ryan:** Oh, happy birthday to him! Where are you eating?<br>Ồ, chúc mừng sinh nhật bác nhé! Nhà bạn ăn ở đâu?
+- **My:** At his favorite restaurant. I booked a table last week.<br>Ở nhà hàng bố mình thích nhất. Mình đặt bàn từ tuần trước rồi.
+- **Ryan:** He's going to love that.<br>Bác sẽ thích lắm đó.
+- **My:** I hope so. I feel bad about missing the concert, though.<br>Mong là vậy. Nhưng lỡ buổi ca nhạc mình cũng tiếc.
+- **Ryan:** Don't feel bad. There will be other concerts.<br>Đừng áy náy. Còn nhiều buổi khác mà.
+- **My:** You're right. I just don't see them very often.<br>Bạn nói đúng. Chỉ là mình không hay được gặp bố mẹ.
 - **Ryan:** No problem. Family first!<br>Không sao. Gia đình là trên hết!
 - **My:** Thanks for inviting me, though. Can I take a rain check?<br>Dù sao cũng cảm ơn bạn đã rủ. Cho mình hẹn dịp khác nhé?
 - **Ryan:** Of course. Maybe next weekend.<br>Tất nhiên rồi. Có thể cuối tuần sau.
+- **My:** Perfect. Have fun tonight, and send me some videos!<br>Tuyệt. Tối nay chơi vui nhé, nhớ gửi video cho mình!
 
 **Ghi chú:** Công thức dễ nhớ: “I'd love to, but” cộng lý do ngắn, rồi cảm ơn. Không cần giải thích dài.
 
@@ -197,8 +224,17 @@ Chủ đề: Sở thích và rủ đi chơi
 - **Jake:** Really? I thought it was a bit slow.<br>Thật à? Mình thấy phim hơi chậm.
 - **Phương:** I see your point, but the acting was amazing.<br>Mình hiểu ý bạn, nhưng diễn xuất tuyệt vời mà.
 - **Jake:** I agree with that. The main actor was great.<br>Cái đó thì mình đồng ý. Nam chính diễn hay thật.
+- **Phương:** He really was. I cried when he said goodbye to his son.<br>Hay thật. Mình đã khóc lúc anh ấy chia tay con trai.
+- **Jake:** That was my favorite scene, too.<br>Mình cũng thích cảnh đó nhất.
+- **Phương:** What didn't you like about it?<br>Vậy bạn không thích điểm nào?
+- **Jake:** The first half was too long. I almost fell asleep.<br>Nửa đầu dài quá. Mình suýt ngủ gật.
+- **Phương:** Fair enough. But it helped me understand the characters.<br>Cũng có lý. Nhưng nhờ vậy mình hiểu các nhân vật hơn.
+- **Jake:** Hmm, I didn't think of it that way.<br>Ừm, mình chưa nghĩ theo hướng đó.
+- **Phương:** And the music was beautiful, don't you think?<br>Mà nhạc phim cũng hay, bạn thấy không?
+- **Jake:** Definitely. I want to find that last song.<br>Chắc chắn rồi. Mình muốn tìm bài hát cuối phim.
 - **Phương:** Would you watch it again?<br>Bạn có xem lại không?
 - **Jake:** Probably not, but I'd recommend it to a friend.<br>Chắc là không, nhưng mình sẽ giới thiệu cho bạn bè.
+- **Phương:** Same here. Next time, you choose the movie.<br>Mình cũng vậy. Lần sau bạn chọn phim nhé.
 
 **Ghi chú:** Khi không đồng ý, hãy mở đầu bằng “I see your point, but…”. Câu này cho thấy bạn đã lắng nghe.
 
@@ -257,8 +293,17 @@ Chủ đề: Sức khỏe và gặp bác sĩ
 - **Trung:** I don't feel well. I think I have a cold.<br>Mình thấy không khỏe. Chắc mình bị cảm.
 - **Grace:** Oh no. Do you have a fever?<br>Ôi. Bạn có sốt không?
 - **Trung:** I'm not sure. I just feel really weak.<br>Mình không chắc. Mình chỉ thấy rất yếu.
-- **Grace:** Get some rest. I'll tell the others.<br>Bạn nghỉ ngơi đi. Mình sẽ báo mọi người.
+- **Grace:** When did it start?<br>Bạn bị từ khi nào?
+- **Trung:** Last night. I couldn't sleep at all.<br>Từ tối qua. Mình không ngủ được chút nào.
+- **Grace:** That's awful. Is anyone at home with you?<br>Khổ thân. Có ai ở nhà với bạn không?
+- **Trung:** Yes, my brother is here. He's making me some soup.<br>Có, anh mình ở nhà. Anh ấy đang nấu súp cho mình.
+- **Grace:** Good. If you don't get better, please see a doctor.<br>Vậy thì tốt. Nếu không đỡ thì bạn đi khám nhé.
+- **Trung:** I will. I'm sorry about the group meeting.<br>Mình sẽ đi. Xin lỗi vì buổi họp nhóm nhé.
+- **Grace:** Don't be. Your health comes first.<br>Đừng ngại. Sức khỏe là trên hết.
+- **Trung:** Could you send me the notes later?<br>Lát nữa bạn gửi mình ghi chú được không?
+- **Grace:** Of course. Get some rest, and I'll tell the others.<br>Được chứ. Bạn nghỉ ngơi đi, mình sẽ báo mọi người.
 - **Trung:** Thanks. I hope I'll feel better tomorrow.<br>Cảm ơn bạn. Hy vọng mai mình đỡ hơn.
+- **Grace:** I hope so, too. Get well soon!<br>Mình cũng mong vậy. Mau khỏe nhé!
 
 **Ghi chú:** Chúc người ốm mau khỏe bằng “Get well soon!” hoặc “I hope you feel better soon”.
 
@@ -319,6 +364,15 @@ Chủ đề: Sức khỏe và gặp bác sĩ
 - **Receptionist:** We have Thursday at nine or Friday at two.<br>Còn chín giờ thứ Năm hoặc hai giờ chiều thứ Sáu ạ.
 - **Thu:** Friday at two, please.<br>Cho tôi hai giờ chiều thứ Sáu.
 - **Receptionist:** All right. Can I have your full name?<br>Vâng. Cho tôi xin họ tên đầy đủ ạ.
+- **Thu:** Yes, it's Nguyen Minh Thu.<br>Vâng, tôi là Nguyễn Minh Thu.
+- **Receptionist:** Is this your first visit here?<br>Đây là lần đầu chị tới khám ạ?
+- **Thu:** Yes, it is. Do I need to bring anything?<br>Vâng. Tôi có cần mang gì không?
+- **Receptionist:** Please bring your ID card and your insurance card.<br>Chị mang căn cước và thẻ bảo hiểm nhé.
+- **Thu:** OK. How early should I arrive?<br>Vâng. Tôi nên tới sớm bao lâu?
+- **Receptionist:** About fifteen minutes early. There's a form to fill out.<br>Khoảng mười lăm phút ạ. Chị cần điền một tờ khai.
+- **Thu:** What should I do if I can't come?<br>Nếu tôi không tới được thì sao ạ?
+- **Receptionist:** Just call us one day before, and we'll change the time.<br>Chị gọi trước một ngày, chúng tôi sẽ đổi giờ ạ.
+- **Thu:** That's great. Thank you for your help.<br>Vậy thì tốt quá. Cảm ơn bạn đã giúp.
 
 **Ghi chú:** Lịch hẹn với bác sĩ là “appointment”. “Date” cũng là hẹn, nhưng thường là hẹn hò.
 
@@ -378,7 +432,16 @@ Chủ đề: Sức khỏe và gặp bác sĩ
 - **Toàn:** For three days. It hurts when I swallow.<br>Ba ngày rồi. Nuốt thì đau ạ.
 - **Doctor:** Do you have a cough?<br>Bạn có ho không?
 - **Toàn:** A little, mostly at night.<br>Hơi ho, chủ yếu vào ban đêm.
+- **Doctor:** Do you have a fever?<br>Bạn có sốt không?
+- **Toàn:** I had one yesterday, but not today.<br>Hôm qua tôi có sốt, nhưng hôm nay thì không.
+- **Doctor:** Do you feel tired?<br>Bạn có thấy mệt không?
+- **Toàn:** Yes, very tired. And I don't want to eat.<br>Có, mệt lắm. Tôi cũng không muốn ăn.
+- **Doctor:** Is anyone else at home sick?<br>Ở nhà có ai khác bị ốm không?
+- **Toàn:** Yes, my sister had the same thing last week.<br>Có, tuần trước chị tôi cũng bị giống vậy.
+- **Doctor:** I see. Are you taking any medicine now?<br>Tôi hiểu rồi. Bạn có đang uống thuốc gì không?
+- **Toàn:** No, I only drink warm water.<br>Không ạ, tôi chỉ uống nước ấm.
 - **Doctor:** OK. Let me take a look at your throat.<br>Được rồi. Để tôi xem họng của bạn.
+- **Toàn:** OK. Should I open my mouth?<br>Vâng. Tôi há miệng ra ạ?
 
 **Ghi chú:** “For” đi với khoảng thời gian (for three days). “Since” đi với mốc bắt đầu (since Monday).
 
@@ -439,6 +502,15 @@ Chủ đề: Sức khỏe và gặp bác sĩ
 - **Hạnh:** How often should I take it?<br>Bao lâu tôi uống một lần?
 - **Pharmacist:** Follow the instructions on the box. Are you taking anything else?<br>Bạn làm theo hướng dẫn trên hộp nhé. Bạn có đang uống thuốc nào khác không?
 - **Hạnh:** No, nothing else. Thank you.<br>Không, không uống gì khác. Cảm ơn chị.
+- **Pharmacist:** How long have you had the cold?<br>Bạn bị cảm bao lâu rồi?
+- **Hạnh:** Just two days. I have a runny nose.<br>Mới hai ngày. Tôi bị sổ mũi.
+- **Pharmacist:** If you don't feel better soon, please see a doctor.<br>Nếu không sớm đỡ, bạn nên đi khám nhé.
+- **Hạnh:** I will. Do I need a prescription for this?<br>Vâng. Thuốc này có cần đơn không ạ?
+- **Pharmacist:** No, you don't need one for this.<br>Thuốc này thì không cần.
+- **Hạnh:** Good. Do you sell face masks, too?<br>Tốt quá. Ở đây có bán khẩu trang không ạ?
+- **Pharmacist:** Yes, they're next to the door.<br>Có, ở cạnh cửa ra vào.
+- **Hạnh:** I'll take one box. How much is it all together?<br>Cho tôi một hộp. Tất cả bao nhiêu tiền ạ?
+- **Pharmacist:** That's nine dollars. Take care!<br>Chín đô ạ. Bạn giữ gìn sức khỏe nhé!
 
 **Ghi chú:** Uống thuốc là “take medicine”, không phải “drink medicine”. Bài này chỉ dạy tiếng Anh; khi dùng thuốc, hãy hỏi bác sĩ hoặc dược sĩ.
 
@@ -499,6 +571,15 @@ Chủ đề: Điện thoại và tin nhắn
 - **Lâm:** Thank you, Mr. Hall. Please hold on a moment.<br>Cảm ơn ông Hall. Ông vui lòng giữ máy một chút.
 - **Caller:** Sure.<br>Vâng.
 - **Lâm:** I'll put you through now.<br>Tôi nối máy cho ông ngay đây ạ.
+- **Caller:** Thank you.<br>Cảm ơn bạn.
+- **Lâm:** I'm sorry, Mr. Hall. Her line is busy.<br>Xin lỗi ông Hall. Máy cô ấy đang bận ạ.
+- **Caller:** Oh, I see. When can I reach her?<br>À, vậy à. Khi nào tôi gọi được cho cô ấy?
+- **Lâm:** She should be free in ten minutes.<br>Khoảng mười phút nữa cô ấy sẽ rảnh ạ.
+- **Caller:** All right. I'll call back later.<br>Được. Lát nữa tôi gọi lại.
+- **Lâm:** May I tell her what it's about?<br>Tôi báo trước với cô ấy là về việc gì được không ạ?
+- **Caller:** Yes, it's about the group booking for June.<br>Vâng, về đơn đặt phòng theo đoàn cho tháng Sáu.
+- **Lâm:** Thank you. I'll let her know.<br>Cảm ơn ông. Tôi sẽ báo cho cô ấy.
+- **Caller:** Thanks for your help. Goodbye.<br>Cảm ơn bạn đã giúp. Chào bạn.
 
 **Ghi chú:** Trên điện thoại, tự giới thiệu bằng “This is…”, không nói “I am…”. Hỏi người kia bằng “Who's calling?”, không hỏi “Who are you?”.
 
@@ -560,6 +641,14 @@ Chủ đề: Điện thoại và tin nhắn
 - **Assistant:** Could you spell that, please?<br>Bạn đánh vần giúp tôi được không?
 - **Giang:** Sure. G, I, A, N, G.<br>Vâng. G, I, A, N, G.
 - **Assistant:** Got it. I'll give her the message.<br>Tôi ghi rồi. Tôi sẽ chuyển lời cho chị ấy.
+- **Giang:** Could you also tell her it's about the meeting on Friday?<br>Bạn nhắn giúp là về buổi họp thứ Sáu nữa nhé?
+- **Assistant:** Sure. Is it urgent?<br>Được ạ. Có gấp không bạn?
+- **Giang:** A little. I need an answer before five today.<br>Hơi gấp. Tôi cần câu trả lời trước năm giờ chiều nay.
+- **Assistant:** OK, before five o'clock. I'll write that down.<br>Vâng, trước năm giờ. Tôi ghi lại rồi.
+- **Giang:** When will she be back at her desk?<br>Khi nào chị ấy quay lại bàn làm việc ạ?
+- **Assistant:** Her meeting ends at three.<br>Ba giờ chị ấy họp xong.
+- **Giang:** Perfect. I'll be near my phone all afternoon.<br>Tốt quá. Cả chiều nay tôi luôn để điện thoại bên cạnh.
+- **Assistant:** Great. Thank you for calling, Giang.<br>Vâng. Cảm ơn Giang đã gọi.
 
 **Ghi chú:** “Take a message” là ghi lại lời nhắn. “Leave a message” là để lại lời nhắn. Người nghe máy “take”, người gọi “leave”.
 
@@ -618,6 +707,14 @@ Chủ đề: Điện thoại và tin nhắn
 - **Megan:** Can you hear me now?<br>Giờ bạn nghe được chưa?
 - **Việt:** Yes, but could you speak up a little?<br>Được rồi, nhưng bạn nói to hơn một chút được không?
 - **Megan:** Sure. The event starts at six fifteen.<br>Được. Sự kiện bắt đầu lúc sáu giờ mười lăm.
+- **Việt:** Thanks, that's much better. Where is it?<br>Cảm ơn, nghe rõ hơn nhiều rồi. Ở đâu vậy bạn?
+- **Megan:** It's at the school hall, on the ground floor.<br>Ở hội trường của trường, tầng trệt.
+- **Việt:** Sorry, the school what?<br>Xin lỗi, chỗ nào của trường cơ?
+- **Megan:** The school hall. H, A, L, L.<br>Hội trường. H, A, L, L.
+- **Việt:** Oh, the hall! There's a lot of noise here.<br>À, hội trường! Chỗ mình ồn quá.
+- **Megan:** No problem. Do you want to call back later?<br>Không sao. Lát nữa bạn gọi lại nhé?
+- **Việt:** No, let me move to a quiet room. OK, go on.<br>Không cần, để mình qua phòng yên tĩnh. Rồi, bạn nói tiếp đi.
+- **Megan:** So, it starts at six fifteen, and we need two helpers.<br>Vậy là bắt đầu lúc sáu giờ mười lăm, và mình cần hai người phụ.
 - **Việt:** Did you say fifteen or fifty?<br>Bạn nói mười lăm hay năm mươi?
 - **Megan:** Fifteen. One five.<br>Mười lăm. Một, năm.
 - **Việt:** Got it, thanks. I'll text you to confirm.<br>Hiểu rồi, cảm ơn. Mình sẽ nhắn tin để xác nhận.
@@ -680,6 +777,16 @@ Chủ đề: Điện thoại và tin nhắn
 - **Bảo:** No rush. I'll grab a table.<br>Cứ từ từ. Mình sẽ giữ bàn trước.
 - **Ella:** Thanks! Be there in ten.<br>Cảm ơn! Mười phút nữa mình tới.
 - **Bảo:** Cool, see you soon.<br>Ok, lát gặp nhé.
+- **Ella:** Wait, which restaurant is it again?<br>Khoan, quán nào nhỉ?
+- **Bảo:** The noodle place on Green Street. I'll send you the map.<br>Quán mì trên đường Green. Để mình gửi bản đồ cho.
+- **Ella:** Got it, thanks! Is it busy?<br>Nhận được rồi, cảm ơn! Quán có đông không?
+- **Bảo:** Pretty busy, but I got a table by the window.<br>Khá đông, nhưng mình có bàn cạnh cửa sổ rồi.
+- **Ella:** You're the best! Can you order for me?<br>Bạn là nhất! Gọi món giúp mình được không?
+- **Bảo:** Sure, what do you feel like?<br>Được, bạn thèm món gì?
+- **Ella:** Beef noodles, please. Not too spicy!<br>Mì bò nhé. Đừng cay quá!
+- **Bảo:** Done. Anything to drink?<br>Xong. Uống gì không?
+- **Ella:** Just iced tea. I'm at the corner now!<br>Trà đá thôi. Mình tới góc đường rồi!
+- **Bảo:** I can see you! Come on in.<br>Mình thấy bạn rồi! Vào đi.
 
 **Ghi chú:** Một số chữ viết tắt hay gặp: “omw” (on my way), “brb” (be right back), “np” (no problem). Đừng dùng chúng trong email công việc.
 
@@ -738,8 +845,17 @@ Chủ đề: Phỏng vấn thực tập
 - **Quỳnh:** Last year, I managed the social media page for my club.<br>Năm ngoái em quản lý trang mạng xã hội của câu lạc bộ.
 - **Ms. Adams:** What did you enjoy about that?<br>Em thích điều gì ở công việc đó?
 - **Quỳnh:** I enjoyed writing posts and learning what people like.<br>Em thích viết bài và tìm hiểu xem mọi người thích gì.
+- **Quỳnh:** For example, one of our posts brought twenty new members.<br>Ví dụ, một bài viết của bọn em đã thu hút hai mươi thành viên mới.
+- **Ms. Adams:** That's impressive. How did you do that?<br>Ấn tượng đấy. Em làm thế nào vậy?
+- **Quỳnh:** I asked members to share their own stories.<br>Em mời các thành viên chia sẻ câu chuyện của chính họ.
+- **Ms. Adams:** Smart. Did you work alone or with a team?<br>Thông minh lắm. Em làm một mình hay cùng nhóm?
+- **Quỳnh:** With two friends. I wrote, and they made the pictures.<br>Với hai người bạn. Em viết bài, các bạn làm hình ảnh.
+- **Ms. Adams:** And how is your English at work?<br>Còn tiếng Anh khi làm việc thì sao?
+- **Quỳnh:** I can write emails well, and I practice speaking every day.<br>Em viết email tốt, và em luyện nói mỗi ngày.
 - **Ms. Adams:** And why did you apply here?<br>Vậy vì sao em ứng tuyển vào đây?
 - **Quỳnh:** I'd like to learn from a real team and improve my skills.<br>Em muốn học hỏi từ một đội ngũ thực tế và nâng cao kỹ năng.
+- **Ms. Adams:** Thank you, Quỳnh. That was very clear.<br>Cảm ơn Quỳnh. Em trình bày rất rõ ràng.
+- **Quỳnh:** Thank you. I'm happy to be here.<br>Em cảm ơn chị. Em rất vui được tới đây.
 
 **Ghi chú:** Gói câu trả lời trong ba ý: hiện tại bạn là ai, bạn đã làm gì liên quan, và vì sao bạn muốn vị trí này. Khoảng một phút là đủ.
 
@@ -800,6 +916,15 @@ Chủ đề: Phỏng vấn thực tập
 - **Mr. Scott:** And what about a weakness?<br>Còn điểm yếu thì sao?
 - **Hải:** I used to be nervous when I spoke in public.<br>Trước đây em hay hồi hộp khi nói trước đám đông.
 - **Hải:** So I joined a speaking club, and I'm getting better.<br>Vì vậy em tham gia câu lạc bộ thuyết trình, và em đang tiến bộ.
+- **Mr. Scott:** That's great. What do you do at the club?<br>Tốt quá. Ở câu lạc bộ em làm gì?
+- **Hải:** Every week, I give a short talk in front of ten people.<br>Mỗi tuần em nói một bài ngắn trước mười người.
+- **Mr. Scott:** Do you still get nervous?<br>Em còn hồi hộp không?
+- **Hải:** A little, but I prepare well, and that helps.<br>Một chút, nhưng em chuẩn bị kỹ nên đỡ nhiều.
+- **Mr. Scott:** How would your friends describe you?<br>Bạn bè sẽ nhận xét em thế nào?
+- **Hải:** They would say I'm calm and reliable.<br>Các bạn sẽ nói em điềm tĩnh và đáng tin cậy.
+- **Mr. Scott:** Do you prefer working alone or in a team?<br>Em thích làm một mình hay làm nhóm hơn?
+- **Hải:** I like both, but I learn more in a team.<br>Em thích cả hai, nhưng làm nhóm em học được nhiều hơn.
+- **Mr. Scott:** Thank you, Hải. Those are honest answers.<br>Cảm ơn Hải. Em trả lời rất thành thật.
 
 **Ghi chú:** Nêu điểm yếu có thật nhưng luôn kèm việc bạn đang làm để cải thiện. Tránh câu “I have no weaknesses”.
 
@@ -858,8 +983,17 @@ Chủ đề: Phỏng vấn thực tập
 - **Tiến:** One day, a customer got angry because her order was wrong.<br>Một hôm, một khách hàng bực vì đơn hàng bị sai.
 - **Ms. Baker:** What did you do?<br>Em đã làm gì?
 - **Tiến:** First, I listened and apologized. Then I found the right book for her.<br>Đầu tiên em lắng nghe và xin lỗi. Sau đó em tìm đúng cuốn sách cho cô ấy.
+- **Ms. Baker:** Was the book in the store?<br>Cuốn sách đó có sẵn trong hiệu không?
+- **Tiến:** No, it wasn't, so I called our other store.<br>Dạ không, nên em gọi cho cửa hàng còn lại.
+- **Ms. Baker:** And did they have it?<br>Họ có cuốn đó không?
+- **Tiến:** Yes. They sent it to us the same afternoon.<br>Dạ có. Họ gửi sang ngay chiều hôm đó.
+- **Ms. Baker:** How did the customer feel while she was waiting?<br>Trong lúc chờ, khách hàng cảm thấy thế nào?
+- **Tiến:** She was still upset, so I called her with updates.<br>Cô ấy vẫn còn bực, nên em gọi điện báo tình hình cho cô ấy.
+- **Ms. Baker:** That was thoughtful of you.<br>Em chu đáo đấy.
+- **Tiến:** Thank you. I didn't want her to worry.<br>Em cảm ơn chị. Em không muốn cô ấy phải lo.
 - **Ms. Baker:** How did it turn out?<br>Kết quả ra sao?
 - **Tiến:** In the end, she thanked me and came back the next week.<br>Cuối cùng cô ấy cảm ơn em và tuần sau quay lại.
+- **Ms. Baker:** That's a great example. Thank you.<br>Ví dụ rất hay. Cảm ơn em.
 
 **Ghi chú:** Dùng các từ nối “First”, “Then”, “In the end” để người nghe theo dõi dễ dàng. Kể việc bạn làm bằng “I”, không chỉ “we”.
 
@@ -918,7 +1052,15 @@ Chủ đề: Phỏng vấn thực tập
 - **Mr. Reed:** You'd join a short team meeting, then work on small projects.<br>Em sẽ họp ngắn với nhóm, rồi làm các dự án nhỏ.
 - **Trinh:** That sounds great. Who would I be working with?<br>Nghe hay quá. Em sẽ làm việc cùng ai ạ?
 - **Mr. Reed:** Mainly with our design team.<br>Chủ yếu với nhóm thiết kế.
-- **Trinh:** Thank you. What are the next steps?<br>Em cảm ơn. Các bước tiếp theo là gì ạ?
+- **Trinh:** How big is the design team?<br>Nhóm thiết kế có bao nhiêu người ạ?
+- **Mr. Reed:** There are six people, and they're very friendly.<br>Có sáu người, và họ rất thân thiện.
+- **Trinh:** What do new interns usually find difficult?<br>Thực tập sinh mới thường thấy khó ở điểm nào ạ?
+- **Mr. Reed:** Good question. At first, there's a lot to learn quickly.<br>Câu hỏi hay đấy. Lúc đầu có nhiều thứ phải học nhanh.
+- **Trinh:** Is there any training in the first week?<br>Tuần đầu có được đào tạo không ạ?
+- **Mr. Reed:** Yes, and you'd have a mentor to help you.<br>Có, và em sẽ có một người hướng dẫn giúp đỡ.
+- **Trinh:** That's good to know. I like learning from others.<br>Biết vậy em yên tâm quá. Em thích học hỏi từ người khác.
+- **Mr. Reed:** I'm glad to hear that. Anything else?<br>Anh rất vui khi nghe vậy. Em còn hỏi gì nữa không?
+- **Trinh:** Just one more question. What are the next steps?<br>Em hỏi thêm một câu thôi ạ. Các bước tiếp theo là gì ạ?
 - **Mr. Reed:** We'll email you by next Wednesday.<br>Bên anh sẽ gửi email cho em chậm nhất thứ Tư tuần sau.
 - **Trinh:** Thank you for your time. I look forward to hearing from you.<br>Cảm ơn anh đã dành thời gian. Em mong sớm nhận được tin.
 
