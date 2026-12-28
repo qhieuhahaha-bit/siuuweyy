@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { useUser } from "@/lib/auth";
 import { dailyLimit, maxLength, scenes, type Turn } from "@/lib/chat";
 import { speak, stopSpeaking } from "@/lib/speech";
+import { roleFor } from "@/lib/voices";
 
 const english = (t: string) => t.split(/\n?\s*Sửa câu:/)[0].trim();
 
@@ -78,7 +79,7 @@ export function Chat({ ready }: { ready: boolean }) {
         {turns.map((t, i) => (
           <li key={i} className={t.role === "user" ? "bubble bubble-me" : "bubble"}>
             <span className="sr">{t.role === "user" ? "Bạn: " : "AI: "}</span>{t.text}
-            {t.role === "model" && <div><button className="link plain" onClick={() => speak([{ id: `ai${i}`, text: english(t.text) }], 0.9)}><SpeakerHighIcon aria-hidden /> Nghe</button></div>}
+            {t.role === "model" && <div><button className="link plain" onClick={() => speak([{ id: `ai${i}`, text: english(t.text), as: roleFor(scene.id) }], 0.9)}><SpeakerHighIcon aria-hidden /> Nghe</button></div>}
           </li>
         ))}
         {busy && <li className="bubble">AI đang viết</li>}

@@ -71,7 +71,7 @@ export function Speaking({ lines }: { lines: LessonContent["speak"] }) {
       <p className="say" lang="en">{line.en}</p>
       <p className="vi">{line.vi}</p>
       <div className="speak-row">
-        <button className="toggle" onClick={() => speak([{ id: "speak", text: line.en }])}><SpeakerHighIcon aria-hidden /> Nghe mẫu</button>
+        <button className="toggle" onClick={() => speak([{ id: "speak", text: line.en, as: { gender: i % 2 ? "m" : "f", seed: i >> 1, nth: 0 } }])}><SpeakerHighIcon aria-hidden /> Nghe mẫu</button>
         <button className="disc disc-inline" data-on={listening} disabled={!supported} onClick={listen}>
           {listening ? <StopIcon weight="light" aria-hidden /> : <MicrophoneIcon weight="light" aria-hidden />}
           <span>{listening ? "Đang nghe" : "Bấm và nói"}</span>

@@ -41,5 +41,5 @@ for (const [id, s] of Object.entries(scenes)) {
   writeFileSync(`${out}/vat/${id}.svg`, svg(640, 360, `<rect width="640" height="360" fill="${bg}"/><path d="M0 262C110 214 210 226 320 252S540 290 640 236V360H0Z" fill="${blob}"/>${g(320, 180, 1.18, item.draw)}`));
   index[id] = { alt: s.alt, en: item.en, vi: item.vi };
 }
-writeFileSync("lib/pictures-index.ts", `// Tệp tự sinh bởi npm run tranh. Đừng sửa tay.\nexport const pictures: Record<string, { alt: string; en: string; vi: string }> = ${JSON.stringify(index, null, 1)};\nexport const portraits: string[] = ${JSON.stringify(Object.keys(people).map(slug))};\n`);
+writeFileSync("lib/pictures-index.ts", `// Tệp tự sinh bởi npm run tranh. Đừng sửa tay.\nexport const pictures: Record<string, { alt: string; en: string; vi: string }> = ${JSON.stringify(index, null, 1)};\nexport const portraits: Record<string, "f" | "m"> = ${JSON.stringify(Object.fromEntries(Object.entries(people).map(([n, look]) => [slug(n), look.f ? "f" : "m"])))};\n`);
 console.log(Object.keys(index).length, "cảnh,", Object.keys(people).length, "chân dung");
