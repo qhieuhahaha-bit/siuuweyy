@@ -9,7 +9,7 @@ Tên menu trên Supabase, Google và Vercel có thể thay đổi đôi chút.
 
 ## 2. Đưa website lên Vercel
 1. Vào Vercel, chọn **Add New > Project**, chọn repo này. Tên miền đặt trong **Settings > Domains**: `giaotiepcungronalhieu.vercel.app`.
-2. Trong **Environment Variables**, thêm hai giá trị lấy từ Supabase (**Project Settings > API Keys** và **Data API**):
+2. Trong **Environment Variables**, thêm hai giá trị lấy từ Supabase (bấm **Connect**, xem khung `.env.local` ở bước **Add files**):
    - `NEXT_PUBLIC_SUPABASE_URL`
    - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (khóa bắt đầu bằng `sb_publishable_`)
 3. Bấm **Deploy**. Nếu thêm hoặc sửa biến sau khi đã deploy, phải **Redeploy**.
