@@ -30,7 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="noi-dung" tabIndex={-1}><StudyClock /><BackToPlan />{children}</main>
           <footer className="site-foot wrap">
             <img className="foot-logo" src="/logo/day-du.webp" alt={`${name}. Speak, Connect, Grow`} width={980} height={340} loading="lazy" />
-            <p>Miễn phí cho mọi người học. <Link href="/tu-vung#nguon">Nguồn từ vựng</Link></p>
+            <p>Miễn phí cho mọi người học. <Link href="/tu-vung#nguon">Nguồn từ vựng</Link> <Link href="/quyen-rieng-tu">Quyền riêng tư</Link></p>
           </footer>
         </div>
       </body>

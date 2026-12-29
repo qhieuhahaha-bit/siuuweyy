@@ -1024,3 +1024,9 @@ dialog::backdrop { background: rgb(11 54 64 / 0.6); }
     .topic-group .topics li { animation: float linear backwards; animation-timeline: view(); animation-range: entry 0% entry 55%; }
   }
 }
+
+/* Trang quyền riêng tư: chữ dài nên giữ dòng ngắn */
+.policy > * { max-width: 68ch; }
+.policy h2 { margin-top: 2rem; font-size: clamp(1.5rem, 3vw, 2rem); }
+.policy ul { padding-left: 1.2rem; list-style: disc; display: grid; gap: .5rem; }
+.site-foot p a { margin-right: 0.75rem; }
