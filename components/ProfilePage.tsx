@@ -9,6 +9,7 @@ import { signOut } from "@/lib/sign-out";
 import { supabase } from "@/lib/supabase/client";
 import { authReady } from "@/lib/supabase/config";
 import { ContactCard } from "./ContactCard";
+import { LangPicker } from "./LangPicker";
 import { Face } from "./Face";
 
 type Texts = Pick<Profile, (typeof texts)[number]>;
@@ -178,7 +179,8 @@ export function ProfilePage() {
           <section aria-labelledby="cai-dat">
             <h2 id="cai-dat">Cài đặt</h2>
             <ul className="me-list">
-              <li><span>Ngôn ngữ</span><span>Tiếng Việt</span></li>
+              <li><label htmlFor="chon-ngon-ngu">Ngôn ngữ</label><LangPicker id="chon-ngon-ngu" /></li>
+              <li className="lang-note">Đổi chữ trên giao diện. Nghĩa của từ, nghĩa của câu, lời giảng ngữ pháp và tên bài nghe vẫn là tiếng Việt.</li>
               <li><span>Mật khẩu</span><Link className="link" href="/dat-lai-mat-khau">Đặt mật khẩu mới</Link></li>
               <li><span>Tiến độ</span><Link className="link" href="/tai-khoan">Xem việc học</Link></li>
               {admin && <li><span>Quản trị</span><Link className="link" href="/quan-tri">Mở trang quản trị</Link></li>}

@@ -52,7 +52,7 @@ export function Speaking({ lines }: { lines: LessonContent["speak"] }) {
             <p className="heard" lang="en">
               {words.map((w, n) => (w.ok ? <span key={n}>{w.w} </span> : <span key={n}><u>{w.w}</u> </span>))}
             </p>
-            <p className="vi">Máy nghe được: <span lang="en">{heard}</span></p>
+            <p className="vi" data-dich>Máy nghe được: <span lang="en">{heard}</span></p>
           </div>
         )}
       </div>

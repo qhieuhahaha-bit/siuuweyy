@@ -35,7 +35,7 @@ export function WordItem({ w, known, tag }: { w: Vocab; known?: boolean; tag?: s
         <p className="word-head">
           <span className="word-en" lang="en">{w.en}</span>
           <span className="ipa" lang="en">{w.ipa}</span>
-          <span>{w.vi}</span>
+          <span lang="vi">{w.vi}</span>
           {tag && <span className="level-tag">{tag}</span>}
           {known && <span className="known"><CheckIcon weight="bold" aria-hidden /> Đã nhớ</span>}
         </p>

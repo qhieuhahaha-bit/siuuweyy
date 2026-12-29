@@ -69,9 +69,9 @@ function Cards({ words }: { words: Word[] }) {
           <span className="hint"><ArrowsClockwiseIcon aria-hidden /> Chạm để xem nghĩa</span>
         </span>
         <span className="face back" aria-hidden={!open}>
-          <span className="card-word">{w.vi}</span>
+          <span className="card-word" lang="vi">{w.vi}</span>
           <span lang="en">{w.ex}</span>
-          <span>{w.exVi}</span>
+          <span lang="vi">{w.exVi}</span>
         </span>
       </button>
       <div className="controls">
@@ -127,7 +127,7 @@ export function Quiz({ onDone, onAnswer, questions, next, back, perfect, again }
               onAnswer?.(i, n === q.answer);
               if (n === q.answer) setScore(score + 1);
             }}>
-              {o}
+              <span className="as-text" data-goc>{o}</span>
               {state === "right" && <span><CheckCircleIcon weight="fill" aria-hidden /> Đúng</span>}
               {state === "wrong" && <span><XCircleIcon weight="fill" aria-hidden /> Chưa đúng</span>}
             </button>

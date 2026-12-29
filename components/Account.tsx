@@ -7,9 +7,10 @@ import { useDone } from "@/lib/progress";
 import { authReady } from "@/lib/supabase/config";
 import { today, useMemory } from "@/lib/words";
 import { TodayCard } from "./MyPlan";
+import { Report } from "./Report";
 
 /** Việc học của người dùng. Khách cũng xem được tiến độ đang lưu trên trình duyệt. */
-export function Account({ stages, saved }: { stages: Stage[]; saved: boolean }) {
+export function Account({ stages, saved, mail }: { stages: Stage[]; saved: boolean; mail: boolean }) {
   const user = useUser();
   const done = useDone();
   const memory = useMemory();
@@ -26,6 +27,8 @@ export function Account({ stages, saved }: { stages: Stage[]; saved: boolean }) 
       <p className="lead">{user ? user.email : "Tiến độ đang được lưu trên trình duyệt này."}</p>
       {saved && <p className="notice" role="status">Đã lưu mật khẩu mới.</p>}
 
+      <Report mail={mail} />
+
       <TodayCard stages={stages} />
 
       <section className="next-up" aria-labelledby="bai-tiep">
@@ -39,7 +42,6 @@ export function Account({ stages, saved }: { stages: Stage[]; saved: boolean }) 
 
       <section className="my-progress" aria-labelledby="tien-do">
         <h2 id="tien-do">Tiến độ</h2>
-        <Link className="link" href="/lo-trinh/tien-do">Xem chuỗi ngày học và thời gian học</Link>
         <ul>
           {stages.map((s) => {
             const list = s.units.flatMap((u) => u.lessons);

@@ -44,9 +44,9 @@ export function Flashcards({ words, children, onDone }: { words: Vocab[]; childr
           <span className="hint"><ArrowsClockwiseIcon aria-hidden /> Chạm để xem nghĩa</span>
         </span>
         <span className="face back" aria-hidden={!open}>
-          <span className="card-word card-vi">{w.vi}</span>
+          <span className="card-word card-vi" lang="vi">{w.vi}</span>
           <span lang="en">{w.ex}</span>
-          <span>{w.exVi}</span>
+          <span lang="vi">{w.exVi}</span>
         </span>
       </button>
       <div className="controls">

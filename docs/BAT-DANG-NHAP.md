@@ -5,7 +5,7 @@ Tên menu trên Supabase, Google và Vercel có thể thay đổi đôi chút.
 
 ## 1. Tạo dự án và bảng dữ liệu
 1. Vào https://supabase.com, tạo tài khoản rồi tạo một dự án mới. Chọn khu vực gần Việt Nam, ví dụ Singapore.
-2. Mở **SQL Editor**, dán toàn bộ file `supabase/cai-dat.sql`, bấm **Run**. File này gộp `0001` đến `0009` và chỉ dùng cho dự án mới, chạy một lần. Kết quả đúng là `so_bang` 9 và `so_bai` 48. Dự án đã chạy vài file trước đó thì chạy tiếp từng file còn thiếu trong `supabase/migrations`, theo thứ tự.
+2. Mở **SQL Editor**, dán toàn bộ file `supabase/cai-dat.sql`, bấm **Run**. File này gộp `0001` đến `0010` và chỉ dùng cho dự án mới, chạy một lần. Kết quả đúng là `so_bang` 10 và `so_bai` 48. Dự án đã chạy vài file trước đó thì chạy tiếp từng file còn thiếu trong `supabase/migrations`, theo thứ tự.
 
 ## 2. Đưa website lên Vercel
 1. Vào Vercel, chọn **Add New > Project**, chọn repo này. Tên miền đặt trong **Settings > Domains**: `giaotiepcungronalhieu.vercel.app`.
@@ -14,7 +14,7 @@ Tên menu trên Supabase, Google và Vercel có thể thay đổi đôi chút.
    - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (khóa bắt đầu bằng `sb_publishable_`)
 3. Bấm **Deploy**. Nếu thêm hoặc sửa biến sau khi đã deploy, phải **Redeploy**.
 
-Không dùng khóa `sb_secret_` hay `service_role`: khóa đó bỏ qua mọi giới hạn quyền.
+Không dùng khóa `sb_secret_` hay `service_role` cho hai biến này: khóa đó bỏ qua mọi giới hạn quyền. Khóa `sb_secret_` chỉ dùng ở bước 7.
 
 ## 3. Khai báo địa chỉ website
 Trong Supabase, mở **Authentication > URL Configuration**. Thay địa chỉ bên dưới bằng địa chỉ Vercel thật của bạn:
@@ -43,6 +43,19 @@ Phần này cần học viên đăng nhập để đếm lượt mỗi ngày, n�
 2. Trên Vercel, thêm biến `GEMINI_API_KEY`, đánh dấu **Sensitive**, rồi **Redeploy**. Không đặt tên có `NEXT_PUBLIC_` vì khi đó ai cũng xem được khóa.
 
 Google yêu cầu người dùng từ 18 tuổi. Với gói miễn phí, Google có thể dùng nội dung trò chuyện để cải thiện sản phẩm. Trang trò chuyện đã ghi rõ hai điều này.
+
+## 7. Bật email nhắc giữ chuỗi
+Mỗi ngày khoảng 20 giờ (giờ Việt Nam, có thể trễ tới gần 21 giờ), website gửi một thư cho người đã bật nhắc, đang có chuỗi và hôm đó chưa học. Vercel tự gọi `/api/nhac-hoc` theo `vercel.json`.
+1. Trong Supabase, mở **SQL Editor**, chạy `supabase/migrations/0010_nhac_hoc.sql`.
+2. Trong tài khoản Google dùng để gửi thư, bật **Xác minh 2 bước**, rồi vào https://myaccount.google.com/apppasswords tạo một **Mật khẩu ứng dụng** gồm 16 chữ.
+3. Trên Vercel, thêm bốn biến, đều đánh dấu **Sensitive**, rồi **Redeploy**. Không đặt tên có `NEXT_PUBLIC_`:
+   - `GMAIL_USER`: địa chỉ Gmail gửi thư
+   - `GMAIL_APP_PASSWORD`: mật khẩu ứng dụng vừa tạo
+   - `SUPABASE_SECRET_KEY`: khóa bắt đầu bằng `sb_secret_` trong Supabase, **Project Settings > API Keys**
+   - `CRON_SECRET`: một chuỗi ngẫu nhiên dài, tự đặt
+4. Thử ngay: trên Vercel, mở **Settings > Cron Jobs**, bấm **Run**.
+
+Khi chưa đủ bốn biến, trang vẫn chạy bình thường và ghi rõ phần nhắc chưa được bật.
 
 ## Chạy trên máy
 Chép `.env.example` thành `.env.local`, điền hai giá trị ở bước 2, rồi chạy `npm run dev`.

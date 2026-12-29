@@ -61,7 +61,7 @@ export function Dialogue({ lines, id, scene, mark }: { lines: Line[]; id: string
                     <img src={pic.item} alt="" width={640} height={360} loading="lazy" />
                     <figcaption>
                       <span className="object-en" lang="en">{pic.en}</span>
-                      <span>{pic.vi}</span>
+                      <span lang="vi">{pic.vi}</span>
                       <button className="toggle" onClick={() => speak([{ id: "object", text: pic.en }], rate)}><SpeakerHighIcon aria-hidden /> Nghe từ này</button>
                     </figcaption>
                   </figure>

@@ -17,6 +17,7 @@ export default function Page() {
         <li>Nếu bạn đăng nhập bằng Google, website nhận tên, email và ảnh đại diện từ Google. Website không xem được Gmail, danh bạ, tệp hay mật khẩu Google của bạn.</li>
         <li>Website lưu tiến độ, từ đã học, điểm luyện tập, lộ trình, thời gian học và số lượt dùng AI mỗi ngày, để bạn học tiếp được trên máy khác.</li>
         <li>Nếu bạn điền hồ sơ, website lưu biệt danh, số điện thoại, tiểu sử, đường dẫn mạng xã hội, ảnh đại diện và ảnh nền. Các phần này không bắt buộc. Học viên khác không xem được, nhưng người vận hành website có thể xem trong cơ sở dữ liệu.</li>
+        <li>Nếu bạn bật nhắc học, website dùng email của bạn để gửi tối đa một thư nhắc mỗi ngày qua Gmail. Bạn tắt được bất cứ lúc nào trong trang Việc học của bạn.</li>
         <li>Trình duyệt lưu cookie để giữ bạn ở trạng thái đăng nhập.</li>
       </ul>
       <p>Người quản trị website xem được email, ngày tham gia và tiến độ học của học viên.</p>

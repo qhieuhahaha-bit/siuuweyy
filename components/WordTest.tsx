@@ -66,14 +66,14 @@ export function WordTest({ words, pool, mode, repeat = true, onAnswer, onDone }:
     <div className="word-test">
       <p className="count">{q.again ? "Hỏi lại từ vừa sai, còn" : "Còn"} {queue.length} từ</p>
       <h3 ref={title} tabIndex={-1}>{ask}</h3>
-      {q.mode === "recall" && <p className="test-ask">{w.vi}</p>}
+      {q.mode === "recall" && <p className="test-ask" lang="vi">{w.vi}</p>}
       {q.mode === "mean" && <p className="test-ask" lang="en">{w.en} <span className="ipa">{w.ipa}</span></p>}
       {q.mode !== "recall" && <div className="controls"><button className="toggle" onClick={() => void say(w)}><SpeakerHighIcon weight="fill" aria-hidden /> Nghe</button>{q.mode === "listen" && result && <button className="toggle" onClick={() => sayAll(w)}>Nghe cả câu ví dụ</button>}</div>}
       {q.mode === "mean" ? (
         <div className="options">
           {q.options.map((o) => {
             const state = !result ? undefined : o === w.vi ? "right" : o === result.given ? "wrong" : "off";
-            return <button key={o} data-state={state} aria-disabled={!!result} onClick={() => answer(o)}>{o}{state === "right" && <span><CheckCircleIcon weight="fill" aria-hidden /> Đúng</span>}{state === "wrong" && o !== none && <span><XCircleIcon weight="fill" aria-hidden /> Chưa đúng</span>}</button>;
+            return <button key={o} data-state={state} aria-disabled={!!result} onClick={() => answer(o)}>{o === none ? o : <span className="as-text" lang="vi">{o}</span>}{state === "right" && <span><CheckCircleIcon weight="fill" aria-hidden /> Đúng</span>}{state === "wrong" && o !== none && <span><XCircleIcon weight="fill" aria-hidden /> Chưa đúng</span>}</button>;
           })}
         </div>
       ) : (
@@ -89,7 +89,7 @@ export function WordTest({ words, pool, mode, repeat = true, onAnswer, onDone }:
             <div>
               <h3>{result.right ? "Đúng rồi" : "Chưa đúng"}</h3>
               {result.twin && <p>“{result.given.trim()}” đọc giống hệt “{w.en}”. Từ của hôm nay là “{w.en}”.</p>}
-              <p><b lang="en">{w.en}</b> <span className="ipa">{w.ipa}</span> {w.vi}</p>
+              <p><b lang="en">{w.en}</b> <span className="ipa">{w.ipa}</span> <span lang="vi">{w.vi}</span></p>
               <p lang="en">{w.ex}</p>
               <p className="vi">{w.exVi}</p>
             </div>

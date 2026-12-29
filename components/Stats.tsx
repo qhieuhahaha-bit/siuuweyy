@@ -2,13 +2,14 @@
 import { ArrowRightIcon, BookOpenIcon, CalendarCheckIcon, CardsIcon } from "@phosphor-icons/react";
 import Link from "next/link";
 import { useState } from "react";
-import { secondsOn, useActivity } from "@/lib/activity";
+import { secondsOn } from "@/lib/activity";
 import { useUser } from "@/lib/auth";
 import type { Stage } from "@/lib/curriculum";
 import { dateText, weekdayNames, weekdayOf } from "@/lib/plan";
 import { currentDay, usePlan } from "@/lib/plan-store";
 import { useDone } from "@/lib/progress";
-import { mondayOf, streak } from "@/lib/streak";
+import { mondayOf } from "@/lib/streak";
+import { useStreak } from "@/lib/streak-store";
 import { today, useMemory } from "@/lib/words";
 import { PlanTabs } from "./PlanTabs";
 import { Scene } from "./Scene";
@@ -21,22 +22,13 @@ export function Stats({ stages }: { stages: Stage[] }) {
   const plan = usePlan();
   const done = useDone();
   const memory = useMemory();
-  const days = useActivity();
+  const { days, run } = useStreak();
   const [back, setBack] = useState(0);
   if (plan === undefined) return <><Scene art="lo-trinh"><h1>Tiến độ</h1></Scene><PlanTabs /><p className="lead" role="status">Đang mở tiến độ của bạn.</p></>;
 
   const now = today();
   const words = Object.values(memory);
   const due = words.filter((m) => m[1] <= now).length;
-  const toDay = (ms: number) => Math.floor((ms - new Date(ms).getTimezoneOffset() * 60000) / 86400000);
-  // Ngày có học: học ít nhất một phút, có ôn từ, hoặc xong một buổi
-  const active = new Set([
-    ...Object.keys(days).map(Number).filter((d) => secondsOn(days, d) >= 60),
-    ...words.map((m) => toDay(m[2])),
-    ...Object.values(plan?.finish ?? {}),
-  ].filter((d) => d <= now));
-  const run = streak(active, now, (d) => !!plan && !plan.answers.weekdays.includes(weekdayOf(d)));
-
   // Bài đang học dở: theo lộ trình nếu có, không thì bài đầu tiên chưa học
   const units = stages.flatMap((s) => s.units);
   const ticked = new Set(plan?.days.flatMap((d, i) => d.filter((_, j) => plan.ticks.includes(`${i}.${j}`))));

@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import { faceOf, useProfile } from "@/lib/profile";
 import { signOut } from "@/lib/sign-out";
 import { Face } from "./Face";
+import { LangPicker } from "./LangPicker";
 
 /** Nút Hồ sơ. Bấm thì mở trang hồ sơ; rê chuột hoặc dùng phím Tab thì hiện bảng nhanh. */
 export function UserMenu({ user }: { user: User }) {
@@ -36,7 +37,7 @@ export function UserMenu({ user }: { user: User }) {
   return (
     <div className="user-menu"
       onPointerEnter={(e) => e.pointerType === "mouse" && show(true, 60)}
-      onPointerLeave={(e) => e.pointerType === "mouse" && show(false, 220)}
+      onPointerLeave={(e) => e.pointerType === "mouse" && !(document.activeElement instanceof HTMLSelectElement && e.currentTarget.contains(document.activeElement)) && show(false, 220)}
       onFocus={(e) => e.target.matches(":focus-visible") && show(true, 0)}
       onBlur={(e) => !e.currentTarget.contains(e.relatedTarget) && show(false, 0)}
       onKeyDown={(e) => {
@@ -55,7 +56,7 @@ export function UserMenu({ user }: { user: User }) {
           <ul>
             <li><Link href="/ho-so#cai-dat"><GearSixIcon aria-hidden /> Cài đặt</Link></li>
             <li><Link href="/tai-khoan"><ChartLineUpIcon aria-hidden /> Việc học của bạn</Link></li>
-            <li><p><GlobeSimpleIcon aria-hidden /> Ngôn ngữ <span>Tiếng Việt</span></p></li>
+            <li><div><GlobeSimpleIcon aria-hidden /> Ngôn ngữ <LangPicker /></div></li>
             <li><Link href="/lien-he"><EnvelopeSimpleIcon aria-hidden /> Liên hệ</Link></li>
             <li><button className="leave" onClick={leave} disabled={leaving}><SignOutIcon aria-hidden /> {leaving ? "Đang đăng xuất" : "Đăng xuất"}</button></li>
           </ul>

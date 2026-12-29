@@ -13,6 +13,7 @@ import { samples, take, toWav, type Taking } from "@/lib/record";
 import { shadowWords } from "@/lib/shadow-words";
 import { setScore, useScores } from "@/lib/scores";
 import { clipUrl, compare, perWord, ripple, speak, stopSpeaking, useSpeakingId } from "@/lib/speech";
+import { getLang } from "@/lib/lang";
 import { castDialogue, hash, type Role } from "@/lib/voices";
 import type { Vocab } from "@/lib/words";
 import { Dialogue } from "./Dialogue";
@@ -312,7 +313,7 @@ function Coach({ ai, id, line, wav }: { ai: boolean; id: string; line: number; w
   const ask = async () => {
     setState({ busy: true });
     try {
-      const r = await fetch("/api/nhan-xet", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id, line, audio: wav }) });
+      const r = await fetch("/api/nhan-xet", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ id, line, lang: getLang(), audio: wav }) });
       const d = await r.json();
       setState(r.ok ? { text: d.text } : { error: d.error });
     } catch {

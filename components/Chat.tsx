@@ -3,6 +3,7 @@ import { AirplaneTiltIcon, BedIcon, BriefcaseIcon, ChatsCircleIcon, CoffeeIcon, 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { useUser } from "@/lib/auth";
+import { getLang } from "@/lib/lang";
 import { dailyLimit, levels, maxLength, scenes, splitReply, type Turn } from "@/lib/chat";
 import { listen, useCanListen, type Recognition } from "@/lib/listen";
 import { finishTask, usePlan } from "@/lib/plan-store";
@@ -91,7 +92,7 @@ export function Chat({ ready }: { ready: boolean }) {
     setBusy(true);
     stopSpeaking();
     try {
-      const r = await fetch("/api/tro-chuyen", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ scene: scene.id, level, turns: next.slice(-40) }) });
+      const r = await fetch("/api/tro-chuyen", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ scene: scene.id, level, lang: getLang(), turns: next.slice(-40) }) });
       const data = await r.json();
       if (!r.ok) throw new Error(data.error);
       setTalks((t) => ({ ...t, [scene.id]: [...next, { role: "model", text: data.text }] }));

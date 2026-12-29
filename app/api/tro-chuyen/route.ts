@@ -31,8 +31,9 @@ export async function POST(request: Request) {
 
   const left = await takeTurn();
   if (typeof left !== "number") return left;
+  const said = body?.lang === "en" ? rules.replace("a very short reason in Vietnamese", "a very short reason in simple English") : rules;
   return askGemini(
-    `${rules}\n- ${level.en}\n\nRole: ${scene.en} You already said: "${scene.open}"`,
+    `${said}\n- ${level.en}\n\nRole: ${scene.en} You already said: "${scene.open}"`,
     turns.map((t) => ({ role: t.role, parts: [{ text: t.text }] })),
     left,
   );

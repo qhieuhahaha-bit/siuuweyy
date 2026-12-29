@@ -17,5 +17,5 @@ export async function POST(request: Request) {
   if (!line || typeof audio !== "string" || audio.length < 4000 || audio.length > 700000 || !/^[A-Za-z0-9+/]+=*$/.test(audio)) return say("Bản ghi chưa hợp lệ. Hãy ghi lại câu này.", 400);
   const left = await takeTurn();
   if (typeof left !== "number") return left;
-  return askGemini(rules, [{ role: "user", parts: [{ text: `Target sentence: "${line.en}"` }, { inlineData: { mimeType: "audio/wav", data: audio } }] }], left);
+  return askGemini(body?.lang === "en" ? rules.replace("Answer in Vietnamese", "Answer in simple English") : rules, [{ role: "user", parts: [{ text: `Target sentence: "${line.en}"` }, { inlineData: { mimeType: "audio/wav", data: audio } }] }], left);
 }
