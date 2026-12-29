@@ -8,7 +8,7 @@ Tên menu trên Supabase, Google và Vercel có thể thay đổi đôi chút.
 2. Mở **SQL Editor**, dán toàn bộ file `supabase/cai-dat.sql`, bấm **Run**. File này gộp `0001` đến `0008` và chỉ dùng cho dự án mới, chạy một lần. Kết quả đúng là `so_bang` 8 và `so_bai` 48. Dự án đã chạy vài file trước đó thì chạy tiếp từng file còn thiếu trong `supabase/migrations`, theo thứ tự.
 
 ## 2. Đưa website lên Vercel
-1. Vào Vercel, chọn **Add New > Project**, chọn repo này. Đặt tên dự án `ronalhieuvagiaotiep`.
+1. Vào Vercel, chọn **Add New > Project**, chọn repo này. Tên miền đặt trong **Settings > Domains**: `giaotiepcungronalhieu.vercel.app`.
 2. Trong **Environment Variables**, thêm hai giá trị lấy từ Supabase (**Project Settings > API Keys** và **Data API**):
    - `NEXT_PUBLIC_SUPABASE_URL`
    - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (khóa bắt đầu bằng `sb_publishable_`)
@@ -18,8 +18,8 @@ Không dùng khóa `sb_secret_` hay `service_role`: khóa đó bỏ qua mọi gi
 
 ## 3. Khai báo địa chỉ website
 Trong Supabase, mở **Authentication > URL Configuration**. Thay địa chỉ bên dưới bằng địa chỉ Vercel thật của bạn:
-- **Site URL**: `https://ronalhieuvagiaotiep.vercel.app`
-- **Redirect URLs**: thêm `https://ronalhieuvagiaotiep.vercel.app/auth/callback**` và `http://localhost:3000/auth/callback**`
+- **Site URL**: `https://giaotiepcungronalhieu.vercel.app`
+- **Redirect URLs**: thêm `https://giaotiepcungronalhieu.vercel.app/auth/callback**` và `http://localhost:3000/auth/callback**`
 
 ## 4. Đăng nhập bằng Google
 1. Trong Supabase, mở **Authentication**, phần nhà cung cấp đăng nhập, chọn **Google** và chép **Callback URL** (kết thúc bằng `/auth/v1/callback`).
