@@ -1,29 +1,18 @@
 "use client";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import { useEffect, useState } from "react";
-import { authMessage, useUser } from "@/lib/auth";
+import { useUser } from "@/lib/auth";
 import type { Stage } from "@/lib/curriculum";
 import { pictureOf } from "@/lib/pictures";
 import { useDone } from "@/lib/progress";
-import { supabase } from "@/lib/supabase/client";
 import { authReady } from "@/lib/supabase/config";
 import { today, useMemory } from "@/lib/words";
 import { TodayCard } from "./MyPlan";
 
-/** Trang cá nhân. Khách cũng xem được tiến độ đang lưu trên trình duyệt. */
+/** Việc học của người dùng. Khách cũng xem được tiến độ đang lưu trên trình duyệt. */
 export function Account({ stages, saved }: { stages: Stage[]; saved: boolean }) {
-  const router = useRouter();
   const user = useUser();
   const done = useDone();
   const memory = useMemory();
-  const [error, setError] = useState("");
-  const [leaving, setLeaving] = useState(false);
-  const [admin, setAdmin] = useState(false);
-  useEffect(() => {
-    if (user) void supabase()!.rpc("is_admin").then(({ data }) => setAdmin(data === true));
-    else setAdmin(false);
-  }, [user]);
 
   const lessons = stages.flatMap((s) => s.units).flatMap((u) => u.lessons);
   const next = lessons.find((l) => !done.includes(l.slug));
@@ -31,14 +20,6 @@ export function Account({ stages, saved }: { stages: Stage[]; saved: boolean }) 
   const learned = Object.keys(memory);
   const known = learned.filter((w) => memory[w][0] > 0).length;
   const due = learned.filter((w) => memory[w][1] <= today()).length;
-  const signOut = async () => {
-    setLeaving(true);
-    const { error } = await supabase()!.auth.signOut({ scope: "local" });
-    if (error) {
-      setError(authMessage(error));
-      setLeaving(false);
-    } else router.replace("/");
-  };
 
   return (
     <>
@@ -93,11 +74,7 @@ export function Account({ stages, saved }: { stages: Stage[]; saved: boolean }) 
         <section className="my-words">
           <h2>Tài khoản</h2>
           <p className="small">Tiến độ được lưu theo tài khoản, nên bạn học tiếp được trên máy khác.</p>
-          <div className="controls">
-            <button className="toggle" onClick={signOut} disabled={leaving}>{leaving ? "Đang đăng xuất" : "Đăng xuất"}</button>
-            {admin && <Link className="link" href="/quan-tri">Mở trang quản trị</Link>}
-          </div>
-          {error && <p className="notice notice-error" role="alert">{error}</p>}
+          <div className="controls"><Link className="toggle" href="/ho-so">Mở hồ sơ và cài đặt</Link></div>
         </section>
       )}
     </>

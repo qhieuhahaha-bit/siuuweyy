@@ -14,7 +14,7 @@ select id from auth.users where email = 'email-cua-ban@gmail.com';
 
 Nếu dùng đăng ký bằng email và mật khẩu, hãy bật xác nhận email trước khi cấp quyền, hoặc dùng tài khoản Google.
 
-4. Mở trang **Tài khoản**, bấm **Mở trang quản trị**.
+4. Mở trang **Hồ sơ**, trong phần **Cài đặt** bấm **Mở trang quản trị**.
 
 Để thu lại quyền:
 

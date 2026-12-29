@@ -8,6 +8,7 @@ import { isPractice } from "@/lib/practice";
 import { watchProgress } from "@/lib/progress";
 import { Glider } from "./Glider";
 import { Logo } from "./Logo";
+import { UserMenu } from "./UserMenu";
 
 const links = [
   { href: "/", label: "Trang chủ" },
@@ -30,7 +31,7 @@ export function Header() {
       <div className="head-tools">
         <Link className="round" href="/tu-vung#tim-tu" aria-label="Tìm từ vựng"><MagnifyingGlassIcon aria-hidden /></Link>
         {user ? (
-          <Link className="pill" href="/tai-khoan">Hồ sơ <span className="pill-end" aria-hidden>{(user.email ?? "?")[0].toUpperCase()}</span></Link>
+          <UserMenu user={user} />
         ) : (
           <Link className="pill" href="/dang-nhap" data-wait={user === undefined ? "" : undefined}>Đăng nhập <span className="pill-end"><ArrowRightIcon aria-hidden /></span></Link>
         )}
