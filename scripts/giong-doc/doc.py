@@ -1,13 +1,16 @@
 """Thu giọng cho mọi câu trong danh sách bằng Kokoro-82M (giấy phép Apache 2.0), lưu vào public/giong. Bỏ qua câu đã có.
 
-python scripts/giong-doc/doc.py cau.jsonl model.onnx thu-muc-giong [so-tien-trinh]
+python scripts/giong-doc/doc.py cau.jsonl model-nn.onnx thu-muc-giong [so-tien-trinh]
 Cần: pip install onnxruntime kokoro-onnx misaki spacy lameenc numpy pyworld. Trọng số và giọng: hexgrad/Kokoro-82M.
+model-nn.onnx là mô hình đã qua nhan-nha.py.
 """
 import json, os, sys
 from multiprocessing import Pool
 import numpy as np
 
 SR = 24000
+# tên giọng trong lib/voices.ts: (giọng Kokoro, độ nhấn nhá, nhân cao độ)
+VOICE = {"nu": ("af_heart", 5.0, 1), "nu-tram": ("af_heart", 5.0, 0.87), "nam": ("am_fenrir", 5.0, 1), "nam-tram": ("am_fenrir", 5.0, 0.87)}
 OUT = os.path.join(os.path.dirname(__file__), "../../public/giong")
 
 
@@ -71,12 +74,13 @@ def last_word(a):
 def one(x):
     import lameenc
     s, t, folder, cache = K
-    v = x.get("how", {}).get("voice", x["voice"])
+    v, sway, shift = VOICE[x["voice"]]
+    v = x.get("how", {}).get("voice", v)
     if v not in cache:
         cache[v] = np.fromfile(f"{folder}/{v}.bin", dtype=np.float32).reshape(-1, 1, 256)
     how = x.get("how", {})  # cách đọc đã nghe kiểm cho từng từ đơn, xem tu-don.json
     ids = t.tokenize(how.get("lead", "") + x["ph"])
-    a = s.run(None, {"input_ids": np.array([[0, *ids, 0]], np.int64), "style": cache[v][how.get("style", len(ids))], "speed": np.array([how.get("speed", x["speed"])], np.float32)})[0].reshape(-1)
+    a = s.run(None, {"input_ids": np.array([[0, *ids, 0]], np.int64), "style": cache[v][how.get("style", len(ids))], "speed": np.array([how.get("speed", x["speed"])], np.float32), "sway": np.array([sway], np.float32), "shift": np.array([shift], np.float32)})[0].reshape(-1)
     if "lead" in how:
         a = last_word(a)
     a = tidy(rise(a) if x.get("up") else a)
@@ -98,7 +102,7 @@ if __name__ == "__main__":
     words = json.load(open(os.path.join(os.path.dirname(__file__), "tu-don.json"), encoding="utf8"))
     for x in todo:
         x["ph"] = phonemes(x["text"])
-        if x["voice"] == "af_heart" and x["speed"] == 0.85 and " " not in x["text"]:
+        if x["voice"] == "nu" and x["speed"] == 0.85 and " " not in x["text"]:
             x["how"] = words.get(x["text"], {"lead": "ðə wˈɜɹd ɪz: ", "speed": 0.85})
     print(len(todo), "câu cần thu", flush=True)
     total = 0

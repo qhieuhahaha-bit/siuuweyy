@@ -14,7 +14,7 @@ import { shadowWords } from "@/lib/shadow-words";
 import { setScore, useScores } from "@/lib/scores";
 import { clipUrl, compare, perWord, ripple, speak, stopSpeaking, useSpeakingId } from "@/lib/speech";
 import { getLang } from "@/lib/lang";
-import { castDialogue, hash, type Role } from "@/lib/voices";
+import { castDialogue, type Role } from "@/lib/voices";
 import type { Vocab } from "@/lib/words";
 import { Dialogue } from "./Dialogue";
 import { Library, Long } from "./Library";
@@ -28,7 +28,7 @@ type Lesson = { id: string; title: string; lines: Say[]; source?: { title: strin
 
 function short(id: string): Lesson {
   const s = shortShadow(id)!;
-  const roles = castDialogue(s.lines.map((l) => l.who), (who) => personGender(who, who === s.lines[0].who), hash(s.id));
+  const roles = castDialogue(s.lines.map((l) => l.who), (who) => personGender(who, who === s.lines[0].who));
   return { ...s, lines: s.lines.map((l) => ({ ...l, as: roles[l.who], src: clipUrl(l.en, roles[l.who]) })) };
 }
 

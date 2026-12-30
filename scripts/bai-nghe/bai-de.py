@@ -10,7 +10,7 @@ sys.path.insert(0, R + "scripts/giong-doc")
 import doc
 from phien_am import phonemes
 O = R + "public/bai-nghe/"
-VOICE = {"f": ["af_heart", "af_bella", "af_sarah"], "m": ["am_michael", "am_fenrir", "am_puck"]}
+VOICE = {"f": "nu", "m": "nam"}
 RATE = 24000
 # tốc độ đọc, nghỉ khi đổi người, nghỉ khi cùng một người: bài khó đọc gần tốc độ thật
 PACE = {"a1": (0.76, 0.75, 0.9), "b1": (0.88, 0.75, 0.75), "b2": (0.92, 0.75, 0.7), "c1": (0.95, 0.75, 0.7)}
@@ -47,14 +47,15 @@ if __name__ == "__main__":
     doc.OUT = os.path.join(sys.argv[2], "bai-de")
     os.makedirs(doc.OUT, exist_ok=True)
     todo, name = [], {}
-    for n, (i, _, S, band) in enumerate(L):
+    for i, _, S, band in L:
         pace = PACE[band][0]
+        solo = len({s[0] for s in S}) == 1  # một người kể thì dùng giọng chung
         for k, (g, en, _) in enumerate(S):
-            v = VOICE[g][n % 3]
+            v = "nu" if solo else VOICE[g]
             name[i, k] = f"{hashlib.md5((en + v + str(pace)).encode()).hexdigest()[:12]}"
             # câu hỏi có/không thì lên giọng ở cuối
             up = en.endswith("?") and not re.match(r"(?i)(oh, |good\. |and |so, |then |sure\. |really\? |hi, \w+\. )*(what|when|where|why|who|how)\b", re.split(r"(?<=[.!?]) ", en)[-1])
-            todo.append(dict(file=name[i, k], voice=v, speed=pace * (0.94 if g == "m" else 1), text=en, ph=phonemes(en), **({"up": True} if up else {})))
+            todo.append(dict(file=name[i, k], voice=v, speed=pace * (0.94 if v == "nam" else 1), text=en, ph=phonemes(en), **({"up": True} if up else {})))
     todo = [x for x in todo if not os.path.exists(f"{doc.OUT}/{x['file']}.mp3")]
     with doc.Pool(4, doc.start, sys.argv[1:3]) as p:
         list(p.imap_unordered(doc.one, todo, 4))

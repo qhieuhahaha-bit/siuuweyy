@@ -8,7 +8,7 @@ import { finishTask } from "@/lib/plan-store";
 import { setScore, useScores } from "@/lib/scores";
 import { shadowWords } from "@/lib/shadow-words";
 import { clipUrl, compare, speak, stopSpeaking, useSpeakingId } from "@/lib/speech";
-import { dictationRole } from "@/lib/voices";
+import { mainRole } from "@/lib/voices";
 import type { Vocab } from "@/lib/words";
 import { Library, Long } from "./Library";
 import { useMarks, Words } from "./Words";
@@ -40,9 +40,8 @@ function Practice({ d, words, next, nextTitle }: { d: Dictation; words?: (Vocab 
   const speaking = useSpeakingId();
   useEffect(() => stopSpeaking, []);
   const s = d.segments[i];
-  const role = dictationRole(d.voice, d.id);
   const marks = useMarks(d.segments[0].mark ? "" : d.id);
-  const written = (x: Segment) => { const src = x.src ?? clipUrl(x.en, role); return <Words en={x.en} src={src} mark={x.mark ?? marks(x.en, src)} ipa={ipa} />; };
+  const written = (x: Segment) => { const src = x.src ?? clipUrl(x.en, mainRole); return <Words en={x.en} src={src} mark={x.mark ?? marks(x.en, src)} ipa={ipa} />; };
   const [ipa, setIpa] = useState(true);
   const ipaButton = <button type="button" className="toggle" aria-pressed={ipa} onClick={() => setIpa(!ipa)}>Hiện cách đọc</button>;
   const checked = done[i];
@@ -53,12 +52,12 @@ function Practice({ d, words, next, nextTitle }: { d: Dictation; words?: (Vocab 
 
   useEffect(() => { if (all) finishTask(`c:${d.id}`); }, [all, d.id]);
 
-  const play = (n: number) => (speaking === `nc${n}` ? stopSpeaking() : speak([{ id: `nc${n}`, text: d.segments[n].en, as: role, src: d.segments[n].src, at: d.segments[n].at }], slow ? 0.65 : 0.95));
+  const play = (n: number) => (speaking === `nc${n}` ? stopSpeaking() : speak([{ id: `nc${n}`, text: d.segments[n].en, as: mainRole, src: d.segments[n].src, at: d.segments[n].at }], slow ? 0.65 : 0.95));
   const move = (n: number, listen = false) => {
     stopSpeaking();
     setI(n);
     requestAnimationFrame(() => input.current?.focus({ preventScroll: true }));
-    if (listen) speak([{ id: `nc${n}`, text: d.segments[n].en, as: role, src: d.segments[n].src, at: d.segments[n].at }], slow ? 0.65 : 0.95);
+    if (listen) speak([{ id: `nc${n}`, text: d.segments[n].en, as: mainRole, src: d.segments[n].src, at: d.segments[n].at }], slow ? 0.65 : 0.95);
   };
   const go = (n: number) => {
     stopSpeaking();
@@ -127,7 +126,7 @@ function Practice({ d, words, next, nextTitle }: { d: Dictation; words?: (Vocab 
       )}
       {step === 1 && (
         <>
-          <div className="controls"><button className="btn" onClick={() => (speaking ? stopSpeaking() : speak(d.segments.map((x, n) => ({ id: `nc${n}`, text: x.en, as: role, src: x.src, at: x.at })), slow ? 0.65 : 0.95))}>{speaking ? <><StopIcon weight="fill" aria-hidden /> Dừng</> : <><SpeakerHighIcon weight="fill" aria-hidden /> Nghe cả bài</>}</button>{ipaButton}</div>
+          <div className="controls"><button className="btn" onClick={() => (speaking ? stopSpeaking() : speak(d.segments.map((x, n) => ({ id: `nc${n}`, text: x.en, as: mainRole, src: x.src, at: x.at })), slow ? 0.65 : 0.95))}>{speaking ? <><StopIcon weight="fill" aria-hidden /> Dừng</> : <><SpeakerHighIcon weight="fill" aria-hidden /> Nghe cả bài</>}</button>{ipaButton}</div>
           <ol className="whole">{d.segments.map((x, n) => <li key={n} data-on={speaking === `nc${n}`}><span className="rule-en">{written(x)}</span>{x.vi && <span className="vi">{x.vi}</span>}</li>)}</ol>
           <div className="controls">{words?.length ? <button className="btn" onClick={() => go(2)}>Học từ mới <ArrowRightIcon aria-hidden /></button> : <button className="btn" onClick={next}>Bài tiếp: {nextTitle} <ArrowRightIcon aria-hidden /></button>}</div>
         </>

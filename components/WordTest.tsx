@@ -2,7 +2,7 @@
 import { CheckCircleIcon, SpeakerHighIcon, XCircleIcon } from "@phosphor-icons/react";
 import { useEffect, useRef, useState } from "react";
 import { clipUrl, playWord, speak, stopSpeaking } from "@/lib/speech";
-import { roleFor, wordText } from "@/lib/voices";
+import { mainRole, wordText } from "@/lib/voices";
 import { loadMarks, shuffle, type Vocab } from "@/lib/words";
 
 /** recall: nhìn nghĩa, tự nhớ rồi gõ từ. mean: chọn nghĩa đúng. listen: nghe rồi gõ lại. */
@@ -12,7 +12,7 @@ const same = (s: string) => s.toLowerCase().replace(/[’‘]/g, "'").replace(/[
 async function say(w: Vocab) {
   const text = wordText(w);
   const at = await loadMarks().then((m) => m[w.en]).catch(() => undefined);
-  if (at) void playWord("tu", w.en, clipUrl(text, roleFor(text)), at[0] / 100, at[1] / 100 - 0.03);
+  if (at) void playWord("tu", w.en, clipUrl(text, mainRole), at[0] / 100, at[1] / 100 - 0.03);
   else speak([{ id: "tu", text: w.en, live: true }], 0.85);
 }
 const sayAll = (w: Vocab) => speak([{ id: "tu", text: wordText(w) }], 0.85);

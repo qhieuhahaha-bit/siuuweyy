@@ -8,7 +8,7 @@ import { dailyLimit, levels, maxLength, scenes, shownSoFar, splitReply, startsWi
 import { listen, useCanListen, type Listening } from "@/lib/listen";
 import { finishTask, usePlan } from "@/lib/plan-store";
 import { speak, stopSpeaking, useSpeakingId } from "@/lib/speech";
-import { roleFor } from "@/lib/voices";
+import { mainRole } from "@/lib/voices";
 
 type Scene = (typeof scenes)[number];
 const icons: Record<Scene["id"], typeof CoffeeIcon> = {
@@ -54,7 +54,7 @@ export function Chat({ ready }: { ready: boolean }) {
     list.current?.scrollTo({ top: list.current.scrollHeight });
   }, [turns.length, size, busy, scene]);
 
-  const read = (say: string, n: number) => speak([{ id: `ai${n}`, text: say, as: roleFor(scene.id), live: say !== scene.open }], 0.9);
+  const read = (say: string, n: number) => speak([{ id: `ai${n}`, text: say, as: mainRole, live: say !== scene.open }], 0.9);
   const choose = (s: Scene) => {
     if (s.id === scene.id) return;
     rec.current?.abort();

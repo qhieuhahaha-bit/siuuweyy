@@ -8,11 +8,11 @@ import { listen, micErrors, useCanListen, type Listening } from "@/lib/listen";
 import { samples, take, type Taking } from "@/lib/record";
 import { percent, setScore, useScores } from "@/lib/scores";
 import { compare, speak, stopSpeaking, toWords } from "@/lib/speech";
-import { roleFor, softRole } from "@/lib/voices";
+import { mainRole } from "@/lib/voices";
 import { Stars } from "./ScoreCard";
 
-const hearWord = (w: string) => speak([{ id: "bai-tap", text: soundText(w), as: softRole }], 0.85);
-const hearLine = (show: string) => { const t = ruleText(show); speak([{ id: "bai-tap", text: t, as: roleFor(t) }], 0.9); };
+const hearWord = (w: string) => speak([{ id: "bai-tap", text: soundText(w), as: mainRole }], 0.85);
+const hearLine = (show: string) => { const t = ruleText(show); speak([{ id: "bai-tap", text: t, as: mainRole }], 0.9); };
 export const mark = (t: string) => t.split("*").map((p, i) => (i % 2 ? <b key={i}>{p}</b> : p));
 const clean = (w: string) => w.replace(/[*↗↘]/g, "");
 type Verdict = { ok: boolean; note: React.ReactNode };

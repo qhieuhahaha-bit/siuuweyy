@@ -1,7 +1,7 @@
 /** Chọn giọng đọc có sẵn trên máy: đúng nam nữ, mỗi người trong đoạn một giọng. */
 export type Gender = "f" | "m";
-/** seed đổi giọng giữa các bài; nth là người thứ mấy cùng giới trong đoạn; soft: chọn giọng nữ dịu, dễ nghe nhất. */
-export type Role = { gender: Gender; seed: number; nth: number; soft?: boolean };
+/** nth là người thứ mấy cùng giới trong đoạn hội thoại. */
+export type Role = { gender: Gender; nth: number };
 
 // Trình duyệt không cho biết giọng nam hay nữ, chỉ có tên giọng của Windows, macOS, iOS, Edge và Chrome.
 const women = /\b(female|google us english|zira|hazel|susan|heera|linda|catherine|jenny|aria|michelle|ana|emma|ava|sonia|libby|maisie|natasha|clara|neerja|jane|nancy|sara|emily|leah|luna|molly|yan|rosa|imani|asilia|samantha|allison|zoe|nicky|joelle|noelle|karen|moira|tessa|fiona|kate|serena|martha|veena|isha|victoria|vicki)\b/i;
@@ -11,7 +11,8 @@ const odd = /\b(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|fred|ralph|jun
 
 // Giọng nữ Mỹ dịu và rõ, xếp theo thứ tự ưu tiên
 const gentle = [/\bava\b/i, /\bjenny\b/i, /\bemma\b/i, /\baria\b/i, /\bsamantha\b/i, /google us english/i, /\ballison\b/i, /\bzira\b/i];
-export const softRole: Role = { gender: "f", seed: 0, nth: 0, soft: true };
+/** Giọng chung của cả website. Chỉ nhân vật nam trong hội thoại mới dùng giọng nam. */
+export const mainRole: Role = { gender: "f", nth: 0 };
 
 export const genderOf = (name: string): Gender | null => (women.test(name) ? "f" : men.test(name) ? "m" : null);
 const accent = (v: SpeechSynthesisVoice) => (/en[-_]US/i.test(v.lang) ? 3 : /en[-_](GB|CA|AU)/i.test(v.lang) ? 2 : 0);
@@ -31,7 +32,7 @@ function pool(all: SpeechSynthesisVoice[], gender: Gender) {
 export const genders = (all: SpeechSynthesisVoice[]) => ({ any: english(all).length > 0, f: pool(all, "f").length, m: pool(all, "m").length });
 
 export function castVoice(all: SpeechSynthesisVoice[], role: Role): { voice?: SpeechSynthesisVoice; pitch: number } {
-  if (role.soft) {
+  if (role.gender === "f" && !role.nth) {
     const us = english(all).filter((v) => /en[-_]US/i.test(v.lang));
     for (const name of gentle) {
       const voice = us.find((v) => name.test(v.name));
@@ -40,7 +41,7 @@ export function castVoice(all: SpeechSynthesisVoice[], role: Role): { voice?: Sp
   }
   const list = pool(all, role.gender);
   // Hai người cùng giới mà máy chỉ có một giọng: chỉnh cao độ để vẫn phân biệt được
-  if (list.length) return { voice: list[(role.seed + role.nth) % list.length], pitch: role.nth < list.length ? 1 : role.nth % 2 ? 0.88 : 1.12 };
+  if (list.length) return { voice: list[role.nth % list.length], pitch: role.nth < list.length ? 1 : role.nth % 2 ? 0.88 : 1.12 };
   // Máy không có giọng của giới này: hạ hoặc nâng giọng đang có
   const spare = english(all)[0];
   const known = spare && genderOf(spare.name);
@@ -48,24 +49,23 @@ export function castVoice(all: SpeechSynthesisVoice[], role: Role): { voice?: Sp
   return { voice: spare, pitch: base + (role.nth % 2 ? 0.12 : 0) };
 }
 
-export const hash = (s: string) => [...s].reduce((n, c) => (n * 31 + c.charCodeAt(0)) % 9973, 7);
-export const roleFor = (key: string): Role => ({ gender: hash(key) % 2 ? "f" : "m", seed: hash(key) >> 1, nth: 0 });
-
-/** Phân vai cho cả đoạn hội thoại. */
-export function castDialogue(names: string[], genderOfPerson: (who: string) => Gender, seed: number): Record<string, Role> {
+/** Phân vai cho cả đoạn hội thoại. Bài chỉ có một người nói thì dùng giọng chung. */
+export function castDialogue(names: string[], genderOfPerson: (who: string) => Gender): Record<string, Role> {
   const count = { f: 0, m: 0 };
   const roles: Record<string, Role> = {};
+  if (new Set(names).size === 1) return { [names[0]]: mainRole };
   for (const who of names) {
     if (roles[who]) continue;
     const gender = genderOfPerson(who);
-    roles[who] = { gender, seed, nth: count[gender]++ };
+    roles[who] = { gender, nth: count[gender]++ };
   }
   return roles;
 }
 
-// Giọng thu sẵn (Kokoro). Đổi danh sách này thì phải chạy lại scripts/giong-doc.
-const studio = { f: ["af_heart", "af_bella", "af_sarah"], m: ["am_fenrir", "am_michael", "am_puck"] };
-export const studioVoice = (r: Role) => (r.soft ? "af_heart" : studio[r.gender][(r.seed + r.nth) % 3]);
+// Giọng thu sẵn (Kokoro, đã tăng nhấn nhá). Đổi danh sách này thì phải chạy lại scripts/giong-doc.
+// Người thứ hai cùng giới trong một đoạn vẫn là giọng đó nhưng trầm hơn một chút, để biết ai đang nói.
+const studio = { f: ["nu", "nu-tram"], m: ["nam", "nam-tram"] };
+export const studioVoice = (r: Role) => studio[r.gender][r.nth % 2];
 /** Tên tệp thu sẵn của một câu, tính từ chính câu đó: sửa câu thì tên đổi theo, không bao giờ phát nhầm bản cũ. */
 export function clipName(text: string, voice: string) {
   let a = 0xdeadbeef, b = 0x41c6ce57;
@@ -80,8 +80,6 @@ export function clipName(text: string, voice: string) {
 }
 /** Từ và câu ví dụ đọc liền trong một bản thu. */
 export const wordText = (w: { en: string; ex: string }) => `${w.en}. ${w.ex}`;
-export const dictationRole = (gender: Gender, id: string): Role => ({ gender, seed: hash(id), nth: 0 });
-export const speakRole = (i: number): Role => ({ gender: i % 2 ? "m" : "f", seed: i >> 1, nth: 0 });
 
 /** Cho giọng của máy bớt đều đều: đọc từng câu, câu hỏi và câu cảm lên giọng, câu kể hạ dần. */
 export function phrases(text: string) {

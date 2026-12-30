@@ -1,7 +1,7 @@
 "use client";
 import { useSyncExternalStore } from "react";
 import { audio } from "./audio";
-import { castVoice, clipName, genders, phrases, roleFor, softRole, studioVoice, type Role } from "./voices";
+import { castVoice, clipName, genders, phrases, mainRole, studioVoice, type Role } from "./voices";
 
 /** Mặt nước trên trang lắng nghe sự kiện này để gợn sóng khi có tiếng nói. */
 export const ripple = () => window.dispatchEvent(new Event("water:ripple"));
@@ -36,8 +36,6 @@ const subscribeVoices = (l: () => void) => {
   s?.addEventListener?.("voiceschanged", l);
   return () => s?.removeEventListener?.("voiceschanged", l);
 };
-/** Có ít nhất hai giọng cùng giới thì mới đổi giọng được. */
-export const useCanSwap = () => useSyncExternalStore(subscribeVoices, () => { const g = genders(synth()?.getVoices() ?? []); return g.f > 1 || g.m > 1; }, () => false);
 export const useVoiceKinds = () => useSyncExternalStore(subscribeVoices, voiceKinds, () => null);
 
 let device = false; // đã phải dùng giọng của máy vì câu nào đó chưa có bản thu
@@ -84,7 +82,7 @@ export type Spoken = { id: string; text: string; as?: Role; live?: boolean; src?
 /** Hai đoạn nằm liền nhau trong cùng một tệp thì phát tiếp luôn, giữ nguyên nhịp nghỉ của người đọc. */
 const flows = (a?: Spoken, b?: Spoken) => Boolean(a?.at && b?.at && a.src === b.src && b.at[0] >= a.at[1] - 0.05 && b.at[0] - a.at[1] < 2.5);
 /**
- * Đọc lần lượt các câu. id cho biết câu nào đang được đọc. Không nêu vai thì chọn nam hoặc nữ theo câu đầu.
+ * Đọc lần lượt các câu. id cho biết câu nào đang được đọc. Không nêu vai thì dùng giọng chung.
  * Ưu tiên bản thu có ngữ điệu trong /giong; câu chưa có bản thu thì dùng giọng của máy.
  */
 export function speak(items: Spoken[], rate = 0.95, done?: () => void) {
@@ -93,8 +91,7 @@ export function speak(items: Spoken[], rate = 0.95, done?: () => void) {
   const busy = Boolean(s?.speaking || s?.pending);
   quiet();
   s?.cancel();
-  const other = roleFor(items[0]?.text ?? "");
-  const clip = (i: number) => items[i].src ?? clipUrl(items[i].text, items[i].as ?? other);
+  const clip = (i: number) => items[i].src ?? clipUrl(items[i].text, items[i].as ?? mainRole);
 
   const next = (i: number) => {
     if (me !== run) return;
@@ -157,7 +154,7 @@ export function speak(items: Spoken[], rate = 0.95, done?: () => void) {
     if (me !== run) return;
     const all = s.getVoices();
     const local = all.filter((v) => v.localService);
-    const { voice, pitch } = castVoice(offline && local.length ? local : all, items[i].as ?? other);
+    const { voice, pitch } = castVoice(offline && local.length ? local : all, items[i].as ?? mainRole);
     const list = phrases(items[i].text);
     const u = (current = new SpeechSynthesisUtterance(list[part].t));
     if (voice) u.voice = voice;
@@ -185,7 +182,7 @@ export async function playWord(id: string, word: string, src: string, from: numb
   stopSpeaking();
   const me = run;
   const machine = () => me === run && speak([{ id, text: word, live: true }]);
-  if (from < 0 || to <= from) return speak([{ id, text: loneWord(word), as: softRole }]);
+  if (from < 0 || to <= from) return speak([{ id, text: loneWord(word), as: mainRole }]);
   const ctx = audio();
   void ctx.resume(); // phải gọi ngay trong lúc bấm, nếu không iPhone chặn tiếng
   set(id);

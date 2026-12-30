@@ -8,7 +8,7 @@ import { createPlan, usePlan } from "@/lib/plan-store";
 import { useDone } from "@/lib/progress";
 import { speak, stopSpeaking } from "@/lib/speech";
 import { wordSets } from "@/lib/vocabulary-index";
-import { softRole } from "@/lib/voices";
+import { mainRole } from "@/lib/voices";
 import { loadAll, today, useMemory } from "@/lib/words";
 import { dayMinutes, viewTask } from "./PlanTasks";
 
@@ -148,7 +148,7 @@ export function PlanQuiz({ stages, onEnd }: { stages: Stage[]; onEnd: () => void
         q: placement[n].q,
         note: `Câu kiểm tra ${n + 1}. ${placement[n].hear ? "Bấm nghe rồi chọn, nghe lại được nhiều lần. " : ""}Không biết thì cứ chọn “${unsure}”.`,
         ok: test[n] !== undefined,
-        body: <>{placement[n].hear && <div className="controls"><button className="toggle" onClick={() => speak([{ id: "xep-lop", text: placement[n].hear!, as: softRole }], 0.95)}><SpeakerHighIcon weight="fill" aria-hidden /> Nghe câu này</button></div>}{one(test[n], [...placement[n].options, unsure].map((label, id) => ({ id: label === unsure ? -1 : id, label })), (v) => setTest(Object.assign([...test], { [n]: v })))}</>,
+        body: <>{placement[n].hear && <div className="controls"><button className="toggle" onClick={() => speak([{ id: "xep-lop", text: placement[n].hear!, as: mainRole }], 0.95)}><SpeakerHighIcon weight="fill" aria-hidden /> Nghe câu này</button></div>}{one(test[n], [...placement[n].options, unsure].map((label, id) => ({ id: label === unsure ? -1 : id, label })), (v) => setTest(Object.assign([...test], { [n]: v })))}</>,
       }
     : screens[step];
   return (

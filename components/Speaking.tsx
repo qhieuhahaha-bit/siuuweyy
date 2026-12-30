@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { LessonContent } from "@/lib/lessons";
 import { listen as startListening, micErrors, useCanListen, type Listening } from "@/lib/listen";
 import { compare, ripple, speak, stopSpeaking } from "@/lib/speech";
-import { speakRole } from "@/lib/voices";
+import { mainRole } from "@/lib/voices";
 
 export function Speaking({ lines }: { lines: LessonContent["speak"] }) {
   const supported = useCanListen();
@@ -37,7 +37,7 @@ export function Speaking({ lines }: { lines: LessonContent["speak"] }) {
       <p className="say" lang="en">{line.en}</p>
       <p className="vi">{line.vi}</p>
       <div className="speak-row">
-        <button className="toggle" onClick={() => speak([{ id: "speak", text: line.en, as: speakRole(i) }])}><SpeakerHighIcon aria-hidden /> Nghe mẫu</button>
+        <button className="toggle" onClick={() => speak([{ id: "speak", text: line.en, as: mainRole }])}><SpeakerHighIcon aria-hidden /> Nghe mẫu</button>
         <button className="disc disc-inline" data-on={listening} disabled={!supported} onClick={listen}>
           {listening ? <StopIcon weight="light" aria-hidden /> : <MicrophoneIcon weight="light" aria-hidden />}
           <span>{listening ? "Đang nghe" : "Bấm và nói"}</span>

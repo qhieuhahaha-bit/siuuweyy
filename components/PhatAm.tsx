@@ -8,11 +8,11 @@ import { listen, useCanListen, type Listening } from "@/lib/listen";
 import { finishTask } from "@/lib/plan-store";
 import { percent, stateOf, useScores } from "@/lib/scores";
 import { speak, stopSpeaking, toWords } from "@/lib/speech";
-import { softRole } from "@/lib/voices";
+import { mainRole } from "@/lib/voices";
 import { Drill, mark } from "./Drill";
 
 const tabs = ["Bảng âm", "Nối âm", "Nhấn và ngữ điệu"];
-const hear = (w: string) => speak([{ id: "am", text: soundText(w), as: softRole }], 0.85);
+const hear = (w: string) => speak([{ id: "am", text: soundText(w), as: mainRole }], 0.85);
 
 function Video({ id, children }: { id: string; children: React.ReactNode }) {
   const href = videoOf(id);

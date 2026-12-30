@@ -4,7 +4,7 @@ import { easy } from "./library-easy";
 import { personGender } from "./pictures";
 import { shadows, type Band, type Shadow } from "./shadowing";
 import { clipUrl } from "./speech";
-import { castDialogue, hash } from "./voices";
+import { castDialogue } from "./voices";
 import type { Vocab } from "./words";
 
 /** seconds chỉ có ở bài dài; bài đó nằm trong /bai-nghe và chỉ tải khi mở. */
@@ -31,7 +31,7 @@ const byBand = (a: Entry, b: Entry) => order.indexOf(a.band) - order.indexOf(b.b
 
 /** Hội thoại hai vai cũng dùng làm bài nghe chép: mỗi câu một đoạn, đúng giọng từng người. */
 const asDictation = (s: Shadow): Dictation => {
-  const roles = castDialogue(s.lines.map((l) => l.who), (who) => personGender(who, who === s.lines[0].who), hash(s.id));
+  const roles = castDialogue(s.lines.map((l) => l.who), (who) => personGender(who, who === s.lines[0].who));
   return { id: s.id, band: s.band, voice: "f", title: s.title, about: s.scene, segments: s.lines.map((l) => ({ en: l.en, vi: l.vi, src: clipUrl(l.en, roles[l.who]) })) };
 };
 export const shortDictation = (id: string) => dictations.find((d) => d.id === id) ?? shadows.filter((s) => s.id === id).map(asDictation)[0];

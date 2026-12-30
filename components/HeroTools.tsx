@@ -6,7 +6,7 @@ import { greeting } from "@/lib/greeting";
 import { duck, startMusic, stopMusic, useMusicOn } from "@/lib/music";
 import { pictureOf } from "@/lib/pictures";
 import { speak, stopSpeaking, useSpeakingId, useSpeechFailed } from "@/lib/speech";
-import { softRole } from "@/lib/voices";
+import { mainRole } from "@/lib/voices";
 
 /** Lời chào của trang: khi đang đọc, phụ đề tiếng Anh thay chỗ câu giới thiệu. */
 export function HeroIntro({ start }: { start: string }) {
@@ -25,7 +25,7 @@ export function HeroIntro({ start }: { start: string }) {
       stopSpeaking();
       return stopMusic();
     }
-    speak(greeting.map((text, i) => ({ id: `hero:${i}`, text, as: softRole })), 0.92);
+    speak(greeting.map((text, i) => ({ id: `hero:${i}`, text, as: mainRole })), 0.92);
     startMusic();
   };
   return (
