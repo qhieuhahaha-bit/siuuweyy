@@ -1,5 +1,5 @@
 "use client";
-import { ArrowRightIcon, SpeakerHighIcon, StopIcon } from "@phosphor-icons/react";
+import { CheckCircleIcon, ArrowRightIcon, SpeakerHighIcon, StopIcon, XCircleIcon } from "@phosphor-icons/react";
 import { useEffect, useRef, useState } from "react";
 import type { Dictation, Segment } from "@/lib/dictation";
 import { dictationWords } from "@/lib/dictation-words";
@@ -106,9 +106,9 @@ function Practice({ d, words, next, nextTitle }: { d: Dictation; words?: (Vocab 
           </form>
           <div aria-live="polite">
             {checked && (
-              <div className="shadow-result one">
+              <div className="shadow-result one" data-right={right ? true : checked.seen ? undefined : false}>
                 <div>
-                  <h3>{right ? "Đúng cả câu" : checked.seen ? "Đáp án" : `Đúng ${result!.filter((w) => w.ok).length} trên ${result!.length} từ`}</h3>
+                  <h3>{right ? <CheckCircleIcon weight="fill" aria-hidden /> : !checked.seen && <XCircleIcon weight="fill" aria-hidden />}{right ? "Đúng cả câu" : checked.seen ? "Đáp án" : `Đúng ${result!.filter((w) => w.ok).length} trên ${result!.length} từ`}</h3>
                   {right || checked.seen ? <><p className="heard">{written(s)}</p>{s.vi && <p className="vi">{s.vi}</p>}<p className="small">Bấm vào từng chữ để nghe riêng chữ đó.</p></> : (
                     <>
                       <p className="heard" lang="en">{result!.map((w, n) => <span key={n}>{w.ok ? w.w : <u aria-label={`Từ còn thiếu, ${w.w.length} chữ`}>{"\u2007".repeat(Math.max(3, w.w.length))}</u>} </span>)}</p>

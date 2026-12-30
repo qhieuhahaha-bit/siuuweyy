@@ -48,7 +48,7 @@ export function Speaking({ lines }: { lines: LessonContent["speak"] }) {
         {error && <p className="notice">{error}</p>}
         {heard && (
           <div className="result">
-            <p>{ok === words.length ? "Máy nghe đúng cả câu." : `Máy nghe đúng ${ok} trên ${words.length} từ. Thử nói rõ lại các từ gạch chân.`}</p>
+            <p className="verdict" data-right={ok === words.length}>{ok === words.length ? "Máy nghe đúng cả câu." : `Máy nghe đúng ${ok} trên ${words.length} từ. Thử nói rõ lại các từ gạch chân.`}</p>
             <p className="heard" lang="en">
               {words.map((w, n) => (w.ok ? <span key={n}>{w.w} </span> : <span key={n}><u>{w.w}</u> </span>))}
             </p>

@@ -70,13 +70,13 @@ function Build({ list }: { list: Grammar["build"] }) {
   return (
     <div className="build">
       <p ref={title} tabIndex={-1}><span className="count">Câu {i + 1} trên {list.length}</span><br />{item.vi}</p>
-      <div className="build-line" aria-label="Câu của bạn" role="group">
+      <div className="build-line" data-right={full ? right : undefined} aria-label="Câu của bạn" role="group">
         {put.length ? put.map((k, n) => <button key={k} className="toggle" lang="en" aria-label={`Bỏ ra: ${show(k)}`} disabled={right} onClick={() => setPut(put.filter((x) => x !== k))}>{n ? show(k) : show(k)[0].toUpperCase() + show(k).slice(1)}</button>) : <span className="small">Câu của bạn hiện ở đây</span>}
       </div>
       <div className="controls">
         {(order ?? []).filter((k) => !put.includes(k)).map((k) => <button key={k} className="toggle" lang="en" onClick={() => setPut([...put, k])}>{show(k)}</button>)}
       </div>
-      <p aria-live="polite">{full && (right ? <><CheckCircleIcon weight="fill" aria-hidden /> <b lang="en">{item.en}</b></> : "Chưa đúng thứ tự. Bấm vào từ để bỏ ra rồi xếp lại.")}</p>
+      <div aria-live="polite">{full && <p className="verdict" data-right={right}>{right ? <><CheckCircleIcon weight="fill" aria-hidden /><b lang="en">{item.en}</b></> : <><XCircleIcon weight="fill" aria-hidden /><span>Chưa đúng thứ tự. Bấm vào từ để bỏ ra rồi xếp lại.</span></>}</p>}</div>
       <div className="controls">
         {right && <button className="toggle" onClick={() => speak([{ id: "xep", text: item.en }], 0.9)}><SpeakerHighIcon aria-hidden /> Nghe câu này</button>}
         {right && <button className="btn" onClick={() => { setI((i + 1) % list.length); title.current?.focus(); }}>{i + 1 < list.length ? "Câu tiếp" : "Làm lại từ đầu"} <ArrowRightIcon aria-hidden /></button>}

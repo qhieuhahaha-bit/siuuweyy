@@ -79,7 +79,7 @@ export function WordTest({ words, pool, mode, repeat = true, onAnswer, onDone }:
       ) : (
         <form className="field" onSubmit={(e) => { e.preventDefault(); answer(text); }}>
           <label htmlFor="go-tu">{q.mode === "recall" ? `Bắt đầu bằng “${w.en[0]}”, ${w.en.length} chữ cái` : "Gõ từ bạn nghe được"}</label>
-          <input id="go-tu" ref={input} lang="en" autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} maxLength={40} readOnly={!!result} value={text} onChange={(e) => setText(e.target.value)} />
+          <input id="go-tu" ref={input} lang="en" autoComplete="off" autoCorrect="off" autoCapitalize="none" spellCheck={false} maxLength={40} readOnly={!!result} data-right={result?.right} value={text} onChange={(e) => setText(e.target.value)} />
           {!result && <div className="controls"><button className="btn" disabled={!text.trim()}>Kiểm tra</button><button type="button" className="toggle" onClick={() => answer(none)}>{none}</button></div>}
         </form>
       )}
@@ -87,7 +87,7 @@ export function WordTest({ words, pool, mode, repeat = true, onAnswer, onDone }:
         {result && (
           <div className="shadow-result one" data-right={result.right}>
             <div>
-              <h3>{result.right ? "Đúng rồi" : "Chưa đúng"}</h3>
+              <h3>{result.right ? <CheckCircleIcon weight="fill" aria-hidden /> : <XCircleIcon weight="fill" aria-hidden />}{result.right ? "Đúng rồi" : "Chưa đúng"}</h3>
               {result.twin && <p>“{result.given.trim()}” đọc giống hệt “{w.en}”. Từ của hôm nay là “{w.en}”.</p>}
               <p><b lang="en">{w.en}</b> <span className="ipa">{w.ipa}</span> <span lang="vi">{w.vi}</span></p>
               <p lang="en">{w.ex}</p>

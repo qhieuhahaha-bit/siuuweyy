@@ -134,7 +134,7 @@ export function Quiz({ onDone, onAnswer, questions, next, back, perfect, again }
           );
         })}
       </div>
-      <div aria-live="polite">{pick !== null && <p className="tip">{pick === q.answer ? "Đúng rồi. " : "Chưa đúng. "}{q.why}</p>}</div>
+      <div aria-live="polite">{pick !== null && <p className="tip verdict" data-right={pick === q.answer}>{pick === q.answer ? <CheckCircleIcon weight="fill" aria-hidden /> : <XCircleIcon weight="fill" aria-hidden />}<span><b>{pick === q.answer ? "Đúng rồi." : "Chưa đúng."}</b> {q.why}</span></p>}</div>
       {pick !== null && <button className="btn" onClick={forward}>{i + 1 === questions.length ? "Xem kết quả" : "Câu tiếp theo"}</button>}
     </div>
   );
