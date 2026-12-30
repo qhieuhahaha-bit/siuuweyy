@@ -203,7 +203,7 @@ export function Chat({ ready }: { ready: boolean }) {
               <button type="button" className="mic" data-on={listening} disabled={!canListen || busy} onClick={mic} aria-label={listening ? "Dừng nói" : "Nói bằng micro"}>{listening ? <StopIcon weight="fill" aria-hidden /> : <MicrophoneIcon aria-hidden />}</button>
               <button disabled={busy || listening || !text.trim()} aria-label="Gửi"><PaperPlaneRightIcon weight="fill" aria-hidden /></button>
             </div>
-            <p className="small" role="status">{listening ? "Đang nghe. Nói xong, bấm nút vuông để dừng, xem lại chữ rồi bấm gửi." : left !== null ? `Còn ${left} lượt hôm nay.` : ""}</p>
+            <p className="small" role="status">{listening ? "Đang nghe. Nói xong, bấm nút vuông để dừng, xem lại chữ rồi bấm gửi." : left !== null ? left > dailyLimit ? "Bạn không bị giới hạn lượt." : `Còn ${left} lượt hôm nay.` : ""}</p>
             <p className="small">{canListen ? "Tùy trình duyệt, giọng nói có thể được gửi tới dịch vụ nhận giọng nói của hãng đó." : "Trình duyệt này chưa hỗ trợ nhận giọng nói. Hãy dùng Chrome hoặc Edge để nói, hoặc gõ chữ."} AI có thể sai. Khi thấy lạ, hãy tra lại từ điển.</p>
           </form>
         )}

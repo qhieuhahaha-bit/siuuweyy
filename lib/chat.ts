@@ -8,7 +8,7 @@ export const scenes = [
   { id: "mua-sam", vi: "Mua quần áo", en: "You are a shop assistant in a clothing store. The learner is a customer.", open: "Welcome! Are you looking for anything special?", hint: "I'm looking for a white shirt." },
   { id: "tu-do", vi: "Nói chuyện tự do", en: "You are a friendly chat partner talking about daily life, hobbies and movies.", open: "Hey! How is your day going?", hint: "It's going well, thanks. How about you?" },
 ] as const;
-export const dailyLimit = 30; // đổi số này thì đổi cả trong supabase/migrations/0004_tu_vung_va_ai.sql
+export const dailyLimit = 30; // đổi số này thì đổi cả trong supabase/migrations/0011_ai_quan_tri.sql
 export const maxLength = 500;
 export type Turn = { role: "user" | "model"; text: string };
 export const levels = [

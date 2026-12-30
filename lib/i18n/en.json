@@ -1373,5 +1373,6 @@
 "Tắt nhạc": "Stop music",
 "Đang nghe. Nói xong, bấm nút vuông để dừng, xem lại chữ rồi bấm gửi.": "Listening. When you finish, press the square button to stop, check the text, then send.",
 "Chưa nhận được giọng nói. Hãy thử lại. ({})": "No speech was recognised. Try again. ({})",
-"Trình duyệt chưa cho nhận giọng nói. Trên iPhone, hãy mở web bằng Safari, rồi vào Cài đặt > Cài đặt chung > Bàn phím và bật Đọc chính tả.": "This browser doesn't allow speech recognition yet. On iPhone, open the website in Safari, then go to Settings > General > Keyboard and turn on Enable Dictation."
+"Trình duyệt chưa cho nhận giọng nói. Trên iPhone, hãy mở web bằng Safari, rồi vào Cài đặt > Cài đặt chung > Bàn phím và bật Đọc chính tả.": "This browser doesn't allow speech recognition yet. On iPhone, open the website in Safari, then go to Settings > General > Keyboard and turn on Enable Dictation.",
+"Bạn không bị giới hạn lượt.": "You have no turn limit."
 }
