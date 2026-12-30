@@ -61,21 +61,26 @@ if __name__ == "__main__":
         list(p.imap_unordered(doc.one, todo, 4))
     index = []
     for i, title, S, band in L:
+        said = [say(name[i, k]) for k in range(len(S))]
+        # đổi người nói thì nghỉ ngắn, cùng một người kể thì nghỉ dài hơn để kịp hiểu
+        rests = [PACE[band][1 if S[k + 1][0] != S[k][0] else 2] for k in range(len(S) - 1)]
+        # bài nào chưa đủ 2 phút thì nghỉ giữa câu lâu hơn một chút
+        more = max(0, 122 - sum(map(len, said)) / RATE - sum(rests)) / len(rests)
+        rests = [x + more for x in rests] + [PACE[band][2]]
         parts, t, seg = [np.zeros(int(0.2 * RATE), np.float32)], 0.2, []
         for k, (g, en, vi) in enumerate(S):
-            a = say(name[i, k])
+            a, rest = said[k], rests[k]
             seg.append([round(t, 2), round(t + len(a) / RATE, 2), en, vi])
-            # đổi người nói thì nghỉ ngắn, cùng một người kể thì nghỉ dài hơn để kịp hiểu
-            rest = PACE[band][1 if k + 1 < len(S) and S[k + 1][0] != g else 2]
             parts += [a, np.zeros(int(rest * RATE), np.float32)]
             t += (len(a) + int(rest * RATE)) / RATE
         index.append([i, band.upper(), title, round(seg[-1][1] - seg[0][0]), len(seg)])
-        f = f"{O}{i}.json"
-        old = json.load(open(f, encoding="utf8"))["s"] if os.path.exists(f) else []
-        if [s[:3] for s in old] == [s[:3] for s in seg]:  # không đổi thì giữ nguyên mốc từng chữ
+        f = f"{O}{i}"
+        old = json.load(open(f + ".json", encoding="utf8"))["s"] if os.path.exists(f + ".json") else []
+        mp3 = subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(RATE), "-ac", "1", "-i", "-", "-ar", "22050", "-map_metadata", "-1", "-c:a", "libmp3lame", "-b:a", "32k", "-f", "mp3", "-write_xing", "0", "-"], input=np.concatenate(parts).tobytes(), capture_output=True, check=True).stdout
+        # tiếng và chữ không đổi thì giữ nguyên mốc từng chữ
+        if [s[:3] for s in old] == [s[:3] for s in seg] and os.path.exists(f + ".mp3") and open(f + ".mp3", "rb").read() == mp3:
             continue
-        x = np.concatenate(parts)
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(RATE), "-ac", "1", "-i", "-", "-ar", "22050", "-map_metadata", "-1", "-c:a", "libmp3lame", "-b:a", "32k", "-write_xing", "1", f"{O}{i}.mp3"], input=x.tobytes(), check=True)
-        json.dump(dict(title=title, link="", s=seg, w=new_words(" ".join(s[2] for s in seg))), open(f"{O}{i}.json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
+        open(f + ".mp3", "wb").write(mp3)
+        json.dump(dict(title=title, link="", s=seg, w=new_words(" ".join(s[2] for s in seg))), open(f + ".json", "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     open(R + "lib/library-easy.ts", "w", encoding="utf8").write("// Tạo tự động từ content/bai-de. Không sửa tay.\nexport const easy: [string, string, string, number, number][] = " + json.dumps(index, ensure_ascii=False) + ";\n")
     print([(x[0], x[3]) for x in index])
