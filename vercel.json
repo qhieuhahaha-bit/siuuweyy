@@ -1,5 +1,13 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "nextjs",
-  "crons": [{ "path": "/api/nhac-hoc", "schedule": "0 13 * * *" }]
+  "regions": [
+    "sin1"
+  ],
+  "crons": [
+    {
+      "path": "/api/nhac-hoc",
+      "schedule": "0 13 * * *"
+    }
+  ]
 }

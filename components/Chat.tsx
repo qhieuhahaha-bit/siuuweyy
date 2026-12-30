@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { useUser } from "@/lib/auth";
 import { getLang } from "@/lib/lang";
-import { dailyLimit, levels, maxLength, scenes, splitReply, type Turn } from "@/lib/chat";
+import { dailyLimit, levels, maxLength, scenes, shownSoFar, splitReply, type Turn } from "@/lib/chat";
 import { listen, useCanListen, type Recognition } from "@/lib/listen";
 import { finishTask, usePlan } from "@/lib/plan-store";
 import { speak, stopSpeaking, useSpeakingId } from "@/lib/speech";
@@ -47,8 +47,12 @@ export function Chat({ ready }: { ready: boolean }) {
     stopSpeaking();
   }, []);
   useEffect(() => {
+    if (open) void fetch("/api/tro-chuyen").catch(() => {});
+  }, [open]);
+  const size = turns.at(-1)!.text.length;
+  useEffect(() => {
     list.current?.scrollTo({ top: list.current.scrollHeight });
-  }, [turns.length, busy, scene]);
+  }, [turns.length, size, busy, scene]);
 
   const read = (say: string, n: number) => speak([{ id: `ai${n}`, text: say, as: roleFor(scene.id), live: say !== scene.open }], 0.9);
   const choose = (s: Scene) => {
@@ -93,14 +97,30 @@ export function Chat({ ready }: { ready: boolean }) {
     stopSpeaking();
     try {
       const r = await fetch("/api/tro-chuyen", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ scene: scene.id, level, lang: getLang(), turns: next.slice(-40) }) });
-      const data = await r.json();
-      if (!r.ok) throw new Error(data.error);
-      setTalks((t) => ({ ...t, [scene.id]: [...next, { role: "model", text: data.text }] }));
-      setLeft(data.left);
+      if (!r.ok || !r.body) throw new Error((await r.json()).error);
+      setLeft(Number(r.headers.get("x-left")));
+      const reader = r.body.getReader();
+      const decoder = new TextDecoder();
+      let got = "";
+      let voiced = false;
+      const show = (reply: string) => setTalks((t) => ({ ...t, [scene.id]: [...next, { role: "model", text: reply }] }));
+      for (;;) {
+        const { done, value } = await reader.read();
+        got += done ? decoder.decode() : decoder.decode(value, { stream: true });
+        const so = splitReply(got);
+        // Người học vừa nói thì AI cũng trả lời thành tiếng, đọc ngay khi phần lời thoại đã đủ
+        if (aloud && !voiced && (done || so.fix || so.hint) && input.current) {
+          voiced = true;
+          void read(so.say, next.length);
+        }
+        if (done) break;
+        if (shownSoFar(got).trim()) show(shownSoFar(got).trimStart().slice(0, 2000));
+      }
+      if (!got.trim()) throw new Error("AI không trả lời được lần này. Hãy thử lại.");
+      show(got.trim().slice(0, 2000));
       if (next.filter((x) => x.role === "user").length === 5) finishTask("a"); // trò chuyện đủ năm lượt
-      // Người học vừa nói thì AI cũng trả lời thành tiếng
-      if (aloud && input.current) void read(splitReply(data.text).say, next.length);
     } catch (e) {
+      stopSpeaking();
       // Trả lại tin nhắn để người học gửi lại được
       setTalks((t) => ({ ...t, [scene.id]: turns }));
       setText(message);
@@ -132,18 +152,18 @@ export function Chat({ ready }: { ready: boolean }) {
             <p className="small">Hội thoại với AI</p>
           </div>
         </div>
-        <ol className="bubbles" ref={list} aria-live="polite" tabIndex={0} aria-label="Cuộc trò chuyện">
+        <ol className="bubbles" ref={list} aria-live="polite" aria-busy={busy} tabIndex={0} aria-label="Cuộc trò chuyện">
           {turns.map((t, i) => {
             const { say, fix } = t.role === "model" ? splitReply(t.text) : { say: t.text, fix: "" };
             return (
               <li key={`${scene.id}${i}`} className={t.role === "user" ? "bubble bubble-me" : "bubble"}>
                 <span className="sr">{t.role === "user" ? "Bạn: " : "AI: "}</span><span lang={t.role === "model" ? "en" : undefined}>{say}</span>
                 {fix && <p className="fix"><strong>Sửa câu:</strong> {fix}</p>}
-                {t.role === "model" && say && <div><button className="link plain" onClick={() => (speaking === `ai${i}` ? stopSpeaking() : read(say, i))}>{speaking === `ai${i}` ? <><StopIcon weight="fill" aria-hidden /> Dừng</> : <><SpeakerHighIcon aria-hidden /> Nghe</>}</button></div>}
+                {t.role === "model" && say && !(busy && i === turns.length - 1) && <div><button className="link plain" onClick={() => (speaking === `ai${i}` ? stopSpeaking() : read(say, i))}>{speaking === `ai${i}` ? <><StopIcon weight="fill" aria-hidden /> Dừng</> : <><SpeakerHighIcon aria-hidden /> Nghe</>}</button></div>}
               </li>
             );
           })}
-          {busy && <li className="bubble">AI đang viết</li>}
+          {busy && turns.at(-1)!.role === "user" && <li className="bubble">AI đang viết</li>}
         </ol>
 
         {tip && !busy && (

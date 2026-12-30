@@ -1,5 +1,5 @@
 import { levels, maxLength, scenes, type Turn } from "@/lib/chat";
-import { aiReady, askGemini, say, takeTurn } from "@/lib/gemini";
+import { aiReady, say, streamGemini, takeTurn } from "@/lib/gemini";
 
 export const maxDuration = 30;
 
@@ -21,6 +21,9 @@ function readTurns(v: unknown): Turn[] | null {
   return recent.slice(recent.findIndex((t) => t.role === "user"));
 }
 
+/** Trang trò chuyện gọi trước một lần để máy chủ thức sẵn, tin nhắn đầu tiên khỏi phải đợi. */
+export const GET = () => new Response(null, { status: 204, headers: { "cache-control": "no-store" } });
+
 export async function POST(request: Request) {
   if (!aiReady()) return say("Phần trò chuyện chưa được bật.", 503);
   const body = await request.json().catch(() => null);
@@ -32,7 +35,7 @@ export async function POST(request: Request) {
   const left = await takeTurn();
   if (typeof left !== "number") return left;
   const said = body?.lang === "en" ? rules.replace("a very short reason in Vietnamese", "a very short reason in simple English") : rules;
-  return askGemini(
+  return streamGemini(
     `${said}\n- ${level.en}\n\nRole: ${scene.en} You already said: "${scene.open}"`,
     turns.map((t) => ({ role: t.role, parts: [{ text: t.text }] })),
     left,

@@ -18,6 +18,13 @@ export const levels = [
 ] as const;
 
 /** Tách câu trả lời của AI: phần nói bằng tiếng Anh, phần sửa câu và câu gợi ý. */
+/** Khi chữ còn đang về: giấu dòng cuối nếu nó có thể là phần đầu của "Sửa câu:" hoặc "Gợi ý:". */
+export function shownSoFar(text: string) {
+  const cut = text.lastIndexOf("\n") + 1;
+  const last = text.slice(cut).replace(/^\W+/u, "").toLowerCase();
+  return cut && ["sửa câu:", "gợi ý:"].some((m) => m.startsWith(last)) ? text.slice(0, cut).trimEnd() : text;
+}
+
 export function splitReply(text: string) {
   const out = { say: "", fix: "", hint: "" };
   let at: keyof typeof out = "say";
