@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { useUser } from "@/lib/auth";
 import { getLang } from "@/lib/lang";
-import { dailyLimit, levels, maxLength, scenes, shownSoFar, splitReply, type Turn } from "@/lib/chat";
+import { dailyLimit, levels, maxLength, scenes, shownSoFar, splitReply, startsWithLabel, type Turn } from "@/lib/chat";
 import { listen, useCanListen, type Recognition } from "@/lib/listen";
 import { finishTask, usePlan } from "@/lib/plan-store";
 import { speak, stopSpeaking, useSpeakingId } from "@/lib/speech";
@@ -109,7 +109,7 @@ export function Chat({ ready }: { ready: boolean }) {
         got += done ? decoder.decode() : decoder.decode(value, { stream: true });
         const so = splitReply(got);
         // Người học vừa nói thì AI cũng trả lời thành tiếng, đọc ngay khi phần lời thoại đã đủ
-        if (aloud && !voiced && (done || so.fix || so.hint) && input.current) {
+        if (aloud && !voiced && so.say && (done || (!startsWithLabel(got) && (so.fix || so.hint))) && input.current) {
           voiced = true;
           void read(so.say, next.length);
         }

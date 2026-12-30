@@ -17,21 +17,24 @@ export const levels = [
   { id: "deep", vi: "Tự tin hơn", en: "The learner is at B1 level. Use natural everyday sentences and ask for reasons or details." },
 ] as const;
 
-/** Tách câu trả lời của AI: phần nói bằng tiếng Anh, phần sửa câu và câu gợi ý. */
 /** Khi chữ còn đang về: giấu dòng cuối nếu nó có thể là phần đầu của "Sửa câu:" hoặc "Gợi ý:". */
 export function shownSoFar(text: string) {
   const cut = text.lastIndexOf("\n") + 1;
   const last = text.slice(cut).replace(/^\W+/u, "").toLowerCase();
-  return cut && ["sửa câu:", "gợi ý:"].some((m) => m.startsWith(last)) ? text.slice(0, cut).trimEnd() : text;
+  return ["sửa câu:", "gợi ý:"].some((m) => m.startsWith(last)) ? text.slice(0, cut).trimEnd() : text;
 }
 
+export const startsWithLabel = (text: string) => /^\W*(Sửa câu|Gợi ý)\W*:/iu.test(text);
+/** Tách câu trả lời của AI: phần nói bằng tiếng Anh, phần sửa câu và câu gợi ý. */
 export function splitReply(text: string) {
   const out = { say: "", fix: "", hint: "" };
   let at: keyof typeof out = "say";
   for (const line of text.split("\n")) {
     const m = line.match(/^\W*(Sửa câu|Gợi ý)\W*:\W*?(?=[\p{L}\p{N}"“']|$)(.*)$/iu);
     if (m) at = m[1].toLowerCase() === "gợi ý" ? "hint" : "fix";
+    // Có lúc AI viết phần sửa câu lên trước: dòng tiếng Anh ngay sau đó vẫn là lời thoại
+    else if (at !== "say" && line.trim() && (startsWithLabel(text) || !out.say.trim()) && !/[à-ãè-êìíò-õùúýăđơưạ-ỹ]/u.test(line.toLowerCase())) at = "say";
     out[at] += (out[at] ? "\n" : "") + (m ? m[2] : line);
   }
-  return { say: out.say.trim() || text.trim(), fix: out.fix.trim(), hint: out.hint.replace(/["“”*]/g, "").trim().split("\n")[0] };
+  return { say: out.say.trim() || (startsWithLabel(text) ? "" : text.trim()), fix: out.fix.trim(), hint: out.hint.replace(/["“”*]/g, "").trim().split("\n")[0] };
 }
