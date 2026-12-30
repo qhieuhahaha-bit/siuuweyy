@@ -8,6 +8,7 @@ import { setTick, type Plan } from "@/lib/plan-store";
 import { wordSets } from "@/lib/vocabulary-index";
 import { today, useMemory } from "@/lib/words";
 import { WordPeek } from "./DayWords";
+import { DoneStar } from "./DoneStar";
 
 const talks = [...shadows, ...long];
 const chepBai = [...dictations, ...long];
@@ -72,6 +73,7 @@ export function TaskList({ plan, day, stages }: { plan: Plan; day: number; stage
         const Mark = v?.icon ?? CheckIcon;
         return (
           <li key={t} data-done={done || undefined}>
+            {done && <DoneStar />}
             <Mark className="task-icon" aria-hidden />
             <div>
               {v ? <Link href={v.href}>{name}</Link> : <span>{name}</span>}

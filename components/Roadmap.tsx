@@ -7,6 +7,7 @@ import { pictureOf } from "@/lib/pictures";
 import { useDone } from "@/lib/progress";
 import { wordSets } from "@/lib/vocabulary-index";
 import { Glider } from "./Glider";
+import { DoneStar } from "./DoneStar";
 
 // Mỗi chặng có một mép nước riêng
 const waves = {
@@ -52,17 +53,19 @@ export function Roadmap({ stages, ready, level, filter }: { stages: Stage[]; rea
               const pic = pictureOf(u.lessons[0]?.slug ?? "");
               const finished = u.lessons.filter((l) => done.includes(l.slug)).length;
               return (
-                <details key={u.slug} className="unit" style={{ "--i": n } as React.CSSProperties} open={open && !filter}>
+                <details key={u.slug} className="unit" data-done={(open && finished === u.lessons.length) || undefined} style={{ "--i": n } as React.CSSProperties} open={open && !filter}>
                   <summary>
                     {pic && <img src={pic.src} alt="" width={1200} height={675} loading="lazy" />}
                     <span className="unit-title">{u.title}</span>
+                    {open && finished === u.lessons.length && <DoneStar />}
                     <span className="unit-phrase" lang="en">{u.phrase}</span>
                     <span className="unit-count">{open ? `${finished}/${u.lessons.length} bài` : "Đang soạn"}</span>
                     <CaretDownIcon className="caret" aria-hidden />
                   </summary>
                   <ul>
                     {u.lessons.map((l) => (
-                      <li key={l.slug}>
+                      <li key={l.slug} data-done={done.includes(l.slug) || undefined}>
+                        {done.includes(l.slug) && <DoneStar />}
                         {ready.includes(l.slug) ? (
                           <Link href={`/bai-hoc/${l.slug}`}>
                             {l.title}

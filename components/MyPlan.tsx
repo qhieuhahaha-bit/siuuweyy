@@ -15,6 +15,7 @@ import { PlanQuiz } from "./PlanQuiz";
 import { PlanTabs } from "./PlanTabs";
 import { dayMinutes, TaskList, viewTask } from "./PlanTasks";
 import { Scene } from "./Scene";
+import { DoneStar } from "./DoneStar";
 
 const home = "/lo-trinh/cua-toi";
 
@@ -110,15 +111,16 @@ export function MyPlan({ stages }: { stages: Stage[] }) {
           const list = plan.days.slice(from, from + perWeek);
           const done = list.filter((_, i) => plan.finish[from + i] !== undefined).length;
           return (
-            <details key={w} className="plan-week" open={Math.min(t.day, total - 1) >= from && Math.min(t.day, total - 1) < from + perWeek}>
-              <summary><span>Tuần {w + 1}</span><span>{done}/{list.length} buổi</span></summary>
+            <details key={w} className="plan-week" data-done={done === list.length || undefined} open={Math.min(t.day, total - 1) >= from && Math.min(t.day, total - 1) < from + perWeek}>
+              <summary><span>Tuần {w + 1}{done === list.length && <DoneStar />}</span><span>{done}/{list.length} buổi</span></summary>
               <ol>
                 {list.map((d, i) => {
                   const day = from + i;
                   const fin = plan.finish[day];
                   const date = fin ?? t.dates[day - t.day];
                   return (
-                    <li key={day} data-now={day === t.day || undefined}>
+                    <li key={day} data-now={(fin === undefined && day === t.day) || undefined} data-done={fin !== undefined || undefined}>
+                      {fin !== undefined && <DoneStar />}
                       <p><b>Buổi {day + 1}</b><span>{date !== undefined && dateText(date)}</span>{fin !== undefined && <span className="tick"><CheckIcon weight="bold" aria-hidden /> Đã xong</span>}</p>
                       <ul>{d.map((x) => <li key={x}>{viewTask(x, stages)?.name ?? "Bài này không còn trên web"}</li>)}</ul>
                     </li>

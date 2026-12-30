@@ -8,6 +8,7 @@ import { grade, isKnown, loadAll, remembered, shuffle, toVocab, useMemory, type 
 import { Flashcards } from "./Flashcards";
 import { WordItem } from "./WordSet";
 import { WordTest, type Mode } from "./WordTest";
+import { DoneStar } from "./DoneStar";
 
 const home = "/lo-trinh/cua-toi";
 const steps = ["Danh sách", "Thẻ lật", "Kiểm tra"];
@@ -104,6 +105,7 @@ export function DayWords() {
             <ol className="test-parts">
               {parts.map((p, i) => (
                 <li key={p.mode} data-done={scores[i] !== undefined || undefined}>
+                  {scores[i] !== undefined && <DoneStar />}
                   <div><h3>{p.name}</h3><p>{scores[i] === undefined ? p.note : scores[i] ? `Đúng ngay ${words.length - scores[i]} trên ${words.length} từ.` : "Đúng tất cả ngay lần đầu."}</p></div>
                   <button className={i === todo ? "btn" : "toggle"} onClick={() => { setRound(round + 1); setPart(i); }}>{scores[i] === undefined ? "Bắt đầu" : "Làm lại"}</button>
                 </li>
