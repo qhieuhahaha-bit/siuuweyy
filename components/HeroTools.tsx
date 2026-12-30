@@ -3,7 +3,7 @@ import { ArrowLeftIcon, ArrowRightIcon, PlayIcon, StopIcon } from "@phosphor-ico
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { greeting } from "@/lib/greeting";
-import { startMusic, stopMusic } from "@/lib/music";
+import { duck, startMusic, stopMusic, useMusicOn } from "@/lib/music";
 import { pictureOf } from "@/lib/pictures";
 import { speak, stopSpeaking, useSpeakingId, useSpeechFailed } from "@/lib/speech";
 import { softRole } from "@/lib/voices";
@@ -14,11 +14,17 @@ export function HeroIntro({ start }: { start: string }) {
   const at = id?.startsWith("hero:") ? Number(id.slice(5)) : -1;
   const failed = useSpeechFailed();
   const on = at >= 0;
-  useEffect(() => stopSpeaking, []);
-  // Đọc xong, bấm Dừng, gặp lỗi hay sang trang khác thì nhạc nhỏ dần rồi tắt
-  useEffect(() => (on ? stopMusic : undefined), [on]);
+  const music = useMusicOn();
+  // Sang trang khác thì tắt cả giọng và nhạc
+  useEffect(() => () => { stopSpeaking(); stopMusic(); }, []);
+  // Có tiếng nói thì nhạc bé, nói xong nhạc to lên và chơi đến hết bài
+  useEffect(() => duck(id !== null), [id]);
+  useEffect(() => { if (failed) stopMusic(); }, [failed]);
   const play = () => {
-    if (on) return stopSpeaking();
+    if (on || music) {
+      stopSpeaking();
+      return stopMusic();
+    }
     speak(greeting.map((text, i) => ({ id: `hero:${i}`, text, as: softRole })), 0.92);
     startMusic();
   };
@@ -33,8 +39,8 @@ export function HeroIntro({ start }: { start: string }) {
       <div className="controls">
         <Link className="pill" href={start}>Học bài đầu tiên <span className="pill-end"><ArrowRightIcon aria-hidden /></span></Link>
         <button className="listen" onClick={play}>
-          <span>{on ? <StopIcon weight="fill" aria-hidden /> : <PlayIcon weight="fill" aria-hidden />}</span>
-          {on ? "Dừng" : "Nghe lời chào"}
+          <span>{on || music ? <StopIcon weight="fill" aria-hidden /> : <PlayIcon weight="fill" aria-hidden />}</span>
+          {on ? "Dừng" : music ? "Tắt nhạc" : "Nghe lời chào"}
         </button>
         {failed && <p className="notice" role="status">Trình duyệt này không phát được giọng đọc tiếng Anh.</p>}
       </div>
