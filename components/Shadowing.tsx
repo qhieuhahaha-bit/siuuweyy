@@ -6,7 +6,7 @@ import { useUser } from "@/lib/auth";
 import { likeness, RATE, remarks, shape, tune, type Tune } from "@/lib/intonation";
 import type { Line } from "@/lib/lessons";
 import { audioOf, shortShadow, type Mark } from "@/lib/library";
-import { listen, micErrors, useCanListen, type Recognition } from "@/lib/listen";
+import { listen, micErrors, useCanListen, type Listening } from "@/lib/listen";
 import { personGender } from "@/lib/pictures";
 import { finishTask } from "@/lib/plan-store";
 import { samples, take, toWav, type Taking } from "@/lib/record";
@@ -126,7 +126,7 @@ function Lines({ lesson, ai, marks }: { lesson: Lesson; ai: boolean; marks: Retu
   const [model, setModel] = useState<Tune | null>(null);
   const canListen = useCanListen();
   const taking = useRef<Taking | null>(null);
-  const rec = useRef<Recognition | null>(null);
+  const rec = useRef<Listening | null>(null);
   const turn = useRef(0); // đổi câu hoặc rời trang thì bỏ kết quả của lượt cũ
   const urls = useRef<string[]>([]);
   const line = lesson.lines[i];

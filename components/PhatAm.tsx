@@ -4,7 +4,7 @@ import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { plain, ruleText, soundGroups, sounds, soundText, type Rule, type Sound } from "@/lib/ipa";
 import { allLinking, allMelody, linkDrill, mixedSounds, soundDrill, tuneDrill, videoOf, wordsOf, type Ask, type SoundWord } from "@/lib/ipa-drill";
-import { listen, useCanListen, type Recognition } from "@/lib/listen";
+import { listen, useCanListen, type Listening } from "@/lib/listen";
 import { finishTask } from "@/lib/plan-store";
 import { percent, stateOf, useScores } from "@/lib/scores";
 import { speak, stopSpeaking, toWords } from "@/lib/speech";
@@ -90,7 +90,7 @@ function SayWord({ w: { show: w, vi } }: { w: SoundWord }) {
   const can = useCanListen();
   const [on, setOn] = useState(false);
   const [note, setNote] = useState("");
-  const rec = useRef<Recognition | null>(null);
+  const rec = useRef<Listening | null>(null);
   useEffect(() => () => rec.current?.abort(), []);
   const word = plain(w);
   const say = () => {

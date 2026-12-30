@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { tune } from "@/lib/intonation";
 import { ruleText, soundText } from "@/lib/ipa";
 import { joins, tokens, type Ask } from "@/lib/ipa-drill";
-import { listen, micErrors, useCanListen, type Recognition } from "@/lib/listen";
+import { listen, micErrors, useCanListen, type Listening } from "@/lib/listen";
 import { samples, take, type Taking } from "@/lib/record";
 import { percent, setScore, useScores } from "@/lib/scores";
 import { compare, speak, stopSpeaking, toWords } from "@/lib/speech";
@@ -164,7 +164,7 @@ function Say({ q, done, settle }: Q<"say">) {
   const [on, setOn] = useState(false);
   const [error, setError] = useState("");
   const [tries, setTries] = useState(0);
-  const rec = useRef<Recognition | null>(null);
+  const rec = useRef<Listening | null>(null);
   useEffect(() => () => rec.current?.abort(), []);
   const start = () => {
     if (on) return rec.current?.stop();

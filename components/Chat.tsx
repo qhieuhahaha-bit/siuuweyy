@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import { useUser } from "@/lib/auth";
 import { getLang } from "@/lib/lang";
 import { dailyLimit, levels, maxLength, scenes, shownSoFar, splitReply, startsWithLabel, type Turn } from "@/lib/chat";
-import { listen, useCanListen, type Recognition } from "@/lib/listen";
+import { listen, useCanListen, type Listening } from "@/lib/listen";
 import { finishTask, usePlan } from "@/lib/plan-store";
 import { speak, stopSpeaking, useSpeakingId } from "@/lib/speech";
 import { roleFor } from "@/lib/voices";
@@ -34,7 +34,7 @@ export function Chat({ ready }: { ready: boolean }) {
   const [left, setLeft] = useState<number | null>(null);
   const list = useRef<HTMLOListElement>(null);
   const input = useRef<HTMLTextAreaElement>(null);
-  const rec = useRef<Recognition | null>(null);
+  const rec = useRef<Listening | null>(null);
   const spoken = useRef(false);
   const level = picked ?? plan?.answers.level ?? "shallow";
   const turns: Turn[] = talks[scene.id] ?? [{ role: "model", text: scene.open }];
@@ -78,7 +78,8 @@ export function Chat({ ready }: { ready: boolean }) {
       error: setError,
       end: () => {
         setListening(false);
-        input.current?.focus({ preventScroll: true });
+        // Trên điện thoại, đưa con trỏ vào ô chữ sẽ bật bàn phím che mất nút micro
+        if (matchMedia("(pointer: fine)").matches) input.current?.focus({ preventScroll: true });
       },
     });
     setListening(Boolean(rec.current));
@@ -86,6 +87,7 @@ export function Chat({ ready }: { ready: boolean }) {
   const send = async () => {
     const message = text.trim();
     if (!message || busy || listening) return;
+    rec.current?.abort();
     const next: Turn[] = [...turns, { role: "user", text: message }];
     const aloud = spoken.current;
     spoken.current = false;
@@ -196,12 +198,12 @@ export function Chat({ ready }: { ready: boolean }) {
             <div className="talk-write">
               <div className="field">
                 <label htmlFor="tin-nhan">Câu trả lời của bạn</label>
-                <textarea id="tin-nhan" ref={input} rows={1} maxLength={maxLength} readOnly={listening} placeholder={canListen ? "Gõ hoặc nói" : "Gõ ở đây"} value={text} onChange={(e) => { setText(e.target.value); if (!e.target.value) spoken.current = false; }} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); void send(); } }} />
+                <textarea id="tin-nhan" ref={input} rows={1} maxLength={maxLength} readOnly={listening} placeholder={canListen ? "Gõ hoặc nói" : "Gõ ở đây"} value={text} onChange={(e) => { rec.current?.abort(); setText(e.target.value); if (!e.target.value) spoken.current = false; }} onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) { e.preventDefault(); void send(); } }} />
               </div>
               <button type="button" className="mic" data-on={listening} disabled={!canListen || busy} onClick={mic} aria-label={listening ? "Dừng nói" : "Nói bằng micro"}>{listening ? <StopIcon weight="fill" aria-hidden /> : <MicrophoneIcon aria-hidden />}</button>
               <button disabled={busy || listening || !text.trim()} aria-label="Gửi"><PaperPlaneRightIcon weight="fill" aria-hidden /></button>
             </div>
-            <p className="small" role="status">{listening ? "Đang nghe. Nói xong, xem lại chữ rồi bấm gửi." : left !== null ? `Còn ${left} lượt hôm nay.` : ""}</p>
+            <p className="small" role="status">{listening ? "Đang nghe. Nói xong, bấm nút vuông để dừng, xem lại chữ rồi bấm gửi." : left !== null ? `Còn ${left} lượt hôm nay.` : ""}</p>
             <p className="small">{canListen ? "Tùy trình duyệt, giọng nói có thể được gửi tới dịch vụ nhận giọng nói của hãng đó." : "Trình duyệt này chưa hỗ trợ nhận giọng nói. Hãy dùng Chrome hoặc Edge để nói, hoặc gõ chữ."} AI có thể sai. Khi thấy lạ, hãy tra lại từ điển.</p>
           </form>
         )}

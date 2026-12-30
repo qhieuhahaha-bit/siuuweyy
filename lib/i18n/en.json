@@ -171,7 +171,6 @@
 "Dừng nói": "Stop speaking",
 "Nói bằng micro": "Speak with the microphone",
 "Gửi": "Send",
-"Đang nghe. Nói xong, xem lại chữ rồi bấm gửi.": "Listening. When you finish, check the text, then send.",
 "Còn {} lượt hôm nay.": "{} turns left today.",
 "{} AI có thể sai. Khi thấy lạ, hãy tra lại từ điển.": "{} AI can be wrong. If something looks odd, check a dictionary.",
 "Tùy trình duyệt, giọng nói có thể được gửi tới dịch vụ nhận giọng nói của hãng đó.": "Depending on your browser, your voice may be sent to its speech recognition service.",
@@ -1371,5 +1370,8 @@
 "B1. Tự tin hơn": "B1. More confident",
 "B2. Chủ động": "B2. Independent",
 "C1. Nâng cao": "C1. Advanced",
-"Tắt nhạc": "Stop music"
+"Tắt nhạc": "Stop music",
+"Đang nghe. Nói xong, bấm nút vuông để dừng, xem lại chữ rồi bấm gửi.": "Listening. When you finish, press the square button to stop, check the text, then send.",
+"Chưa nhận được giọng nói. Hãy thử lại. ({})": "No speech was recognised. Try again. ({})",
+"Trình duyệt chưa cho nhận giọng nói. Trên iPhone, hãy mở web bằng Safari, rồi vào Cài đặt > Cài đặt chung > Bàn phím và bật Đọc chính tả.": "This browser doesn't allow speech recognition yet. On iPhone, open the website in Safari, then go to Settings > General > Keyboard and turn on Enable Dictation."
 }

@@ -2,7 +2,7 @@
 import { MicrophoneIcon, RecordIcon, SpeakerHighIcon, StopIcon } from "@phosphor-icons/react";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import type { LessonContent } from "@/lib/lessons";
-import { listen as startListening, micErrors, useCanListen, type Recognition } from "@/lib/listen";
+import { listen as startListening, micErrors, useCanListen, type Listening } from "@/lib/listen";
 import { compare, ripple, speak, stopSpeaking } from "@/lib/speech";
 import { speakRole } from "@/lib/voices";
 
@@ -12,7 +12,7 @@ export function Speaking({ lines }: { lines: LessonContent["speak"] }) {
   const [listening, setListening] = useState(false);
   const [heard, setHeard] = useState("");
   const [error, setError] = useState("");
-  const rec = useRef<Recognition | null>(null);
+  const rec = useRef<Listening | null>(null);
   useEffect(() => () => rec.current?.abort(), []);
   const line = lines[i];
   const words = heard ? compare(line.en, heard) : [];
